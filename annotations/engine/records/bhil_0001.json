@@ -1,0 +1,573 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.767910+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "bhil_0001",
+    "filename": "bhil_0001.jpg",
+    "local_path": "dataset/bhil/bhil_0001.jpg",
+    "tradition_id": "bhil",
+    "artist_id": "unknown",
+    "source": "met_museum",
+    "source_type": "museum",
+    "source_url": "https://www.metmuseum.org/art/collection/search/448478",
+    "museum": "The Metropolitan Museum of Art",
+    "collection": "Islamic Art",
+    "license": "Public Domain (CC0)",
+    "title": "\"Bhil Couple Hunting Deer at Night\", Folio from the Davis Album",
+    "width": 2432,
+    "height": 3815,
+    "file_size": 2546500,
+    "format": "JPEG",
+    "sha256": "a39681dbd99a13b038bf90cb2292cab0a17b18f007ffdd6db10cd6eff79d7bf6",
+    "phash": "ec9297e0db6c3461",
+    "ahash": "ffffc3c3c3c3c3ff",
+    "dhash": "a3550f0707078646",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "084f3efb2f9a446fd57a15fc282adf8b3fb5d4b9",
+      "image_id": "bhil_0001",
+      "field": "claimed_tradition",
+      "value": "bhil",
+      "confidence": null,
+      "evidence": "asserted by met_museum record https://www.metmuseum.org/art/collection/search/448478",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:520d9c91859648ec5904837592e5f8b9",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9aaeb98af577f63d1d66467149c1e936d092d3b8",
+      "image_id": "bhil_0001",
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "confidence": null,
+      "evidence": "source is 'met_museum'; its date field describes the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c9ae5a191cc7486e408507fa12b294d4",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a323a880498303a8329c1ea888efac40d945375a",
+      "image_id": "bhil_0001",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#a46260",
+          "name": "terracotta",
+          "coverage_pct": 26.33
+        },
+        {
+          "hex": "#2f2b29",
+          "name": "charcoal",
+          "coverage_pct": 26.3
+        },
+        {
+          "hex": "#ae786c",
+          "name": "grey",
+          "coverage_pct": 22.36
+        },
+        {
+          "hex": "#4d4654",
+          "name": "charcoal",
+          "coverage_pct": 16.13
+        },
+        {
+          "hex": "#403b45",
+          "name": "charcoal",
+          "coverage_pct": 8.87
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f3bee313e83d2259e44868aa4f312112",
+      "timestamp": "2026-09-12T12:33:21.934732Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "a20f76ac616495a406f26b68c9c93e521dfd94e0",
+      "image_id": "bhil_0001",
+      "field": "estimated_year",
+      "value": 1750,
+      "confidence": 0.7,
+      "evidence": "catalogue date from met_museum record https://www.metmuseum.org/art/collection/search/448478",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:efa30329685a215299a4fb2dd6ced05d",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d28278407fa38f9c4f2b727ed8e6bdf5f21564e5",
+      "image_id": "bhil_0001",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by met_museum record https://www.metmuseum.org/art/collection/search/448478",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5393c1b814ef6935a736ef1cdc392ec3",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ba45d9ec188e7a2ff6851b2c564a6f4c3a89ceb0",
+      "image_id": "bhil_0001",
+      "field": "historical_period",
+      "value": "18th-century",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue century '18th century'",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9d1886a7e912f790432b2b8c918b15f1",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0f4783feaa7b9695db3912fd289b64f849fa0fe2",
+      "image_id": "bhil_0001",
+      "field": "provenance_strength",
+      "value": "strong",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'high' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9c7af7cefe74af496807ca7b0392aa58",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "572062fbd9fea9ac93ebde1c062c8318a512c3b7",
+      "image_id": "bhil_0001",
+      "field": "saturation",
+      "value": 0.3188,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f6b4b89889d624b27708582cb70715bd",
+      "timestamp": "2026-09-12T12:33:21.934732Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "4c26c7701a57ddab6f1da5f3fd487c71386645e3",
+      "image_id": "bhil_0001",
+      "field": "source_context",
+      "value": "museum-collection",
+      "confidence": null,
+      "evidence": "collected from 'met_museum' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:86113f8672a1d3f6456797af2749f8d8",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "acc87ba39d52b5196ff14e5065a6c2da3e77d625",
+      "image_id": "bhil_0001",
+      "field": "temporal_bucket",
+      "value": "pre-1800",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue year 1750",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:541e54d9b9d9e7486d0eabaa7dfebb0a",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5b93d3a4212d7e02a0d4188a3e4b5e2e07ac4941",
+      "image_id": "bhil_0001",
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "confidence": null,
+      "evidence": "a curatorial date, but often a range or a century rather than a precise year",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b4cde1e3b713ac68c433224843582584",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e5037c1ff0adf5d4e845aa409c52af82b306c39d",
+      "image_id": "bhil_0001",
+      "field": "tradition_id",
+      "value": "bhil",
+      "confidence": null,
+      "evidence": "filed under this tradition by met_museum record https://www.metmuseum.org/art/collection/search/448478",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9675b8d5362efe83ecd2e3b938830178",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "bhil",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e5037c1ff0adf5d4e845aa409c52af82b306c39d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e5037c1ff0adf5d4e845aa409c52af82b306c39d"
+      ],
+      "weights_used": {
+        "e5037c1ff0adf5d4e845aa409c52af82b306c39d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "bhil",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "084f3efb2f9a446fd57a15fc282adf8b3fb5d4b9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "084f3efb2f9a446fd57a15fc282adf8b3fb5d4b9"
+      ],
+      "weights_used": {
+        "084f3efb2f9a446fd57a15fc282adf8b3fb5d4b9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9aaeb98af577f63d1d66467149c1e936d092d3b8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9aaeb98af577f63d1d66467149c1e936d092d3b8"
+      ],
+      "weights_used": {
+        "9aaeb98af577f63d1d66467149c1e936d092d3b8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "estimated_year": {
+      "field": "estimated_year",
+      "value": 1750,
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "a20f76ac616495a406f26b68c9c93e521dfd94e0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a20f76ac616495a406f26b68c9c93e521dfd94e0"
+      ],
+      "weights_used": {
+        "a20f76ac616495a406f26b68c9c93e521dfd94e0": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5b93d3a4212d7e02a0d4188a3e4b5e2e07ac4941"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5b93d3a4212d7e02a0d4188a3e4b5e2e07ac4941"
+      ],
+      "weights_used": {
+        "5b93d3a4212d7e02a0d4188a3e4b5e2e07ac4941": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "historical_period": {
+      "field": "historical_period",
+      "value": "18th-century",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "ba45d9ec188e7a2ff6851b2c564a6f4c3a89ceb0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ba45d9ec188e7a2ff6851b2c564a6f4c3a89ceb0"
+      ],
+      "weights_used": {
+        "ba45d9ec188e7a2ff6851b2c564a6f4c3a89ceb0": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "temporal_bucket": {
+      "field": "temporal_bucket",
+      "value": "pre-1800",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "acc87ba39d52b5196ff14e5065a6c2da3e77d625"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "acc87ba39d52b5196ff14e5065a6c2da3e77d625"
+      ],
+      "weights_used": {
+        "acc87ba39d52b5196ff14e5065a6c2da3e77d625": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "museum-collection",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4c26c7701a57ddab6f1da5f3fd487c71386645e3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4c26c7701a57ddab6f1da5f3fd487c71386645e3"
+      ],
+      "weights_used": {
+        "4c26c7701a57ddab6f1da5f3fd487c71386645e3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d28278407fa38f9c4f2b727ed8e6bdf5f21564e5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d28278407fa38f9c4f2b727ed8e6bdf5f21564e5"
+      ],
+      "weights_used": {
+        "d28278407fa38f9c4f2b727ed8e6bdf5f21564e5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "strong",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0f4783feaa7b9695db3912fd289b64f849fa0fe2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0f4783feaa7b9695db3912fd289b64f849fa0fe2"
+      ],
+      "weights_used": {
+        "0f4783feaa7b9695db3912fd289b64f849fa0fe2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#a46260",
+          "name": "terracotta",
+          "coverage_pct": 26.33
+        },
+        {
+          "hex": "#2f2b29",
+          "name": "charcoal",
+          "coverage_pct": 26.3
+        },
+        {
+          "hex": "#ae786c",
+          "name": "grey",
+          "coverage_pct": 22.36
+        },
+        {
+          "hex": "#4d4654",
+          "name": "charcoal",
+          "coverage_pct": 16.13
+        },
+        {
+          "hex": "#403b45",
+          "name": "charcoal",
+          "coverage_pct": 8.87
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "a323a880498303a8329c1ea888efac40d945375a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a323a880498303a8329c1ea888efac40d945375a"
+      ],
+      "weights_used": {
+        "a323a880498303a8329c1ea888efac40d945375a": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.285874Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.3188,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "572062fbd9fea9ac93ebde1c062c8318a512c3b7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "572062fbd9fea9ac93ebde1c062c8318a512c3b7"
+      ],
+      "weights_used": {
+        "572062fbd9fea9ac93ebde1c062c8318a512c3b7": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.285874Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 12,
+    "annotators": 2,
+    "fields_with_claims": 12,
+    "fields_resolved": 12,
+    "fields_with_dissent": 0
+  }
+}

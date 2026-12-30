@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.065299+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_0a271dc1",
+    "filename": "mughal_0a271dc1.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_0a271dc1.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_seated_noble,_against_a_bolster_(6124595753).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A seated noble, against a bolster (6124595753)",
+    "width": null,
+    "height": null,
+    "file_size": 226571,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "0792832759973050f6849f3e4ac0afb6c251e975",
+      "image_id": "mughal_0a271dc1",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_seated_noble,_against_a_bolster_(6124595753).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c8af9fc30226de28e610f58c771f01b4",
+      "timestamp": "2026-09-12T12:33:21.072949Z",
+      "notes": null
+    },
+    {
+      "claim_id": "098aa39ba6fa35e9c626e139623692cd1adccde4",
+      "image_id": "mughal_0a271dc1",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4402f94fb5a97ddcb6993c3e016d37d6",
+      "timestamp": "2026-09-12T12:33:21.072949Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3996fc991e2bddaf25a03ea64fef07cc94ebb978",
+      "image_id": "mughal_0a271dc1",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b79b2602b529acf3f88efba7ff055056",
+      "timestamp": "2026-09-12T12:33:21.072949Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8025285c34336bade9d77a67bf825f6223a14cbb",
+      "image_id": "mughal_0a271dc1",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:643e499c73bd395a16ae516154f32e34",
+      "timestamp": "2026-09-12T12:33:21.072949Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9969621c10fe970ce22a196f4c186eb780817c87",
+      "image_id": "mughal_0a271dc1",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_seated_noble,_against_a_bolster_(6124595753).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0255309949b28f8d68dfdbe15490f3a4",
+      "timestamp": "2026-09-12T12:33:21.072949Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9969621c10fe970ce22a196f4c186eb780817c87"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9969621c10fe970ce22a196f4c186eb780817c87"
+      ],
+      "weights_used": {
+        "9969621c10fe970ce22a196f4c186eb780817c87": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0792832759973050f6849f3e4ac0afb6c251e975"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0792832759973050f6849f3e4ac0afb6c251e975"
+      ],
+      "weights_used": {
+        "0792832759973050f6849f3e4ac0afb6c251e975": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "098aa39ba6fa35e9c626e139623692cd1adccde4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "098aa39ba6fa35e9c626e139623692cd1adccde4"
+      ],
+      "weights_used": {
+        "098aa39ba6fa35e9c626e139623692cd1adccde4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8025285c34336bade9d77a67bf825f6223a14cbb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8025285c34336bade9d77a67bf825f6223a14cbb"
+      ],
+      "weights_used": {
+        "8025285c34336bade9d77a67bf825f6223a14cbb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3996fc991e2bddaf25a03ea64fef07cc94ebb978"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3996fc991e2bddaf25a03ea64fef07cc94ebb978"
+      ],
+      "weights_used": {
+        "3996fc991e2bddaf25a03ea64fef07cc94ebb978": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

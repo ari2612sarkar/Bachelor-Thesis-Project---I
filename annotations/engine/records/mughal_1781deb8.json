@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.218816+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_1781deb8",
+    "filename": "mughal_1781deb8.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_1781deb8.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Glimpse_of_the_Loved_One_(6124511255).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-bloc",
+    "width": null,
+    "height": null,
+    "file_size": 1479112,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "36715fe92b87525c6f54224ed74292b825e57734",
+      "image_id": "mughal_1781deb8",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Glimpse_of_the_Loved_One_(6124511255).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f889d279587b28027a9678e05030af5e",
+      "timestamp": "2026-09-12T12:33:21.166194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "00723eebca50d1c60f520f62e6a795e30115937d",
+      "image_id": "mughal_1781deb8",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4680ede51010de3fe98b493966b83289",
+      "timestamp": "2026-09-12T12:33:21.166194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8b73460dd53f718a162d72ee38028181d6e0ed27",
+      "image_id": "mughal_1781deb8",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4891c0c453c07ea4d74b548bcc0bd760",
+      "timestamp": "2026-09-12T12:33:21.166194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3ceb6ef6c5e843629103c792ce179a070f7c3025",
+      "image_id": "mughal_1781deb8",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e341deb832e690d7e5e336790b41807b",
+      "timestamp": "2026-09-12T12:33:21.166194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d4ddd06c31f9c1b1d7eb2271a9ddbd0fabc44268",
+      "image_id": "mughal_1781deb8",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1750); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5f86b04b5b1fffa92d48d2cb6d7bc7b6",
+      "timestamp": "2026-09-12T12:33:21.166194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b69298a305c8c81a6546618edbb239fb83302716",
+      "image_id": "mughal_1781deb8",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Glimpse_of_the_Loved_One_(6124511255).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:06e1ccb2567fba0a6652cd20f9ab0d06",
+      "timestamp": "2026-09-12T12:33:21.166194Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b69298a305c8c81a6546618edbb239fb83302716"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b69298a305c8c81a6546618edbb239fb83302716"
+      ],
+      "weights_used": {
+        "b69298a305c8c81a6546618edbb239fb83302716": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "36715fe92b87525c6f54224ed74292b825e57734"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "36715fe92b87525c6f54224ed74292b825e57734"
+      ],
+      "weights_used": {
+        "36715fe92b87525c6f54224ed74292b825e57734": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "00723eebca50d1c60f520f62e6a795e30115937d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "00723eebca50d1c60f520f62e6a795e30115937d"
+      ],
+      "weights_used": {
+        "00723eebca50d1c60f520f62e6a795e30115937d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d4ddd06c31f9c1b1d7eb2271a9ddbd0fabc44268"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d4ddd06c31f9c1b1d7eb2271a9ddbd0fabc44268"
+      ],
+      "weights_used": {
+        "d4ddd06c31f9c1b1d7eb2271a9ddbd0fabc44268": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3ceb6ef6c5e843629103c792ce179a070f7c3025"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3ceb6ef6c5e843629103c792ce179a070f7c3025"
+      ],
+      "weights_used": {
+        "3ceb6ef6c5e843629103c792ce179a070f7c3025": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8b73460dd53f718a162d72ee38028181d6e0ed27"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8b73460dd53f718a162d72ee38028181d6e0ed27"
+      ],
+      "weights_used": {
+        "8b73460dd53f718a162d72ee38028181d6e0ed27": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.145984+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_db21dae4",
+    "filename": "mughal_db21dae4.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_db21dae4.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:7_Muhammad_Shah_and_Nadir_Shah._1740,_Musee_Guimet,_Paris.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "7 Muhammad Shah and Nadir Shah. 1740, Musee Guimet, Paris",
+    "width": null,
+    "height": null,
+    "file_size": 517303,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "89c2bae227c7452ebac4904df8dbad604564ebce",
+      "image_id": "mughal_db21dae4",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:7_Muhammad_Shah_and_Nadir_Shah._1740,_Musee_Guimet,_Paris.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5560daddc62d3c6e892fa02e55eefb46",
+      "timestamp": "2026-09-12T12:33:21.125397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "db37ff8911d4b5f9ddcc06f66ff0de78c85a34eb",
+      "image_id": "mughal_db21dae4",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ebec7a78bbc0e5810102a7cebe8cd0f8",
+      "timestamp": "2026-09-12T12:33:21.125397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3a049901ff6693303d1237fd022db10496c9913c",
+      "image_id": "mughal_db21dae4",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:882c54ac1ce9cbea49a91d1fcf878c6f",
+      "timestamp": "2026-09-12T12:33:21.125397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5b3e397ac955f69c9f14d0d8dcfc7a98eb3c2b61",
+      "image_id": "mughal_db21dae4",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5cbeec6c6dc1a28e8607e63127d5609c",
+      "timestamp": "2026-09-12T12:33:21.125397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "57d6448eb55807b86d82b1b4f282a37bb42206be",
+      "image_id": "mughal_db21dae4",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:7_Muhammad_Shah_and_Nadir_Shah._1740,_Musee_Guimet,_Paris.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a6e1b470be9de8c1d7b8b8ef21c5eb20",
+      "timestamp": "2026-09-12T12:33:21.125397Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "57d6448eb55807b86d82b1b4f282a37bb42206be"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "57d6448eb55807b86d82b1b4f282a37bb42206be"
+      ],
+      "weights_used": {
+        "57d6448eb55807b86d82b1b4f282a37bb42206be": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.405303Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "89c2bae227c7452ebac4904df8dbad604564ebce"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "89c2bae227c7452ebac4904df8dbad604564ebce"
+      ],
+      "weights_used": {
+        "89c2bae227c7452ebac4904df8dbad604564ebce": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.405303Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "db37ff8911d4b5f9ddcc06f66ff0de78c85a34eb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "db37ff8911d4b5f9ddcc06f66ff0de78c85a34eb"
+      ],
+      "weights_used": {
+        "db37ff8911d4b5f9ddcc06f66ff0de78c85a34eb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.405303Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5b3e397ac955f69c9f14d0d8dcfc7a98eb3c2b61"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5b3e397ac955f69c9f14d0d8dcfc7a98eb3c2b61"
+      ],
+      "weights_used": {
+        "5b3e397ac955f69c9f14d0d8dcfc7a98eb3c2b61": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.405303Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3a049901ff6693303d1237fd022db10496c9913c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3a049901ff6693303d1237fd022db10496c9913c"
+      ],
+      "weights_used": {
+        "3a049901ff6693303d1237fd022db10496c9913c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.405303Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

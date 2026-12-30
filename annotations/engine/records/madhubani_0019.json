@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.577915+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0019",
+    "filename": "madhubani_0019.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0019.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Certificate_Innovation.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Certificate Innovation",
+    "width": 1132,
+    "height": 1558,
+    "file_size": 192267,
+    "format": "JPEG",
+    "sha256": "0c9872621c28b16d90ddbdc219db97e7eb7778dc94a82e9f658442f1fd682628",
+    "phash": "bfd38af00af0a0f8",
+    "ahash": "7d3c86808087bf3d",
+    "dhash": "49494e4d294e55c1",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8ffe74c2bbd42761a75c45457e242f9aaf399bc0",
+      "image_id": "madhubani_0019",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Certificate_Innovation.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bd6aa3a5d8731ce8bfb3f8a206aaf4bc",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ef476212dd0cc4f7fa7c2611619cb00f503ef3c6",
+      "image_id": "madhubani_0019",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0787e60d84f78b5dd63ba2102db89d92",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "18b872b86fa9474126483464bf683d034494dde2",
+      "image_id": "madhubani_0019",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Certificate_Innovation.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:22b4e5d6062430aa155666f20aa10c2c",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f6e5f0b491fbe79b18601016ff5b5807bb8e76f2",
+      "image_id": "madhubani_0019",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dfdd64e82dbf5f141c0f17fae3c40038",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1c4ff399b605d1c7bc5af14451569196f82762e6",
+      "image_id": "madhubani_0019",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:448b287abde414e86074520ea8657e81",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "50653df357645222e0671b95d6695fc28cb94c77",
+      "image_id": "madhubani_0019",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2016); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:619498bf9c5efcfc72ba28ada0dc4ff3",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "91836b678eeab54184583bfeb005b4cbd095011a",
+      "image_id": "madhubani_0019",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Certificate_Innovation.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9f23e4fd99a3f211d83a0c09399b8dc7",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "91836b678eeab54184583bfeb005b4cbd095011a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "91836b678eeab54184583bfeb005b4cbd095011a"
+      ],
+      "weights_used": {
+        "91836b678eeab54184583bfeb005b4cbd095011a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8ffe74c2bbd42761a75c45457e242f9aaf399bc0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8ffe74c2bbd42761a75c45457e242f9aaf399bc0"
+      ],
+      "weights_used": {
+        "8ffe74c2bbd42761a75c45457e242f9aaf399bc0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ef476212dd0cc4f7fa7c2611619cb00f503ef3c6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ef476212dd0cc4f7fa7c2611619cb00f503ef3c6"
+      ],
+      "weights_used": {
+        "ef476212dd0cc4f7fa7c2611619cb00f503ef3c6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "50653df357645222e0671b95d6695fc28cb94c77"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "50653df357645222e0671b95d6695fc28cb94c77"
+      ],
+      "weights_used": {
+        "50653df357645222e0671b95d6695fc28cb94c77": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1c4ff399b605d1c7bc5af14451569196f82762e6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1c4ff399b605d1c7bc5af14451569196f82762e6"
+      ],
+      "weights_used": {
+        "1c4ff399b605d1c7bc5af14451569196f82762e6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "18b872b86fa9474126483464bf683d034494dde2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "18b872b86fa9474126483464bf683d034494dde2"
+      ],
+      "weights_used": {
+        "18b872b86fa9474126483464bf683d034494dde2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f6e5f0b491fbe79b18601016ff5b5807bb8e76f2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f6e5f0b491fbe79b18601016ff5b5807bb8e76f2"
+      ],
+      "weights_used": {
+        "f6e5f0b491fbe79b18601016ff5b5807bb8e76f2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.234969Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

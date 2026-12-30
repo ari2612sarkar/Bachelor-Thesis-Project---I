@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.518881+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0005",
+    "filename": "warli_0005.jpg",
+    "local_path": "dataset/warli/modern/warli_0005.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Adivasi_art_form_cooking_-_Warli_Art.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Adivasi art form cooking - Warli Art",
+    "width": 4096,
+    "height": 3072,
+    "file_size": 2314146,
+    "format": "JPEG",
+    "sha256": "40c2ad81cc6a322dca8f1c52b8f92c96c056ef9cdf879b3857d3102e8e7df8bf",
+    "phash": "ce77801f7ca24a9c",
+    "ahash": "ffffe0800004ffff",
+    "dhash": "80c001467669fbb0",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "78603f91648980b34f684eb1aee49ac2e6578d46",
+      "image_id": "warli_0005",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Adivasi_art_form_cooking_-_Warli_Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:87209c5a7371a5c06554e585335f5b8a",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a6de51f053995a1d1d14510bad7a8ab8a81804b1",
+      "image_id": "warli_0005",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d9fcf52fa2bfb3404abf75b8f682f4a4",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "110c2a470074b93e46729840e5874a56823bdaec",
+      "image_id": "warli_0005",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Adivasi_art_form_cooking_-_Warli_Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:23b82288b18db3a95adf2312c804bbbf",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1e84d82381893fc1be29ec4a02fe64a93e453368",
+      "image_id": "warli_0005",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ab44bbcb068ca1f3295be21546654e61",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "febaad06ebc0ed069ebddd52dd5c537bfdf727e4",
+      "image_id": "warli_0005",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:01ecfa0864f61c8dffb0cc9328687c5d",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fefb49832d5b051e1d834fd51389a13f7fc63be3",
+      "image_id": "warli_0005",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2025); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d704ffebddc1811c24e832ee6835126c",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "decb5e50d1573ee458d3f9dfb7e7fcceec2f4ff1",
+      "image_id": "warli_0005",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Adivasi_art_form_cooking_-_Warli_Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f6760af5be425265f401ce81369567bf",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "decb5e50d1573ee458d3f9dfb7e7fcceec2f4ff1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "decb5e50d1573ee458d3f9dfb7e7fcceec2f4ff1"
+      ],
+      "weights_used": {
+        "decb5e50d1573ee458d3f9dfb7e7fcceec2f4ff1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78603f91648980b34f684eb1aee49ac2e6578d46"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78603f91648980b34f684eb1aee49ac2e6578d46"
+      ],
+      "weights_used": {
+        "78603f91648980b34f684eb1aee49ac2e6578d46": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a6de51f053995a1d1d14510bad7a8ab8a81804b1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a6de51f053995a1d1d14510bad7a8ab8a81804b1"
+      ],
+      "weights_used": {
+        "a6de51f053995a1d1d14510bad7a8ab8a81804b1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fefb49832d5b051e1d834fd51389a13f7fc63be3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fefb49832d5b051e1d834fd51389a13f7fc63be3"
+      ],
+      "weights_used": {
+        "fefb49832d5b051e1d834fd51389a13f7fc63be3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "febaad06ebc0ed069ebddd52dd5c537bfdf727e4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "febaad06ebc0ed069ebddd52dd5c537bfdf727e4"
+      ],
+      "weights_used": {
+        "febaad06ebc0ed069ebddd52dd5c537bfdf727e4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "110c2a470074b93e46729840e5874a56823bdaec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "110c2a470074b93e46729840e5874a56823bdaec"
+      ],
+      "weights_used": {
+        "110c2a470074b93e46729840e5874a56823bdaec": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1e84d82381893fc1be29ec4a02fe64a93e453368"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e84d82381893fc1be29ec4a02fe64a93e453368"
+      ],
+      "weights_used": {
+        "1e84d82381893fc1be29ec4a02fe64a93e453368": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

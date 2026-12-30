@@ -1,0 +1,35 @@
+{# Renders one resolved field: label, value+status, expandable provenance.
+   Used for every plain (non-entry) field on the detail page. The sensitive
+   fields (gender_role_interpretation and friends) get exactly the same
+   treatment as everything else here -- the status badge is never optional
+   for ANY field, which is what makes the critical-status rule impossible to
+   violate by omission. #}
+{% macro field_row(row, image_id) %}
+<div class="field-row {{ 'unavailable' if not row.available }}">
+  <div class="label" title="{{ row.description }}">{{ row.label }}</div>
+  <div class="value-wrap">
+    <div class="value-with-status">
+      <span class="value">{{ row.value if row.available else 'Not available' }}</span>
+      {% if row.available %}
+        <span class="badge {{ row.status_css }}">{{ row.status_label }}</span>
+      {% endif %}
+    </div>
+    {% if row.is_sensitive and row.available %}
+      <div class="sensitive-note">Never auto-accepted -- a human confirms this before it is treated as settled.</div>
+    {% endif %}
+    {% if row.available %}
+    <details class="provenance">
+      <summary>Provenance &amp; confidence</summary>
+      <div class="claim-meta">
+        Confidence: {{ '%.2f'|format(row.confidence) if row.confidence is not none else 'unstated' }}
+        &middot; Method: {{ row.resolution_method }}
+        &middot; Supporting: {{ row.supporting|length }}
+        &middot; Dissenting: {{ row.dissenting|length }}
+      </div>
+      <p style="font-size:.82rem; color:var(--ink-soft); margin:6px 0;">{{ row.resolution_reason }}</p>
+      <a href="/image/{{ image_id }}/provenance/{{ row.field }}">View raw claims &rarr;</a>
+    </details>
+    {% endif %}
+  </div>
+</div>
+{% endmacro %}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.016787+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_ac927601",
+    "filename": "mughal_ac927601.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_ac927601.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nasiri_Khan_leading_the_Mughal_Siege_of_Kandhar,_May_1631._Padshahnama,_c._1635-50.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Nasiri Khan leading the Mughal Siege of Kandhar, May 1631. Padshahnama, c. 1635-50",
+    "width": null,
+    "height": null,
+    "file_size": 710566,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "dc73382554c8347fefb6f7cefed90d377d3c9315",
+      "image_id": "mughal_ac927601",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Nasiri_Khan_leading_the_Mughal_Siege_of_Kandhar,_May_1631._Padshahnama,_c._1635-50.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ee78da17dcf2fcf3ea29ea1f0bd3316f",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "48d54279dc0d291764d94928253a8b147ad14f13",
+      "image_id": "mughal_ac927601",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:43f44e73b3b89d912a037340b7574711",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "727b2e8affb10c493ab22a15b4aea0bac2937941",
+      "image_id": "mughal_ac927601",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6fa896b58b01b6d186b2611e4553bffe",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "80793d1656c8e425b8d4079a947d6797a9402a9e",
+      "image_id": "mughal_ac927601",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e3e84e2c854eb92dbdf8f9ccd2674de4",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c14f7e0c6c1ab2e3f674f96a3fde1e6500fa50e2",
+      "image_id": "mughal_ac927601",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Nasiri_Khan_leading_the_Mughal_Siege_of_Kandhar,_May_1631._Padshahnama,_c._1635-50.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:416320ee8d1fcd64fa3bd742c8090b13",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c14f7e0c6c1ab2e3f674f96a3fde1e6500fa50e2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c14f7e0c6c1ab2e3f674f96a3fde1e6500fa50e2"
+      ],
+      "weights_used": {
+        "c14f7e0c6c1ab2e3f674f96a3fde1e6500fa50e2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.368386Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dc73382554c8347fefb6f7cefed90d377d3c9315"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dc73382554c8347fefb6f7cefed90d377d3c9315"
+      ],
+      "weights_used": {
+        "dc73382554c8347fefb6f7cefed90d377d3c9315": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.368386Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "48d54279dc0d291764d94928253a8b147ad14f13"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "48d54279dc0d291764d94928253a8b147ad14f13"
+      ],
+      "weights_used": {
+        "48d54279dc0d291764d94928253a8b147ad14f13": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.368386Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "80793d1656c8e425b8d4079a947d6797a9402a9e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "80793d1656c8e425b8d4079a947d6797a9402a9e"
+      ],
+      "weights_used": {
+        "80793d1656c8e425b8d4079a947d6797a9402a9e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.368386Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "727b2e8affb10c493ab22a15b4aea0bac2937941"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "727b2e8affb10c493ab22a15b4aea0bac2937941"
+      ],
+      "weights_used": {
+        "727b2e8affb10c493ab22a15b4aea0bac2937941": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

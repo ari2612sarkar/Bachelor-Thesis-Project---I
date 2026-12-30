@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.135456+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_3aad88c6",
+    "filename": "mughal_3aad88c6.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_3aad88c6.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Evening_concert_Mughal_period.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Evening concert Mughal period",
+    "width": null,
+    "height": null,
+    "file_size": 711141,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "2c19bd26242dccf5071a91883f201b668825b5fb",
+      "image_id": "mughal_3aad88c6",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Evening_concert_Mughal_period.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0d4294f00ebf81d4953ba19f93c5949a",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f7e2e808fa9c733b2b65b3f8c72e0e0b3104e571",
+      "image_id": "mughal_3aad88c6",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:237357b032862e834ddb63adfce2a833",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fd40d28722a73cf57c1bc571a5c543081e6a9f2e",
+      "image_id": "mughal_3aad88c6",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ee48719191492603b6dbeceb229edf7a",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b241f39666501aa24d0fb18133eb36e1439e0be9",
+      "image_id": "mughal_3aad88c6",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5942565270e8cf4c06c4cb28b3500df0",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "983f6679b779c0834ca4786d924ca2cbbf0fc453",
+      "image_id": "mughal_3aad88c6",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Evening_concert_Mughal_period.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:488c7bb862ae927104bbae7bf6d98cad",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "983f6679b779c0834ca4786d924ca2cbbf0fc453"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "983f6679b779c0834ca4786d924ca2cbbf0fc453"
+      ],
+      "weights_used": {
+        "983f6679b779c0834ca4786d924ca2cbbf0fc453": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2c19bd26242dccf5071a91883f201b668825b5fb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2c19bd26242dccf5071a91883f201b668825b5fb"
+      ],
+      "weights_used": {
+        "2c19bd26242dccf5071a91883f201b668825b5fb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f7e2e808fa9c733b2b65b3f8c72e0e0b3104e571"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f7e2e808fa9c733b2b65b3f8c72e0e0b3104e571"
+      ],
+      "weights_used": {
+        "f7e2e808fa9c733b2b65b3f8c72e0e0b3104e571": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b241f39666501aa24d0fb18133eb36e1439e0be9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b241f39666501aa24d0fb18133eb36e1439e0be9"
+      ],
+      "weights_used": {
+        "b241f39666501aa24d0fb18133eb36e1439e0be9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fd40d28722a73cf57c1bc571a5c543081e6a9f2e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fd40d28722a73cf57c1bc571a5c543081e6a9f2e"
+      ],
+      "weights_used": {
+        "fd40d28722a73cf57c1bc571a5c543081e6a9f2e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

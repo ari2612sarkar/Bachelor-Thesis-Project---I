@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.632570+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0015",
+    "filename": "gond_0015.jpg",
+    "local_path": "dataset/gond/modern/gond_0015.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_art_is_done_to_preserve_and_communicate_the_culture_of_the_Gond_community._IMG_8699.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Gond art is done to preserve and communicate the culture of the Gond community. IMG 8699",
+    "width": 3120,
+    "height": 3540,
+    "file_size": 2763625,
+    "format": "JPEG",
+    "sha256": "b1698decd3c8ae1b7911277a8437121f169ab556374cdf0d6034d06282379f72",
+    "phash": "aae99096c192df69",
+    "ahash": "7fc3818080151fff",
+    "dhash": "9e0f1379736dadad",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "617677ece43693b47a567892862149cdad89c24d",
+      "image_id": "gond_0015",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_is_done_to_preserve_and_communicate_the_culture_of_the_Gond_community._IMG_8699.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:05dab3a206edcb7fb08dbc812e6a93cd",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "83818836605f6ff687b89902eed808fbf400b9a8",
+      "image_id": "gond_0015",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f315d57a6762d833000ed3f3ad60f991",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a42ca26ab163e435107155b919bd33e66bd310e3",
+      "image_id": "gond_0015",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_is_done_to_preserve_and_communicate_the_culture_of_the_Gond_community._IMG_8699.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9df416ec5e590a74f2136f2081e808f6",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "da2d3de10d1f8ec866f557678390539618bc4f96",
+      "image_id": "gond_0015",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8c7a890daa742bc7c7c92d9fb58424bf",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "aad113cd4f77d45691c3cb0b9a9a592c7596fd8a",
+      "image_id": "gond_0015",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7e6f8960a47f2930ceeab0541ef98806",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b3d81416ba3bfa9809c0bdda7cbedfd4cf5f11c4",
+      "image_id": "gond_0015",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2021); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:49ff3e0a55c8d81450607ae155e8dab1",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "774090d38f451cde3d055967b4874ab36575ee87",
+      "image_id": "gond_0015",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_is_done_to_preserve_and_communicate_the_culture_of_the_Gond_community._IMG_8699.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c5a52dd8ab785edd1e007e62ddaa1d80",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "774090d38f451cde3d055967b4874ab36575ee87"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "774090d38f451cde3d055967b4874ab36575ee87"
+      ],
+      "weights_used": {
+        "774090d38f451cde3d055967b4874ab36575ee87": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "617677ece43693b47a567892862149cdad89c24d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "617677ece43693b47a567892862149cdad89c24d"
+      ],
+      "weights_used": {
+        "617677ece43693b47a567892862149cdad89c24d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "83818836605f6ff687b89902eed808fbf400b9a8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "83818836605f6ff687b89902eed808fbf400b9a8"
+      ],
+      "weights_used": {
+        "83818836605f6ff687b89902eed808fbf400b9a8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b3d81416ba3bfa9809c0bdda7cbedfd4cf5f11c4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b3d81416ba3bfa9809c0bdda7cbedfd4cf5f11c4"
+      ],
+      "weights_used": {
+        "b3d81416ba3bfa9809c0bdda7cbedfd4cf5f11c4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "aad113cd4f77d45691c3cb0b9a9a592c7596fd8a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "aad113cd4f77d45691c3cb0b9a9a592c7596fd8a"
+      ],
+      "weights_used": {
+        "aad113cd4f77d45691c3cb0b9a9a592c7596fd8a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a42ca26ab163e435107155b919bd33e66bd310e3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a42ca26ab163e435107155b919bd33e66bd310e3"
+      ],
+      "weights_used": {
+        "a42ca26ab163e435107155b919bd33e66bd310e3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "da2d3de10d1f8ec866f557678390539618bc4f96"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "da2d3de10d1f8ec866f557678390539618bc4f96"
+      ],
+      "weights_used": {
+        "da2d3de10d1f8ec866f557678390539618bc4f96": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

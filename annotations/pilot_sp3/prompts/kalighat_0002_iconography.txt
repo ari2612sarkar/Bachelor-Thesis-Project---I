@@ -1,0 +1,84 @@
+You are cataloguing a single artwork for an academic art-history dataset.
+
+ESTABLISHED FACTS (from the holding museum's catalogue — treat as given):
+  Style      : Kalighat
+  Year       : 1890
+  Collection : Cleveland Museum of Art
+  Catalogue title: Jatayu hinders Ravana’s chariot, trying to prevent the abduction of Sita (recto), from a Kalighat album
+
+Do NOT question or re-identify the style. It is already established.
+Your task is to OBSERVE this image and describe what is visibly present.
+
+WHAT KALIGHAT IS:
+  Nineteenth-century Kolkata bazaar painting sold to pilgrims at the Kalighat temple. Watercolour on cheap mill paper, executed at speed with a few bold, sweeping, calligraphic brush contours. Uniquely among these traditions it models volume with a graded wash, giving limbs a rounded, sculptural look. One or two large figures occupy a plain, empty background. Alongside deities it produced sharp social satire of the Westernised Calcutta babu.
+
+DISTINGUISHING IT FROM SIMILAR STYLES:
+  Sweeping bold contour, shaded/graded modelling of limbs, and an EMPTY plain background around one or two figures. The empty background is decisive — every other folk style here fills the field.
+
+Pass 1 already recorded: composition=?, figure_stylisation=?
+
+TASK 1 — describe the content. Return exactly these keys:
+  "subject_category": one of [mythological-religious, ritual-ceremony, daily-life, nature-flora-fauna, court-portrait, narrative-epic, abstract-decorative]
+  "human_figure_count_bucket": one of [0, 1, 2-5, 6-15, 16+]
+  "gender_cues": list, values from [attire-sari, attire-dhoti, attire-lehenga, attire-jama, jewellery, hairstyle-braid, hairstyle-bun, headgear-turban, headgear-crown, body-form, breast-indication, facial-hair, none-visible]
+  "gender_determinable": true or false
+  "figure_activity": list, values from [dancing, hunting, farming, procession, worship, music, combat, seated-court, domestic, riding, none]
+  "religious_tradition": one of [hindu, jain, buddhist, islamic, folk-animist, sikh, secular, unclear]
+  "epic_source": one of [Ramayana, Mahabharata, Bhagavata-Purana, Devi-Mahatmya, Puranic-other, folk-oral, none]
+  "narrative_episode": short free text (one sentence max, "" if nothing to say)
+  "animals": list of short lowercase-hyphenated terms
+  "flora": list of short lowercase-hyphenated terms
+  "objects": list of short lowercase-hyphenated terms
+  "architecture": list of short lowercase-hyphenated terms
+  "motif_tags": list, values from [sweeping-contour-figure, shaded-limb-modelling, plain-background, babu-satire, courtesan-figure, cat-with-prawn, deity-portrait, musical-instrument, fish]
+  "ritual_function": one of [ritual-wall, scroll-performance, temple-hanging, manuscript-folio, commercial-decorative, unknown]
+  "content_notes": short free text (one sentence max, "" if nothing to say)
+
+TASK 2 — gender of the human figures.
+  Set "gender_determinable" to false when the figures are too abstract to
+  read — in Warli, Saura and Bhil work the human form is reduced to
+  triangles or sticks and gender genuinely CANNOT be determined. Saying so
+  is the correct answer there, not a failure. Only fill "figure_genders"
+  counts when you can point to a concrete cue, and list those cues in
+  "gender_cues".
+
+TASK 3 — identify deities, by evidence only.
+  These are the deities plausible for this style. For each one you claim,
+  you must cite at least TWO attributes you can actually SEE in the image.
+  If you cannot cite two, do not name the deity. An empty list is a
+  perfectly good answer — most images in this dataset show no deity at all.
+    "kali" (Kali): black-or-dark-blue-skin, protruding-tongue, garland-of-skulls, severed-head-in-hand, sword-khadga, girdle-of-arms, standing-on-shiva, dishevelled-hair  [do not confuse with: durga, chamunda]
+    "durga" (Durga): multiple-arms, trident-trishula, lion-or-tiger-mount, buffalo-demon-mahishasura, weapons-in-each-hand, crown, calm-face  [mount: lion]  [do not confuse with: kali, parvati]
+    "krishna" (Krishna): blue-or-dark-skin, flute, peacock-feather-crown, yellow-dhoti, cows, gopi-companions, tribhanga-pose  [do not confuse with: rama, vishnu, srinathji, balarama]
+    "radha" (Radha): female-figure-beside-krishna, sari, elaborate-jewellery, nose-ring, braided-hair  [do not confuse with: gopi-generic, sita, lakshmi]
+    "shiva" (Shiva): trident-trishula, crescent-moon-in-hair, third-eye, matted-jata-hair, serpent-around-neck, ash-smeared-body, damaru-drum, tiger-skin  [mount: nandi]  [do not confuse with: parvati, bhairava]
+    "parvati" (Parvati): female-figure-beside-shiva, sari, crown, seated-on-shiva-lap, gentle-expression  [mount: lion]  [do not confuse with: durga, lakshmi, sita]
+    "ganesha" (Ganesha): elephant-head, single-broken-tusk, pot-belly, four-arms, modak-sweet, noose-and-goad  [mount: mouse]  [do not confuse with: elephant-generic]
+    "lakshmi" (Lakshmi): seated-on-lotus, four-arms, gold-coins-falling, flanking-elephants-gajalakshmi, red-sari  [mount: owl]  [do not confuse with: parvati, saraswati, sita]
+    "saraswati" (Saraswati): veena-lute, white-sari, book-manuscript, rosary, seated-on-lotus, swan-beside  [mount: swan]  [do not confuse with: lakshmi, parvati]
+    "hanuman" (Hanuman): monkey-face, tail, mace-gada, mountain-carried-aloft, kneeling-devotion, red-orange-body  [do not confuse with: monkey-generic]
+    "rama" (Rama): bow-and-arrow, blue-or-dark-skin, crown, princely-dhoti, accompanied-by-sita-lakshmana, hanuman-at-feet  [do not confuse with: krishna, vishnu, lakshmana]
+    "sita" (Sita): female-figure-beside-rama, sari, crown, seated-in-grove, demure-posture  [do not confuse with: radha, parvati, lakshmi]
+    "annapurna" (Annapurna): ladle-and-cooking-pot, feeding-shiva, seated-on-throne, benign-female-figure  [do not confuse with: parvati, lakshmi]
+
+  Emit "deities" as a list of objects:
+    {"name": <key from the list above>, "confidence": 0.0-1.0,
+     "attributes_observed": [<attributes from that deity's list>],
+     "vahana": <mount if visible, else "">,
+     "iconographic_evidence": "<one sentence: what in the image shows this>"}
+
+  Never invent a deity key that is not listed above. If a figure is clearly
+  divine but matches nothing listed, leave "deities" empty and describe the
+  figure in "content_notes" instead.
+
+Finally, add `"_uncertain"`: a list naming ONLY the fields above you are
+genuinely unsure about — because the image is small, damaged, cropped, or
+the feature simply is not legible. Use the exact field names. Return an
+empty list if you are confident in all of them. Be honest: an admitted
+uncertainty routes the field to a human, while a confident wrong answer
+costs that human far more time to undo.
+Optionally you may instead give `"_confidence"`: an object mapping field
+names to 0.0-1.0 values, if you can calibrate them meaningfully.
+
+Return ONE JSON object with the keys above plus "_uncertain".
+No prose, no markdown fence, no commentary outside the JSON.

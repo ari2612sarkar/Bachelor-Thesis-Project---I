@@ -1,0 +1,15 @@
+2026-09-18 06:11:55 | DEBUG   | folkart | Logging initialised (run 20260918_061155)
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 06:11:55 | INFO    | folkart.annotate.cli | folk: annotating 363 image(s)
+2026-09-18 06:12:18 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 06:14:18 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 06:16:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-09-18 06:18:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-09-18 06:20:41 | WARNING | folkart.annotate.run | bhil_0001: iconography pass failed (HTTP 429)
+2026-09-18 06:20:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 06:22:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 06:24:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-09-18 06:26:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s

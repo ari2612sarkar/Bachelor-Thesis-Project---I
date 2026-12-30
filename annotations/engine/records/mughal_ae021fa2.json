@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.134457+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_ae021fa2",
+    "filename": "mughal_ae021fa2.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_ae021fa2.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Emperor_Shah_Jahan_and_Prince_Alamgir_(Aurangzeb)_in_Mughal_Court,_1650.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Emperor Shah Jahan and Prince Alamgir (Aurangzeb) in Mughal Court, 1650",
+    "width": null,
+    "height": null,
+    "file_size": 88205,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "9020040b8da4a39dc188ba6c5038dccf73bf4e0b",
+      "image_id": "mughal_ae021fa2",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Emperor_Shah_Jahan_and_Prince_Alamgir_(Aurangzeb)_in_Mughal_Court,_1650.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cfd47abb38dc444cc3b649736fefc6e8",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e8bdb2199589a83546f352a8ae03ac8ffe5b5f75",
+      "image_id": "mughal_ae021fa2",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ea4e4b2e7a7a90168713746fbdaf3ae4",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4aa8e14c0dcfea75af9434fe020bd80702bafa5b",
+      "image_id": "mughal_ae021fa2",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:88a6b58e19a7c8dec8c94045052f6e1c",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2135df397f88abdb541f81e589d834bd40cabf31",
+      "image_id": "mughal_ae021fa2",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:02c663c477aa2928b3f4df05db57d06b",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a5bb3a17ce058b7aaa9de6d2b9ef2f45d904583f",
+      "image_id": "mughal_ae021fa2",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Emperor_Shah_Jahan_and_Prince_Alamgir_(Aurangzeb)_in_Mughal_Court,_1650.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:66cf4175c53c61ddaf240b069dafaf8f",
+      "timestamp": "2026-09-12T12:33:21.118868Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a5bb3a17ce058b7aaa9de6d2b9ef2f45d904583f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a5bb3a17ce058b7aaa9de6d2b9ef2f45d904583f"
+      ],
+      "weights_used": {
+        "a5bb3a17ce058b7aaa9de6d2b9ef2f45d904583f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9020040b8da4a39dc188ba6c5038dccf73bf4e0b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9020040b8da4a39dc188ba6c5038dccf73bf4e0b"
+      ],
+      "weights_used": {
+        "9020040b8da4a39dc188ba6c5038dccf73bf4e0b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e8bdb2199589a83546f352a8ae03ac8ffe5b5f75"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e8bdb2199589a83546f352a8ae03ac8ffe5b5f75"
+      ],
+      "weights_used": {
+        "e8bdb2199589a83546f352a8ae03ac8ffe5b5f75": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2135df397f88abdb541f81e589d834bd40cabf31"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2135df397f88abdb541f81e589d834bd40cabf31"
+      ],
+      "weights_used": {
+        "2135df397f88abdb541f81e589d834bd40cabf31": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4aa8e14c0dcfea75af9434fe020bd80702bafa5b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4aa8e14c0dcfea75af9434fe020bd80702bafa5b"
+      ],
+      "weights_used": {
+        "4aa8e14c0dcfea75af9434fe020bd80702bafa5b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.403301Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

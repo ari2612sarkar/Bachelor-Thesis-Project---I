@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.634571+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0016",
+    "filename": "gond_0016.jpg",
+    "local_path": "dataset/gond/modern/gond_0016.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_art_of_India_MG_8704.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Gond art of India MG 8704",
+    "width": 3328,
+    "height": 4964,
+    "file_size": 4825468,
+    "format": "JPEG",
+    "sha256": "317cb0077db4d9cd8493efdcd4ea355629c6b2be21fc88635e3aed581d8191b6",
+    "phash": "d49c3bb3bcb0b086",
+    "ahash": "86307e7e7e666000",
+    "dhash": "1460e4b4e4cccc8c",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "c51842062df8f429c296413b42c879f9bc5551ff",
+      "image_id": "gond_0016",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_of_India_MG_8704.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:628701fa73afc2cc116172127054a52b",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "13cecab9f76e87df9c1d795d8992b0f9c97ba43b",
+      "image_id": "gond_0016",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:afd2344b24d3d4105c08bc7705eec8d1",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d9f0bd5af8f0c3cc8b54e40d1028b052f63711cf",
+      "image_id": "gond_0016",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_of_India_MG_8704.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ebc799f80900ff611151990a84761f08",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "78adac2d76cd6a17a4d06085000f8e0a041d13f4",
+      "image_id": "gond_0016",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ffa022fb8aff385c0a6937cdf6e03cf2",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "65add2ec7edf9ec7ef94f523571bda7c277b6262",
+      "image_id": "gond_0016",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8cda5780420245a350ada704d0cd2446",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2522e7891d9a2b7efcc62458cffd746b3a2f8b8d",
+      "image_id": "gond_0016",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2021); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8aac9a1911363ecd932b2f8577f321f3",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4a0ec0b596b8ad38b886f1e9fa01fe5436f12416",
+      "image_id": "gond_0016",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_of_India_MG_8704.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fcaf9c473c88b5af65bd985a5c511ba6",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4a0ec0b596b8ad38b886f1e9fa01fe5436f12416"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4a0ec0b596b8ad38b886f1e9fa01fe5436f12416"
+      ],
+      "weights_used": {
+        "4a0ec0b596b8ad38b886f1e9fa01fe5436f12416": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c51842062df8f429c296413b42c879f9bc5551ff"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c51842062df8f429c296413b42c879f9bc5551ff"
+      ],
+      "weights_used": {
+        "c51842062df8f429c296413b42c879f9bc5551ff": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.249504Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "13cecab9f76e87df9c1d795d8992b0f9c97ba43b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "13cecab9f76e87df9c1d795d8992b0f9c97ba43b"
+      ],
+      "weights_used": {
+        "13cecab9f76e87df9c1d795d8992b0f9c97ba43b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.249504Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2522e7891d9a2b7efcc62458cffd746b3a2f8b8d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2522e7891d9a2b7efcc62458cffd746b3a2f8b8d"
+      ],
+      "weights_used": {
+        "2522e7891d9a2b7efcc62458cffd746b3a2f8b8d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.249504Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "65add2ec7edf9ec7ef94f523571bda7c277b6262"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "65add2ec7edf9ec7ef94f523571bda7c277b6262"
+      ],
+      "weights_used": {
+        "65add2ec7edf9ec7ef94f523571bda7c277b6262": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.249504Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d9f0bd5af8f0c3cc8b54e40d1028b052f63711cf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d9f0bd5af8f0c3cc8b54e40d1028b052f63711cf"
+      ],
+      "weights_used": {
+        "d9f0bd5af8f0c3cc8b54e40d1028b052f63711cf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.249504Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78adac2d76cd6a17a4d06085000f8e0a041d13f4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78adac2d76cd6a17a4d06085000f8e0a041d13f4"
+      ],
+      "weights_used": {
+        "78adac2d76cd6a17a4d06085000f8e0a041d13f4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.249504Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

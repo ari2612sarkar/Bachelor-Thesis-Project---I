@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.958165+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_363878de",
+    "filename": "mughal_363878de.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_363878de.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Emperor_Shah_Akbar_II_with_son_Mirza_Jahangir,_19th_century_CE,_ASI,_Humayun%E2%80%99s_Tomb_Museum.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Emperor Shah Akbar II with son Mirza Jahangir, 19th century CE, ASI, Humayun’s Tomb Museum",
+    "width": null,
+    "height": null,
+    "file_size": 153487,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "749876a8e208f0c0558ffedd14722a94f56f5bbf",
+      "image_id": "mughal_363878de",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Emperor_Shah_Akbar_II_with_son_Mirza_Jahangir,_19th_century_CE,_ASI,_Humayun%E2%80%99s_Tomb_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a2e7f5235983c7ecd40283a8d59d56a8",
+      "timestamp": "2026-09-12T12:33:21.015481Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3a468f56a1ebc33ac8776478ba32ec4bbff9ba74",
+      "image_id": "mughal_363878de",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:48711224c3c0bb5d68199fd17651501e",
+      "timestamp": "2026-09-12T12:33:21.015481Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b5cb34b30452b8a0d24cae256c8496b50bacc106",
+      "image_id": "mughal_363878de",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8cbf3b4085087ce1bf28f12c85d5bf13",
+      "timestamp": "2026-09-12T12:33:21.015481Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0495d278e583f4a3391718c44182f65def6a8da3",
+      "image_id": "mughal_363878de",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:21394066a9f04c27c48f9085ae2d6461",
+      "timestamp": "2026-09-12T12:33:21.015481Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3dc98a8cfdbd8670cde4a305fb92e40ae958be1c",
+      "image_id": "mughal_363878de",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Emperor_Shah_Akbar_II_with_son_Mirza_Jahangir,_19th_century_CE,_ASI,_Humayun%E2%80%99s_Tomb_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0c899419a2a7ee1e99fd692253da99c9",
+      "timestamp": "2026-09-12T12:33:21.015481Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3dc98a8cfdbd8670cde4a305fb92e40ae958be1c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3dc98a8cfdbd8670cde4a305fb92e40ae958be1c"
+      ],
+      "weights_used": {
+        "3dc98a8cfdbd8670cde4a305fb92e40ae958be1c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "749876a8e208f0c0558ffedd14722a94f56f5bbf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "749876a8e208f0c0558ffedd14722a94f56f5bbf"
+      ],
+      "weights_used": {
+        "749876a8e208f0c0558ffedd14722a94f56f5bbf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3a468f56a1ebc33ac8776478ba32ec4bbff9ba74"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3a468f56a1ebc33ac8776478ba32ec4bbff9ba74"
+      ],
+      "weights_used": {
+        "3a468f56a1ebc33ac8776478ba32ec4bbff9ba74": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0495d278e583f4a3391718c44182f65def6a8da3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0495d278e583f4a3391718c44182f65def6a8da3"
+      ],
+      "weights_used": {
+        "0495d278e583f4a3391718c44182f65def6a8da3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b5cb34b30452b8a0d24cae256c8496b50bacc106"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b5cb34b30452b8a0d24cae256c8496b50bacc106"
+      ],
+      "weights_used": {
+        "b5cb34b30452b8a0d24cae256c8496b50bacc106": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

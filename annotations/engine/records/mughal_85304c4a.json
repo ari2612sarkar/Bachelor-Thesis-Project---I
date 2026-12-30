@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.067806+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_85304c4a",
+    "filename": "mughal_85304c4a.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_85304c4a.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Miskin._Miniature_from_Rashid_al%27Din_Jami-al-Tavarikh._1596._The_David_Collection..jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Miskin. Miniature from Rashid al'Din Jami-al-Tavarikh. 1596. The David Collection.",
+    "width": null,
+    "height": null,
+    "file_size": 5094593,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "05bed795245358d78df9bf1b0c5b1301cdbe1098",
+      "image_id": "mughal_85304c4a",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Miskin._Miniature_from_Rashid_al%27Din_Jami-al-Tavarikh._1596._The_David_Collection..jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3f6a3b50307f7f4c4da62384d956059d",
+      "timestamp": "2026-09-12T12:33:21.075529Z",
+      "notes": null
+    },
+    {
+      "claim_id": "56b5560d607081da4808610b673cc767d70ff38b",
+      "image_id": "mughal_85304c4a",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1a26ca828c5febfd49df07db7c627eab",
+      "timestamp": "2026-09-12T12:33:21.075529Z",
+      "notes": null
+    },
+    {
+      "claim_id": "571c45a4c6e9aeebdfe70cea50d42bae1aab5a15",
+      "image_id": "mughal_85304c4a",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8199c64023877612a2d3869e4db85905",
+      "timestamp": "2026-09-12T12:33:21.075529Z",
+      "notes": null
+    },
+    {
+      "claim_id": "042104afa55e9e3511af54ea33752b1d5e91a945",
+      "image_id": "mughal_85304c4a",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:51ecf6648f7ed9b0bec539125ec99b56",
+      "timestamp": "2026-09-12T12:33:21.075529Z",
+      "notes": null
+    },
+    {
+      "claim_id": "50048a9b63152439abd77499af958ca2caf74501",
+      "image_id": "mughal_85304c4a",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1596); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ce9a6f26b8fe3b8fb39fdac3da1e5143",
+      "timestamp": "2026-09-12T12:33:21.075529Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3a6bc3859fc710427d6fb611f88ae558445b6caa",
+      "image_id": "mughal_85304c4a",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Miskin._Miniature_from_Rashid_al%27Din_Jami-al-Tavarikh._1596._The_David_Collection..jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0ef907c39d02d5eed5f7b41ec682995d",
+      "timestamp": "2026-09-12T12:33:21.075529Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3a6bc3859fc710427d6fb611f88ae558445b6caa"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3a6bc3859fc710427d6fb611f88ae558445b6caa"
+      ],
+      "weights_used": {
+        "3a6bc3859fc710427d6fb611f88ae558445b6caa": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "05bed795245358d78df9bf1b0c5b1301cdbe1098"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "05bed795245358d78df9bf1b0c5b1301cdbe1098"
+      ],
+      "weights_used": {
+        "05bed795245358d78df9bf1b0c5b1301cdbe1098": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "56b5560d607081da4808610b673cc767d70ff38b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "56b5560d607081da4808610b673cc767d70ff38b"
+      ],
+      "weights_used": {
+        "56b5560d607081da4808610b673cc767d70ff38b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "50048a9b63152439abd77499af958ca2caf74501"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "50048a9b63152439abd77499af958ca2caf74501"
+      ],
+      "weights_used": {
+        "50048a9b63152439abd77499af958ca2caf74501": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "042104afa55e9e3511af54ea33752b1d5e91a945"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "042104afa55e9e3511af54ea33752b1d5e91a945"
+      ],
+      "weights_used": {
+        "042104afa55e9e3511af54ea33752b1d5e91a945": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "571c45a4c6e9aeebdfe70cea50d42bae1aab5a15"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "571c45a4c6e9aeebdfe70cea50d42bae1aab5a15"
+      ],
+      "weights_used": {
+        "571c45a4c6e9aeebdfe70cea50d42bae1aab5a15": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

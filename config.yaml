@@ -1,0 +1,244 @@
+# ============================================================================
+#  Indian Folk Art Dataset — collection configuration
+# ============================================================================
+#  Everything the pipeline needs is declared here. To add a new art style or a
+#  new source you edit this file only — no Python changes required.
+# ============================================================================
+
+project:
+  name: "Indian Folk Art Dataset"
+  version: "1.0"
+  dataset_dir: "dataset"
+  metadata_dir: "metadata"
+  logs_dir: "logs"
+  reports_dir: "reports"
+  # Master CSV written at the project root (as required by the brief).
+  master_csv: "metadata.csv"
+  summary_report: "dataset_summary.md"
+
+# ---------------------------------------------------------------------------
+#  Collection targets. Quality > quantity: these are ceilings, not quotas.
+# ---------------------------------------------------------------------------
+targets:
+  total_min: 400
+  total_max: 500
+  per_style_min: 50
+  per_style_max: 100
+  # Hard cap on candidates inspected per (style, source) before moving on.
+  # Keeps a single rare-term search from hammering one API.
+  max_candidates_per_style_source: 120
+
+# ---------------------------------------------------------------------------
+#  Download behaviour
+# ---------------------------------------------------------------------------
+download:
+  workers: 5                 # parallel download threads
+  timeout: 30                # seconds per request
+  retries: 5                 # attempts per URL (exponential backoff)
+  backoff_base: 1.5          # seconds; delay = backoff_base * 2**attempt
+  per_source_delay: 0.4      # default politeness delay between requests to one host
+  max_host_delay: 8.0        # ceiling for the adaptive per-host throttle (429 safety net)
+  # Polite spacing for Wikimedia's hosts. NOTE: Wikimedia's User-Agent policy
+  # (see user_agent below) is what actually gates access — a contactless bot UA
+  # is hard-blocked with HTTP 429 regardless of spacing.
+  per_host_delay:
+    upload.wikimedia.org: 0.5
+    commons.wikimedia.org: 0.5
+  # IMPORTANT: Wikimedia REQUIRES a User-Agent identifying the tool with a
+  # contact URL or email, or it returns HTTP 429 on every request. Replace the
+  # URL below with your own project page / email for full policy compliance:
+  # https://meta.wikimedia.org/wiki/User-Agent_policy
+  user_agent: "IndianFolkArtDatasetBot/1.0 (+https://github.com/btp-folk-art-dataset; academic research)"
+  chunk_size: 65536
+
+# ---------------------------------------------------------------------------
+#  Image acceptance filters (reject rules from the brief)
+# ---------------------------------------------------------------------------
+filters:
+  min_resolution: 512        # reject if min(width, height) < this
+  min_file_size: 15000       # bytes; reject tiny/placeholder images
+  allowed_formats: ["JPEG", "PNG", "TIFF", "WEBP"]
+  max_aspect_ratio: 4.0      # reject banner/strip crops (screenshots, posters)
+  reject_grayscale_ratio: false  # folk art is colourful, but keep B/W scans
+  # Watermark / AI / meme / poster rejection relies primarily on SOURCE TRUST
+  # (trusted museums do not host these). See README for the honest limitation.
+
+# ---------------------------------------------------------------------------
+#  Duplicate detection
+# ---------------------------------------------------------------------------
+dedup:
+  use_sha256: true           # exact byte duplicates
+  use_phash: true            # perceptual hash (near duplicates)
+  use_ahash: true            # average hash
+  use_dhash: true            # difference hash
+  phash_max_distance: 6      # Hamming distance <= this => near-duplicate
+  report_file: "duplicates.md"
+
+# ---------------------------------------------------------------------------
+#  Era classification (only applies to styles with historical/modern split)
+# ---------------------------------------------------------------------------
+era:
+  historical_before_year: 1970   # year <= this => historical, else modern
+  unknown_year_bucket: "historical"  # where to place museum items lacking a year
+
+# ---------------------------------------------------------------------------
+#  Sources — priority tiers follow the brief's star ratings.
+#  Enable/disable per source. Met / Cleveland / Art Institute are free and
+#  need no API key. Smithsonian needs a free api.data.gov key (see README).
+# ---------------------------------------------------------------------------
+sources:
+  met_museum:
+    enabled: true
+    stars: 5
+    source_type: "museum"
+    authenticity: "High"
+    museum: "The Metropolitan Museum of Art"
+    country: "USA (collection)"
+
+  cleveland:
+    enabled: true
+    stars: 5
+    source_type: "museum"
+    authenticity: "High"
+    museum: "Cleveland Museum of Art"
+    country: "USA (collection)"
+
+  art_institute:
+    enabled: true
+    stars: 5
+    source_type: "museum"
+    authenticity: "High"
+    museum: "Art Institute of Chicago"
+    country: "USA (collection)"
+
+  va_museum:
+    enabled: true
+    stars: 5
+    source_type: "museum"
+    authenticity: "High"
+    museum: "Victoria and Albert Museum"
+    country: "UK (collection)"
+    # V&A is NOT blanket open-access, so restrict to works produced before this
+    # year (public domain by age). Adds high-authenticity 19th-century folk art.
+    public_domain_before: 1900
+    # Only styles whose pre-1900 V&A holdings are genuinely IN-STYLE (technique/
+    # school-defined). The tribal-revival styles (warli/gond/bhil/saura/cheriyal/
+    # phad) are excluded: V&A's historical matches for them are Mughal/Rajput
+    # court paintings that merely depict those communities, not the folk style.
+    styles_allow: ["kalighat", "kalamkari", "pattachitra", "pichwai"]
+
+  smithsonian:
+    enabled: false            # set true after adding api_key below
+    stars: 5
+    source_type: "museum"
+    authenticity: "High"
+    museum: "Smithsonian Institution"
+    country: "USA (collection)"
+    api_key: ""               # free key from https://api.data.gov/signup/
+
+  wikimedia:
+    enabled: true
+    stars: 2                  # ★★ — only when the original source is cited
+    source_type: "commons"
+    authenticity: "Medium"    # downgraded; Low/reject if no source credit
+    museum: "Wikimedia Commons"
+    country: "Various"
+    require_source_credit: true   # reject files with no cited origin
+
+# ---------------------------------------------------------------------------
+#  Art styles. `era_split: true` creates historical/ and modern/ subfolders.
+#  `queries` are the search terms handed to every enabled source.
+#  `keywords` gate relevance (a candidate must match at least one, unless the
+#  query itself already is very specific).
+# ---------------------------------------------------------------------------
+styles:
+  warli:
+    era_split: true
+    region: "Western India"
+    state: "Maharashtra"
+    country: "India"
+    queries: ["Warli painting", "Warli art", "Warli tribal painting"]
+    keywords: ["warli"]
+
+  madhubani:
+    era_split: true
+    region: "Mithila"
+    state: "Bihar"
+    country: "India"
+    queries: ["Madhubani painting", "Mithila painting", "Madhubani art"]
+    keywords: ["madhubani", "mithila"]
+
+  gond:
+    era_split: true
+    region: "Central India"
+    state: "Madhya Pradesh"
+    country: "India"
+    queries: ["Gond painting", "Gond art", "Gondi tribal art"]
+    keywords: ["gond"]
+
+  pattachitra:
+    era_split: false
+    region: "Eastern India"
+    state: "Odisha / West Bengal"
+    country: "India"
+    queries: ["Pattachitra", "Patachitra painting", "Odisha patta painting"]
+    keywords: ["pattachitra", "patachitra", "patta"]
+
+  kalamkari:
+    era_split: false
+    region: "South India"
+    state: "Andhra Pradesh / Telangana"
+    country: "India"
+    queries: ["Kalamkari", "Kalamkari painting", "Kalamkari textile"]
+    keywords: ["kalamkari"]
+
+  phad:
+    era_split: false
+    region: "Western India"
+    state: "Rajasthan"
+    country: "India"
+    queries: ["Phad painting", "Phad scroll Rajasthan", "Pabuji Phad"]
+    keywords: ["phad", "pabuji"]
+
+  bhil:
+    era_split: false
+    region: "Western India"
+    state: "Madhya Pradesh / Rajasthan"
+    country: "India"
+    queries: ["Bhil painting", "Bhil tribal art", "Bhili art"]
+    keywords: ["bhil"]
+
+  saura:
+    era_split: false
+    region: "Eastern India"
+    state: "Odisha"
+    country: "India"
+    queries: ["Saura painting", "Saura tribal art", "Sora painting Odisha"]
+    keywords: ["saura", "sora"]
+
+  cheriyal:
+    era_split: false
+    region: "South India"
+    state: "Telangana"
+    country: "India"
+    # "nakashi" removed: it collides badly with an unrelated Japanese Commons
+    # uploader named "nakashi" (pulled in Tokyo street/train photos). "Cheriyal"
+    # already identifies the Nakashi-community scroll paintings.
+    queries: ["Cheriyal scroll", "Cheriyal painting", "Cheriyal Nakashi art"]
+    keywords: ["cheriyal", "cheryal"]
+
+  kalighat:
+    era_split: false
+    region: "Eastern India"
+    state: "West Bengal"
+    country: "India"
+    queries: ["Kalighat painting", "Kalighat pat", "Kalighat Kolkata"]
+    keywords: ["kalighat"]
+
+  pichwai:
+    era_split: false
+    region: "Western India"
+    state: "Rajasthan"
+    country: "India"
+    queries: ["Pichwai painting", "Pichhwai", "Nathdwara Pichwai"]
+    keywords: ["pichwai", "pichhwai", "nathdwara"]

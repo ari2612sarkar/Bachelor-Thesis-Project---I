@@ -1,0 +1,293 @@
+# ============================================================================
+#  Deity lexicon — keyed by OBSERVABLE ATTRIBUTES, not by name
+# ============================================================================
+#  This file is the core asset of the iconography pass (schema section D).
+#
+#  Why attributes and not names: an open-ended "which deity is this?" invites a
+#  vision model to pattern-match on vibes and produce a confident, unfalsifiable
+#  name. Instead, prompt_builder.py hands the model only the shortlist plausible
+#  for the known style, and requires it to cite `attributes_observed` drawn from
+#  this list for every deity it claims. postprocess.py then flags any deity
+#  asserted with fewer than two cited attributes as `deity-weak-evidence`.
+#  The claim becomes checkable by a human reviewer who is not an iconographer.
+#
+#  `confusable_with` exists because the common failure is not inventing a deity
+#  but picking the wrong one from a genuinely similar pair (Krishna/Rama, both
+#  blue-skinned; Durga/Kali, both multi-armed goddesses).
+#
+#  Folk deities are included deliberately. Museum catalogues name pan-Hindu
+#  gods but rarely name Pabuji, Palaghata or Idital, so omitting them would
+#  guarantee false negatives on exactly the styles with the thinnest coverage.
+# ============================================================================
+
+# --- Vaishnava --------------------------------------------------------------
+krishna:
+  display_name: Krishna
+  tradition: hindu
+  attributes: [blue-or-dark-skin, flute, peacock-feather-crown, yellow-dhoti, cows, gopi-companions, tribhanga-pose]
+  vahana: null
+  confusable_with: [rama, vishnu, srinathji, balarama]
+  common_in: [pichwai, madhubani, pattachitra, phad, kalighat, kalamkari, cheriyal, mughal]
+
+radha:
+  display_name: Radha
+  tradition: hindu
+  attributes: [female-figure-beside-krishna, sari, elaborate-jewellery, nose-ring, braided-hair]
+  vahana: null
+  confusable_with: [gopi-generic, sita, lakshmi]
+  common_in: [pichwai, madhubani, pattachitra, kalighat]
+
+srinathji:
+  display_name: Srinathji
+  tradition: hindu
+  attributes: [frontal-standing-figure, left-arm-raised-overhead, black-face, large-eyes, govardhan-hill, cows, lotus-surround, heavy-jewellery]
+  vahana: null
+  confusable_with: [krishna, jagannath]
+  common_in: [pichwai]
+  note: >
+    A specific Nathdwara manifestation of Krishna lifting Mount Govardhan.
+    The single raised arm plus frontal rigidity distinguishes it from a
+    generic flute-playing Krishna.
+
+rama:
+  display_name: Rama
+  tradition: hindu
+  attributes: [bow-and-arrow, blue-or-dark-skin, crown, princely-dhoti, accompanied-by-sita-lakshmana, hanuman-at-feet]
+  vahana: null
+  confusable_with: [krishna, vishnu, lakshmana]
+  common_in: [madhubani, pattachitra, phad, kalamkari, cheriyal, kalighat]
+
+sita:
+  display_name: Sita
+  tradition: hindu
+  attributes: [female-figure-beside-rama, sari, crown, seated-in-grove, demure-posture]
+  vahana: null
+  confusable_with: [radha, parvati, lakshmi]
+  common_in: [madhubani, pattachitra, kalamkari, cheriyal]
+
+hanuman:
+  display_name: Hanuman
+  tradition: hindu
+  attributes: [monkey-face, tail, mace-gada, mountain-carried-aloft, kneeling-devotion, red-orange-body]
+  vahana: null
+  confusable_with: [monkey-generic]
+  common_in: [madhubani, pattachitra, kalamkari, cheriyal, kalighat, phad]
+
+vishnu:
+  display_name: Vishnu
+  tradition: hindu
+  attributes: [four-arms, conch-shankha, discus-chakra, mace-gada, lotus-padma, crown-kirita, serpent-couch-shesha]
+  vahana: garuda
+  confusable_with: [krishna, rama, jagannath]
+  common_in: [pattachitra, madhubani, kalamkari, cheriyal, mughal]
+
+lakshmi:
+  display_name: Lakshmi
+  tradition: hindu
+  attributes: [seated-on-lotus, four-arms, gold-coins-falling, flanking-elephants-gajalakshmi, red-sari]
+  vahana: owl
+  confusable_with: [parvati, saraswati, sita]
+  common_in: [madhubani, kalighat, pattachitra]
+
+balarama:
+  display_name: Balarama
+  tradition: hindu
+  attributes: [pale-white-skin, plough-hala, pestle-musala, beside-krishna]
+  vahana: null
+  confusable_with: [krishna, balabhadra]
+  common_in: [pichwai, pattachitra]
+
+# --- Jagannath triad (Pattachitra core) -------------------------------------
+jagannath:
+  display_name: Jagannath
+  tradition: hindu
+  attributes: [stump-arms, large-round-eyes, black-face, no-legs, columnar-body, triad-formation]
+  vahana: null
+  confusable_with: [balabhadra, subhadra, srinathji]
+  common_in: [pattachitra]
+
+balabhadra:
+  display_name: Balabhadra
+  tradition: hindu
+  attributes: [stump-arms, large-round-eyes, white-face, columnar-body, triad-formation, left-of-jagannath]
+  vahana: null
+  confusable_with: [jagannath, subhadra]
+  common_in: [pattachitra]
+
+subhadra:
+  display_name: Subhadra
+  tradition: hindu
+  attributes: [yellow-face, no-arms, smallest-of-triad, centre-of-triad, columnar-body]
+  vahana: null
+  confusable_with: [jagannath, balabhadra]
+  common_in: [pattachitra]
+
+# --- Shaiva / Shakta --------------------------------------------------------
+shiva:
+  display_name: Shiva
+  tradition: hindu
+  attributes: [trident-trishula, crescent-moon-in-hair, third-eye, matted-jata-hair, serpent-around-neck, ash-smeared-body, damaru-drum, tiger-skin]
+  vahana: nandi
+  confusable_with: [parvati, bhairava]
+  common_in: [madhubani, pattachitra, kalamkari, cheriyal, kalighat]
+
+parvati:
+  display_name: Parvati
+  tradition: hindu
+  attributes: [female-figure-beside-shiva, sari, crown, seated-on-shiva-lap, gentle-expression]
+  vahana: lion
+  confusable_with: [durga, lakshmi, sita]
+  common_in: [madhubani, pattachitra, kalighat, cheriyal]
+
+durga:
+  display_name: Durga
+  tradition: hindu
+  attributes: [multiple-arms, trident-trishula, lion-or-tiger-mount, buffalo-demon-mahishasura, weapons-in-each-hand, crown, calm-face]
+  vahana: lion
+  confusable_with: [kali, parvati]
+  common_in: [madhubani, pattachitra, kalighat, cheriyal, kalamkari]
+
+kali:
+  display_name: Kali
+  tradition: hindu
+  attributes: [black-or-dark-blue-skin, protruding-tongue, garland-of-skulls, severed-head-in-hand, sword-khadga, girdle-of-arms, standing-on-shiva, dishevelled-hair]
+  vahana: null
+  confusable_with: [durga, chamunda]
+  common_in: [kalighat, madhubani, pattachitra]
+
+annapurna:
+  display_name: Annapurna
+  tradition: hindu
+  attributes: [ladle-and-cooking-pot, feeding-shiva, seated-on-throne, benign-female-figure]
+  vahana: null
+  confusable_with: [parvati, lakshmi]
+  common_in: [kalighat]
+
+# --- Others -----------------------------------------------------------------
+ganesha:
+  display_name: Ganesha
+  tradition: hindu
+  attributes: [elephant-head, single-broken-tusk, pot-belly, four-arms, modak-sweet, noose-and-goad]
+  vahana: mouse
+  confusable_with: [elephant-generic]
+  common_in: [madhubani, pattachitra, kalamkari, cheriyal, kalighat]
+
+saraswati:
+  display_name: Saraswati
+  tradition: hindu
+  attributes: [veena-lute, white-sari, book-manuscript, rosary, seated-on-lotus, swan-beside]
+  vahana: swan
+  confusable_with: [lakshmi, parvati]
+  common_in: [madhubani, kalighat, pattachitra]
+
+surya:
+  display_name: Surya
+  tradition: hindu
+  attributes: [radiating-halo, seven-horse-chariot, lotus-in-both-hands, frontal-figure]
+  vahana: seven-horses
+  confusable_with: [sun-motif-generic]
+  common_in: [madhubani, pattachitra, saura, warli]
+  note: >
+    A plain sun disc is the motif `sun-moon`, NOT the deity Surya. Require the
+    chariot, the horses or an anthropomorphic figure before naming Surya.
+
+yashoda:
+  display_name: Yashoda
+  tradition: hindu
+  attributes: [woman-with-infant-krishna, churning-pot, butter, maternal-pose]
+  vahana: null
+  confusable_with: [radha, gopi-generic]
+  common_in: [pichwai, pattachitra, madhubani]
+
+# --- Attendant / vahana figures ---------------------------------------------
+nandi:
+  display_name: Nandi
+  tradition: hindu
+  attributes: [seated-bull, facing-shiva-shrine, garlanded-bull, hump]
+  vahana: null
+  confusable_with: [cattle-generic, kamadhenu]
+  common_in: [pattachitra, kalamkari, cheriyal]
+
+garuda:
+  display_name: Garuda
+  tradition: hindu
+  attributes: [eagle-head-or-wings, human-body, kneeling-with-folded-hands, carrying-vishnu]
+  vahana: null
+  confusable_with: [bird-generic]
+  common_in: [pattachitra, kalamkari]
+
+kamadhenu:
+  display_name: Kamadhenu
+  tradition: hindu
+  attributes: [cow-with-human-face, wings, peacock-tail, multiple-deities-in-body]
+  vahana: null
+  confusable_with: [cattle-generic, nandi]
+  common_in: [pattachitra, madhubani, kalamkari]
+
+naga:
+  display_name: Naga / serpent deity
+  tradition: hindu
+  attributes: [multi-hooded-serpent, coiled-body, human-torso-with-serpent-hood, canopy-over-deity]
+  vahana: null
+  confusable_with: [snake-generic]
+  common_in: [madhubani, pattachitra, kalamkari, gond]
+
+# --- Folk and tribal deities ------------------------------------------------
+#  Rarely named in museum catalogues; omit these and the rare styles score zero
+#  on iconography for the wrong reason.
+palaghata:
+  display_name: Palaghata
+  tradition: folk-animist
+  attributes: [figure-enclosed-in-chauk-square, mother-goddess, wedding-context, geometric-square-frame]
+  vahana: null
+  confusable_with: [generic-triangle-figure]
+  common_in: [warli]
+  note: Warli mother-goddess of fertility, shown inside the ritual chauk square.
+
+waghoba:
+  display_name: Waghoba
+  tradition: folk-animist
+  attributes: [tiger-figure, shrine-context, venerated-animal-form]
+  vahana: null
+  confusable_with: [tiger-generic]
+  common_in: [warli]
+
+idital:
+  display_name: Idital
+  tradition: folk-animist
+  attributes: [bordered-rectangular-icon, rows-of-stick-figures, propitiation-context]
+  vahana: null
+  confusable_with: [generic-figure-row]
+  common_in: [saura]
+
+pabuji:
+  display_name: Pabuji
+  tradition: folk-oral
+  attributes: [mounted-on-black-mare-kesar-kalami, moustached-warrior, lance, central-largest-figure, camel-herds]
+  vahana: null
+  confusable_with: [devnarayan, generic-rider]
+  common_in: [phad]
+
+devnarayan:
+  display_name: Devnarayan
+  tradition: folk-oral
+  attributes: [mounted-warrior-deity, serpent-associations, central-largest-figure, lotus-emblem]
+  vahana: null
+  confusable_with: [pabuji, vishnu]
+  common_in: [phad]
+
+pithora-baba:
+  display_name: Pithora
+  tradition: folk-animist
+  attributes: [rows-of-ritual-horses, votive-wall-context, riders-on-horses]
+  vahana: null
+  confusable_with: [generic-horse]
+  common_in: [bhil]
+
+bada-dev:
+  display_name: Bada Dev
+  tradition: folk-animist
+  attributes: [saja-tree-association, aniconic-form, tribal-shrine-context]
+  vahana: null
+  confusable_with: [tree-of-life-motif]
+  common_in: [gond, bhil]

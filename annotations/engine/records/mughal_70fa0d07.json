@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.113094+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_70fa0d07",
+    "filename": "mughal_70fa0d07.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_70fa0d07.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Delhi,_India,_Interiors_of_Red_Fort,_Mughal_ornaments.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY 4.0",
+    "title": "Delhi, India, Interiors of Red Fort, Mughal ornaments",
+    "width": null,
+    "height": null,
+    "file_size": 4067937,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "818e379a0c9408c160df2a22e89a7966dd4b10d3",
+      "image_id": "mughal_70fa0d07",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Delhi,_India,_Interiors_of_Red_Fort,_Mughal_ornaments.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bfea107c53fea4cce44fea498941c7c3",
+      "timestamp": "2026-09-12T12:33:21.103756Z",
+      "notes": null
+    },
+    {
+      "claim_id": "675046351c662d3f4136a825c3d5d828b5898343",
+      "image_id": "mughal_70fa0d07",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d54584c1362b44e861a9091cf3693a05",
+      "timestamp": "2026-09-12T12:33:21.103756Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fbf79d3384bc1e3df323062a4ce7b9fca62f6398",
+      "image_id": "mughal_70fa0d07",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0affe105e2e9851c5474fb9dffd6fea8",
+      "timestamp": "2026-09-12T12:33:21.103756Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c34361f6a06ea5deba74342eb632798ea415d0dc",
+      "image_id": "mughal_70fa0d07",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:04b845598ef6a04a2e61260a445c134a",
+      "timestamp": "2026-09-12T12:33:21.103756Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6b2d56150e538fb9ad4f06db98a1af6fd2285dcd",
+      "image_id": "mughal_70fa0d07",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Delhi,_India,_Interiors_of_Red_Fort,_Mughal_ornaments.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:22dded81eec28356afc4398146e01d01",
+      "timestamp": "2026-09-12T12:33:21.103756Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6b2d56150e538fb9ad4f06db98a1af6fd2285dcd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6b2d56150e538fb9ad4f06db98a1af6fd2285dcd"
+      ],
+      "weights_used": {
+        "6b2d56150e538fb9ad4f06db98a1af6fd2285dcd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.398783Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "818e379a0c9408c160df2a22e89a7966dd4b10d3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "818e379a0c9408c160df2a22e89a7966dd4b10d3"
+      ],
+      "weights_used": {
+        "818e379a0c9408c160df2a22e89a7966dd4b10d3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.398783Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "675046351c662d3f4136a825c3d5d828b5898343"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "675046351c662d3f4136a825c3d5d828b5898343"
+      ],
+      "weights_used": {
+        "675046351c662d3f4136a825c3d5d828b5898343": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.398783Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c34361f6a06ea5deba74342eb632798ea415d0dc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c34361f6a06ea5deba74342eb632798ea415d0dc"
+      ],
+      "weights_used": {
+        "c34361f6a06ea5deba74342eb632798ea415d0dc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.398783Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fbf79d3384bc1e3df323062a4ce7b9fca62f6398"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fbf79d3384bc1e3df323062a4ce7b9fca62f6398"
+      ],
+      "weights_used": {
+        "fbf79d3384bc1e3df323062a4ce7b9fca62f6398": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.398783Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.970767+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_9758f35c",
+    "filename": "mughal_9758f35c.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_9758f35c.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:India,_forse_Pratapgarh,_l%27imperatore_shah_jahan_d%C3%A0_una_spada_a_rawat_hari_singh,_gouache_su_carta_con_lumeggiature_in_oro_e_argento,_1675-1700_ca.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "India, forse Pratapgarh, l'imperatore shah jahan dà una spada a rawat hari singh, gouache su carta c",
+    "width": null,
+    "height": null,
+    "file_size": 11040353,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "a031564c464a17ff18b2b4b99635b664baa83400",
+      "image_id": "mughal_9758f35c",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:India,_forse_Pratapgarh,_l%27imperatore_shah_jahan_d%C3%A0_una_spada_a_rawat_hari_singh,_gouache_su_carta_con_lumeggiature_in_oro_e_argento,_1675-1700_ca.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:56a79c4b51e93eb902cbae4b5b25d70f",
+      "timestamp": "2026-09-12T12:33:21.021478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ef804efc693aa549d46a0830015ff680bc024242",
+      "image_id": "mughal_9758f35c",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b84a0d0c76589c1464a0c62880a2bab",
+      "timestamp": "2026-09-12T12:33:21.021478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "950010a513e0fec14b4edde2ed6f9e0f28b81288",
+      "image_id": "mughal_9758f35c",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9f42bab83f9ed9dbe0c653a484d3fee7",
+      "timestamp": "2026-09-12T12:33:21.021478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "92c3e785e7b0c82044b6b9eabc326a9daf551900",
+      "image_id": "mughal_9758f35c",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:323fb62dadfa353266f4380870c06264",
+      "timestamp": "2026-09-12T12:33:21.021478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f9d7d7ff2c8395ce4a729818e1b3f7054c409aec",
+      "image_id": "mughal_9758f35c",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:India,_forse_Pratapgarh,_l%27imperatore_shah_jahan_d%C3%A0_una_spada_a_rawat_hari_singh,_gouache_su_carta_con_lumeggiature_in_oro_e_argento,_1675-1700_ca.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dbe60a4d64c1d828bfd86f660c54d16a",
+      "timestamp": "2026-09-12T12:33:21.021478Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f9d7d7ff2c8395ce4a729818e1b3f7054c409aec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f9d7d7ff2c8395ce4a729818e1b3f7054c409aec"
+      ],
+      "weights_used": {
+        "f9d7d7ff2c8395ce4a729818e1b3f7054c409aec": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a031564c464a17ff18b2b4b99635b664baa83400"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a031564c464a17ff18b2b4b99635b664baa83400"
+      ],
+      "weights_used": {
+        "a031564c464a17ff18b2b4b99635b664baa83400": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ef804efc693aa549d46a0830015ff680bc024242"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ef804efc693aa549d46a0830015ff680bc024242"
+      ],
+      "weights_used": {
+        "ef804efc693aa549d46a0830015ff680bc024242": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.359265Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "92c3e785e7b0c82044b6b9eabc326a9daf551900"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "92c3e785e7b0c82044b6b9eabc326a9daf551900"
+      ],
+      "weights_used": {
+        "92c3e785e7b0c82044b6b9eabc326a9daf551900": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.359265Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "950010a513e0fec14b4edde2ed6f9e0f28b81288"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "950010a513e0fec14b4edde2ed6f9e0f28b81288"
+      ],
+      "weights_used": {
+        "950010a513e0fec14b4edde2ed6f9e0f28b81288": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.359265Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.715904+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "kalamkari_0012",
+    "filename": "kalamkari_0012.jpg",
+    "local_path": "dataset/kalamkari/kalamkari_0012.jpg",
+    "tradition_id": "kalamkari",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kalamkari_Hanging_with_Figures_in_an_Architectural_Setting_MET_DP216127.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Kalamkari Hanging with Figures in an Architectural Setting MET DP216127",
+    "width": 2907,
+    "height": 4000,
+    "file_size": 4059139,
+    "format": "JPEG",
+    "sha256": "9ac48966324e3a96bff706798b1e5ae77db98a1b5e7c1885f6113f8b83f94be7",
+    "phash": "afd90a24faf1609a",
+    "ahash": "070f87c707030707",
+    "dhash": "9f7f1f1f0f8f4fcf",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "f59aec9c7fc0b3a5ee36b56c0514d68cb1b5bad8",
+      "image_id": "kalamkari_0012",
+      "field": "claimed_tradition",
+      "value": "kalamkari",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Kalamkari_Hanging_with_Figures_in_an_Architectural_Setting_MET_DP216127.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f1d6fc321cbbcdf6997955c0d3463838",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    },
+    {
+      "claim_id": "595cffb3da6809f1fddb1e91092d33ba92cbcf37",
+      "image_id": "kalamkari_0012",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1c6622bc93c0e2b1e0a22bfb17a5b82c",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5cf304072222372b85a2778621ca778869429bc6",
+      "image_id": "kalamkari_0012",
+      "field": "geographic_context",
+      "value": "South India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Kalamkari_Hanging_with_Figures_in_an_Architectural_Setting_MET_DP216127.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b3f30381789e0e24ac34c10acf8a3625",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7c5057bca59e12b1d54c8492caba966026be7565",
+      "image_id": "kalamkari_0012",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3543e74db4d5d3e620683682e55946c2",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    },
+    {
+      "claim_id": "84ce0bf9dc560533fb23356a11359f379e1ed183",
+      "image_id": "kalamkari_0012",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:48a7b6a8b79a7e84f2addcee986f3a13",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    },
+    {
+      "claim_id": "37466d24db136ad58c22752962d2566bf5ddf42a",
+      "image_id": "kalamkari_0012",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1640); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f8ddbf9a98d88f7eddba5cbccf4b4cb0",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7ce3b874c834bf6c7b9be5777ce897676b62ad29",
+      "image_id": "kalamkari_0012",
+      "field": "tradition_id",
+      "value": "kalamkari",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Kalamkari_Hanging_with_Figures_in_an_Architectural_Setting_MET_DP216127.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a10206b44f084e72d71a4863129b264c",
+      "timestamp": "2026-09-12T12:33:20.078931Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "kalamkari",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7ce3b874c834bf6c7b9be5777ce897676b62ad29"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7ce3b874c834bf6c7b9be5777ce897676b62ad29"
+      ],
+      "weights_used": {
+        "7ce3b874c834bf6c7b9be5777ce897676b62ad29": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "kalamkari",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f59aec9c7fc0b3a5ee36b56c0514d68cb1b5bad8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f59aec9c7fc0b3a5ee36b56c0514d68cb1b5bad8"
+      ],
+      "weights_used": {
+        "f59aec9c7fc0b3a5ee36b56c0514d68cb1b5bad8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "595cffb3da6809f1fddb1e91092d33ba92cbcf37"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "595cffb3da6809f1fddb1e91092d33ba92cbcf37"
+      ],
+      "weights_used": {
+        "595cffb3da6809f1fddb1e91092d33ba92cbcf37": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "37466d24db136ad58c22752962d2566bf5ddf42a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "37466d24db136ad58c22752962d2566bf5ddf42a"
+      ],
+      "weights_used": {
+        "37466d24db136ad58c22752962d2566bf5ddf42a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "84ce0bf9dc560533fb23356a11359f379e1ed183"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "84ce0bf9dc560533fb23356a11359f379e1ed183"
+      ],
+      "weights_used": {
+        "84ce0bf9dc560533fb23356a11359f379e1ed183": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "South India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5cf304072222372b85a2778621ca778869429bc6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5cf304072222372b85a2778621ca778869429bc6"
+      ],
+      "weights_used": {
+        "5cf304072222372b85a2778621ca778869429bc6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7c5057bca59e12b1d54c8492caba966026be7565"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7c5057bca59e12b1d54c8492caba966026be7565"
+      ],
+      "weights_used": {
+        "7c5057bca59e12b1d54c8492caba966026be7565": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.270809Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

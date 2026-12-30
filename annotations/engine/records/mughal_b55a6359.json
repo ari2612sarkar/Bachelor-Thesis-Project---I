@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.245458+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_b55a6359",
+    "filename": "mughal_b55a6359.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_b55a6359.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anarkali_tomb_20180731_095823av.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Anarkali tomb 20180731 095823av",
+    "width": null,
+    "height": null,
+    "file_size": 7439045,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "a1a1c2c081bfd1b0c80354a4f3832551cc9cf754",
+      "image_id": "mughal_b55a6359",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Anarkali_tomb_20180731_095823av.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:73f9d05540639193b0e522bc9adbd96a",
+      "timestamp": "2026-09-12T12:33:21.179086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8797e423539bb46ed038995f275bfb19ac0bf4be",
+      "image_id": "mughal_b55a6359",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8b1462bc4331ef2e369108aa7eee861b",
+      "timestamp": "2026-09-12T12:33:21.179086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "267f030178df8b62b4254ee84a6d14db6c64d081",
+      "image_id": "mughal_b55a6359",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6e3d85a52dc970d66f436a11596225c7",
+      "timestamp": "2026-09-12T12:33:21.179086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c757c3fe1fadad211dbb4ea9c187efb3282f12d1",
+      "image_id": "mughal_b55a6359",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d202864b86990361a5d55806d1363006",
+      "timestamp": "2026-09-12T12:33:21.179086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3bd2d476e9d3f80ea482cab8461c41a4a1d066ce",
+      "image_id": "mughal_b55a6359",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Anarkali_tomb_20180731_095823av.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:521b7f5af24dbde56a9102d0da25a3a3",
+      "timestamp": "2026-09-12T12:33:21.179086Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3bd2d476e9d3f80ea482cab8461c41a4a1d066ce"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3bd2d476e9d3f80ea482cab8461c41a4a1d066ce"
+      ],
+      "weights_used": {
+        "3bd2d476e9d3f80ea482cab8461c41a4a1d066ce": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a1a1c2c081bfd1b0c80354a4f3832551cc9cf754"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a1a1c2c081bfd1b0c80354a4f3832551cc9cf754"
+      ],
+      "weights_used": {
+        "a1a1c2c081bfd1b0c80354a4f3832551cc9cf754": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8797e423539bb46ed038995f275bfb19ac0bf4be"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8797e423539bb46ed038995f275bfb19ac0bf4be"
+      ],
+      "weights_used": {
+        "8797e423539bb46ed038995f275bfb19ac0bf4be": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c757c3fe1fadad211dbb4ea9c187efb3282f12d1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c757c3fe1fadad211dbb4ea9c187efb3282f12d1"
+      ],
+      "weights_used": {
+        "c757c3fe1fadad211dbb4ea9c187efb3282f12d1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "267f030178df8b62b4254ee84a6d14db6c64d081"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "267f030178df8b62b4254ee84a6d14db6c64d081"
+      ],
+      "weights_used": {
+        "267f030178df8b62b4254ee84a6d14db6c64d081": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

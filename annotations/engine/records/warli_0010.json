@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.522874+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0010",
+    "filename": "warli_0010.jpg",
+    "local_path": "dataset/warli/modern/warli_0010.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nakashikam_(Warli_painting).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Nakashikam (Warli painting)",
+    "width": 3000,
+    "height": 3000,
+    "file_size": 937170,
+    "format": "JPEG",
+    "sha256": "d9d9727f2b220dc04d93524388e41d0acaa67c1f27cf464ee708895772f177b0",
+    "phash": "95a980b03f1536f7",
+    "ahash": "7f7f660086860e06",
+    "dhash": "fef7d47c2cacdc7c",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "3a75f037f3149b8d9a98b76e1de1bcd640530546",
+      "image_id": "warli_0010",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Nakashikam_(Warli_painting).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:137343967fbf3fde43b19edadc1c5b8b",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b6310fb8ce04e6f2e6f832905394963940a575b1",
+      "image_id": "warli_0010",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:55f5dad9a104280553af889fdf8f060a",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b89390d88ec2dadb012a04e188c0b20fc58837a8",
+      "image_id": "warli_0010",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Nakashikam_(Warli_painting).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:529a674fa7f15923c9893045db160670",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7096c8bac07268326d145f50ef8b624970ac0518",
+      "image_id": "warli_0010",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:31c29f14c814924d4aeb6e30fd36719c",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "76aa275075e84391d1504112853ee944b7e94f45",
+      "image_id": "warli_0010",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:40496378f463de9a6a7214cd8e8b36e7",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9ec1b5a274d5bcc21bdf183524f71971a1ac4181",
+      "image_id": "warli_0010",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2020); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:96123275017a9839191971ac23c6813f",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ee9f6add24a67846fc52cc1afcb8178540e0f446",
+      "image_id": "warli_0010",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Nakashikam_(Warli_painting).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a44328bda8876f6117d8fe6ee91b9060",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ee9f6add24a67846fc52cc1afcb8178540e0f446"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ee9f6add24a67846fc52cc1afcb8178540e0f446"
+      ],
+      "weights_used": {
+        "ee9f6add24a67846fc52cc1afcb8178540e0f446": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3a75f037f3149b8d9a98b76e1de1bcd640530546"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3a75f037f3149b8d9a98b76e1de1bcd640530546"
+      ],
+      "weights_used": {
+        "3a75f037f3149b8d9a98b76e1de1bcd640530546": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b6310fb8ce04e6f2e6f832905394963940a575b1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b6310fb8ce04e6f2e6f832905394963940a575b1"
+      ],
+      "weights_used": {
+        "b6310fb8ce04e6f2e6f832905394963940a575b1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9ec1b5a274d5bcc21bdf183524f71971a1ac4181"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9ec1b5a274d5bcc21bdf183524f71971a1ac4181"
+      ],
+      "weights_used": {
+        "9ec1b5a274d5bcc21bdf183524f71971a1ac4181": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "76aa275075e84391d1504112853ee944b7e94f45"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "76aa275075e84391d1504112853ee944b7e94f45"
+      ],
+      "weights_used": {
+        "76aa275075e84391d1504112853ee944b7e94f45": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b89390d88ec2dadb012a04e188c0b20fc58837a8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b89390d88ec2dadb012a04e188c0b20fc58837a8"
+      ],
+      "weights_used": {
+        "b89390d88ec2dadb012a04e188c0b20fc58837a8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7096c8bac07268326d145f50ef8b624970ac0518"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7096c8bac07268326d145f50ef8b624970ac0518"
+      ],
+      "weights_used": {
+        "7096c8bac07268326d145f50ef8b624970ac0518": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

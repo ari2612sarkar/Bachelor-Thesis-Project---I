@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.151267+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_725ffc75",
+    "filename": "mughal_725ffc75.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_725ffc75.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_PORTRAIT_OF_THE_MUGHAL_EMPEROR_MUHAMMAD_SHAH_(R._1719-48).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY 3.0",
+    "title": "A PORTRAIT OF THE MUGHAL EMPEROR MUHAMMAD SHAH (R. 1719-48)",
+    "width": null,
+    "height": null,
+    "file_size": 659504,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "d6dcd7a769ba4dfe79f6e60f08e4d22089a71181",
+      "image_id": "mughal_725ffc75",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_PORTRAIT_OF_THE_MUGHAL_EMPEROR_MUHAMMAD_SHAH_(R._1719-48).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:88101534a3b910641f17dc143d82014d",
+      "timestamp": "2026-09-12T12:33:21.128228Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9e0524522f798d9d315345db58552cfe80141222",
+      "image_id": "mughal_725ffc75",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ff2de598db437de0a7d9019390789d6c",
+      "timestamp": "2026-09-12T12:33:21.128228Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f0414ffef6f7e010b9bb420b1a1be1c778399c27",
+      "image_id": "mughal_725ffc75",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d7936c699fdd99e2e1e0d937c935be35",
+      "timestamp": "2026-09-12T12:33:21.128228Z",
+      "notes": null
+    },
+    {
+      "claim_id": "01b251beea1a19f795079fade0431546518e7d11",
+      "image_id": "mughal_725ffc75",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f86bfb248b270e57f7ec2d90bab49fe6",
+      "timestamp": "2026-09-12T12:33:21.128228Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9238295951e1e86e54f70a2c9a9297d708fdaf7c",
+      "image_id": "mughal_725ffc75",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_PORTRAIT_OF_THE_MUGHAL_EMPEROR_MUHAMMAD_SHAH_(R._1719-48).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d073fe55d115180fadac08a4f6316e75",
+      "timestamp": "2026-09-12T12:33:21.128228Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9238295951e1e86e54f70a2c9a9297d708fdaf7c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9238295951e1e86e54f70a2c9a9297d708fdaf7c"
+      ],
+      "weights_used": {
+        "9238295951e1e86e54f70a2c9a9297d708fdaf7c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d6dcd7a769ba4dfe79f6e60f08e4d22089a71181"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d6dcd7a769ba4dfe79f6e60f08e4d22089a71181"
+      ],
+      "weights_used": {
+        "d6dcd7a769ba4dfe79f6e60f08e4d22089a71181": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9e0524522f798d9d315345db58552cfe80141222"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9e0524522f798d9d315345db58552cfe80141222"
+      ],
+      "weights_used": {
+        "9e0524522f798d9d315345db58552cfe80141222": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "01b251beea1a19f795079fade0431546518e7d11"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "01b251beea1a19f795079fade0431546518e7d11"
+      ],
+      "weights_used": {
+        "01b251beea1a19f795079fade0431546518e7d11": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f0414ffef6f7e010b9bb420b1a1be1c778399c27"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f0414ffef6f7e010b9bb420b1a1be1c778399c27"
+      ],
+      "weights_used": {
+        "f0414ffef6f7e010b9bb420b1a1be1c778399c27": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.059781+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_828f4ef6",
+    "filename": "mughal_828f4ef6.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_828f4ef6.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_classical_muse_holding_a_scroll_standing_by_a_plinth,_by_the_artist_Sadiqi,_after_a_16th_Century_North_Italian_print,_Mughal,_dated_1609-10.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A classical muse holding a scroll standing by a plinth, by the artist Sadiqi, after a 16th Century N",
+    "width": null,
+    "height": null,
+    "file_size": 122514,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "4e618a7a66f75ed4fd297deaaea9f6411133ecf6",
+      "image_id": "mughal_828f4ef6",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_classical_muse_holding_a_scroll_standing_by_a_plinth,_by_the_artist_Sadiqi,_after_a_16th_Century_North_Italian_print,_Mughal,_dated_1609-10.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:43287ec21f6acd1c3b8583fd3c0364f6",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "00a4ca58f60dbe3dccfc2f1438732cb371913af0",
+      "image_id": "mughal_828f4ef6",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4967dbf1ca2627357e33bc34c412a5c3",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "76be7e9979347e8355e04f6f58a0e322e7977c20",
+      "image_id": "mughal_828f4ef6",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9446a560a193d5a0d28948978904ec3c",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "af8a8d2cd946cf87179d7af1266378443c0bb0c8",
+      "image_id": "mughal_828f4ef6",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e5c265b88010c1dc78b3fce2bb158009",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f2ab016ca4c23ee0088de17437cfb8fc481ee71b",
+      "image_id": "mughal_828f4ef6",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_classical_muse_holding_a_scroll_standing_by_a_plinth,_by_the_artist_Sadiqi,_after_a_16th_Century_North_Italian_print,_Mughal,_dated_1609-10.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:932899653bbcc9bcb42c747a9b0016db",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f2ab016ca4c23ee0088de17437cfb8fc481ee71b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f2ab016ca4c23ee0088de17437cfb8fc481ee71b"
+      ],
+      "weights_used": {
+        "f2ab016ca4c23ee0088de17437cfb8fc481ee71b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4e618a7a66f75ed4fd297deaaea9f6411133ecf6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4e618a7a66f75ed4fd297deaaea9f6411133ecf6"
+      ],
+      "weights_used": {
+        "4e618a7a66f75ed4fd297deaaea9f6411133ecf6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "00a4ca58f60dbe3dccfc2f1438732cb371913af0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "00a4ca58f60dbe3dccfc2f1438732cb371913af0"
+      ],
+      "weights_used": {
+        "00a4ca58f60dbe3dccfc2f1438732cb371913af0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "af8a8d2cd946cf87179d7af1266378443c0bb0c8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "af8a8d2cd946cf87179d7af1266378443c0bb0c8"
+      ],
+      "weights_used": {
+        "af8a8d2cd946cf87179d7af1266378443c0bb0c8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "76be7e9979347e8355e04f6f58a0e322e7977c20"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "76be7e9979347e8355e04f6f58a0e322e7977c20"
+      ],
+      "weights_used": {
+        "76be7e9979347e8355e04f6f58a0e322e7977c20": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

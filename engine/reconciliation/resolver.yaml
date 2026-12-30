@@ -1,0 +1,159 @@
+# ============================================================================
+#  Reconciliation policy
+# ============================================================================
+#  All policy lives here; engine/reconciliation/reconciler.py contains the
+#  mechanism and no thresholds. Changing a number below is a configuration
+#  change that produces a new resolved view over the same unchanged claims.
+#
+#  Bump `resolver_version` whenever anything in this file changes. Every
+#  ResolvedField records the version that produced it, so two resolved views can
+#  be compared and attributed.
+# ============================================================================
+
+resolver_version: "r1.0"
+
+# --- Confidence routing ------------------------------------------------------
+#  Applied to the winning value's aggregate confidence. These are triage bands,
+#  not calibrated probabilities -- Phase 2's model reports a fixed 0.85 wherever
+#  it did not flag uncertainty, and the bands are chosen knowing that.
+confidence:
+  accept_at: 0.85          # >= this -> ACCEPTED
+  review_at: 0.60          # >= this and < accept_at -> REVIEW
+                           # < this -> HUMAN_REQUIRED
+
+  # A claim with no stated confidence is not assumed to be confident. It is
+  # weighted as if this uncertain, and the absence is recorded.
+  unstated_confidence: 0.5
+
+# --- Claim weighting ---------------------------------------------------------
+#  weight = annotator_prior * reliability * confidence_factor * evidence_factor
+weighting:
+  # How much a claim's own stated confidence scales its weight. At 0.0 the
+  # annotator's reliability alone decides; at 1.0 an unconfident claim from a
+  # good annotator counts for very little. 0.5 keeps both in play.
+  confidence_influence: 0.5
+
+  # Claims carrying an evidence string are weighted up. Evidence is what makes
+  # a claim auditable, and the system should prefer auditable claims.
+  evidence_bonus: 1.15
+  no_evidence_penalty: 0.9
+
+  # Floor so that no claim's weight collapses to zero. A zero-weight claim would
+  # be invisible to the resolver, which is a form of deletion.
+  min_weight: 0.01
+
+# --- Conflict detection ------------------------------------------------------
+#  Conflict is about the VALUE, never about certainty. Two annotators naming the
+#  same value with different confidence agree; the more reliable one's reading
+#  simply carries. Only a materially different value is a conflict.
+conflict:
+  # Ordinary disagreement: dissent must hold this share of total weight before
+  # it is worth routing to REVIEW rather than noting and moving on.
+  min_dissent_share: 0.25
+
+  # Tolerance for numeric fields whose catalogue entry sets no material_delta.
+  # Without one, 0.70 against 0.72 would register as a conflict and real
+  # disagreement would drown in rounding noise.
+  default_material_delta: 0.2
+
+  model_conflict:
+    # Two machine annotators materially at odds, with no human claim to settle
+    # it -> ADJUDICATION_REQUIRED.
+    #
+    # The weight floor is low on purpose. Missing a genuine model disagreement
+    # is worse than queueing one more adjudication, and an unregistered model
+    # carries a deliberately small weight (0.125) that a higher floor would
+    # silence entirely.
+    enabled: true
+    min_weight: 0.10
+
+  expert_conflict:
+    # An expert disagreeing is NOT automatically an expert conflict. All four
+    # conditions must hold:
+    #   1. the claim comes from a verified expert annotator type
+    #   2. that claim's weight clears min_expert_weight
+    #   3. some other claim asserts a MATERIALLY different value
+    #   4. the weight standing against the expert clears min_opposing_share
+    #
+    # This is what separates "AI says warli at 0.91, expert says warli at 0.60"
+    # -- agreement with differing certainty, where the expert's reading simply
+    # carries -- from "AI says warli, expert says gond", which is substantive
+    # and must reach a human.
+    #
+    # The test is symmetric: it asks whether an expert and something else stand
+    # against each other, not whether the expert dissents from the winner. A
+    # verified expert normally outweighs a model several times over, so the
+    # asymmetric phrasing would find nothing in exactly the case that matters.
+    #
+    # min_opposing_share is correspondingly lower than min_dissent_share: the
+    # machine's side of an expert disagreement is usually a small fraction of
+    # total weight, and requiring a quarter would silence it.
+    enabled: true
+    min_expert_weight: 0.30
+    min_opposing_share: 0.10
+
+    # Corroboration cancels the escalation. An expert alone against a
+    # contradicting claim has only their own authority behind them, which is
+    # exactly what a human is needed to adjudicate. An expert whose reading is
+    # independently supported by another annotator is not in that position: the
+    # minority dissent is recorded and routed to REVIEW instead, so the expert
+    # queue holds the cases that genuinely need an expert.
+    #
+    # Set false to escalate every expert/machine contradiction regardless of
+    # support. Two experts contradicting each other always escalates, since
+    # neither is corroborated.
+    corroboration_cancels: true
+
+# --- Expert precedence -------------------------------------------------------
+expert:
+  # When a verified expert agrees with the winning value, the resolution is
+  # attributed to the expert rather than to consensus, and the expert's
+  # confidence is reported. An expert who agrees is not outvoted by volume.
+  prefer_expert_value: true
+
+  # A lone expert claim resolves on its own authority rather than falling to
+  # HUMAN_REQUIRED for want of a second opinion.
+  single_expert_resolves: true
+
+# --- Single-claim handling ---------------------------------------------------
+single_claim:
+  # One claim above this confidence resolves as SINGLE_HIGH_CONFIDENCE.
+  high_confidence_at: 0.85
+
+  # Methods trusted to resolve alone regardless of confidence. A measurement
+  # does not need corroboration to be what it measured, and a catalogue record
+  # is the best evidence available for the fields it is allowed to claim.
+  self_sufficient_methods: [DERIVED, METADATA]
+
+# --- Unknown handling --------------------------------------------------------
+unknown:
+  # No claims at all -> the field is absent from the resolved record entirely,
+  # rather than present with a null. "Nobody looked" and "somebody looked and
+  # could not tell" are different facts and must stay distinguishable.
+  emit_field_with_no_claims: false
+
+  # Every claim is null -> UNKNOWN_INSUFFICIENT_EVIDENCE. Somebody looked.
+  all_null_is_unknown: true
+
+# --- Never-auto-accept policy -------------------------------------------------
+#  Gender presentation, age group and gender-role interpretation are the most
+#  sensitive fields in the schema. Whatever the confidence, whatever the
+#  corroboration -- a single expert, or an expert and a model agreeing -- these
+#  never clear REVIEW automatically. A human always signs off before the
+#  dashboard may present one as settled.
+#
+#  This is deliberately a named policy in config, not a hardcoded special case
+#  in the resolver, so the set of covered fields is visible and auditable, and
+#  widening or narrowing it is a config change with no code change.
+never_auto_accept:
+  # Plain fields: capped directly.
+  fields:
+    - gender_role_interpretation
+
+  # Composite fields: capped only when the winning value actually sets one of
+  # the named sub-fields on at least one entry. figure_details with every
+  # gender_presentation/age_group left null -- the ordinary, expected state
+  # for an abstracted figure -- is not penalised for a sensitivity it never
+  # exercised.
+  composite_fields:
+    figure_details: [gender_presentation, age_group]

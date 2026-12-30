@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.124359+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_40ca71b7",
+    "filename": "mughal_40ca71b7.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_40ca71b7.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Elaborately_illustrated_map_of_the_Bidar_Subah_of_the_Mughal_Empire,_commissioned_by_Jean_Baptiste_Joseph_Gentil,_ca.1770.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Elaborately illustrated map of the Bidar Subah of the Mughal Empire, commissioned by Jean Baptiste J",
+    "width": null,
+    "height": null,
+    "file_size": 1443207,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "e5e9874a02d311ed16401c1f9a6786d880372b71",
+      "image_id": "mughal_40ca71b7",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Elaborately_illustrated_map_of_the_Bidar_Subah_of_the_Mughal_Empire,_commissioned_by_Jean_Baptiste_Joseph_Gentil,_ca.1770.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ee0d08ba04df684a08d0f91915280a6c",
+      "timestamp": "2026-09-12T12:33:21.111877Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0b2ddc29dc06cb019067f1ec75400e5433254c5d",
+      "image_id": "mughal_40ca71b7",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b06c8db0b15e8193932a97770a179868",
+      "timestamp": "2026-09-12T12:33:21.111877Z",
+      "notes": null
+    },
+    {
+      "claim_id": "94f853de376ef1439bfce9afadebae17defead9d",
+      "image_id": "mughal_40ca71b7",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2031bf379a0264ccb7827fa3eaecfdf7",
+      "timestamp": "2026-09-12T12:33:21.111877Z",
+      "notes": null
+    },
+    {
+      "claim_id": "82dff3b019ad052f600e2c8e8d4b85c516787b68",
+      "image_id": "mughal_40ca71b7",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9a36e4a14fd3c6f61c3c920dcdc34ea6",
+      "timestamp": "2026-09-12T12:33:21.111877Z",
+      "notes": null
+    },
+    {
+      "claim_id": "20be9607b919fbdd6b29a372789d2c551591c722",
+      "image_id": "mughal_40ca71b7",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Elaborately_illustrated_map_of_the_Bidar_Subah_of_the_Mughal_Empire,_commissioned_by_Jean_Baptiste_Joseph_Gentil,_ca.1770.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:afca97170827db45a0afb3a46d122ee4",
+      "timestamp": "2026-09-12T12:33:21.111877Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "20be9607b919fbdd6b29a372789d2c551591c722"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "20be9607b919fbdd6b29a372789d2c551591c722"
+      ],
+      "weights_used": {
+        "20be9607b919fbdd6b29a372789d2c551591c722": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.401302Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e5e9874a02d311ed16401c1f9a6786d880372b71"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e5e9874a02d311ed16401c1f9a6786d880372b71"
+      ],
+      "weights_used": {
+        "e5e9874a02d311ed16401c1f9a6786d880372b71": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.401302Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0b2ddc29dc06cb019067f1ec75400e5433254c5d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0b2ddc29dc06cb019067f1ec75400e5433254c5d"
+      ],
+      "weights_used": {
+        "0b2ddc29dc06cb019067f1ec75400e5433254c5d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.401302Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "82dff3b019ad052f600e2c8e8d4b85c516787b68"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "82dff3b019ad052f600e2c8e8d4b85c516787b68"
+      ],
+      "weights_used": {
+        "82dff3b019ad052f600e2c8e8d4b85c516787b68": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.401302Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "94f853de376ef1439bfce9afadebae17defead9d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "94f853de376ef1439bfce9afadebae17defead9d"
+      ],
+      "weights_used": {
+        "94f853de376ef1439bfce9afadebae17defead9d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.401302Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

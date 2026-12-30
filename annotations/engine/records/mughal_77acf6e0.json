@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.032231+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_77acf6e0",
+    "filename": "mughal_77acf6e0.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_77acf6e0.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_woman_holding_a_Veena,_Mughal,_India._18_century.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A woman holding a Veena, Mughal, India. 18 century",
+    "width": null,
+    "height": null,
+    "file_size": 275767,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "f4c7e4a072dd656c43771a87894b1bc8e84be582",
+      "image_id": "mughal_77acf6e0",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_woman_holding_a_Veena,_Mughal,_India._18_century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8a4289d304bbd555d971216defbafc68",
+      "timestamp": "2026-09-12T12:33:21.051155Z",
+      "notes": null
+    },
+    {
+      "claim_id": "77bc49091631365182f02b19b8c98aee9632550a",
+      "image_id": "mughal_77acf6e0",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bc67484be029f5be2fe8920e93ceb94c",
+      "timestamp": "2026-09-12T12:33:21.051155Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3954c939db7a0e83e4120d86527a54fe2582abc2",
+      "image_id": "mughal_77acf6e0",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c0958327a2bce04c642b7514287a202d",
+      "timestamp": "2026-09-12T12:33:21.051155Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c45ec2f969af506617ffcbaad645d1a734c22342",
+      "image_id": "mughal_77acf6e0",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:76659c1b204be77fd4b4c70b7e8d9c2e",
+      "timestamp": "2026-09-12T12:33:21.051155Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1f83938c97b05405f1b00051b90e4956b750cce8",
+      "image_id": "mughal_77acf6e0",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_woman_holding_a_Veena,_Mughal,_India._18_century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:da8757f1333f46bb588ebb1d51c458b3",
+      "timestamp": "2026-09-12T12:33:21.051155Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1f83938c97b05405f1b00051b90e4956b750cce8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1f83938c97b05405f1b00051b90e4956b750cce8"
+      ],
+      "weights_used": {
+        "1f83938c97b05405f1b00051b90e4956b750cce8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f4c7e4a072dd656c43771a87894b1bc8e84be582"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f4c7e4a072dd656c43771a87894b1bc8e84be582"
+      ],
+      "weights_used": {
+        "f4c7e4a072dd656c43771a87894b1bc8e84be582": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "77bc49091631365182f02b19b8c98aee9632550a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "77bc49091631365182f02b19b8c98aee9632550a"
+      ],
+      "weights_used": {
+        "77bc49091631365182f02b19b8c98aee9632550a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c45ec2f969af506617ffcbaad645d1a734c22342"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c45ec2f969af506617ffcbaad645d1a734c22342"
+      ],
+      "weights_used": {
+        "c45ec2f969af506617ffcbaad645d1a734c22342": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3954c939db7a0e83e4120d86527a54fe2582abc2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3954c939db7a0e83e4120d86527a54fe2582abc2"
+      ],
+      "weights_used": {
+        "3954c939db7a0e83e4120d86527a54fe2582abc2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

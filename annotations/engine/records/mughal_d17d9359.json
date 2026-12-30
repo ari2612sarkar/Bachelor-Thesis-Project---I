@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.037749+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_d17d9359",
+    "filename": "mughal_d17d9359.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_d17d9359.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arjuna_Slays_Karna,_page_from_a_copy_of_the_Razmnama,_Mughal_period.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\nArjuna Slays Karna, page from a copy of the Razmnama, Mughal period</div>",
+    "width": null,
+    "height": null,
+    "file_size": 114421,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "6f3354e924c00877d2d406b95652ae181fa0cb52",
+      "image_id": "mughal_d17d9359",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Arjuna_Slays_Karna,_page_from_a_copy_of_the_Razmnama,_Mughal_period.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1933624756ebe7ee6bcc08aba69b9b08",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3da6e0269729ba4695721e73ba69c7b2aa4f84ca",
+      "image_id": "mughal_d17d9359",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f8183405fc79bc755345f35936bea9ac",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7e927c92eb659434a1c1ceef377a335adb720978",
+      "image_id": "mughal_d17d9359",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5891787e0582f5c884f388a89a938ae9",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8e7fbbd4ecfcab23433ca394e19d0f2e7e031b50",
+      "image_id": "mughal_d17d9359",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dfe85ac115d579dc2d7ab1f3d1e37209",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d0f383f5cc42504471ccfba9f632f8d6bd3bd65c",
+      "image_id": "mughal_d17d9359",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Arjuna_Slays_Karna,_page_from_a_copy_of_the_Razmnama,_Mughal_period.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e5d2e527d876f07eee0fd5ede435a6ef",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d0f383f5cc42504471ccfba9f632f8d6bd3bd65c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d0f383f5cc42504471ccfba9f632f8d6bd3bd65c"
+      ],
+      "weights_used": {
+        "d0f383f5cc42504471ccfba9f632f8d6bd3bd65c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6f3354e924c00877d2d406b95652ae181fa0cb52"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6f3354e924c00877d2d406b95652ae181fa0cb52"
+      ],
+      "weights_used": {
+        "6f3354e924c00877d2d406b95652ae181fa0cb52": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3da6e0269729ba4695721e73ba69c7b2aa4f84ca"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3da6e0269729ba4695721e73ba69c7b2aa4f84ca"
+      ],
+      "weights_used": {
+        "3da6e0269729ba4695721e73ba69c7b2aa4f84ca": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8e7fbbd4ecfcab23433ca394e19d0f2e7e031b50"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8e7fbbd4ecfcab23433ca394e19d0f2e7e031b50"
+      ],
+      "weights_used": {
+        "8e7fbbd4ecfcab23433ca394e19d0f2e7e031b50": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7e927c92eb659434a1c1ceef377a335adb720978"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7e927c92eb659434a1c1ceef377a335adb720978"
+      ],
+      "weights_used": {
+        "7e927c92eb659434a1c1ceef377a335adb720978": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

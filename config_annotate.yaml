@@ -1,0 +1,78 @@
+# ============================================================================
+#  Phase 2 — annotation configuration
+# ============================================================================
+#  Phase 1's config.yaml is untouched. This file governs the annotation layer
+#  only. Vocabularies live in scripts/annotate/vocab/*.yaml, not here, because
+#  they are long and change on a different cadence.
+# ============================================================================
+
+project:
+  annotations_dir: "annotations"
+  reports_dir: "reports"
+  logs_dir: "logs"
+  folk_table: "folk"        # -> annotations/folk.jsonl
+  mughal_table: "mughal"    # -> annotations/mughal.jsonl
+
+# ---------------------------------------------------------------------------
+#  Vision provider
+# ---------------------------------------------------------------------------
+annotate:
+  provider: "anthropic"
+  model: "claude-haiku-4-5-20251001"
+  api_key_env: "ANTHROPIC_API_KEY"
+
+  temperature: 0.0
+  max_tokens: 1200
+  timeout: 120
+  retries: 5
+  backoff_base: 2.0
+  min_request_interval: 1.0
+
+  image_max_edge: 512
+  repair_malformed_json: true
+
+  # JSON enforcement via system prompt (Haiku 3.5 does not support response_format).
+  # The provider supplies a default if this is left blank.
+  system_message: ""
+
+# ---------------------------------------------------------------------------
+#  Human review
+# ---------------------------------------------------------------------------
+review:
+  low_confidence_threshold: 0.70
+  min_deity_attributes: 2
+  alignment_midband: [40, 60]
+
+  # Styles at or below this count get 100% human review: with so few images,
+  # one bad label measurably distorts the class.
+  rare_style_max_images: 20
+
+  labelstudio_dir: "annotations/labelstudio"
+
+# ---------------------------------------------------------------------------
+#  Gold set — the measuring stick for prompt quality
+# ---------------------------------------------------------------------------
+#  Build this BEFORE running the model at scale. A gold set assembled after
+#  seeing model output is contaminated and will flatter the model.
+gold:
+  dir: "annotations/gold"
+  target_per_folk_style: 3
+  target_mughal: 7
+
+  # Gates that must pass on the gold set before committing to a full run.
+  min_categorical_agreement: 0.75
+  min_deity_precision: 0.85     # precision over recall: a missed deity is fixed
+                                # in review, a hallucinated one poisons the label
+
+# ---------------------------------------------------------------------------
+#  Dataset splits, emitted at freeze time
+# ---------------------------------------------------------------------------
+splits:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  seed: 42
+  # Group by perceptual hash so near-duplicates cannot straddle a split and
+  # inflate test accuracy. Phase 1 already recorded phash for every image.
+  group_by: "phash"
+  stratify_by: "style"

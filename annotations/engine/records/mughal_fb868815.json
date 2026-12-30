@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.064305+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_fb868815",
+    "filename": "mughal_fb868815.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_fb868815.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_prisoner_is_brought_to_justice_(6124500813).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A prisoner is brought to justice (6124500813)",
+    "width": null,
+    "height": null,
+    "file_size": 857993,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "4d293252e421dfed3b05494041321725b970ee9c",
+      "image_id": "mughal_fb868815",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_prisoner_is_brought_to_justice_(6124500813).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c74826f72057950a1064abf231e47793",
+      "timestamp": "2026-09-12T12:33:21.071957Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d6296140ec1fd47935ce547bef5eac62254903ad",
+      "image_id": "mughal_fb868815",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a496b7c99ec1fc26ba372dca667e0e53",
+      "timestamp": "2026-09-12T12:33:21.071957Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a49dd69cab305a053d703dc6404ca87635b17b2c",
+      "image_id": "mughal_fb868815",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:64048b1a2b3efbad8f1c381575186458",
+      "timestamp": "2026-09-12T12:33:21.071957Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0c6198069954854406128693d5ea9886ab643c25",
+      "image_id": "mughal_fb868815",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0a56e3b909c7af5cb5290311a1e40703",
+      "timestamp": "2026-09-12T12:33:21.071957Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f2f2d344d3cf1c16da120973be98ae5d0d750a12",
+      "image_id": "mughal_fb868815",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_prisoner_is_brought_to_justice_(6124500813).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2f5ddb9b5a2b7d7fb6189a74bf50a349",
+      "timestamp": "2026-09-12T12:33:21.071957Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f2f2d344d3cf1c16da120973be98ae5d0d750a12"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f2f2d344d3cf1c16da120973be98ae5d0d750a12"
+      ],
+      "weights_used": {
+        "f2f2d344d3cf1c16da120973be98ae5d0d750a12": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4d293252e421dfed3b05494041321725b970ee9c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4d293252e421dfed3b05494041321725b970ee9c"
+      ],
+      "weights_used": {
+        "4d293252e421dfed3b05494041321725b970ee9c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d6296140ec1fd47935ce547bef5eac62254903ad"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d6296140ec1fd47935ce547bef5eac62254903ad"
+      ],
+      "weights_used": {
+        "d6296140ec1fd47935ce547bef5eac62254903ad": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0c6198069954854406128693d5ea9886ab643c25"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0c6198069954854406128693d5ea9886ab643c25"
+      ],
+      "weights_used": {
+        "0c6198069954854406128693d5ea9886ab643c25": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a49dd69cab305a053d703dc6404ca87635b17b2c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a49dd69cab305a053d703dc6404ca87635b17b2c"
+      ],
+      "weights_used": {
+        "a49dd69cab305a053d703dc6404ca87635b17b2c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.386199Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

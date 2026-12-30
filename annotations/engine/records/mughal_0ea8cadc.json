@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.011761+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_0ea8cadc",
+    "filename": "mughal_0ea8cadc.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_0ea8cadc.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Elderly_Akbar_Receives_Murtaza_Khan.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "The Elderly Akbar Receives Murtaza Khan",
+    "width": null,
+    "height": null,
+    "file_size": 425615,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "29acd552413cc380a276ad9be96109efa601d44d",
+      "image_id": "mughal_0ea8cadc",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:The_Elderly_Akbar_Receives_Murtaza_Khan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e3678223474b708484ae6e07a0e4c108",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "783f80b2559061873aff1cd97d034e13fc4a3ee8",
+      "image_id": "mughal_0ea8cadc",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a50e0b19517d72b7cae9d8dac706cb78",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2234c3e632002305da9c2a14ca7fca5b6f2700fd",
+      "image_id": "mughal_0ea8cadc",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4af1955cb2253c09cb0c69eb20c08b65",
+      "timestamp": "2026-09-12T12:33:21.041087Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9c53960df953cb5e5c1025171c6eb30de68c9906",
+      "image_id": "mughal_0ea8cadc",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ff31a635cde7e7b0a5b884e9b465dd02",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3f9300fc7330854ef8961e6f99af168f4a48de21",
+      "image_id": "mughal_0ea8cadc",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1600); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9730c19d25edddfbb5f9cf7d119fb28f",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a9d219ff5a563dc62d16d7f247a68b9a6e7e390a",
+      "image_id": "mughal_0ea8cadc",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:The_Elderly_Akbar_Receives_Murtaza_Khan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1861228fc47c8e22333c5d07191c3e29",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a9d219ff5a563dc62d16d7f247a68b9a6e7e390a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a9d219ff5a563dc62d16d7f247a68b9a6e7e390a"
+      ],
+      "weights_used": {
+        "a9d219ff5a563dc62d16d7f247a68b9a6e7e390a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "29acd552413cc380a276ad9be96109efa601d44d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "29acd552413cc380a276ad9be96109efa601d44d"
+      ],
+      "weights_used": {
+        "29acd552413cc380a276ad9be96109efa601d44d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "783f80b2559061873aff1cd97d034e13fc4a3ee8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "783f80b2559061873aff1cd97d034e13fc4a3ee8"
+      ],
+      "weights_used": {
+        "783f80b2559061873aff1cd97d034e13fc4a3ee8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3f9300fc7330854ef8961e6f99af168f4a48de21"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3f9300fc7330854ef8961e6f99af168f4a48de21"
+      ],
+      "weights_used": {
+        "3f9300fc7330854ef8961e6f99af168f4a48de21": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9c53960df953cb5e5c1025171c6eb30de68c9906"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9c53960df953cb5e5c1025171c6eb30de68c9906"
+      ],
+      "weights_used": {
+        "9c53960df953cb5e5c1025171c6eb30de68c9906": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2234c3e632002305da9c2a14ca7fca5b6f2700fd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2234c3e632002305da9c2a14ca7fca5b6f2700fd"
+      ],
+      "weights_used": {
+        "2234c3e632002305da9c2a14ca7fca5b6f2700fd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

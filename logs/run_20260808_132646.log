@@ -1,0 +1,13 @@
+2026-08-08 13:26:46 | DEBUG   | folkart | Logging initialised (run 20260808_132646)
+2026-08-08 13:26:46 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:26:46 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:26:46 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:26:47 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:26:47 | INFO    | folkart.annotate.cli | folk: annotating 2 image(s)
+2026-08-08 13:26:52 | INFO    | folkart.annotate.groq | Model qwen/qwen3.6-27b rejected JSON mode; retrying without it
+2026-08-08 13:27:15 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 34.5s
+2026-08-08 13:27:54 | INFO    | folkart.annotate.groq | Model qwen/qwen3.6-27b rejected JSON mode; retrying without it
+2026-08-08 13:28:04 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 28.5s
+2026-08-08 13:28:37 | INFO    | folkart.annotate.cli | folk: 0 annotated, 0 already done, 2 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 10198 tokens
+2026-08-08 13:28:37 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:28:37 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md

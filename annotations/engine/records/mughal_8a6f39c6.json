@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.206268+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_8a6f39c6",
+    "filename": "mughal_8a6f39c6.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_8a6f39c6.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1572_-_Akbarnama_-_Victory_of_Qutb_ad-Din_and_Azim_Khan_over_Muhammed_Husain_Mirza_and_Sher_Khan_Fuladi_(Right).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "1572 - Akbarnama - Victory of Qutb ad-Din and Azim Khan over Muhammed Husain Mirza and Sher Khan Ful",
+    "width": null,
+    "height": null,
+    "file_size": 707738,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "24c4a12c3a231174b4a543b2d4ba3f7c24d83cad",
+      "image_id": "mughal_8a6f39c6",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:1572_-_Akbarnama_-_Victory_of_Qutb_ad-Din_and_Azim_Khan_over_Muhammed_Husain_Mirza_and_Sher_Khan_Fuladi_(Right).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:69058e2edc7165572818bf7e473ab85b",
+      "timestamp": "2026-09-12T12:33:21.160634Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6291be9251a04ad7a7c8c9a3f8590bffb2d28094",
+      "image_id": "mughal_8a6f39c6",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:13863703502fe2bf42d65ba24f6f73d7",
+      "timestamp": "2026-09-12T12:33:21.160634Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a91ff684fcf0be42820399b6d3b9873a89beaef5",
+      "image_id": "mughal_8a6f39c6",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:32e33faa236e620694487f22635721f4",
+      "timestamp": "2026-09-12T12:33:21.160634Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f8e0ab28b7dcd252f4e76e2f61ce5140b274ac44",
+      "image_id": "mughal_8a6f39c6",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1af780c9607f399be98636c749f28f88",
+      "timestamp": "2026-09-12T12:33:21.160634Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0d561962fe8e152912552a16403808d9653e0465",
+      "image_id": "mughal_8a6f39c6",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:1572_-_Akbarnama_-_Victory_of_Qutb_ad-Din_and_Azim_Khan_over_Muhammed_Husain_Mirza_and_Sher_Khan_Fuladi_(Right).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:881a58b2c4da83251275cc698ee80ca2",
+      "timestamp": "2026-09-12T12:33:21.160634Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0d561962fe8e152912552a16403808d9653e0465"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0d561962fe8e152912552a16403808d9653e0465"
+      ],
+      "weights_used": {
+        "0d561962fe8e152912552a16403808d9653e0465": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "24c4a12c3a231174b4a543b2d4ba3f7c24d83cad"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "24c4a12c3a231174b4a543b2d4ba3f7c24d83cad"
+      ],
+      "weights_used": {
+        "24c4a12c3a231174b4a543b2d4ba3f7c24d83cad": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6291be9251a04ad7a7c8c9a3f8590bffb2d28094"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6291be9251a04ad7a7c8c9a3f8590bffb2d28094"
+      ],
+      "weights_used": {
+        "6291be9251a04ad7a7c8c9a3f8590bffb2d28094": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f8e0ab28b7dcd252f4e76e2f61ce5140b274ac44"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f8e0ab28b7dcd252f4e76e2f61ce5140b274ac44"
+      ],
+      "weights_used": {
+        "f8e0ab28b7dcd252f4e76e2f61ce5140b274ac44": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a91ff684fcf0be42820399b6d3b9873a89beaef5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a91ff684fcf0be42820399b6d3b9873a89beaef5"
+      ],
+      "weights_used": {
+        "a91ff684fcf0be42820399b6d3b9873a89beaef5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

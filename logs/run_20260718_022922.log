@@ -1,0 +1,391 @@
+2026-07-18 02:29:22 | DEBUG   | folkart | Logging initialised (run 20260718_022922)
+2026-07-18 02:29:22 | INFO    | folkart | ====================================================================
+2026-07-18 02:29:22 | INFO    | folkart | Indian Folk Art Dataset collector v1.0
+2026-07-18 02:29:22 | INFO    | folkart | Styles: warli, madhubani, gond, pattachitra, kalamkari, phad, bhil, saura, cheriyal, kalighat, pichwai
+2026-07-18 02:29:22 | INFO    | folkart | Sources enabled: met_museum, cleveland, art_institute, wikimedia
+2026-07-18 02:29:23 | INFO    | folkart.registry | Enabled source: met_museum (stars=5)
+2026-07-18 02:29:23 | INFO    | folkart.registry | Enabled source: cleveland (stars=5)
+2026-07-18 02:29:23 | INFO    | folkart.registry | Enabled source: art_institute (stars=5)
+2026-07-18 02:29:23 | INFO    | folkart.registry | Enabled source: wikimedia (stars=2)
+2026-07-18 02:29:23 | INFO    | folkart.pipeline | === Style: warli (have 0, want up to 100) ===
+2026-07-18 02:29:26 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854714
+2026-07-18 02:30:02 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/590699
+2026-07-18 02:30:07 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/334030
+2026-07-18 02:30:08 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/451909
+2026-07-18 02:30:08 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/271942
+2026-07-18 02:30:09 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/271944
+2026-07-18 02:30:09 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/271945
+2026-07-18 02:30:10 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/156596
+2026-07-18 02:30:10 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437969
+2026-07-18 02:30:11 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437299
+2026-07-18 02:30:11 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/825591
+2026-07-18 02:30:12 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/488221
+2026-07-18 02:30:12 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/827937
+2026-07-18 02:30:13 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/727547
+2026-07-18 02:30:13 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/485339
+2026-07-18 02:30:14 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/438690
+2026-07-18 02:30:14 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436071
+2026-07-18 02:30:15 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436791
+2026-07-18 02:30:15 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436534
+2026-07-18 02:30:16 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436069
+2026-07-18 02:30:16 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/435658
+2026-07-18 02:30:17 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/825607
+2026-07-18 02:30:17 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/374013
+2026-07-18 02:30:18 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436947
+2026-07-18 02:30:18 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436703
+2026-07-18 02:30:19 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/362431
+2026-07-18 02:30:19 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437699
+2026-07-18 02:30:20 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/744322
+2026-07-18 02:30:20 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/13863
+2026-07-18 02:30:21 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/248500
+2026-07-18 02:30:21 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/228990
+2026-07-18 02:30:22 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/901512
+2026-07-18 02:30:22 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/454621
+2026-07-18 02:30:23 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/452143
+2026-07-18 02:30:23 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/377637
+2026-07-18 02:30:24 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437675
+2026-07-18 02:30:24 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/12791
+2026-07-18 02:30:25 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/488055
+2026-07-18 02:30:25 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/283316
+2026-07-18 02:30:26 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436575
+2026-07-18 02:30:26 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/24182
+2026-07-18 02:30:27 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/40007
+2026-07-18 02:30:27 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/931213
+2026-07-18 02:30:28 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/search
+2026-07-18 02:30:28 | DEBUG   | folkart.met_museum | Met: no hits for 'Warli tribal painting'
+2026-07-18 02:30:29 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli painting'
+2026-07-18 02:30:29 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli art'
+2026-07-18 02:30:30 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli tribal painting'
+2026-07-18 02:30:36 | INFO    | folkart.pipeline | [warli/wikimedia] 43 new candidates
+2026-07-18 02:30:37 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:30:39 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:30:43 | INFO    | folkart.pipeline |   + warli_0001    852x640   Anonymous Warli painting on paper, 64 x 86 cm
+2026-07-18 02:30:43 | INFO    | folkart.pipeline |   + warli_0002    1600x1200 A Warli painting by Jivya Soma Mashe, Thane district
+2026-07-18 02:30:43 | INFO    | folkart.pipeline |   + warli_0003    2638x1760 20260113 232910"వర్లి" చిత్రకళా శైలిలో తెలుగువారి సం
+2026-07-18 02:30:43 | INFO    | folkart.pipeline |   + warli_0004    4096x3072 Adivasi art form cooking - Warli Art
+2026-07-18 02:30:43 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:30:43 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:30:44 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:30:44 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:30:44 | INFO    | folkart.pipeline |   + warli_0005    4096x3072 Adivasi community Life Style - warli art from
+2026-07-18 02:30:45 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:30:45 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:30:46 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:30:46 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:30:47 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:30:48 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:30:48 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:30:49 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:30:50 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:30:50 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:30:51 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:30:55 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:30:55 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:30:56 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:30:56 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:30:57 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:07 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:08 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:08 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:09 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:10 | INFO    | folkart.pipeline |   + warli_0006    556x1044  Tarpa player
+2026-07-18 02:31:10 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:10 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:11 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:11 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:12 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:12 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:13 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:14 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:14 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:15 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:16 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:19 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:20 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:21 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:21 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:22 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:31 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:33 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:33 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:34 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:34 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:34 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:35 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:35 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:36 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:36 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:37 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:38 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:39 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:39 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:40 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:31:43 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:44 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:45 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:46 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:47 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:31:55 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:56 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:57 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:57 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:58 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:31:58 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:31:59 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:00 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:00 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:01 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:01 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:02 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:03 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:03 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:04 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:07 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:08 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:09 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:10 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:11 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:19 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:21 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:21 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:22 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:22 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:23 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:23 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:24 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:24 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:25 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:25 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:26 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:27 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:27 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:28 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:31 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:32 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:33 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:34 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:35 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:43 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:45 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:45 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:46 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:46 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:47 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:48 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:48 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:32:49 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:49 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:50 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:50 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:32:51 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:52 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:54 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:32:55 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:56 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:57 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:32:58 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:00 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:08 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:33:08 | INFO    | folkart.pipeline |   + warli_0007    996x601   Warli painting in Warli
+2026-07-18 02:33:09 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:33:10 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:33:10 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:33:11 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:33:11 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:33:12 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:33:12 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:33:13 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:33:14 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:33:14 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:33:15 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:33:15 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:33:16 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:33:17 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:33:20 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:21 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:22 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:22 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:24 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:32 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:33:34 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:33:37 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:33:43 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:33:55 | INFO    | folkart.pipeline | === Style: madhubani (have 0, want up to 100) ===
+2026-07-18 02:33:56 | DEBUG   | folkart.met_museum | Met: no hits for 'Madhubani painting'
+2026-07-18 02:33:56 | DEBUG   | folkart.met_museum | Met: no hits for 'Mithila painting'
+2026-07-18 02:33:57 | DEBUG   | folkart.met_museum | Met: no hits for 'Madhubani art'
+2026-07-18 02:34:00 | INFO    | folkart.pipeline | [madhubani/cleveland] 11 new candidates
+2026-07-18 02:34:01 | INFO    | folkart.pipeline |   + madhubani_0001 2562x3400 Four-armed goddess, with hearts in margin
+2026-07-18 02:34:02 | INFO    | folkart.pipeline |   + madhubani_0002 2249x3400 Devotional painting (female figure)
+2026-07-18 02:34:03 | INFO    | folkart.pipeline |   + madhubani_0003 2429x3400 Rider and four-legged bovine creature in mauve, char
+2026-07-18 02:34:03 | INFO    | folkart.pipeline |   + madhubani_0004 2990x3400 Two Women facing each other
+2026-07-18 02:34:03 | INFO    | folkart.pipeline |   + madhubani_0005 2984x3400 Three Figures: woman with two children playing ball
+2026-07-18 02:34:03 | INFO    | folkart.pipeline |   + madhubani_0006 2243x3400 Shiva and Nandi
+2026-07-18 02:34:04 | INFO    | folkart.pipeline |   + madhubani_0007 2498x3400 Large, multi-armed figure facing left
+2026-07-18 02:34:05 | INFO    | folkart.pipeline |   + madhubani_0008 2258x3400 Rider and four-legged bovine creature with border of
+2026-07-18 02:34:05 | INFO    | folkart.pipeline |   + madhubani_0009 2257x3400 Woman in profile facing left  (by woman painter)
+2026-07-18 02:34:06 | INFO    | folkart.pipeline |   + madhubani_0010 2271x3400 Rider and four-legged creature with floral motif
+2026-07-18 02:34:06 | INFO    | folkart.pipeline |   + madhubani_0011 2588x3400 Large, multi-armed figure facing out
+2026-07-18 02:34:13 | INFO    | folkart.pipeline | [madhubani/wikimedia] 59 new candidates
+2026-07-18 02:34:13 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:14 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:14 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:15 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:15 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:16 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:16 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:17 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:17 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:18 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:19 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:19 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:20 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:21 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:21 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:25 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:26 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:26 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:27 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:27 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:38 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:38 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:39 | INFO    | folkart.pipeline |   + madhubani_0012 1132x1558 Certificate Innovation
+2026-07-18 02:34:39 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:40 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:40 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:41 | INFO    | folkart.pipeline |   + madhubani_0013 1024x679  Framed Madhubani art in a shop
+2026-07-18 02:34:41 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:42 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:42 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:34:42 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:43 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (20 rows)
+2026-07-18 02:34:43 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (13 rows)
+2026-07-18 02:34:43 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (7 rows)
+2026-07-18 02:34:43 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:44 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:34:45 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:45 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:46 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:47 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:34:50 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:51 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:52 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:52 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:34:54 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:02 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:04 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:04 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:05 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:05 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:06 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:06 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:07 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:07 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:08 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:08 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:09 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:10 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:10 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:11 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:14 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:15 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:16 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:17 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:18 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:26 | INFO    | folkart.pipeline |   + madhubani_0014 1024x683  Madhubani
+2026-07-18 02:35:28 | INFO    | folkart.pipeline |   + madhubani_0015 623x850   Madhubani Mahavidyas
+2026-07-18 02:35:28 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:29 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:29 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:30 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:30 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:31 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:32 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:32 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:33 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:33 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:34 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:35 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:35 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:36 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:36 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:40 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:41 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:42 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:42 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:43 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:35:53 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:53 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:54 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:54 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:55 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:55 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:35:56 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:56 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:57 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:57 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:35:58 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:35:59 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:00 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:00 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:01 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:04 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:06 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:06 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:07 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:07 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:17 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:18 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:19 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:19 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:20 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:20 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:21 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:21 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:21 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:22 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:23 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:24 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:24 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:25 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:26 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:28 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:30 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:31 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:31 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:32 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:41 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:42 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:43 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:43 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:44 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:44 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:45 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:36:45 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:46 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:47 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:47 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:36:48 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:49 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:49 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:50 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:36:53 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:54 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:55 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:56 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:36:57 | DEBUG   | folkart.http | Retry in 12.0s (HTTP 429)
+2026-07-18 02:37:06 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:37:06 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:37:07 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:37:08 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:37:08 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:37:09 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:37:09 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:37:10 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:37:10 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:37:11 | DEBUG   | folkart.http | Retry in 3.0s (HTTP 429)
+2026-07-18 02:37:11 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:37:12 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:37:13 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:37:14 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)
+2026-07-18 02:37:14 | DEBUG   | folkart.http | Retry in 6.0s (HTTP 429)

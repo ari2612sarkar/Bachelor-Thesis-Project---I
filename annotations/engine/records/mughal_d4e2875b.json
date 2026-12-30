@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.012761+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_d4e2875b",
+    "filename": "mughal_d4e2875b.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_d4e2875b.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_defeat_of_Hemu,_Akbarnama.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-bloc",
+    "width": null,
+    "height": null,
+    "file_size": 288268,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "e533cfed33e1363be516236b9c8aef88e406ba69",
+      "image_id": "mughal_d4e2875b",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:The_defeat_of_Hemu,_Akbarnama.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5ee0e58357df3e1ba4e7c47bc480da51",
+      "timestamp": "2026-09-12T12:33:21.041087Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9b26cf6ccb4d6df9ab60f32c7308ffcbb7d1de37",
+      "image_id": "mughal_d4e2875b",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:51e18836f6ab98417d3a52d7f75f728e",
+      "timestamp": "2026-09-12T12:33:21.041087Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6cc93df5da6a5285eb1e3fa66cd249f9f121faa7",
+      "image_id": "mughal_d4e2875b",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:be0ad2c48f97ae4ac8492e4363ab39da",
+      "timestamp": "2026-09-12T12:33:21.041087Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d4a165a1dd011656fe1b91de8c2dcdf396e4ffd8",
+      "image_id": "mughal_d4e2875b",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d9bdb41aab2056c72421b9fd04245623",
+      "timestamp": "2026-09-12T12:33:21.041087Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ffb4192d8fe90a754c963c69f2cc5b507070c63f",
+      "image_id": "mughal_d4e2875b",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:The_defeat_of_Hemu,_Akbarnama.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1693fd9485084bdc01439aff5e7e5f43",
+      "timestamp": "2026-09-12T12:33:21.041087Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ffb4192d8fe90a754c963c69f2cc5b507070c63f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ffb4192d8fe90a754c963c69f2cc5b507070c63f"
+      ],
+      "weights_used": {
+        "ffb4192d8fe90a754c963c69f2cc5b507070c63f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e533cfed33e1363be516236b9c8aef88e406ba69"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e533cfed33e1363be516236b9c8aef88e406ba69"
+      ],
+      "weights_used": {
+        "e533cfed33e1363be516236b9c8aef88e406ba69": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9b26cf6ccb4d6df9ab60f32c7308ffcbb7d1de37"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9b26cf6ccb4d6df9ab60f32c7308ffcbb7d1de37"
+      ],
+      "weights_used": {
+        "9b26cf6ccb4d6df9ab60f32c7308ffcbb7d1de37": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d4a165a1dd011656fe1b91de8c2dcdf396e4ffd8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d4a165a1dd011656fe1b91de8c2dcdf396e4ffd8"
+      ],
+      "weights_used": {
+        "d4a165a1dd011656fe1b91de8c2dcdf396e4ffd8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6cc93df5da6a5285eb1e3fa66cd249f9f121faa7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6cc93df5da6a5285eb1e3fa66cd249f9f121faa7"
+      ],
+      "weights_used": {
+        "6cc93df5da6a5285eb1e3fa66cd249f9f121faa7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

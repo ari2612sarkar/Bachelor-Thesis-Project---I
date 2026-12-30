@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.607299+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0050",
+    "filename": "madhubani_0050.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0050.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:12309_Rajdhani_Express_-_with_Madhubani_Art.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "12309 Rajdhani Express - with Madhubani Art",
+    "width": 4128,
+    "height": 3096,
+    "file_size": 4324766,
+    "format": "JPEG",
+    "sha256": "4a285bfe232507a9491ba9dba69258f9c6dbe942908df5a10ce466022f063cfc",
+    "phash": "c1f5da83b51424f3",
+    "ahash": "fffce00300200000",
+    "dhash": "f08086f6cec3f0c0",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "64b0815a492102504c276e9100fdbf0f8af2ba8a",
+      "image_id": "madhubani_0050",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:12309_Rajdhani_Express_-_with_Madhubani_Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5cfdcb37ae9972a06a08efe4a3830852",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "63c2277d2f30eaee9478df291672af6992bbf3e3",
+      "image_id": "madhubani_0050",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:292e2d08e2ada6d14345cf528f0afa64",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "13dc8618a2c926d0c38ba8c047e0e611bcd87e99",
+      "image_id": "madhubani_0050",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:12309_Rajdhani_Express_-_with_Madhubani_Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6fda859c79cb03894d28db923a3ab440",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "64692878695eb8880fccd8400694507e7c078c4d",
+      "image_id": "madhubani_0050",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9d29044d94c033f9302dd4cc0d3a9c5f",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cfe4654cc0b04f20d13b17057294da945d02ce88",
+      "image_id": "madhubani_0050",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e4f10dc27d9d40739e683945da24585b",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c7b9426a601f171a7333120088ad8fd6cddb52f5",
+      "image_id": "madhubani_0050",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2018); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5cb29548d4ca789411123805554b9caa",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "07bee89fbc4eaafc2e40034150983236e990f8e0",
+      "image_id": "madhubani_0050",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:12309_Rajdhani_Express_-_with_Madhubani_Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b9cec39cfedba2284c27c6df578ccbd0",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "07bee89fbc4eaafc2e40034150983236e990f8e0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "07bee89fbc4eaafc2e40034150983236e990f8e0"
+      ],
+      "weights_used": {
+        "07bee89fbc4eaafc2e40034150983236e990f8e0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "64b0815a492102504c276e9100fdbf0f8af2ba8a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "64b0815a492102504c276e9100fdbf0f8af2ba8a"
+      ],
+      "weights_used": {
+        "64b0815a492102504c276e9100fdbf0f8af2ba8a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "63c2277d2f30eaee9478df291672af6992bbf3e3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "63c2277d2f30eaee9478df291672af6992bbf3e3"
+      ],
+      "weights_used": {
+        "63c2277d2f30eaee9478df291672af6992bbf3e3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c7b9426a601f171a7333120088ad8fd6cddb52f5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c7b9426a601f171a7333120088ad8fd6cddb52f5"
+      ],
+      "weights_used": {
+        "c7b9426a601f171a7333120088ad8fd6cddb52f5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cfe4654cc0b04f20d13b17057294da945d02ce88"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cfe4654cc0b04f20d13b17057294da945d02ce88"
+      ],
+      "weights_used": {
+        "cfe4654cc0b04f20d13b17057294da945d02ce88": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "13dc8618a2c926d0c38ba8c047e0e611bcd87e99"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "13dc8618a2c926d0c38ba8c047e0e611bcd87e99"
+      ],
+      "weights_used": {
+        "13dc8618a2c926d0c38ba8c047e0e611bcd87e99": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "64692878695eb8880fccd8400694507e7c078c4d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "64692878695eb8880fccd8400694507e7c078c4d"
+      ],
+      "weights_used": {
+        "64692878695eb8880fccd8400694507e7c078c4d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.242484Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

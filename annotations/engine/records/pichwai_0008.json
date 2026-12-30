@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.923363+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pichwai_0008",
+    "filename": "pichwai_0008.jpg",
+    "local_path": "dataset/pichwai/pichwai_0008.jpg",
+    "tradition_id": "pichwai",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_7.jpeg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Hanging (Pichwai) MET TR.554.1.2008 Page 7",
+    "width": 2200,
+    "height": 1700,
+    "file_size": 448784,
+    "format": "JPEG",
+    "sha256": "8ae3a7159c63e6a21ff69a65c0bd9c2897c2c092926622735981f94499cd1936",
+    "phash": "fa9c853b9163e04b",
+    "ahash": "ffbf8181818181ff",
+    "dhash": "7c21211d39151b20",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "358a1da1451e7166feacd655ff1946207102bf39",
+      "image_id": "pichwai_0008",
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_7.jpeg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1a7251cbb5a3a8a6921c95b73b52867e",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "efc926079dc572d1986eacef26dd16c15168a1cf",
+      "image_id": "pichwai_0008",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d370c5679f4d40802a6d12c630eafeee",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bcef8c318897b80392921ef8f1fa9f09f890fb69",
+      "image_id": "pichwai_0008",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#ffffff",
+          "name": "white",
+          "coverage_pct": 32.11
+        },
+        {
+          "hex": "#3b2b35",
+          "name": "charcoal",
+          "coverage_pct": 25.78
+        },
+        {
+          "hex": "#8b7a64",
+          "name": "grey",
+          "coverage_pct": 22.77
+        },
+        {
+          "hex": "#dce9ee",
+          "name": "white",
+          "coverage_pct": 18.35
+        },
+        {
+          "hex": "#fffffd",
+          "name": "white",
+          "coverage_pct": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c4bae0c4b14e61408acd469d4c6b10f4",
+      "timestamp": "2026-09-12T12:33:21.940243Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "8c42103fde53f94734b36c74aff67ffd0f3f4a73",
+      "image_id": "pichwai_0008",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_7.jpeg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:92ba1e2166e813b2a7a1f43bb81dca93",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "de818207fa5e0a6290aa2ccf5037258905e63181",
+      "image_id": "pichwai_0008",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2c33d71e706f933d6270b0b3e41652e6",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1e0f4ad43322c09a72265d935f112f9a2fc98e69",
+      "image_id": "pichwai_0008",
+      "field": "saturation",
+      "value": 0.2182,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3db53faf94faff2318068548e2d8fa8b",
+      "timestamp": "2026-09-12T12:33:21.940243Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "17080094da46fb0e262949da3f89841ca3bcde48",
+      "image_id": "pichwai_0008",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d819180ae65f5eea2456687156759354",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "78d264ceb4ec07ef9c3ac87adccd0fce6fb0ab3e",
+      "image_id": "pichwai_0008",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1750); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1276d94fdb9e8f0eb585985e5e892a93",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cc17836406f701fe7a77251b37db6cca1acdd192",
+      "image_id": "pichwai_0008",
+      "field": "tradition_id",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_7.jpeg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:14404d1ae828eb5774c2273445f297e1",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cc17836406f701fe7a77251b37db6cca1acdd192"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cc17836406f701fe7a77251b37db6cca1acdd192"
+      ],
+      "weights_used": {
+        "cc17836406f701fe7a77251b37db6cca1acdd192": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "358a1da1451e7166feacd655ff1946207102bf39"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "358a1da1451e7166feacd655ff1946207102bf39"
+      ],
+      "weights_used": {
+        "358a1da1451e7166feacd655ff1946207102bf39": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "efc926079dc572d1986eacef26dd16c15168a1cf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "efc926079dc572d1986eacef26dd16c15168a1cf"
+      ],
+      "weights_used": {
+        "efc926079dc572d1986eacef26dd16c15168a1cf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78d264ceb4ec07ef9c3ac87adccd0fce6fb0ab3e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78d264ceb4ec07ef9c3ac87adccd0fce6fb0ab3e"
+      ],
+      "weights_used": {
+        "78d264ceb4ec07ef9c3ac87adccd0fce6fb0ab3e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "17080094da46fb0e262949da3f89841ca3bcde48"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "17080094da46fb0e262949da3f89841ca3bcde48"
+      ],
+      "weights_used": {
+        "17080094da46fb0e262949da3f89841ca3bcde48": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8c42103fde53f94734b36c74aff67ffd0f3f4a73"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8c42103fde53f94734b36c74aff67ffd0f3f4a73"
+      ],
+      "weights_used": {
+        "8c42103fde53f94734b36c74aff67ffd0f3f4a73": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "de818207fa5e0a6290aa2ccf5037258905e63181"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "de818207fa5e0a6290aa2ccf5037258905e63181"
+      ],
+      "weights_used": {
+        "de818207fa5e0a6290aa2ccf5037258905e63181": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#ffffff",
+          "name": "white",
+          "coverage_pct": 32.11
+        },
+        {
+          "hex": "#3b2b35",
+          "name": "charcoal",
+          "coverage_pct": 25.78
+        },
+        {
+          "hex": "#8b7a64",
+          "name": "grey",
+          "coverage_pct": 22.77
+        },
+        {
+          "hex": "#dce9ee",
+          "name": "white",
+          "coverage_pct": 18.35
+        },
+        {
+          "hex": "#fffffd",
+          "name": "white",
+          "coverage_pct": 1.0
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "bcef8c318897b80392921ef8f1fa9f09f890fb69"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bcef8c318897b80392921ef8f1fa9f09f890fb69"
+      ],
+      "weights_used": {
+        "bcef8c318897b80392921ef8f1fa9f09f890fb69": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.2182,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "1e0f4ad43322c09a72265d935f112f9a2fc98e69"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e0f4ad43322c09a72265d935f112f9a2fc98e69"
+      ],
+      "weights_used": {
+        "1e0f4ad43322c09a72265d935f112f9a2fc98e69": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.347178Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

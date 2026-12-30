@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.618352+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0004",
+    "filename": "gond_0004.jpg",
+    "local_path": "dataset/gond/modern/gond_0004.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Gond_tribal_lady's_picture_displayed_in_the_Janapada_Loka_(Folk_art_museum).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "A Gond tribal lady's picture displayed in the Janapada Loka (Folk art museum)",
+    "width": 1596,
+    "height": 2140,
+    "file_size": 856866,
+    "format": "JPEG",
+    "sha256": "64d6bb65cba9749b054b549f47217b158523510d00d8105a0f2cd5043284f7f2",
+    "phash": "8a3194c5bddcc1da",
+    "ahash": "7f010109097d3c1d",
+    "dhash": "ff7fd979d9c1f175",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "7d413a6559e9fb323725567aae51d97e7fdc460f",
+      "image_id": "gond_0004",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:A_Gond_tribal_lady's_picture_displayed_in_the_Janapada_Loka_(Folk_art_museum).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cf829cb5df13f75d66bbcaeb2e9a7c3c",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fe11f67d06c425c5ac807cd32a4daccc5af67124",
+      "image_id": "gond_0004",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a155f4ccc46d0f9a3aced6c7b4597f95",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "208275a8ffb4b3a1aac8e9d125c13b5b8cd74a49",
+      "image_id": "gond_0004",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#b5aeab",
+          "name": "skin-tan",
+          "coverage_pct": 28.28
+        },
+        {
+          "hex": "#383546",
+          "name": "charcoal",
+          "coverage_pct": 22.7
+        },
+        {
+          "hex": "#5e4a5f",
+          "name": "purple",
+          "coverage_pct": 17.75
+        },
+        {
+          "hex": "#816e7d",
+          "name": "grey",
+          "coverage_pct": 16.05
+        },
+        {
+          "hex": "#4a4357",
+          "name": "indigo",
+          "coverage_pct": 15.22
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c4222f88360d5ff2d2df4d773226acd0",
+      "timestamp": "2026-09-12T12:33:21.937729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "4ed17875e6281804cb6d420dec7db2484eba8664",
+      "image_id": "gond_0004",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:A_Gond_tribal_lady's_picture_displayed_in_the_Janapada_Loka_(Folk_art_museum).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:85d638c7f9ecc0e4d637ada93eeb02b9",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "13b71da15d9090e03593afe0e6bde7162aed066f",
+      "image_id": "gond_0004",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:53d86da28b7a939ab994eddefa1504d5",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ba3d82d2a75ce56766032752226ca7cbdcc8ec7b",
+      "image_id": "gond_0004",
+      "field": "saturation",
+      "value": 0.1797,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f6783719a1d2bfba2b2e394d251eddd0",
+      "timestamp": "2026-09-12T12:33:21.937729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "bbb076956ae3e19d9060fc627f3c4ca5f1bd013d",
+      "image_id": "gond_0004",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b0c0fe93466738c67d16de5455b55329",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "effeb19df8cd8c7c729cd571f44de6294d318e44",
+      "image_id": "gond_0004",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2015); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:873698c63d6593a02f1fe73651a2482f",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bbc67de3f5d5ae20798b61b5c899907a6d9c0b1a",
+      "image_id": "gond_0004",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:A_Gond_tribal_lady's_picture_displayed_in_the_Janapada_Loka_(Folk_art_museum).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0fbb1326a5824d61caa240c89020256c",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bbc67de3f5d5ae20798b61b5c899907a6d9c0b1a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bbc67de3f5d5ae20798b61b5c899907a6d9c0b1a"
+      ],
+      "weights_used": {
+        "bbc67de3f5d5ae20798b61b5c899907a6d9c0b1a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7d413a6559e9fb323725567aae51d97e7fdc460f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7d413a6559e9fb323725567aae51d97e7fdc460f"
+      ],
+      "weights_used": {
+        "7d413a6559e9fb323725567aae51d97e7fdc460f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fe11f67d06c425c5ac807cd32a4daccc5af67124"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fe11f67d06c425c5ac807cd32a4daccc5af67124"
+      ],
+      "weights_used": {
+        "fe11f67d06c425c5ac807cd32a4daccc5af67124": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "effeb19df8cd8c7c729cd571f44de6294d318e44"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "effeb19df8cd8c7c729cd571f44de6294d318e44"
+      ],
+      "weights_used": {
+        "effeb19df8cd8c7c729cd571f44de6294d318e44": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bbb076956ae3e19d9060fc627f3c4ca5f1bd013d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bbb076956ae3e19d9060fc627f3c4ca5f1bd013d"
+      ],
+      "weights_used": {
+        "bbb076956ae3e19d9060fc627f3c4ca5f1bd013d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4ed17875e6281804cb6d420dec7db2484eba8664"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4ed17875e6281804cb6d420dec7db2484eba8664"
+      ],
+      "weights_used": {
+        "4ed17875e6281804cb6d420dec7db2484eba8664": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "13b71da15d9090e03593afe0e6bde7162aed066f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "13b71da15d9090e03593afe0e6bde7162aed066f"
+      ],
+      "weights_used": {
+        "13b71da15d9090e03593afe0e6bde7162aed066f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#b5aeab",
+          "name": "skin-tan",
+          "coverage_pct": 28.28
+        },
+        {
+          "hex": "#383546",
+          "name": "charcoal",
+          "coverage_pct": 22.7
+        },
+        {
+          "hex": "#5e4a5f",
+          "name": "purple",
+          "coverage_pct": 17.75
+        },
+        {
+          "hex": "#816e7d",
+          "name": "grey",
+          "coverage_pct": 16.05
+        },
+        {
+          "hex": "#4a4357",
+          "name": "indigo",
+          "coverage_pct": 15.22
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "208275a8ffb4b3a1aac8e9d125c13b5b8cd74a49"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "208275a8ffb4b3a1aac8e9d125c13b5b8cd74a49"
+      ],
+      "weights_used": {
+        "208275a8ffb4b3a1aac8e9d125c13b5b8cd74a49": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.1797,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "ba3d82d2a75ce56766032752226ca7cbdcc8ec7b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ba3d82d2a75ce56766032752226ca7cbdcc8ec7b"
+      ],
+      "weights_used": {
+        "ba3d82d2a75ce56766032752226ca7cbdcc8ec7b": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246480Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

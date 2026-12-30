@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.028223+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_0749c103",
+    "filename": "mughal_0749c103.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_0749c103.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_floral_fantasy_of_animals_and_birds,_India,_Mughal.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A floral fantasy of animals and birds, India, Mughal",
+    "width": null,
+    "height": null,
+    "file_size": 37608810,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "d6b48bcf6b1b515d1e93ca537f1b407229795a35",
+      "image_id": "mughal_0749c103",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_floral_fantasy_of_animals_and_birds,_India,_Mughal.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2178da4a14e47d64009d2f1c7099d4ce",
+      "timestamp": "2026-09-12T12:33:21.049629Z",
+      "notes": null
+    },
+    {
+      "claim_id": "70cec1702e0b480a88a748553f0dde872150f460",
+      "image_id": "mughal_0749c103",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:33f94a1ca79435a75fe70b4b90fe670f",
+      "timestamp": "2026-09-12T12:33:21.049629Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3d42b3292060d1e7981e2864ee00d015dc5cccd8",
+      "image_id": "mughal_0749c103",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:96d49fc18ae200a1610992ffb516a2a2",
+      "timestamp": "2026-09-12T12:33:21.049629Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3383dbc70a7902a0b09907cec569d44de6ff28f3",
+      "image_id": "mughal_0749c103",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7943067d64b974450cd4500343ef1afe",
+      "timestamp": "2026-09-12T12:33:21.049629Z",
+      "notes": null
+    },
+    {
+      "claim_id": "48691d8b0bfb31470a9fbbdceb5e4cca6a114a85",
+      "image_id": "mughal_0749c103",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_floral_fantasy_of_animals_and_birds,_India,_Mughal.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:833b6e8d672d86eba402e99c53a754cb",
+      "timestamp": "2026-09-12T12:33:21.049629Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "48691d8b0bfb31470a9fbbdceb5e4cca6a114a85"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "48691d8b0bfb31470a9fbbdceb5e4cca6a114a85"
+      ],
+      "weights_used": {
+        "48691d8b0bfb31470a9fbbdceb5e4cca6a114a85": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d6b48bcf6b1b515d1e93ca537f1b407229795a35"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d6b48bcf6b1b515d1e93ca537f1b407229795a35"
+      ],
+      "weights_used": {
+        "d6b48bcf6b1b515d1e93ca537f1b407229795a35": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "70cec1702e0b480a88a748553f0dde872150f460"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "70cec1702e0b480a88a748553f0dde872150f460"
+      ],
+      "weights_used": {
+        "70cec1702e0b480a88a748553f0dde872150f460": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3383dbc70a7902a0b09907cec569d44de6ff28f3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3383dbc70a7902a0b09907cec569d44de6ff28f3"
+      ],
+      "weights_used": {
+        "3383dbc70a7902a0b09907cec569d44de6ff28f3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3d42b3292060d1e7981e2864ee00d015dc5cccd8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3d42b3292060d1e7981e2864ee00d015dc5cccd8"
+      ],
+      "weights_used": {
+        "3d42b3292060d1e7981e2864ee00d015dc5cccd8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.372389Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

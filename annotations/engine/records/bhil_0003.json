@@ -1,0 +1,2739 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.772986+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "bhil_0003",
+    "filename": "bhil_0003.jpg",
+    "local_path": "dataset/bhil/bhil_0003.jpg",
+    "tradition_id": "bhil",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pithora_Painting_at_Crafts_Museum.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "title": "Pithora Painting at Crafts Museum",
+    "width": 4288,
+    "height": 2848,
+    "file_size": 3103154,
+    "format": "JPEG",
+    "sha256": "78fdf2d4d325bed2ef387839c194ef8786195a3f83f62fdf07cd605674c5bfb1",
+    "phash": "c0d36ae80a676b7a",
+    "ahash": "60feee7e7e7a7200",
+    "dhash": "c194cad4988a86e1",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "5bf5bd468db64db03f22f122b1b1cbba285fbea9",
+      "image_id": "bhil_0003",
+      "field": "authenticity_confidence",
+      "value": 0.724,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:1a6bcc6376f65d1fbf8cb23e9fb0becf",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'authenticity_confidence'"
+    },
+    {
+      "claim_id": "52593df46a4d69ced4e62d5344d52bbe846a7e1e",
+      "image_id": "bhil_0003",
+      "field": "border_usage",
+      "value": "plain",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:4f55e44e495da243b2864b3e4a865b25",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'border_style'"
+    },
+    {
+      "claim_id": "e286c60eaaefca036d98177aaa689e79b387b4ab",
+      "image_id": "bhil_0003",
+      "field": "border_usage",
+      "value": "none",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:f1d4ac1582fe8ee760b7e145516f14fd",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'border_style'"
+    },
+    {
+      "claim_id": "2c02998c6a7c8c7ce7ed96aa53a1e7f7cc07f9b2",
+      "image_id": "bhil_0003",
+      "field": "canon_deviation_notes",
+      "value": "The work is executed on a wall surface (consistent with Pithora tradition) but uses bright synthetic poster colors rather than traditional earth pigments. The fill technique is flat color with internal stripes rather than the dense stippling often associated with Bhil folk art, though the bold outlines and horse motifs are canonical.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:9f0be92628a50e314110b87759ccc9f4",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'canonical_deviation_notes'"
+    },
+    {
+      "claim_id": "4e8fc92eaa80648acd794fcf18d23a18dc39701e",
+      "image_id": "bhil_0003",
+      "field": "canon_deviation_notes",
+      "value": "Strongly canonical Pithora. Executed as a museum wall panel rather than in a village house, and the photograph is rotated about 90 degrees, but the dot-fill technique, votive horse ranks and plain ground are all textbook.",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:12645efade2229fac604efeb019e0dc7",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'canonical_deviation_notes'"
+    },
+    {
+      "claim_id": "b477eba35f91588b7063f7ea3a956945565f1d91",
+      "image_id": "bhil_0003",
+      "field": "claimed_tradition",
+      "value": "bhil",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Pithora_Painting_at_Crafts_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b5c50eb1a09635d2c7153cd59100a652",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "07e36b5cc6438564eb680f60371b9352d0f129c5",
+      "image_id": "bhil_0003",
+      "field": "composition_alignment",
+      "value": 0.96,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:5b6187228700b80047f25883f2beb7cd",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'composition_conformity'"
+    },
+    {
+      "claim_id": "2a79267409b9058279156ae71ebfa644da16faa6",
+      "image_id": "bhil_0003",
+      "field": "composition_alignment",
+      "value": 0.92,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:a07cffdfc21259540c9614dbadb7aa4a",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'composition_conformity'"
+    },
+    {
+      "claim_id": "51b54c041fd9da09ef8f7228e69c4ef751e8f5e2",
+      "image_id": "bhil_0003",
+      "field": "composition_type",
+      "value": "dense-narrative",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:a981b9e9967cfd6d5096e41a7e757920",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'composition'"
+    },
+    {
+      "claim_id": "cab1f97747a8c75a4175ec70c7b29e825560dacb",
+      "image_id": "bhil_0003",
+      "field": "composition_type",
+      "value": "processional",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:3f74d66dbf517ac5e0015d71b6603c35",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'composition'"
+    },
+    {
+      "claim_id": "0ffd1622c539257d6507e585cc77d8664837abe5",
+      "image_id": "bhil_0003",
+      "field": "condition_flags",
+      "value": [
+        "photographed-in-situ",
+        "cropped"
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:4787babbb885e4ebe6fc840af6fab006",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'condition_flags'"
+    },
+    {
+      "claim_id": "0918b94c6c8919c201eb684e214a84ab2508ce51",
+      "image_id": "bhil_0003",
+      "field": "cultural_notes",
+      "value": "The painting depicts a traditional Pithora scene with a dense arrangement of horses and riders, likely fulfilling a vow to Pithora Baba.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:ff6a0c9143c705519ca6bc013f4ca784",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'content_notes'"
+    },
+    {
+      "claim_id": "25e55e3bb9b8b7a93c7414411d57e87a5f1cf429",
+      "image_id": "bhil_0003",
+      "field": "cultural_theme",
+      "value": "ritual-ceremony",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:49cf17159ff4eb534089dcd8bb8f7947",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'subject_category'"
+    },
+    {
+      "claim_id": "bd83e1386bf702e5314ede1084d588accc64043c",
+      "image_id": "bhil_0003",
+      "field": "cultural_theme",
+      "value": "ritual-ceremony",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:1d06cd91e207fca1dc25be6c61a71481",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'subject_category'"
+    },
+    {
+      "claim_id": "ce92a9a5e4460687a69c4efd9ebbde121cc6a5c8",
+      "image_id": "bhil_0003",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5d8cb1abae88a7e36a5a98057b8e0c76",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ca20bd930d04aa41c4df2d2762551ef55edb5ab4",
+      "image_id": "bhil_0003",
+      "field": "deities",
+      "value": [
+        {
+          "name": "pithora-baba",
+          "confidence": 0.95,
+          "attributes_observed": [
+            "rows-of-ritual-horses",
+            "votive-wall-context",
+            "riders-on-horses"
+          ],
+          "vahana": "horse",
+          "iconographic_evidence": "The presence of numerous rows of horses and riders on a wall surface is the defining characteristic of a Pithora painting dedicated to Pithora Baba."
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "confirm-or-reject deity identification; entries below the two-cited-attribute minimum are dropped, not promoted",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:236163b21d9dcc2c53f13cf22a0f04ed",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'deities'"
+    },
+    {
+      "claim_id": "2aec944b1247b19436d518d1422e992ac6204802",
+      "image_id": "bhil_0003",
+      "field": "deities",
+      "value": [
+        {
+          "name": "pithora-baba",
+          "confidence": 0.9,
+          "attributes_observed": [
+            "rows-of-ritual-horses",
+            "riders-on-horses",
+            "votive-wall-context"
+          ],
+          "vahana": "",
+          "iconographic_evidence": "Ranks of dot-filled votive horses with small riders on a plain wall panel — the defining form of a Pithora votive painting."
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "confirm-or-reject deity identification; entries below the two-cited-attribute minimum are dropped, not promoted",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:523f8aa0ad9409fcfbed435bdc4f9a7e",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'deities'"
+    },
+    {
+      "claim_id": "077660bd4b7e6389d9d17371832e13c56a5f0706",
+      "image_id": "bhil_0003",
+      "field": "density",
+      "value": "moderate",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:0af7e4d8e10901365c7180dc78800802",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'detail_density'"
+    },
+    {
+      "claim_id": "e63e0002ea5beac633dc1546f767d47719785e9e",
+      "image_id": "bhil_0003",
+      "field": "density",
+      "value": "dense",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:feff14809983a60b0f5f1e5874e5815a",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'detail_density'"
+    },
+    {
+      "claim_id": "57d1fc312e64aa55b3a6170389a90b84a06ccf93",
+      "image_id": "bhil_0003",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#827864",
+          "name": "grey",
+          "coverage_pct": 27.43
+        },
+        {
+          "hex": "#b79f80",
+          "name": "skin-tan",
+          "coverage_pct": 20.05
+        },
+        {
+          "hex": "#9d9a81",
+          "name": "grey",
+          "coverage_pct": 19.7
+        },
+        {
+          "hex": "#5e4a43",
+          "name": "brown-earth",
+          "coverage_pct": 18.97
+        },
+        {
+          "hex": "#bca684",
+          "name": "skin-tan",
+          "coverage_pct": 13.85
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:66df77c989a0ae17110269ad56eeda15",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "b14992b44856fbf89cec460bda393964f3d85190",
+      "image_id": "bhil_0003",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#827864",
+          "name": "grey",
+          "coverage_pct": 27.43
+        },
+        {
+          "hex": "#b79f80",
+          "name": "skin-tan",
+          "coverage_pct": 20.05
+        },
+        {
+          "hex": "#9d9a81",
+          "name": "grey",
+          "coverage_pct": 19.7
+        },
+        {
+          "hex": "#5e4a43",
+          "name": "brown-earth",
+          "coverage_pct": 18.97
+        },
+        {
+          "hex": "#bca684",
+          "name": "skin-tan",
+          "coverage_pct": 13.85
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:f692eb112a1b7d2c1f93db1f6ff39a55",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "a57c132d0b0bf925940645216ff6bed8fc382041",
+      "image_id": "bhil_0003",
+      "field": "epic_source",
+      "value": "folk-oral",
+      "confidence": 0.85,
+      "evidence": "A votive procession featuring rows of horses, riders, and a chariot moving past a sacred tree.",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:4c4d222bab5fa11071c22e8b35529515",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'epic_source'"
+    },
+    {
+      "claim_id": "cae2fcab20a2bdb5a713ffb331f21d5420f7d810",
+      "image_id": "bhil_0003",
+      "field": "epic_source",
+      "value": "folk-oral",
+      "confidence": 1.0,
+      "evidence": "Pithora votive horse painting",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:80e21c9bd5aee11e66f55bade841c841",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'epic_source'"
+    },
+    {
+      "claim_id": "0b0deb7022c04af260e6939404a868bb14386144",
+      "image_id": "bhil_0003",
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "riding"
+        }
+      ],
+      "confidence": null,
+      "evidence": "best-effort aggregate synthesised from legacy Phase 2 whole-image gender_cues/gender_determinable/figure_genders/figure_activity fields -- not a genuine per-figure observation",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:3074fff69b3dd35be7b3865fa3a34f75",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "synthesised from annotations/folk.jsonl's legacy gender/activity fields"
+    },
+    {
+      "claim_id": "654409d2464a8df1cd19ccd6f2cceb1b02f80bb6",
+      "image_id": "bhil_0003",
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "riding"
+        }
+      ],
+      "confidence": null,
+      "evidence": "best-effort aggregate synthesised from legacy Phase 2 whole-image gender_cues/gender_determinable/figure_genders/figure_activity fields -- not a genuine per-figure observation",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:cdc4fe8776c2ccc49d43c12d51aec16d",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "synthesised from annotations/gold/folk_gold.jsonl's legacy gender/activity fields"
+    },
+    {
+      "claim_id": "b53f5227daa117fb1fa2837a6c2a97f50bfde757",
+      "image_id": "bhil_0003",
+      "field": "foreground_background_structure",
+      "value": "flat-plain",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:70e28ad0bf6ddd685dea29635252b3a7",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'background_treatment'"
+    },
+    {
+      "claim_id": "7208a6fc3ac96eb193cbe2271fc9257f0314d79d",
+      "image_id": "bhil_0003",
+      "field": "foreground_background_structure",
+      "value": "flat-plain",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:c649a6cc4e0abde065762cdd5eb97897",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'background_treatment'"
+    },
+    {
+      "claim_id": "38b4244c6e2f2363a283059443b65d5a73597456",
+      "image_id": "bhil_0003",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Pithora_Painting_at_Crafts_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:db73b528032103cd7c1275b681319a99",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "58d5252db5ca23c6627e4c8b98f835499ac6b5b6",
+      "image_id": "bhil_0003",
+      "field": "human_figure_structure",
+      "value": "stylised-flat",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:8112ec4acd7f882d24ba0cacfa23255d",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'figure_stylisation'"
+    },
+    {
+      "claim_id": "dbcc654652c1dcb5885a07ad6849601db272fe9b",
+      "image_id": "bhil_0003",
+      "field": "human_figure_structure",
+      "value": "stylised-flat",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:3e99ef600086e6023ede82f129518fa5",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'figure_stylisation'"
+    },
+    {
+      "claim_id": "86f259e2500b42f69cf3eb799d5383d330977655",
+      "image_id": "bhil_0003",
+      "field": "line_quality",
+      "value": "bold-outline",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:306af4f86bcb0a6afde1ad3991dc4e8e",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'line_style'"
+    },
+    {
+      "claim_id": "5b09eb687b6d09db879ee745739ba1961154e9f3",
+      "image_id": "bhil_0003",
+      "field": "line_quality",
+      "value": "bold-outline",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:2a82bb4df7c83ff459c6137468993788",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'line_style'"
+    },
+    {
+      "claim_id": "45e57db1d538d2e92fe76e7af228c7764566b76f",
+      "image_id": "bhil_0003",
+      "field": "mark_making",
+      "value": "flat-fill",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:a9f693fdd6decd7643c598e03f754b29",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'fill_technique'"
+    },
+    {
+      "claim_id": "2e48fd23e40f89feb16934f839d2fca6adfd4db8",
+      "image_id": "bhil_0003",
+      "field": "mark_making",
+      "value": "dotted-stippled",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:c89b4c55323e16c8a4507a5c0133fadc",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'fill_technique'"
+    },
+    {
+      "claim_id": "061bee8da0b152792f65879312a4c40398ca53a3",
+      "image_id": "bhil_0003",
+      "field": "motif_tags",
+      "value": [
+        "multicolour-dot-field",
+        "pithora-horse",
+        "rider",
+        "tree-of-life",
+        "human-figure-row",
+        "bird",
+        "sun-moon"
+      ],
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:492382826accb8f864fd3c5f05263bb4",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'motif_tags'"
+    },
+    {
+      "claim_id": "770e65bf040c6237900d9fb962674f4cdd02ca9b",
+      "image_id": "bhil_0003",
+      "field": "motif_tags",
+      "value": [
+        "multicolour-dot-field",
+        "pithora-horse",
+        "rider",
+        "tree-of-life",
+        "sun-moon",
+        "human-figure-row",
+        "bird"
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:862c83dd7758ca55cbf598989dcfa704",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'motif_tags'"
+    },
+    {
+      "claim_id": "91da67335909d1100861fe3d51cfcc952b4ed90f",
+      "image_id": "bhil_0003",
+      "field": "narrative_theme",
+      "value": "A votive procession featuring rows of horses, riders, and a chariot moving past a sacred tree.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:6c6c58885a1537de838626c35617204c",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'narrative_episode'"
+    },
+    {
+      "claim_id": "df0ec2d0ebd4b5da32ab46f7359a5298566cb65a",
+      "image_id": "bhil_0003",
+      "field": "narrative_theme",
+      "value": "Pithora votive horse painting",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:4b57483cccde9f3d8e0bedcdfa7f07ad",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'narrative_episode'"
+    },
+    {
+      "claim_id": "851e2900df52812df73d382599e53b4215e6b381",
+      "image_id": "bhil_0003",
+      "field": "palette_family",
+      "value": "polychrome-bright",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:737b6538e906e8c52f5e13c89e19e37a",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'palette_family'"
+    },
+    {
+      "claim_id": "602ca3b047c47713c2da95feef5e3df6fa5d41e7",
+      "image_id": "bhil_0003",
+      "field": "palette_family",
+      "value": "polychrome-bright",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:67e6bf6ba80ff06a7c866dd7e57204d5",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'palette_family'"
+    },
+    {
+      "claim_id": "852ca4d5d6a24a8a7bf1226ee48f62d73c7863bb",
+      "image_id": "bhil_0003",
+      "field": "person_count_bucket",
+      "value": "16+",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:4792d27ca0ffb9e0ebe6789258f61704",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'human_figure_count_bucket'"
+    },
+    {
+      "claim_id": "177004ce7d6c6b3038b7906da03a54d0b2a2b6c3",
+      "image_id": "bhil_0003",
+      "field": "person_count_bucket",
+      "value": "6-15",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:7ba5b34ba11abb01d2bee084fcdc1f20",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'human_figure_count_bucket'"
+    },
+    {
+      "claim_id": "20f428dfc9c5b05782019c2c0a7f424a71773c8f",
+      "image_id": "bhil_0003",
+      "field": "pigment_type",
+      "value": "synthetic-poster",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:528eb1fef208b53fa871563bb6dc2d32",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'pigment_type'"
+    },
+    {
+      "claim_id": "1e5dd618abab626cbdb0da22dc8d08b82cad0175",
+      "image_id": "bhil_0003",
+      "field": "pigment_type",
+      "value": "synthetic-poster",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:04f294ea7d2acc0bccddc2622d102b5c",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'pigment_type'"
+    },
+    {
+      "claim_id": "8026044d4e9e519b7437758bb854bbf48c7eb538",
+      "image_id": "bhil_0003",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6c92733b78ac93f78926d819cb242976",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "addd854ebda8a53e686895aec2fc97d2e65c3cd2",
+      "image_id": "bhil_0003",
+      "field": "religious_tradition",
+      "value": "folk-animist",
+      "confidence": 0.85,
+      "evidence": "A votive procession featuring rows of horses, riders, and a chariot moving past a sacred tree.",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b54557efe97174e49d9e08938f370c3a",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'religious_tradition'"
+    },
+    {
+      "claim_id": "32f7ce8a7c56507d2c13a4ed5437068efa44e04a",
+      "image_id": "bhil_0003",
+      "field": "religious_tradition",
+      "value": "folk-animist",
+      "confidence": 1.0,
+      "evidence": "Pithora votive horse painting",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:1d76f5c685839c86dd0ad55c824e7c9c",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'religious_tradition'"
+    },
+    {
+      "claim_id": "35080f9c3553b1320129fb39d0a402c2b00d2d1c",
+      "image_id": "bhil_0003",
+      "field": "ritual_context",
+      "value": "ritual-wall",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b2ac91af55d00eeba3e733eef8ca2fc9",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'ritual_function'"
+    },
+    {
+      "claim_id": "4baeefcf6bdc0f96d8348952b7c1cad7866b5c4b",
+      "image_id": "bhil_0003",
+      "field": "ritual_context",
+      "value": "ritual-wall",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:8f7f7aa9b7a5437490e12850399f0e57",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'ritual_function'"
+    },
+    {
+      "claim_id": "98a3f4d8819d12b80fd9bd37e90fb448bdb28881",
+      "image_id": "bhil_0003",
+      "field": "saturation",
+      "value": 0.2548,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:55b3446668545940e7128b6ffd43a35d",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "14621d979f22c68a00bffa3fbfb14d3cbcc26806",
+      "image_id": "bhil_0003",
+      "field": "saturation",
+      "value": 0.2548,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:4a86b4996b7b131de508f5f8ec5cf335",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "59b9de5d127344c01c83365f43de515bba2e5f9b",
+      "image_id": "bhil_0003",
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "riding"
+        },
+        {
+          "identity": "procession"
+        },
+        {
+          "identity": "worship"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'figure_activity'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:d399484fd9b4134cbac7d520ae3c32f0",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'figure_activity'"
+    },
+    {
+      "claim_id": "7c5e219b939fb80732985486157e03fc238cc2de",
+      "image_id": "bhil_0003",
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "riding"
+        },
+        {
+          "identity": "procession"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'figure_activity'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:0eb63285cd8c5876aadd632d6b8b9893",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'figure_activity'"
+    },
+    {
+      "claim_id": "7ae8a4e577cc97857ccd6a1c3b238ab35f4d9ae7",
+      "image_id": "bhil_0003",
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "horse"
+        },
+        {
+          "identity": "bird"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "identity recorded; representation_mode left unassessed",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:d508f5c66a8e65620c86f77d99162d6e",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'animals'"
+    },
+    {
+      "claim_id": "22d9c44a9d10aed6d04b222a23497677784654a0",
+      "image_id": "bhil_0003",
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "horse"
+        },
+        {
+          "identity": "bird"
+        },
+        {
+          "identity": "dog"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "identity recorded; representation_mode left unassessed",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:25b882ddaf92b9c51862b06e8a9705e6",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'animals'"
+    },
+    {
+      "claim_id": "56f0418673ad05ae95842115c317c3b1746ddc29",
+      "image_id": "bhil_0003",
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "wall"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'architecture'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:bfdc68a7bf4fff95738af1441f460d55",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'architecture'"
+    },
+    {
+      "claim_id": "651bc4f9936f566a225d52a2b7667cc52b0c341f",
+      "image_id": "bhil_0003",
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "chariot"
+        },
+        {
+          "identity": "wheel"
+        },
+        {
+          "identity": "spear"
+        },
+        {
+          "identity": "sun"
+        },
+        {
+          "identity": "moon"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'objects'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:51ca7c77158dbb9530dd98561fca7eaf",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'objects'"
+    },
+    {
+      "claim_id": "fdef2fe1b59df0721743cf6d22775a32ae4ed5fb",
+      "image_id": "bhil_0003",
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "cart"
+        },
+        {
+          "identity": "wheel"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'objects'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:5afc6cf12ff3450aa745a8d5d695f5db",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'objects'"
+    },
+    {
+      "claim_id": "23d45adde6e22575bc34c49865012b4657616115",
+      "image_id": "bhil_0003",
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "leaves"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'flora'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:a55014c8f6d2b039090c04e0ffad3a5b",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'flora'"
+    },
+    {
+      "claim_id": "18bd04a40c2a9a733ddccc8dae81f606dcab263d",
+      "image_id": "bhil_0003",
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "flowering-branch"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'flora'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:234b0d692c1a16ed5be189a77def20ba",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'flora'"
+    },
+    {
+      "claim_id": "d04a9b73f97eb48c9cf76820d90746f0d8d05574",
+      "image_id": "bhil_0003",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0dc97e8314a17b7c742ea45a256bf3c2",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1e084d2ca04da952bf1b3ee2e889d9e8e1c04f06",
+      "image_id": "bhil_0003",
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:fa7f5b4c44d88304ddca014e88942e77",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'perspective'"
+    },
+    {
+      "claim_id": "402c95ba13555592dea9faee9e983756e298d329",
+      "image_id": "bhil_0003",
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:aac9729d97e88d50b354899fb9e0bed2",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'perspective'"
+    },
+    {
+      "claim_id": "f0c4a6fca2078cada69938ac44d420182ecce256",
+      "image_id": "bhil_0003",
+      "field": "support_medium",
+      "value": "wall-mud",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:1f769710fbfa2e8006a3c8c6b8237e17",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'support_medium'"
+    },
+    {
+      "claim_id": "d16cfa62ae2845c489691b7db6c205a211308082",
+      "image_id": "bhil_0003",
+      "field": "support_medium",
+      "value": "wall-mud",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:a4937f885cf512f6bcf111eb626dd950",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'support_medium'"
+    },
+    {
+      "claim_id": "581479dbf3ae35ebf8696aea295d2e85175109b9",
+      "image_id": "bhil_0003",
+      "field": "symmetry",
+      "value": "none",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:0ca2d3e96e6b6e87eb75742b26811e93",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'symmetry'"
+    },
+    {
+      "claim_id": "22f71da402ad49b5303b0a1740a096a529678bbf",
+      "image_id": "bhil_0003",
+      "field": "symmetry",
+      "value": "none",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:d4b3c8c4f071ecfdc078b3834066ef8f",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'symmetry'"
+    },
+    {
+      "claim_id": "eb2f4381051c43e33a485485ab8cca1b2b3542e3",
+      "image_id": "bhil_0003",
+      "field": "technique_alignment",
+      "value": 0.88,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:c32c67dc0bb00727858134d155e486f4",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'line_conformity'"
+    },
+    {
+      "claim_id": "0420325e891cb4220913729a95692b45bc8da1d8",
+      "image_id": "bhil_0003",
+      "field": "technique_alignment",
+      "value": 0.8,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:c8680c98f46c680f2a504fecd845aa7f",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'line_conformity'"
+    },
+    {
+      "claim_id": "d72538ec19782f350b81e17b7a46c3d995788578",
+      "image_id": "bhil_0003",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2012); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:500d481da3da06e4cc200cdb140ef16a",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5ae4f8a5e29d9ca97dbcb4c747bb5fbed6970573",
+      "image_id": "bhil_0003",
+      "field": "tradition_alignment_score",
+      "value": 92,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:064ce4250e5ea93ecec9701b03f91d07",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'style_alignment_score'"
+    },
+    {
+      "claim_id": "a7eda4659419463d89ba73231e091d5ca94a820c",
+      "image_id": "bhil_0003",
+      "field": "tradition_alignment_score",
+      "value": 91,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:4f8df8bd3d23b68781ba0fa442d9043d",
+      "timestamp": "2026-09-12T12:33:21.780217Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'style_alignment_score'"
+    },
+    {
+      "claim_id": "dc77266dc3a23352c5b4c8c3c7132bdb2b29ce39",
+      "image_id": "bhil_0003",
+      "field": "tradition_id",
+      "value": "bhil",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Pithora_Painting_at_Crafts_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5e6f6616de9a5366f3750667f70d7c0a",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9e3bf9352f0f221b958d3159110d7363644dfefc",
+      "image_id": "bhil_0003",
+      "field": "traditional_palette_alignment",
+      "value": 0.8,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:50f110fb7c6c3a51cfdd241b53b2bd38",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'palette_conformity'"
+    },
+    {
+      "claim_id": "92900896865b2f50e8f8e9da15dfb77f46450bb8",
+      "image_id": "bhil_0003",
+      "field": "traditional_palette_alignment",
+      "value": 0.96,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:158321063ad6b1a6da4b94c4cac637a1",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'palette_conformity'"
+    },
+    {
+      "claim_id": "47d818693f8833bac41cb038ad9990a8b5de1ef5",
+      "image_id": "bhil_0003",
+      "field": "visual_grammar_alignment",
+      "value": 1.0,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:9571057b7b6c4371ee8d6bb27d2b3dd4",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'motif_conformity'"
+    },
+    {
+      "claim_id": "59c5ccd7bba0168ebbf5aae2d08d78faa4f34c12",
+      "image_id": "bhil_0003",
+      "field": "visual_grammar_alignment",
+      "value": 1.0,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:37e09fb4c0a163c85956e2ae8049f14c",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'motif_conformity'"
+    },
+    {
+      "claim_id": "7e1e5159ebc5f6d5232e01fb8649f047427d8340",
+      "image_id": "bhil_0003",
+      "field": "visual_notes",
+      "value": "The painting features rows of stylized horses and a chariot on a beige wall surface, utilizing bright synthetic colors and striped patterns within the figures.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:c0952dcd4ffcfaccea8814b28bdcfd92",
+      "timestamp": "2026-09-12T12:33:21.779210Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'form_notes'"
+    },
+    {
+      "claim_id": "52a5502c2b46f4bbc0b88fd92cf3ce28cd83427e",
+      "image_id": "bhil_0003",
+      "field": "visual_notes",
+      "value": "Ranks of horses in red, green, blue, pink and black, each body filled with rows of uniform white dots, floating on a plain buff ground; a dotted cart, a flowering branch and a sun-and-moon cluster complete the field. The photograph is rotated roughly 90 degrees from the panel's intended orientation.",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:69d3707e73ef277317b82cc7cc2a86a8",
+      "timestamp": "2026-09-12T12:33:21.935729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'form_notes'"
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "bhil",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dc77266dc3a23352c5b4c8c3c7132bdb2b29ce39"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dc77266dc3a23352c5b4c8c3c7132bdb2b29ce39"
+      ],
+      "weights_used": {
+        "dc77266dc3a23352c5b4c8c3c7132bdb2b29ce39": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.288862Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "bhil",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b477eba35f91588b7063f7ea3a956945565f1d91"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b477eba35f91588b7063f7ea3a956945565f1d91"
+      ],
+      "weights_used": {
+        "b477eba35f91588b7063f7ea3a956945565f1d91": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.288862Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ce92a9a5e4460687a69c4efd9ebbde121cc6a5c8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ce92a9a5e4460687a69c4efd9ebbde121cc6a5c8"
+      ],
+      "weights_used": {
+        "ce92a9a5e4460687a69c4efd9ebbde121cc6a5c8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.288862Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d72538ec19782f350b81e17b7a46c3d995788578"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d72538ec19782f350b81e17b7a46c3d995788578"
+      ],
+      "weights_used": {
+        "d72538ec19782f350b81e17b7a46c3d995788578": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.288862Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d04a9b73f97eb48c9cf76820d90746f0d8d05574"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d04a9b73f97eb48c9cf76820d90746f0d8d05574"
+      ],
+      "weights_used": {
+        "d04a9b73f97eb48c9cf76820d90746f0d8d05574": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.288862Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "38b4244c6e2f2363a283059443b65d5a73597456"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "38b4244c6e2f2363a283059443b65d5a73597456"
+      ],
+      "weights_used": {
+        "38b4244c6e2f2363a283059443b65d5a73597456": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.288862Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8026044d4e9e519b7437758bb854bbf48c7eb538"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8026044d4e9e519b7437758bb854bbf48c7eb538"
+      ],
+      "weights_used": {
+        "8026044d4e9e519b7437758bb854bbf48c7eb538": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#827864",
+          "name": "grey",
+          "coverage_pct": 27.43
+        },
+        {
+          "hex": "#b79f80",
+          "name": "skin-tan",
+          "coverage_pct": 20.05
+        },
+        {
+          "hex": "#9d9a81",
+          "name": "grey",
+          "coverage_pct": 19.7
+        },
+        {
+          "hex": "#5e4a43",
+          "name": "brown-earth",
+          "coverage_pct": 18.97
+        },
+        {
+          "hex": "#bca684",
+          "name": "skin-tan",
+          "coverage_pct": 13.85
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "b14992b44856fbf89cec460bda393964f3d85190",
+        "57d1fc312e64aa55b3a6170389a90b84a06ccf93"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b14992b44856fbf89cec460bda393964f3d85190",
+        "57d1fc312e64aa55b3a6170389a90b84a06ccf93"
+      ],
+      "weights_used": {
+        "b14992b44856fbf89cec460bda393964f3d85190": 0.63,
+        "57d1fc312e64aa55b3a6170389a90b84a06ccf93": 0.63
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "weighted consensus of 2 agreeing claim(s) at confidence 1.00 (accept >= 0.85, review >= 0.6).",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.2548,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "14621d979f22c68a00bffa3fbfb14d3cbcc26806",
+        "98a3f4d8819d12b80fd9bd37e90fb448bdb28881"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "14621d979f22c68a00bffa3fbfb14d3cbcc26806",
+        "98a3f4d8819d12b80fd9bd37e90fb448bdb28881"
+      ],
+      "weights_used": {
+        "14621d979f22c68a00bffa3fbfb14d3cbcc26806": 0.63,
+        "98a3f4d8819d12b80fd9bd37e90fb448bdb28881": 0.63
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "weighted consensus of 2 agreeing claim(s) at confidence 1.00 (accept >= 0.85, review >= 0.6).",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "support_medium": {
+      "field": "support_medium",
+      "value": "wall-mud",
+      "status": "ACCEPTED",
+      "confidence": 0.9492,
+      "supporting": [
+        "f0c4a6fca2078cada69938ac44d420182ecce256",
+        "d16cfa62ae2845c489691b7db6c205a211308082"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f0c4a6fca2078cada69938ac44d420182ecce256",
+        "d16cfa62ae2845c489691b7db6c205a211308082"
+      ],
+      "weights_used": {
+        "f0c4a6fca2078cada69938ac44d420182ecce256": 0.374625,
+        "d16cfa62ae2845c489691b7db6c205a211308082": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "pigment_type": {
+      "field": "pigment_type",
+      "value": "synthetic-poster",
+      "status": "ACCEPTED",
+      "confidence": 0.9618,
+      "supporting": [
+        "20f428dfc9c5b05782019c2c0a7f424a71773c8f",
+        "1e5dd618abab626cbdb0da22dc8d08b82cad0175"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "20f428dfc9c5b05782019c2c0a7f424a71773c8f",
+        "1e5dd618abab626cbdb0da22dc8d08b82cad0175"
+      ],
+      "weights_used": {
+        "20f428dfc9c5b05782019c2c0a7f424a71773c8f": 0.24975,
+        "1e5dd618abab626cbdb0da22dc8d08b82cad0175": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "line_quality": {
+      "field": "line_quality",
+      "value": "bold-outline",
+      "status": "ACCEPTED",
+      "confidence": 0.9551,
+      "supporting": [
+        "86f259e2500b42f69cf3eb799d5383d330977655",
+        "5b09eb687b6d09db879ee745739ba1961154e9f3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "86f259e2500b42f69cf3eb799d5383d330977655",
+        "5b09eb687b6d09db879ee745739ba1961154e9f3"
+      ],
+      "weights_used": {
+        "86f259e2500b42f69cf3eb799d5383d330977655": 0.312188,
+        "5b09eb687b6d09db879ee745739ba1961154e9f3": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "mark_making": {
+      "field": "mark_making",
+      "value": "dotted-stippled",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "2e48fd23e40f89feb16934f839d2fca6adfd4db8"
+      ],
+      "dissenting": [
+        "45e57db1d538d2e92fe76e7af228c7764566b76f"
+      ],
+      "source_claim_ids": [
+        "45e57db1d538d2e92fe76e7af228c7764566b76f",
+        "2e48fd23e40f89feb16934f839d2fca6adfd4db8"
+      ],
+      "weights_used": {
+        "45e57db1d538d2e92fe76e7af228c7764566b76f": 0.24975,
+        "2e48fd23e40f89feb16934f839d2fca6adfd4db8": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'dotted-stippled' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-fill' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "palette_family": {
+      "field": "palette_family",
+      "value": "polychrome-bright",
+      "status": "ACCEPTED",
+      "confidence": 0.9492,
+      "supporting": [
+        "851e2900df52812df73d382599e53b4215e6b381",
+        "602ca3b047c47713c2da95feef5e3df6fa5d41e7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "851e2900df52812df73d382599e53b4215e6b381",
+        "602ca3b047c47713c2da95feef5e3df6fa5d41e7"
+      ],
+      "weights_used": {
+        "851e2900df52812df73d382599e53b4215e6b381": 0.374625,
+        "602ca3b047c47713c2da95feef5e3df6fa5d41e7": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "foreground_background_structure": {
+      "field": "foreground_background_structure",
+      "value": "flat-plain",
+      "status": "ACCEPTED",
+      "confidence": 0.9618,
+      "supporting": [
+        "b53f5227daa117fb1fa2837a6c2a97f50bfde757",
+        "7208a6fc3ac96eb193cbe2271fc9257f0314d79d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b53f5227daa117fb1fa2837a6c2a97f50bfde757",
+        "7208a6fc3ac96eb193cbe2271fc9257f0314d79d"
+      ],
+      "weights_used": {
+        "b53f5227daa117fb1fa2837a6c2a97f50bfde757": 0.24975,
+        "7208a6fc3ac96eb193cbe2271fc9257f0314d79d": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "composition_type": {
+      "field": "composition_type",
+      "value": "processional",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "cab1f97747a8c75a4175ec70c7b29e825560dacb"
+      ],
+      "dissenting": [
+        "51b54c041fd9da09ef8f7228e69c4ef751e8f5e2"
+      ],
+      "source_claim_ids": [
+        "51b54c041fd9da09ef8f7228e69c4ef751e8f5e2",
+        "cab1f97747a8c75a4175ec70c7b29e825560dacb"
+      ],
+      "weights_used": {
+        "51b54c041fd9da09ef8f7228e69c4ef751e8f5e2": 0.356786,
+        "cab1f97747a8c75a4175ec70c7b29e825560dacb": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'processional' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense-narrative' (weight 0.357, 33% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "symmetry": {
+      "field": "symmetry",
+      "value": "none",
+      "status": "ACCEPTED",
+      "confidence": 0.9492,
+      "supporting": [
+        "581479dbf3ae35ebf8696aea295d2e85175109b9",
+        "22f71da402ad49b5303b0a1740a096a529678bbf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "581479dbf3ae35ebf8696aea295d2e85175109b9",
+        "22f71da402ad49b5303b0a1740a096a529678bbf"
+      ],
+      "weights_used": {
+        "581479dbf3ae35ebf8696aea295d2e85175109b9": 0.374625,
+        "22f71da402ad49b5303b0a1740a096a529678bbf": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.289932Z"
+    },
+    "border_usage": {
+      "field": "border_usage",
+      "value": "none",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "e286c60eaaefca036d98177aaa689e79b387b4ab"
+      ],
+      "dissenting": [
+        "52593df46a4d69ced4e62d5344d52bbe846a7e1e"
+      ],
+      "source_claim_ids": [
+        "52593df46a4d69ced4e62d5344d52bbe846a7e1e",
+        "e286c60eaaefca036d98177aaa689e79b387b4ab"
+      ],
+      "weights_used": {
+        "52593df46a4d69ced4e62d5344d52bbe846a7e1e": 0.187312,
+        "e286c60eaaefca036d98177aaa689e79b387b4ab": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'none' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'plain' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "human_figure_structure": {
+      "field": "human_figure_structure",
+      "value": "stylised-flat",
+      "status": "ACCEPTED",
+      "confidence": 0.9492,
+      "supporting": [
+        "58d5252db5ca23c6627e4c8b98f835499ac6b5b6",
+        "dbcc654652c1dcb5885a07ad6849601db272fe9b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "58d5252db5ca23c6627e4c8b98f835499ac6b5b6",
+        "dbcc654652c1dcb5885a07ad6849601db272fe9b"
+      ],
+      "weights_used": {
+        "58d5252db5ca23c6627e4c8b98f835499ac6b5b6": 0.374625,
+        "dbcc654652c1dcb5885a07ad6849601db272fe9b": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "spatial_convention": {
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "status": "ACCEPTED",
+      "confidence": 0.9439,
+      "supporting": [
+        "1e084d2ca04da952bf1b3ee2e889d9e8e1c04f06",
+        "402c95ba13555592dea9faee9e983756e298d329"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e084d2ca04da952bf1b3ee2e889d9e8e1c04f06",
+        "402c95ba13555592dea9faee9e983756e298d329"
+      ],
+      "weights_used": {
+        "1e084d2ca04da952bf1b3ee2e889d9e8e1c04f06": 0.437063,
+        "402c95ba13555592dea9faee9e983756e298d329": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "density": {
+      "field": "density",
+      "value": "dense",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "e63e0002ea5beac633dc1546f767d47719785e9e"
+      ],
+      "dissenting": [
+        "077660bd4b7e6389d9d17371832e13c56a5f0706"
+      ],
+      "source_claim_ids": [
+        "077660bd4b7e6389d9d17371832e13c56a5f0706",
+        "e63e0002ea5beac633dc1546f767d47719785e9e"
+      ],
+      "weights_used": {
+        "077660bd4b7e6389d9d17371832e13c56a5f0706": 0.187312,
+        "e63e0002ea5beac633dc1546f767d47719785e9e": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'moderate' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "visual_notes": {
+      "field": "visual_notes",
+      "value": "Ranks of horses in red, green, blue, pink and black, each body filled with rows of uniform white dots, floating on a plain buff ground; a dotted cart, a flowering branch and a sun-and-moon cluster complete the field. The photograph is rotated roughly 90 degrees from the panel's intended orientation.",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "52a5502c2b46f4bbc0b88fd92cf3ce28cd83427e"
+      ],
+      "dissenting": [
+        "7e1e5159ebc5f6d5232e01fb8649f047427d8340"
+      ],
+      "source_claim_ids": [
+        "7e1e5159ebc5f6d5232e01fb8649f047427d8340",
+        "52a5502c2b46f4bbc0b88fd92cf3ce28cd83427e"
+      ],
+      "weights_used": {
+        "7e1e5159ebc5f6d5232e01fb8649f047427d8340": 0.318242,
+        "52a5502c2b46f4bbc0b88fd92cf3ce28cd83427e": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts \"Ranks of horses in red, green, blue, pink and black, each body filled with rows of uniform white dots, floating on a plain buff ground; a dotted cart, a flowering branch and a sun-and-moon cluster complete the field. The photograph is rotated roughly 90 degrees from the panel's intended orientation.\" (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The painting features rows of stylized horses and a chariot on a beige wall surface, utilizing bright synthetic colors and striped patterns within the figures.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "cultural_theme": {
+      "field": "cultural_theme",
+      "value": "ritual-ceremony",
+      "status": "ACCEPTED",
+      "confidence": 0.9618,
+      "supporting": [
+        "25e55e3bb9b8b7a93c7414411d57e87a5f1cf429",
+        "bd83e1386bf702e5314ede1084d588accc64043c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "25e55e3bb9b8b7a93c7414411d57e87a5f1cf429",
+        "bd83e1386bf702e5314ede1084d588accc64043c"
+      ],
+      "weights_used": {
+        "25e55e3bb9b8b7a93c7414411d57e87a5f1cf429": 0.24975,
+        "bd83e1386bf702e5314ede1084d588accc64043c": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "technique_alignment": {
+      "field": "technique_alignment",
+      "value": 0.8,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "0420325e891cb4220913729a95692b45bc8da1d8"
+      ],
+      "dissenting": [
+        "eb2f4381051c43e33a485485ab8cca1b2b3542e3"
+      ],
+      "source_claim_ids": [
+        "eb2f4381051c43e33a485485ab8cca1b2b3542e3",
+        "0420325e891cb4220913729a95692b45bc8da1d8"
+      ],
+      "weights_used": {
+        "eb2f4381051c43e33a485485ab8cca1b2b3542e3": 0.478687,
+        "0420325e891cb4220913729a95692b45bc8da1d8": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "traditional_palette_alignment": {
+      "field": "traditional_palette_alignment",
+      "value": 0.96,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "92900896865b2f50e8f8e9da15dfb77f46450bb8"
+      ],
+      "dissenting": [
+        "9e3bf9352f0f221b958d3159110d7363644dfefc"
+      ],
+      "source_claim_ids": [
+        "9e3bf9352f0f221b958d3159110d7363644dfefc",
+        "92900896865b2f50e8f8e9da15dfb77f46450bb8"
+      ],
+      "weights_used": {
+        "9e3bf9352f0f221b958d3159110d7363644dfefc": 0.63825,
+        "92900896865b2f50e8f8e9da15dfb77f46450bb8": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "visual_grammar_alignment": {
+      "field": "visual_grammar_alignment",
+      "value": 1.0,
+      "status": "ACCEPTED",
+      "confidence": 0.9551,
+      "supporting": [
+        "47d818693f8833bac41cb038ad9990a8b5de1ef5",
+        "59c5ccd7bba0168ebbf5aae2d08d78faa4f34c12"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "47d818693f8833bac41cb038ad9990a8b5de1ef5",
+        "59c5ccd7bba0168ebbf5aae2d08d78faa4f34c12"
+      ],
+      "weights_used": {
+        "47d818693f8833bac41cb038ad9990a8b5de1ef5": 0.398906,
+        "59c5ccd7bba0168ebbf5aae2d08d78faa4f34c12": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "composition_alignment": {
+      "field": "composition_alignment",
+      "value": 0.92,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "2a79267409b9058279156ae71ebfa644da16faa6"
+      ],
+      "dissenting": [
+        "07e36b5cc6438564eb680f60371b9352d0f129c5"
+      ],
+      "source_claim_ids": [
+        "07e36b5cc6438564eb680f60371b9352d0f129c5",
+        "2a79267409b9058279156ae71ebfa644da16faa6"
+      ],
+      "weights_used": {
+        "07e36b5cc6438564eb680f60371b9352d0f129c5": 0.63825,
+        "2a79267409b9058279156ae71ebfa644da16faa6": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "canon_deviation_notes": {
+      "field": "canon_deviation_notes",
+      "value": "Strongly canonical Pithora. Executed as a museum wall panel rather than in a village house, and the photograph is rotated about 90 degrees, but the dot-fill technique, votive horse ranks and plain ground are all textbook.",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "4e8fc92eaa80648acd794fcf18d23a18dc39701e"
+      ],
+      "dissenting": [
+        "2c02998c6a7c8c7ce7ed96aa53a1e7f7cc07f9b2"
+      ],
+      "source_claim_ids": [
+        "2c02998c6a7c8c7ce7ed96aa53a1e7f7cc07f9b2",
+        "4e8fc92eaa80648acd794fcf18d23a18dc39701e"
+      ],
+      "weights_used": {
+        "2c02998c6a7c8c7ce7ed96aa53a1e7f7cc07f9b2": 0.318242,
+        "4e8fc92eaa80648acd794fcf18d23a18dc39701e": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'Strongly canonical Pithora. Executed as a museum wall panel rather than in a village house, and the photograph is rotated about 90 degrees, but the dot-fill technique, votive horse ranks and plain ground are all textbook.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The work is executed on a wall surface (consistent with Pithora tradition) but uses bright synthetic poster colors rather than traditional earth pigments. The fill technique is flat color with internal stripes rather than the dense stippling often associated with Bhil folk art, though the bold outlines and horse motifs are canonical.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "person_count_bucket": {
+      "field": "person_count_bucket",
+      "value": "6-15",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "177004ce7d6c6b3038b7906da03a54d0b2a2b6c3"
+      ],
+      "dissenting": [
+        "852ca4d5d6a24a8a7bf1226ee48f62d73c7863bb"
+      ],
+      "source_claim_ids": [
+        "852ca4d5d6a24a8a7bf1226ee48f62d73c7863bb",
+        "177004ce7d6c6b3038b7906da03a54d0b2a2b6c3"
+      ],
+      "weights_used": {
+        "852ca4d5d6a24a8a7bf1226ee48f62d73c7863bb": 0.318242,
+        "177004ce7d6c6b3038b7906da03a54d0b2a2b6c3": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts '6-15' (weight 0.731) while groq-qwen3.6-27b@v1 asserts '16+' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "semantic_activities": {
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "riding"
+        },
+        {
+          "identity": "procession"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "7c5e219b939fb80732985486157e03fc238cc2de"
+      ],
+      "dissenting": [
+        "59b9de5d127344c01c83365f43de515bba2e5f9b"
+      ],
+      "source_claim_ids": [
+        "59b9de5d127344c01c83365f43de515bba2e5f9b",
+        "7c5e219b939fb80732985486157e03fc238cc2de"
+      ],
+      "weights_used": {
+        "59b9de5d127344c01c83365f43de515bba2e5f9b": 0.285693,
+        "7c5e219b939fb80732985486157e03fc238cc2de": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'riding'}, {'identity': 'procession'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'riding'}, {'identity': 'procession'}, {'identity': 'worship'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "religious_tradition": {
+      "field": "religious_tradition",
+      "value": "folk-animist",
+      "status": "ACCEPTED",
+      "confidence": 0.9545,
+      "supporting": [
+        "addd854ebda8a53e686895aec2fc97d2e65c3cd2",
+        "32f7ce8a7c56507d2c13a4ed5437068efa44e04a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "addd854ebda8a53e686895aec2fc97d2e65c3cd2",
+        "32f7ce8a7c56507d2c13a4ed5437068efa44e04a"
+      ],
+      "weights_used": {
+        "addd854ebda8a53e686895aec2fc97d2e65c3cd2": 0.406643,
+        "32f7ce8a7c56507d2c13a4ed5437068efa44e04a": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.290950Z"
+    },
+    "deities": {
+      "field": "deities",
+      "value": [
+        {
+          "name": "pithora-baba",
+          "confidence": 0.9,
+          "attributes_observed": [
+            "rows-of-ritual-horses",
+            "riders-on-horses",
+            "votive-wall-context"
+          ],
+          "vahana": "",
+          "iconographic_evidence": "Ranks of dot-filled votive horses with small riders on a plain wall panel — the defining form of a Pithora votive painting."
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "2aec944b1247b19436d518d1422e992ac6204802"
+      ],
+      "dissenting": [
+        "ca20bd930d04aa41c4df2d2762551ef55edb5ab4"
+      ],
+      "source_claim_ids": [
+        "ca20bd930d04aa41c4df2d2762551ef55edb5ab4",
+        "2aec944b1247b19436d518d1422e992ac6204802"
+      ],
+      "weights_used": {
+        "ca20bd930d04aa41c4df2d2762551ef55edb5ab4": 0.406643,
+        "2aec944b1247b19436d518d1422e992ac6204802": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'name': 'pithora-baba', 'confidence': 0.9, 'attributes_observed': ['rows-of-ritual-horses', 'riders-on-horses', 'votive-wall-context'], 'vahana': '', 'iconographic_evidence': 'Ranks of dot-filled votive horses with small riders on a plain wall panel — the defining form of a Pithora votive painting.'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'name': 'pithora-baba', 'confidence': 0.95, 'attributes_observed': ['rows-of-ritual-horses', 'votive-wall-context', 'riders-on-horses'], 'vahana': 'horse', 'iconographic_evidence': 'The presence of numerous rows of horses and riders on a wall surface is the defining characteristic of a Pithora painting dedicated to Pithora Baba.'}] (weight 0.407, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "epic_source": {
+      "field": "epic_source",
+      "value": "folk-oral",
+      "status": "ACCEPTED",
+      "confidence": 0.9545,
+      "supporting": [
+        "a57c132d0b0bf925940645216ff6bed8fc382041",
+        "cae2fcab20a2bdb5a713ffb331f21d5420f7d810"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a57c132d0b0bf925940645216ff6bed8fc382041",
+        "cae2fcab20a2bdb5a713ffb331f21d5420f7d810"
+      ],
+      "weights_used": {
+        "a57c132d0b0bf925940645216ff6bed8fc382041": 0.406643,
+        "cae2fcab20a2bdb5a713ffb331f21d5420f7d810": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "narrative_theme": {
+      "field": "narrative_theme",
+      "value": "Pithora votive horse painting",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "df0ec2d0ebd4b5da32ab46f7359a5298566cb65a"
+      ],
+      "dissenting": [
+        "91da67335909d1100861fe3d51cfcc952b4ed90f"
+      ],
+      "source_claim_ids": [
+        "91da67335909d1100861fe3d51cfcc952b4ed90f",
+        "df0ec2d0ebd4b5da32ab46f7359a5298566cb65a"
+      ],
+      "weights_used": {
+        "91da67335909d1100861fe3d51cfcc952b4ed90f": 0.318242,
+        "df0ec2d0ebd4b5da32ab46f7359a5298566cb65a": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'Pithora votive horse painting' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A votive procession featuring rows of horses, riders, and a chariot moving past a sacred tree.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "semantic_animals": {
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "horse"
+        },
+        {
+          "identity": "bird"
+        },
+        {
+          "identity": "dog"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "22d9c44a9d10aed6d04b222a23497677784654a0"
+      ],
+      "dissenting": [
+        "7ae8a4e577cc97857ccd6a1c3b238ab35f4d9ae7"
+      ],
+      "source_claim_ids": [
+        "7ae8a4e577cc97857ccd6a1c3b238ab35f4d9ae7",
+        "22d9c44a9d10aed6d04b222a23497677784654a0"
+      ],
+      "weights_used": {
+        "7ae8a4e577cc97857ccd6a1c3b238ab35f4d9ae7": 0.198187,
+        "22d9c44a9d10aed6d04b222a23497677784654a0": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'horse'}, {'identity': 'bird'}, {'identity': 'dog'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'horse'}, {'identity': 'bird'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "semantic_plants": {
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "flowering-branch"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "18bd04a40c2a9a733ddccc8dae81f606dcab263d"
+      ],
+      "dissenting": [
+        "23d45adde6e22575bc34c49865012b4657616115"
+      ],
+      "source_claim_ids": [
+        "23d45adde6e22575bc34c49865012b4657616115",
+        "18bd04a40c2a9a733ddccc8dae81f606dcab263d"
+      ],
+      "weights_used": {
+        "23d45adde6e22575bc34c49865012b4657616115": 0.124611,
+        "18bd04a40c2a9a733ddccc8dae81f606dcab263d": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}, {'identity': 'flowering-branch'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree'}, {'identity': 'leaves'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "semantic_objects": {
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "cart"
+        },
+        {
+          "identity": "wheel"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "fdef2fe1b59df0721743cf6d22775a32ae4ed5fb"
+      ],
+      "dissenting": [
+        "651bc4f9936f566a225d52a2b7667cc52b0c341f"
+      ],
+      "source_claim_ids": [
+        "651bc4f9936f566a225d52a2b7667cc52b0c341f",
+        "fdef2fe1b59df0721743cf6d22775a32ae4ed5fb"
+      ],
+      "weights_used": {
+        "651bc4f9936f566a225d52a2b7667cc52b0c341f": 0.133077,
+        "fdef2fe1b59df0721743cf6d22775a32ae4ed5fb": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'cart'}, {'identity': 'wheel'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'chariot'}, {'identity': 'wheel'}, {'identity': 'spear'}, {'identity': 'sun'}, {'identity': 'moon'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "semantic_architecture": {
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "wall"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "56f0418673ad05ae95842115c317c3b1746ddc29"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "56f0418673ad05ae95842115c317c3b1746ddc29"
+      ],
+      "weights_used": {
+        "56f0418673ad05ae95842115c317c3b1746ddc29": 0.01
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "motif_tags": {
+      "field": "motif_tags",
+      "value": [
+        "multicolour-dot-field",
+        "pithora-horse",
+        "rider",
+        "tree-of-life",
+        "sun-moon",
+        "human-figure-row",
+        "bird"
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "770e65bf040c6237900d9fb962674f4cdd02ca9b"
+      ],
+      "dissenting": [
+        "061bee8da0b152792f65879312a4c40398ca53a3"
+      ],
+      "source_claim_ids": [
+        "061bee8da0b152792f65879312a4c40398ca53a3",
+        "770e65bf040c6237900d9fb962674f4cdd02ca9b"
+      ],
+      "weights_used": {
+        "061bee8da0b152792f65879312a4c40398ca53a3": 0.318242,
+        "770e65bf040c6237900d9fb962674f4cdd02ca9b": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts ['multicolour-dot-field', 'pithora-horse', 'rider', 'tree-of-life', 'sun-moon', 'human-figure-row', 'bird'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['multicolour-dot-field', 'pithora-horse', 'rider', 'tree-of-life', 'human-figure-row', 'bird', 'sun-moon'] (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "ritual_context": {
+      "field": "ritual_context",
+      "value": "ritual-wall",
+      "status": "ACCEPTED",
+      "confidence": 0.9446,
+      "supporting": [
+        "35080f9c3553b1320129fb39d0a402c2b00d2d1c",
+        "4baeefcf6bdc0f96d8348952b7c1cad7866b5c4b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "35080f9c3553b1320129fb39d0a402c2b00d2d1c",
+        "4baeefcf6bdc0f96d8348952b7c1cad7866b5c4b"
+      ],
+      "weights_used": {
+        "35080f9c3553b1320129fb39d0a402c2b00d2d1c": 0.428143,
+        "4baeefcf6bdc0f96d8348952b7c1cad7866b5c4b": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "cultural_notes": {
+      "field": "cultural_notes",
+      "value": "The painting depicts a traditional Pithora scene with a dense arrangement of horses and riders, likely fulfilling a vow to Pithora Baba.",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "0918b94c6c8919c201eb684e214a84ab2508ce51"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0918b94c6c8919c201eb684e214a84ab2508ce51"
+      ],
+      "weights_used": {
+        "0918b94c6c8919c201eb684e214a84ab2508ce51": 0.318242
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.291954Z"
+    },
+    "tradition_alignment_score": {
+      "field": "tradition_alignment_score",
+      "value": 91,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "a7eda4659419463d89ba73231e091d5ca94a820c"
+      ],
+      "dissenting": [
+        "5ae4f8a5e29d9ca97dbcb4c747bb5fbed6970573"
+      ],
+      "source_claim_ids": [
+        "a7eda4659419463d89ba73231e091d5ca94a820c",
+        "5ae4f8a5e29d9ca97dbcb4c747bb5fbed6970573"
+      ],
+      "weights_used": {
+        "a7eda4659419463d89ba73231e091d5ca94a820c": 0.63,
+        "5ae4f8a5e29d9ca97dbcb4c747bb5fbed6970573": 0.63
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "weighted consensus of 1 agreeing claim(s) at confidence 1.00 (accept >= 0.85, review >= 0.6).",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.292954Z"
+    },
+    "authenticity_confidence": {
+      "field": "authenticity_confidence",
+      "value": 0.724,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "5bf5bd468db64db03f22f122b1b1cbba285fbea9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5bf5bd468db64db03f22f122b1b1cbba285fbea9"
+      ],
+      "weights_used": {
+        "5bf5bd468db64db03f22f122b1b1cbba285fbea9": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.292954Z"
+    },
+    "figure_details": {
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "riding"
+        }
+      ],
+      "status": "HUMAN_REQUIRED",
+      "confidence": null,
+      "supporting": [
+        "0b0deb7022c04af260e6939404a868bb14386144",
+        "654409d2464a8df1cd19ccd6f2cceb1b02f80bb6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0b0deb7022c04af260e6939404a868bb14386144",
+        "654409d2464a8df1cd19ccd6f2cceb1b02f80bb6"
+      ],
+      "weights_used": {
+        "0b0deb7022c04af260e6939404a868bb14386144": 0.32971,
+        "654409d2464a8df1cd19ccd6f2cceb1b02f80bb6": 0.32971
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "2 claim(s) agree but none states a confidence, so the result cannot be routed automatically.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.292954Z"
+    },
+    "condition_flags": {
+      "field": "condition_flags",
+      "value": [
+        "photographed-in-situ",
+        "cropped"
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "0ffd1622c539257d6507e585cc77d8664837abe5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0ffd1622c539257d6507e585cc77d8664837abe5"
+      ],
+      "weights_used": {
+        "0ffd1622c539257d6507e585cc77d8664837abe5": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 1 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.292954Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 79,
+    "annotators": 5,
+    "fields_with_claims": 45,
+    "fields_resolved": 45,
+    "fields_with_dissent": 18
+  }
+}

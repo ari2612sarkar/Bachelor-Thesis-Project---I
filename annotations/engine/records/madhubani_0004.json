@@ -1,0 +1,445 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.560891+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0004",
+    "filename": "madhubani_0004.jpg",
+    "local_path": "dataset/madhubani/historical/madhubani_0004.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "cleveland",
+    "source_type": "museum",
+    "source_url": "https://clevelandart.org/art/2005.83",
+    "museum": "Cleveland Museum of Art",
+    "collection": "Indian and Southeast Asian Art",
+    "license": "Public Domain (CC0)",
+    "title": "Rider and four-legged bovine creature in mauve, chartreuse and black palette",
+    "width": 2429,
+    "height": 3400,
+    "file_size": 3003123,
+    "format": "JPEG",
+    "sha256": "eebc164a3648113c0ac60343d9099b79eb19f76873a3a674a77aed8d431d5604",
+    "phash": "ae8c455adbc6e027",
+    "ahash": "ad13379f8dc12783",
+    "dhash": "5976e7297b956555",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "fd5cf7bc6d0940d9c4bcb777305a528ad94a7cf6",
+      "image_id": "madhubani_0004",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by cleveland record https://clevelandart.org/art/2005.83",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:316dc0c3cf7a9ffc1816f1cf66849e72",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a99243db0f1fbd9848a9c4bbc5b3a70315d1e253",
+      "image_id": "madhubani_0004",
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "confidence": null,
+      "evidence": "source is 'cleveland'; its date field describes the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3051d1f985b57c93992f5c901dbf8778",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cdfe76b8863e4a16dc4e865f61428db3e5d8ea29",
+      "image_id": "madhubani_0004",
+      "field": "estimated_year",
+      "value": 1900,
+      "confidence": 0.7,
+      "evidence": "catalogue date from cleveland record https://clevelandart.org/art/2005.83",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b7b56df0d1f71dfd85e0f046ec24ec4",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1d523a2c6394571a841774368ef3b5c9cd3c6b80",
+      "image_id": "madhubani_0004",
+      "field": "geographic_context",
+      "value": "Eastern India, Bihar State, Mithila or Madhubani School, 20th century",
+      "confidence": null,
+      "evidence": "region recorded by cleveland record https://clevelandart.org/art/2005.83",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:747dda5249be25fc3b0ddaa13eaf482e",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d3704d47c13910b5dbe76e4bcb65c85d64ec6325",
+      "image_id": "madhubani_0004",
+      "field": "historical_period",
+      "value": "19th-century",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue century '19th century'",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:508c49ea5aa4d7dee2d75d6e32e56eb7",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3fa4239eb35fed25bd78ba4d01337c86f692447c",
+      "image_id": "madhubani_0004",
+      "field": "provenance_strength",
+      "value": "strong",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'high' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b694716103a716419fd8fed87ad0fa8f",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6feaeab0c31bf30963bb8e647a7cd8e30bf9722c",
+      "image_id": "madhubani_0004",
+      "field": "source_context",
+      "value": "museum-collection",
+      "confidence": null,
+      "evidence": "collected from 'cleveland' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:02f727c40dbaa8d41f25d6b82c2e3dc3",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ca638ac6c8747701e9f8874097dfb6bb3ff04abb",
+      "image_id": "madhubani_0004",
+      "field": "temporal_bucket",
+      "value": "fifty-plus-years",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue year 1900",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:320141104c818c5d75a9f368fe3315bc",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dc2af316798fc5a17c9e503c9035ef7eab877dd2",
+      "image_id": "madhubani_0004",
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "confidence": null,
+      "evidence": "a curatorial date, but often a range or a century rather than a precise year",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:091b082a51ea19b6d40f34110638a478",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e43fa166002be7085f2712c787d789b179d01275",
+      "image_id": "madhubani_0004",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by cleveland record https://clevelandart.org/art/2005.83",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cb11c8be474b8cc6ac42ef9809210321",
+      "timestamp": "2026-09-12T12:33:20.050441Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e43fa166002be7085f2712c787d789b179d01275"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e43fa166002be7085f2712c787d789b179d01275"
+      ],
+      "weights_used": {
+        "e43fa166002be7085f2712c787d789b179d01275": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.229444Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fd5cf7bc6d0940d9c4bcb777305a528ad94a7cf6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fd5cf7bc6d0940d9c4bcb777305a528ad94a7cf6"
+      ],
+      "weights_used": {
+        "fd5cf7bc6d0940d9c4bcb777305a528ad94a7cf6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a99243db0f1fbd9848a9c4bbc5b3a70315d1e253"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a99243db0f1fbd9848a9c4bbc5b3a70315d1e253"
+      ],
+      "weights_used": {
+        "a99243db0f1fbd9848a9c4bbc5b3a70315d1e253": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "estimated_year": {
+      "field": "estimated_year",
+      "value": 1900,
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "cdfe76b8863e4a16dc4e865f61428db3e5d8ea29"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cdfe76b8863e4a16dc4e865f61428db3e5d8ea29"
+      ],
+      "weights_used": {
+        "cdfe76b8863e4a16dc4e865f61428db3e5d8ea29": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dc2af316798fc5a17c9e503c9035ef7eab877dd2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dc2af316798fc5a17c9e503c9035ef7eab877dd2"
+      ],
+      "weights_used": {
+        "dc2af316798fc5a17c9e503c9035ef7eab877dd2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "historical_period": {
+      "field": "historical_period",
+      "value": "19th-century",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "d3704d47c13910b5dbe76e4bcb65c85d64ec6325"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d3704d47c13910b5dbe76e4bcb65c85d64ec6325"
+      ],
+      "weights_used": {
+        "d3704d47c13910b5dbe76e4bcb65c85d64ec6325": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "temporal_bucket": {
+      "field": "temporal_bucket",
+      "value": "fifty-plus-years",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "ca638ac6c8747701e9f8874097dfb6bb3ff04abb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ca638ac6c8747701e9f8874097dfb6bb3ff04abb"
+      ],
+      "weights_used": {
+        "ca638ac6c8747701e9f8874097dfb6bb3ff04abb": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "museum-collection",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6feaeab0c31bf30963bb8e647a7cd8e30bf9722c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6feaeab0c31bf30963bb8e647a7cd8e30bf9722c"
+      ],
+      "weights_used": {
+        "6feaeab0c31bf30963bb8e647a7cd8e30bf9722c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Eastern India, Bihar State, Mithila or Madhubani School, 20th century",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1d523a2c6394571a841774368ef3b5c9cd3c6b80"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1d523a2c6394571a841774368ef3b5c9cd3c6b80"
+      ],
+      "weights_used": {
+        "1d523a2c6394571a841774368ef3b5c9cd3c6b80": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "strong",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3fa4239eb35fed25bd78ba4d01337c86f692447c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3fa4239eb35fed25bd78ba4d01337c86f692447c"
+      ],
+      "weights_used": {
+        "3fa4239eb35fed25bd78ba4d01337c86f692447c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.230448Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 10,
+    "annotators": 1,
+    "fields_with_claims": 10,
+    "fields_resolved": 10,
+    "fields_with_dissent": 0
+  }
+}

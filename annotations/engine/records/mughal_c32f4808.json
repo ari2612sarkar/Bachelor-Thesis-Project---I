@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.247467+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_c32f4808",
+    "filename": "mughal_c32f4808.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_c32f4808.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Another_painting_from_the_same_copy_of_the_manuscript,_which_was_illustrated_by_Akba.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Another painting from the same copy of the manuscript, which was illustrated by Akba",
+    "width": null,
+    "height": null,
+    "file_size": 155052,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "91beff40952cacde8d912504c074c569d04cb048",
+      "image_id": "mughal_c32f4808",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Another_painting_from_the_same_copy_of_the_manuscript,_which_was_illustrated_by_Akba.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:763e09a5aa1885d86582f99bb58eb071",
+      "timestamp": "2026-09-12T12:33:21.180086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "86f091089521b26ee583dcf3ae1590ba1768def1",
+      "image_id": "mughal_c32f4808",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:51d4d5c5275459e5aaefd0eb5de5c050",
+      "timestamp": "2026-09-12T12:33:21.180086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dff031468c1510900d6128441764f0956bd45846",
+      "image_id": "mughal_c32f4808",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9f432515a752e83f48aa08a16072d0fd",
+      "timestamp": "2026-09-12T12:33:21.180086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "44069f6d8a1d6820062b224f18762986fcc23bc9",
+      "image_id": "mughal_c32f4808",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0d3ac4e99c37c8d57c6b8fb8e22f6b04",
+      "timestamp": "2026-09-12T12:33:21.180086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4e33a955b72068aa67e60a35dde23090ea021dd9",
+      "image_id": "mughal_c32f4808",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1598); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:49be35c19f63ab1eed9ad8355a3ec048",
+      "timestamp": "2026-09-12T12:33:21.180086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "452cd34ab27b7c652ac885e57343699cfc13b634",
+      "image_id": "mughal_c32f4808",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Another_painting_from_the_same_copy_of_the_manuscript,_which_was_illustrated_by_Akba.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3269921ce15ac6e7e2afb19d50c444cd",
+      "timestamp": "2026-09-12T12:33:21.180086Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "452cd34ab27b7c652ac885e57343699cfc13b634"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "452cd34ab27b7c652ac885e57343699cfc13b634"
+      ],
+      "weights_used": {
+        "452cd34ab27b7c652ac885e57343699cfc13b634": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "91beff40952cacde8d912504c074c569d04cb048"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "91beff40952cacde8d912504c074c569d04cb048"
+      ],
+      "weights_used": {
+        "91beff40952cacde8d912504c074c569d04cb048": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "86f091089521b26ee583dcf3ae1590ba1768def1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "86f091089521b26ee583dcf3ae1590ba1768def1"
+      ],
+      "weights_used": {
+        "86f091089521b26ee583dcf3ae1590ba1768def1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4e33a955b72068aa67e60a35dde23090ea021dd9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4e33a955b72068aa67e60a35dde23090ea021dd9"
+      ],
+      "weights_used": {
+        "4e33a955b72068aa67e60a35dde23090ea021dd9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "44069f6d8a1d6820062b224f18762986fcc23bc9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "44069f6d8a1d6820062b224f18762986fcc23bc9"
+      ],
+      "weights_used": {
+        "44069f6d8a1d6820062b224f18762986fcc23bc9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dff031468c1510900d6128441764f0956bd45846"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dff031468c1510900d6128441764f0956bd45846"
+      ],
+      "weights_used": {
+        "dff031468c1510900d6128441764f0956bd45846": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.466624Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

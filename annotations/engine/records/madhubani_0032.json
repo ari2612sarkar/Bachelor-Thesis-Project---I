@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.590566+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0032",
+    "filename": "madhubani_0032.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0032.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Madhubani_or_tribal_art_forms_on_water_Bottle.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Madhubani or tribal art forms on water Bottle",
+    "width": 963,
+    "height": 1280,
+    "file_size": 214996,
+    "format": "JPEG",
+    "sha256": "490aec7181fbe87a13b1be00d5d7cc1f35e9dfab8dae7fe078f0ad73ba0f8f24",
+    "phash": "e24bc459c8e5cbe4",
+    "ahash": "f80060210800c7ff",
+    "dhash": "c9cbc95315592ea5",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "994e68f48fbe4c4b0ccd4ed8fc0f9839ee2aaa77",
+      "image_id": "madhubani_0032",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Madhubani_or_tribal_art_forms_on_water_Bottle.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a978c4cdbf48d839f962dfeade67e6d1",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "be49270e0632a10fb6c187b2ea48fcf0246cc701",
+      "image_id": "madhubani_0032",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cab48c771001cc95eccd781241a9122d",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2e7207146cbfc4c7eb992762c665eab91378438a",
+      "image_id": "madhubani_0032",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Madhubani_or_tribal_art_forms_on_water_Bottle.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:69004538f437ade015a6a0f8c4370f08",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7d86d5cdf13104ad9f0339cc997a91c3e25efa33",
+      "image_id": "madhubani_0032",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3e5915cdc0ba4c0709279ae513d23187",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4beb09e7f85b0dbd5c25986e4f172af07fcb0f84",
+      "image_id": "madhubani_0032",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c8d372de4b13073adc9f212b8c5da4dc",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c1fe8688bf80e523cc2b99f89da5ec4dcd26e560",
+      "image_id": "madhubani_0032",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2026); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0a209347915ca62be21b825df0869477",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8c9292bbf26f503a4a636346cf89aab4c2174422",
+      "image_id": "madhubani_0032",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Madhubani_or_tribal_art_forms_on_water_Bottle.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:37825b95d776125e7a4b224cc6412c1e",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8c9292bbf26f503a4a636346cf89aab4c2174422"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8c9292bbf26f503a4a636346cf89aab4c2174422"
+      ],
+      "weights_used": {
+        "8c9292bbf26f503a4a636346cf89aab4c2174422": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "994e68f48fbe4c4b0ccd4ed8fc0f9839ee2aaa77"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "994e68f48fbe4c4b0ccd4ed8fc0f9839ee2aaa77"
+      ],
+      "weights_used": {
+        "994e68f48fbe4c4b0ccd4ed8fc0f9839ee2aaa77": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "be49270e0632a10fb6c187b2ea48fcf0246cc701"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "be49270e0632a10fb6c187b2ea48fcf0246cc701"
+      ],
+      "weights_used": {
+        "be49270e0632a10fb6c187b2ea48fcf0246cc701": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c1fe8688bf80e523cc2b99f89da5ec4dcd26e560"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c1fe8688bf80e523cc2b99f89da5ec4dcd26e560"
+      ],
+      "weights_used": {
+        "c1fe8688bf80e523cc2b99f89da5ec4dcd26e560": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4beb09e7f85b0dbd5c25986e4f172af07fcb0f84"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4beb09e7f85b0dbd5c25986e4f172af07fcb0f84"
+      ],
+      "weights_used": {
+        "4beb09e7f85b0dbd5c25986e4f172af07fcb0f84": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2e7207146cbfc4c7eb992762c665eab91378438a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2e7207146cbfc4c7eb992762c665eab91378438a"
+      ],
+      "weights_used": {
+        "2e7207146cbfc4c7eb992762c665eab91378438a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7d86d5cdf13104ad9f0339cc997a91c3e25efa33"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7d86d5cdf13104ad9f0339cc997a91c3e25efa33"
+      ],
+      "weights_used": {
+        "7d86d5cdf13104ad9f0339cc997a91c3e25efa33": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

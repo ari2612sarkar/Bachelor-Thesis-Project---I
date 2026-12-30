@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.980799+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_ca62460d",
+    "filename": "mughal_ca62460d.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_ca62460d.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Miniature_painting_of_Raj_Singh_of_Guler,_also_known_as_Raja_Gopal,_seated_on_a_terrace_whilst_leaning_against_a_bolster,_ca.1690%E2%80%931710.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Miniature painting of Raj Singh of Guler, also known as Raja Gopal, seated on a terrace whilst leani",
+    "width": null,
+    "height": null,
+    "file_size": 2396523,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "627fca940c06e7987749f3b6e8e070e8519e413b",
+      "image_id": "mughal_ca62460d",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Miniature_painting_of_Raj_Singh_of_Guler,_also_known_as_Raja_Gopal,_seated_on_a_terrace_whilst_leaning_against_a_bolster,_ca.1690%E2%80%931710.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9ac6bcfd98b2fd855aeb6514bd235c7e",
+      "timestamp": "2026-09-12T12:33:21.025000Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cc8e71aa1a4ad25b7a13b2c06df41f0ce49dd5dd",
+      "image_id": "mughal_ca62460d",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:81cc65fc295d503ed610d727951a49dd",
+      "timestamp": "2026-09-12T12:33:21.025000Z",
+      "notes": null
+    },
+    {
+      "claim_id": "21cc941992aff205e1797e60a6c884dd58f42d2c",
+      "image_id": "mughal_ca62460d",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4517bd96c5b9f00bc42befeb34ea95bb",
+      "timestamp": "2026-09-12T12:33:21.025000Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e2ba820350ad41929de25f2d572662777cf19760",
+      "image_id": "mughal_ca62460d",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c0188e0aa4eb675490ac635c5aa3f8d6",
+      "timestamp": "2026-09-12T12:33:21.025000Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6c464c7f079473cb274bfe630b724d0118a302c1",
+      "image_id": "mughal_ca62460d",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Miniature_painting_of_Raj_Singh_of_Guler,_also_known_as_Raja_Gopal,_seated_on_a_terrace_whilst_leaning_against_a_bolster,_ca.1690%E2%80%931710.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:edf4de2ad85c4fbc016c3458132c4261",
+      "timestamp": "2026-09-12T12:33:21.025000Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6c464c7f079473cb274bfe630b724d0118a302c1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6c464c7f079473cb274bfe630b724d0118a302c1"
+      ],
+      "weights_used": {
+        "6c464c7f079473cb274bfe630b724d0118a302c1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.360265Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "627fca940c06e7987749f3b6e8e070e8519e413b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "627fca940c06e7987749f3b6e8e070e8519e413b"
+      ],
+      "weights_used": {
+        "627fca940c06e7987749f3b6e8e070e8519e413b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.360265Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cc8e71aa1a4ad25b7a13b2c06df41f0ce49dd5dd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cc8e71aa1a4ad25b7a13b2c06df41f0ce49dd5dd"
+      ],
+      "weights_used": {
+        "cc8e71aa1a4ad25b7a13b2c06df41f0ce49dd5dd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.360265Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e2ba820350ad41929de25f2d572662777cf19760"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e2ba820350ad41929de25f2d572662777cf19760"
+      ],
+      "weights_used": {
+        "e2ba820350ad41929de25f2d572662777cf19760": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.360265Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "21cc941992aff205e1797e60a6c884dd58f42d2c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "21cc941992aff205e1797e60a6c884dd58f42d2c"
+      ],
+      "weights_used": {
+        "21cc941992aff205e1797e60a6c884dd58f42d2c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.360265Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

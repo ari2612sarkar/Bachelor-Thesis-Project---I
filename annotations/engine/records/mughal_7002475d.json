@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.943632+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_7002475d",
+    "filename": "mughal_7002475d.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_7002475d.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27Asvatthama_Fires_the_Narayana_Weapon_(Cosmic_Fire)_at_the_Pandavas%27,_Folio_from_a_Razmnama,_ca._1616-17,_The_Metropolitan_Museum_of_Art_2.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC0",
+    "title": "'Asvatthama Fires the Narayana Weapon (Cosmic Fire) at the Pandavas', Folio from a Razmnama, ca. 161",
+    "width": null,
+    "height": null,
+    "file_size": 3091858,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "66637f2d06a512a3d33a812df7ad84509aa39d97",
+      "image_id": "mughal_7002475d",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:%27Asvatthama_Fires_the_Narayana_Weapon_(Cosmic_Fire)_at_the_Pandavas%27,_Folio_from_a_Razmnama,_ca._1616-17,_The_Metropolitan_Museum_of_Art_2.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f398266a0a8c00b308f11d370545188a",
+      "timestamp": "2026-09-12T12:33:21.006810Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b2a3ff1e026d675e8e4cf635a44e0c7ccca1fd1e",
+      "image_id": "mughal_7002475d",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:731f6dac9d885c7b73b9221ebd11c556",
+      "timestamp": "2026-09-12T12:33:21.006810Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1d68b209fa13dbb7e259eb4ca9d31cff34773526",
+      "image_id": "mughal_7002475d",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cc52c8f55131a1ea20c51bb5e213cfa6",
+      "timestamp": "2026-09-12T12:33:21.006810Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c0e215c7f0875a01241ec316347eb7bee54fe7b6",
+      "image_id": "mughal_7002475d",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:881c2b9eee3a15e3d73cfa4f80a97ea3",
+      "timestamp": "2026-09-12T12:33:21.006810Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8f9d786c66e25a6c261624daf1957222654fe073",
+      "image_id": "mughal_7002475d",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:%27Asvatthama_Fires_the_Narayana_Weapon_(Cosmic_Fire)_at_the_Pandavas%27,_Folio_from_a_Razmnama,_ca._1616-17,_The_Metropolitan_Museum_of_Art_2.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0b1a18eeb97e9a7d9cd8bf66412e7577",
+      "timestamp": "2026-09-12T12:33:21.006810Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8f9d786c66e25a6c261624daf1957222654fe073"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8f9d786c66e25a6c261624daf1957222654fe073"
+      ],
+      "weights_used": {
+        "8f9d786c66e25a6c261624daf1957222654fe073": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "66637f2d06a512a3d33a812df7ad84509aa39d97"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "66637f2d06a512a3d33a812df7ad84509aa39d97"
+      ],
+      "weights_used": {
+        "66637f2d06a512a3d33a812df7ad84509aa39d97": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b2a3ff1e026d675e8e4cf635a44e0c7ccca1fd1e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b2a3ff1e026d675e8e4cf635a44e0c7ccca1fd1e"
+      ],
+      "weights_used": {
+        "b2a3ff1e026d675e8e4cf635a44e0c7ccca1fd1e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c0e215c7f0875a01241ec316347eb7bee54fe7b6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c0e215c7f0875a01241ec316347eb7bee54fe7b6"
+      ],
+      "weights_used": {
+        "c0e215c7f0875a01241ec316347eb7bee54fe7b6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1d68b209fa13dbb7e259eb4ca9d31cff34773526"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1d68b209fa13dbb7e259eb4ca9d31cff34773526"
+      ],
+      "weights_used": {
+        "1d68b209fa13dbb7e259eb4ca9d31cff34773526": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

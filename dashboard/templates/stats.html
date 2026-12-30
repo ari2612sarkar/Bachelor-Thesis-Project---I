@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block title %}Corpus statistics{% endblock %}
+{% block content %}
+
+<h1 style="font-size:1.3rem;">Corpus statistics</h1>
+<p style="color:var(--ink-soft); font-size:.85rem;">
+  Read directly from statistics.json (generated {{ stats._generated_at[:19] }}Z,
+  resolver {{ stats._resolver_version }}). Nothing on this page is recomputed.
+</p>
+
+<div class="stat-grid">
+  <div class="stat-tile"><div class="n">{{ stats.totals.images }}</div><div class="label">Images</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.totals.claims }}</div><div class="label">Claims</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.totals.resolved_fields }}</div><div class="label">Resolved fields</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.totals.catalogue_fields }}</div><div class="label">Catalogue fields</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.resolution.unresolved_fields }}</div><div class="label">Unresolved fields</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.resolution.conflicts }}</div><div class="label">Conflicts</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.resolution.expert_disagreement_count }}</div><div class="label">Expert disagreements</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.coverage.traditions|length }}</div><div class="label">Traditions</div></div>
+  <div class="stat-tile"><div class="n">{{ stats.coverage.named_artists }}</div><div class="label">Named artists</div></div>
+</div>
+
+<div class="card">
+  <h2>Capability gates</h2>
+  <p style="font-size:.85rem; color:var(--ink-soft);">
+    Fields the present corpus cannot yet support -- shown as unsupported, not as
+    fabricated values. This dashboard cannot weaken these; it only reports them.
+  </p>
+  {% if stats.capability_gates.unsupported_objectives %}
+  <ul style="font-size:.88rem;">
+    {% for field, info in stats.capability_gates.unsupported_objectives.items() %}
+      <li><strong>{{ field|humanize }}</strong> &mdash; <code>{{ info.reason_code }}</code><br>
+        <span style="color:var(--ink-soft); font-size:.82rem;">{{ info.detail }}</span></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>None -- every field is currently supported by the corpus.</p>
+  {% endif %}
+</div>
+
+<div class="card">
+  <h2>Resolution status</h2>
+  <div class="bar-list">
+    {% set max_status = stats.resolution.status_counts.values()|max if stats.resolution.status_counts else 1 %}
+    {% for status, n in stats.resolution.status_counts.items() %}
+    <div class="bar-row">
+      <span class="name">{{ status|status_label }}</span>
+      <span class="bar-track"><span class="bar-fill" style="width:{{ (n / max_status * 100)|round(1) }}%"></span></span>
+      <span class="n">{{ n }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="card">
+  <h2>Traditions represented</h2>
+  <div class="bar-list">
+    {% set max_t = stats.coverage.traditions.values()|max if stats.coverage.traditions else 1 %}
+    {% for t, n in stats.coverage.traditions.items() %}
+    <div class="bar-row">
+      <span class="name"><a href="/images?tradition={{ t }}">{{ t }}</a></span>
+      <span class="bar-track"><span class="bar-fill" style="width:{{ (n / max_t * 100)|round(1) }}%"></span></span>
+      <span class="n">{{ n }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="card">
+  <h2>Claims per annotator</h2>
+  <div class="bar-list">
+    {% set max_a = stats.claims.per_annotator.values()|max if stats.claims.per_annotator else 1 %}
+    {% for a, n in stats.claims.per_annotator.items() %}
+    <div class="bar-row">
+      <span class="name">{{ a }}</span>
+      <span class="bar-track"><span class="bar-fill" style="width:{{ (n / max_a * 100)|round(1) }}%"></span></span>
+      <span class="n">{{ n }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="card">
+  <h2>Confidence distribution</h2>
+  <div class="bar-list">
+    {% set max_c = stats.claims.confidence_distribution.values()|max if stats.claims.confidence_distribution else 1 %}
+    {% for band, n in stats.claims.confidence_distribution.items() %}
+    <div class="bar-row">
+      <span class="name">{{ band }}</span>
+      <span class="bar-track"><span class="bar-fill" style="width:{{ (n / max_c * 100)|round(1) }}%"></span></span>
+      <span class="n">{{ n }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="card">
+  <h2>Temporal coverage</h2>
+  <p style="font-size:.85rem; color:var(--ink-soft);">
+    Date source distinguishes a catalogue date about the artwork from a photograph's
+    upload date -- the latter is never treated as the artwork's age.
+  </p>
+  <div class="bar-list">
+    {% set max_d = stats.coverage.date_sources.values()|max if stats.coverage.date_sources else 1 %}
+    {% for source, n in stats.coverage.date_sources.items() %}
+    <div class="bar-row">
+      <span class="name">{{ source }}</span>
+      <span class="bar-track"><span class="bar-fill" style="width:{{ (n / max_d * 100)|round(1) }}%"></span></span>
+      <span class="n">{{ n }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% if stats.agreement.pairs %}
+<div class="card">
+  <h2>Inter-annotator agreement</h2>
+  <table class="review-table">
+    <thead><tr><th>Pair</th><th>Compared</th><th>Agreement</th></tr></thead>
+    <tbody>
+      {% for pair, info in stats.agreement.pairs.items() %}
+      <tr><td>{{ pair }}</td><td>{{ info.compared }}</td><td>{{ '%.0f'|format(info.agreement * 100) }}%</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+
+{% endblock %}

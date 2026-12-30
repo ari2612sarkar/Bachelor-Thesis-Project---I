@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.039744+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_41966a76",
+    "filename": "mughal_41966a76.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_41966a76.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bhima_Kills_Kichaka_and_his_brothers,_signed_by_Dhannu_-_Mughal_Miniature_Painting,_circa_1598-99.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Bhima Kills Kichaka and his brothers, signed by Dhannu - Mughal Miniature Painting, circa 1598-99",
+    "width": null,
+    "height": null,
+    "file_size": 1020761,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "9027fdf234822ae1dea54188ca88f5964304f886",
+      "image_id": "mughal_41966a76",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Bhima_Kills_Kichaka_and_his_brothers,_signed_by_Dhannu_-_Mughal_Miniature_Painting,_circa_1598-99.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:44b240243524dda6139bad01f2b614be",
+      "timestamp": "2026-09-12T12:33:21.055511Z",
+      "notes": null
+    },
+    {
+      "claim_id": "04de40efc184c5fe21e1d69e8f0380fb6c75e599",
+      "image_id": "mughal_41966a76",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5af410dc672166087609bdf173bff6ae",
+      "timestamp": "2026-09-12T12:33:21.055511Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ab3a38fc7f4d8ab38367040b439d0783901372b0",
+      "image_id": "mughal_41966a76",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b9ac8721363f059119eea939d79bd41",
+      "timestamp": "2026-09-12T12:33:21.055511Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a2dcb72db2ada966164bba776c03cf86029ee512",
+      "image_id": "mughal_41966a76",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:23ccb641b5d1f84492e8879d17480a20",
+      "timestamp": "2026-09-12T12:33:21.055511Z",
+      "notes": null
+    },
+    {
+      "claim_id": "850ffcb96d29075b72f0aa01b9baa958d9028b9d",
+      "image_id": "mughal_41966a76",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1598); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:64e8b926b701f4ddc5190b513b34ac3f",
+      "timestamp": "2026-09-12T12:33:21.055511Z",
+      "notes": null
+    },
+    {
+      "claim_id": "860e581b9b96ae5ac48f3d6580b11bfd6e1463db",
+      "image_id": "mughal_41966a76",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Bhima_Kills_Kichaka_and_his_brothers,_signed_by_Dhannu_-_Mughal_Miniature_Painting,_circa_1598-99.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1173ffc131d4027c870dd0c9b9d9a9fb",
+      "timestamp": "2026-09-12T12:33:21.055511Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "860e581b9b96ae5ac48f3d6580b11bfd6e1463db"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "860e581b9b96ae5ac48f3d6580b11bfd6e1463db"
+      ],
+      "weights_used": {
+        "860e581b9b96ae5ac48f3d6580b11bfd6e1463db": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9027fdf234822ae1dea54188ca88f5964304f886"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9027fdf234822ae1dea54188ca88f5964304f886"
+      ],
+      "weights_used": {
+        "9027fdf234822ae1dea54188ca88f5964304f886": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "04de40efc184c5fe21e1d69e8f0380fb6c75e599"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "04de40efc184c5fe21e1d69e8f0380fb6c75e599"
+      ],
+      "weights_used": {
+        "04de40efc184c5fe21e1d69e8f0380fb6c75e599": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "850ffcb96d29075b72f0aa01b9baa958d9028b9d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "850ffcb96d29075b72f0aa01b9baa958d9028b9d"
+      ],
+      "weights_used": {
+        "850ffcb96d29075b72f0aa01b9baa958d9028b9d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a2dcb72db2ada966164bba776c03cf86029ee512"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a2dcb72db2ada966164bba776c03cf86029ee512"
+      ],
+      "weights_used": {
+        "a2dcb72db2ada966164bba776c03cf86029ee512": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ab3a38fc7f4d8ab38367040b439d0783901372b0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ab3a38fc7f4d8ab38367040b439d0783901372b0"
+      ],
+      "weights_used": {
+        "ab3a38fc7f4d8ab38367040b439d0783901372b0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

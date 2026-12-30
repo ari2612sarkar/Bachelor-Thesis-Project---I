@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.993805+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_80823cc5",
+    "filename": "mughal_80823cc5.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_80823cc5.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periodo_mogul,_folio_dall%27album_di_jahangir,_derviscio_avvicina_il_suo_amico_al_campo_di_polo,_iran,_poi_ridipinto_in_india,_1600-1618,_03.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Periodo mogul, folio dall'album di jahangir, derviscio avvicina il suo amico al campo di polo, iran,",
+    "width": null,
+    "height": null,
+    "file_size": 16519084,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "51d5b41539563b2d90de2d3ef794bad193060a1f",
+      "image_id": "mughal_80823cc5",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Periodo_mogul,_folio_dall%27album_di_jahangir,_derviscio_avvicina_il_suo_amico_al_campo_di_polo,_iran,_poi_ridipinto_in_india,_1600-1618,_03.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:95342337b3ec425f4f8c070bf3d0c111",
+      "timestamp": "2026-09-12T12:33:21.031022Z",
+      "notes": null
+    },
+    {
+      "claim_id": "aef38a144b02423a5fce6bc217e837146efaeda0",
+      "image_id": "mughal_80823cc5",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:40696ae10fa72817253d473d293f01de",
+      "timestamp": "2026-09-12T12:33:21.031022Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bef56e5c8dff8baf99ff15f0ea6b19e5f8057013",
+      "image_id": "mughal_80823cc5",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:514cf8ced54b032449e11f26a9cec2dc",
+      "timestamp": "2026-09-12T12:33:21.031022Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d6dafd3c33bfd04eb970638f08e077fe06cd507c",
+      "image_id": "mughal_80823cc5",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f05f9f1ee9eb6853157aa7a464be84a6",
+      "timestamp": "2026-09-12T12:33:21.031022Z",
+      "notes": null
+    },
+    {
+      "claim_id": "383b4c3d5c78ae6c5b7558fcf266fa824e483407",
+      "image_id": "mughal_80823cc5",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Periodo_mogul,_folio_dall%27album_di_jahangir,_derviscio_avvicina_il_suo_amico_al_campo_di_polo,_iran,_poi_ridipinto_in_india,_1600-1618,_03.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:54ca048d5034b6b51fa532209461e3b0",
+      "timestamp": "2026-09-12T12:33:21.031022Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "383b4c3d5c78ae6c5b7558fcf266fa824e483407"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "383b4c3d5c78ae6c5b7558fcf266fa824e483407"
+      ],
+      "weights_used": {
+        "383b4c3d5c78ae6c5b7558fcf266fa824e483407": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "51d5b41539563b2d90de2d3ef794bad193060a1f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "51d5b41539563b2d90de2d3ef794bad193060a1f"
+      ],
+      "weights_used": {
+        "51d5b41539563b2d90de2d3ef794bad193060a1f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "aef38a144b02423a5fce6bc217e837146efaeda0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "aef38a144b02423a5fce6bc217e837146efaeda0"
+      ],
+      "weights_used": {
+        "aef38a144b02423a5fce6bc217e837146efaeda0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d6dafd3c33bfd04eb970638f08e077fe06cd507c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d6dafd3c33bfd04eb970638f08e077fe06cd507c"
+      ],
+      "weights_used": {
+        "d6dafd3c33bfd04eb970638f08e077fe06cd507c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bef56e5c8dff8baf99ff15f0ea6b19e5f8057013"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bef56e5c8dff8baf99ff15f0ea6b19e5f8057013"
+      ],
+      "weights_used": {
+        "bef56e5c8dff8baf99ff15f0ea6b19e5f8057013": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

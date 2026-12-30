@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.624888+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0009",
+    "filename": "gond_0009.jpg",
+    "local_path": "dataset/gond/modern/gond_0009.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_bird.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Gond Art of a bird",
+    "width": 4000,
+    "height": 3000,
+    "file_size": 4226963,
+    "format": "JPEG",
+    "sha256": "192cdfb735cbd3e91d42bff5ac9d1b0d851e2530d4180597d459e8b9256636a6",
+    "phash": "a2eec01f9f44fe10",
+    "ahash": "ffe9c100010142ff",
+    "dhash": "d699ae4f5b59959e",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "cc1af32c1c7a192a19889a70809ad69524af62f8",
+      "image_id": "gond_0009",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_bird.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:843e8c594d52b6d38aae2860eea83fcd",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1e9ae573ebeb9d47fc041653ae27537ed1a9cf50",
+      "image_id": "gond_0009",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7f96692ff0a91b870c11189ced89c0e8",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8d023c054cfd3513fb7ffd17171d8d083ec323df",
+      "image_id": "gond_0009",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_bird.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f5ffe688668f62b4cd2c32572abea2dc",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d4ec9d5138e10c2ff28b090477159721a7a6d55a",
+      "image_id": "gond_0009",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0349cbaa89e79a47cc5238af0e84f545",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6ed74beadc96bc45b055e39256bea8362175c60a",
+      "image_id": "gond_0009",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:98b756ddf28b893745fb2c30edeaa6ba",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fb2e52c228d6b8b990ee5e653eb1d062b3bfc19d",
+      "image_id": "gond_0009",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2025); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e441b6917d36df8d985ff904d06a6933",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "131698c5a9a4f7ea293b1cabda81fe548af03299",
+      "image_id": "gond_0009",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_bird.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6da957fdb050228864255cb8b75d8042",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "131698c5a9a4f7ea293b1cabda81fe548af03299"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "131698c5a9a4f7ea293b1cabda81fe548af03299"
+      ],
+      "weights_used": {
+        "131698c5a9a4f7ea293b1cabda81fe548af03299": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cc1af32c1c7a192a19889a70809ad69524af62f8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cc1af32c1c7a192a19889a70809ad69524af62f8"
+      ],
+      "weights_used": {
+        "cc1af32c1c7a192a19889a70809ad69524af62f8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1e9ae573ebeb9d47fc041653ae27537ed1a9cf50"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e9ae573ebeb9d47fc041653ae27537ed1a9cf50"
+      ],
+      "weights_used": {
+        "1e9ae573ebeb9d47fc041653ae27537ed1a9cf50": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fb2e52c228d6b8b990ee5e653eb1d062b3bfc19d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fb2e52c228d6b8b990ee5e653eb1d062b3bfc19d"
+      ],
+      "weights_used": {
+        "fb2e52c228d6b8b990ee5e653eb1d062b3bfc19d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6ed74beadc96bc45b055e39256bea8362175c60a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6ed74beadc96bc45b055e39256bea8362175c60a"
+      ],
+      "weights_used": {
+        "6ed74beadc96bc45b055e39256bea8362175c60a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8d023c054cfd3513fb7ffd17171d8d083ec323df"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8d023c054cfd3513fb7ffd17171d8d083ec323df"
+      ],
+      "weights_used": {
+        "8d023c054cfd3513fb7ffd17171d8d083ec323df": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d4ec9d5138e10c2ff28b090477159721a7a6d55a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d4ec9d5138e10c2ff28b090477159721a7a6d55a"
+      ],
+      "weights_used": {
+        "d4ec9d5138e10c2ff28b090477159721a7a6d55a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

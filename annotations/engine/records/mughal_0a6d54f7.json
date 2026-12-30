@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.115098+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_0a6d54f7",
+    "filename": "mughal_0a6d54f7.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_0a6d54f7.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_a_depiction_of_a_Misl-era_Sikh_cavalry_warrior_from_a_map_of_the_Lahore_Subah_commissioned_by_Jean_Baptiste_Joseph_Gentil,_ca.1770.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Detail of a depiction of a Misl-era Sikh cavalry warrior from a map of the Lahore Subah commissioned",
+    "width": null,
+    "height": null,
+    "file_size": 538831,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "dcf4c68d9677ba9a89caa39ed6e67383a48946b1",
+      "image_id": "mughal_0a6d54f7",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Detail_of_a_depiction_of_a_Misl-era_Sikh_cavalry_warrior_from_a_map_of_the_Lahore_Subah_commissioned_by_Jean_Baptiste_Joseph_Gentil,_ca.1770.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4d104a605d8a53e2ec7b67ae5e2b88b0",
+      "timestamp": "2026-09-12T12:33:21.104745Z",
+      "notes": null
+    },
+    {
+      "claim_id": "83a355df893da762d322af246cedd417175d5580",
+      "image_id": "mughal_0a6d54f7",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:515fc9f1312eefd11d4e95845b92aa40",
+      "timestamp": "2026-09-12T12:33:21.104745Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ea2df872a74682cb75cac26225ce8dfb319b9607",
+      "image_id": "mughal_0a6d54f7",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:074a310f8068c5d14d67c44b23df73ae",
+      "timestamp": "2026-09-12T12:33:21.104745Z",
+      "notes": null
+    },
+    {
+      "claim_id": "17aff6af6f6724798659931f5cb7a4f3e188eac5",
+      "image_id": "mughal_0a6d54f7",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2f113e8a3cfcb174ab750061496c4f8a",
+      "timestamp": "2026-09-12T12:33:21.104745Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4a1f6785b50a7523b70015265e9d72ebb5929114",
+      "image_id": "mughal_0a6d54f7",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Detail_of_a_depiction_of_a_Misl-era_Sikh_cavalry_warrior_from_a_map_of_the_Lahore_Subah_commissioned_by_Jean_Baptiste_Joseph_Gentil,_ca.1770.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d3d091bfd098d41a03193cd35a61a186",
+      "timestamp": "2026-09-12T12:33:21.104745Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4a1f6785b50a7523b70015265e9d72ebb5929114"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4a1f6785b50a7523b70015265e9d72ebb5929114"
+      ],
+      "weights_used": {
+        "4a1f6785b50a7523b70015265e9d72ebb5929114": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.398783Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dcf4c68d9677ba9a89caa39ed6e67383a48946b1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dcf4c68d9677ba9a89caa39ed6e67383a48946b1"
+      ],
+      "weights_used": {
+        "dcf4c68d9677ba9a89caa39ed6e67383a48946b1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.399783Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "83a355df893da762d322af246cedd417175d5580"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "83a355df893da762d322af246cedd417175d5580"
+      ],
+      "weights_used": {
+        "83a355df893da762d322af246cedd417175d5580": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.399783Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "17aff6af6f6724798659931f5cb7a4f3e188eac5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "17aff6af6f6724798659931f5cb7a4f3e188eac5"
+      ],
+      "weights_used": {
+        "17aff6af6f6724798659931f5cb7a4f3e188eac5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.399783Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ea2df872a74682cb75cac26225ce8dfb319b9607"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ea2df872a74682cb75cac26225ce8dfb319b9607"
+      ],
+      "weights_used": {
+        "ea2df872a74682cb75cac26225ce8dfb319b9607": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.399783Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

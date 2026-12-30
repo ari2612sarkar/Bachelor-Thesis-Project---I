@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.003813+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_78e71738",
+    "filename": "mughal_78e71738.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_78e71738.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Prince_Bidar_Bakht_(1670_-_1707).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Prince Bidar Bakht (1670 - 1707)",
+    "width": null,
+    "height": null,
+    "file_size": 350295,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "24b09330817c7de64e33391c15698cf16541afe4",
+      "image_id": "mughal_78e71738",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Prince_Bidar_Bakht_(1670_-_1707).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c73118fd4a91e94fba633a1f321ff719",
+      "timestamp": "2026-09-12T12:33:21.035534Z",
+      "notes": null
+    },
+    {
+      "claim_id": "37caa574cafcc54a24aabbd0814d5a4ddaa75902",
+      "image_id": "mughal_78e71738",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:08d26f7204588b12a5b8ff274b75cf04",
+      "timestamp": "2026-09-12T12:33:21.035534Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a56203c6ac603419f8a575914f74a419710ec391",
+      "image_id": "mughal_78e71738",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4f9bcc9e63b86ab834f5fcb940088742",
+      "timestamp": "2026-09-12T12:33:21.035534Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3b3c24956235ce1c5cfb6ec0060829cc0aac6e5b",
+      "image_id": "mughal_78e71738",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:942cb01225b81406ce14102399622cea",
+      "timestamp": "2026-09-12T12:33:21.035534Z",
+      "notes": null
+    },
+    {
+      "claim_id": "db7d2670dec8ee4c47549a82b8871b1e0a1fad72",
+      "image_id": "mughal_78e71738",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Prince_Bidar_Bakht_(1670_-_1707).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f43ec8003ad4b3ce968986c398f8e855",
+      "timestamp": "2026-09-12T12:33:21.035534Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "db7d2670dec8ee4c47549a82b8871b1e0a1fad72"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "db7d2670dec8ee4c47549a82b8871b1e0a1fad72"
+      ],
+      "weights_used": {
+        "db7d2670dec8ee4c47549a82b8871b1e0a1fad72": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.364854Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "24b09330817c7de64e33391c15698cf16541afe4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "24b09330817c7de64e33391c15698cf16541afe4"
+      ],
+      "weights_used": {
+        "24b09330817c7de64e33391c15698cf16541afe4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.364854Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "37caa574cafcc54a24aabbd0814d5a4ddaa75902"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "37caa574cafcc54a24aabbd0814d5a4ddaa75902"
+      ],
+      "weights_used": {
+        "37caa574cafcc54a24aabbd0814d5a4ddaa75902": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.364854Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3b3c24956235ce1c5cfb6ec0060829cc0aac6e5b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3b3c24956235ce1c5cfb6ec0060829cc0aac6e5b"
+      ],
+      "weights_used": {
+        "3b3c24956235ce1c5cfb6ec0060829cc0aac6e5b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.364854Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a56203c6ac603419f8a575914f74a419710ec391"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a56203c6ac603419f8a575914f74a419710ec391"
+      ],
+      "weights_used": {
+        "a56203c6ac603419f8a575914f74a419710ec391": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.364854Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

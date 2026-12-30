@@ -1,0 +1,93 @@
+# ============================================================================
+#  Canonical SP3 vocabulary mirror
+# ============================================================================
+#  Exact copies of the engine catalogue's local:// vocabulary lists that SP3
+#  Pass C needs for prompt construction and output validation.
+#
+#  KEEP IN SYNC WITH engine/catalogue/vocabularies.yaml.
+#  The drift test in tests/test_annotate_sp3.py will fail if values diverge.
+#
+#  Adding a value here requires the same addition in vocabularies.yaml first.
+#  Do NOT add values that do not exist in the engine catalogue.
+# ============================================================================
+
+# engine field: setting_environment  /  local://setting_environment
+setting_environment: [indoor, outdoor, mixed, unclear]
+
+# engine field: event_occasion  /  local://event_occasion  (evidence_required)
+event_occasion:
+  - festival
+  - ritual-ceremony
+  - daily-life
+  - court-event
+  - unclear
+
+# engine field: landscape_type  /  local://landscape_type
+landscape_type:
+  - hills
+  - forest
+  - riverine
+  - village
+  - agricultural
+  - urban
+  - unclear
+
+# engine field: vegetation_density  /  local://density_level
+# NOTE: the engine FIELD is named vegetation_density; the VOCABULARY KEY is density_level.
+density_level: [none, sparse, moderate, dense]
+
+# engine field: group_activity  /  local://group_activity
+group_activity:
+  - dancing-collective
+  - procession
+  - farming-collective
+  - ritual-gathering
+  - domestic-scene
+  - market-scene
+  - combat
+  - individual-activity
+  - unclear
+
+# engine field: interpersonal_interaction  /  local://interaction_type  (evidence_required)
+# NOTE: the engine FIELD is interpersonal_interaction; the VOCABULARY KEY is interaction_type.
+interaction_type:
+  - cooperative
+  - festive
+  - ceremonial
+  - combative
+  - hierarchical
+  - none-depicted
+  - unclear
+
+# engine field: occupations_functions  /  local://occupation  (evidence_required)
+# NOTE: the engine FIELD is occupations_functions; the VOCABULARY KEY is occupation.
+occupation:
+  - farmer
+  - hunter
+  - musician
+  - dancer
+  - warrior
+  - ritual-specialist
+  - ruler-or-noble
+  - artisan
+  - domestic-worker
+  - unclear
+
+# engine field: domestic_or_public_context  /  local://context_scope  (evidence_required)
+# NOTE: the engine FIELD is domestic_or_public_context; the VOCABULARY KEY is context_scope.
+context_scope:
+  - domestic
+  - public-communal
+  - ritual-sacred
+  - court-formal
+  - unclear
+
+# engine field: festival_or_ceremony  /  local://festival_ceremony  (evidence_required)
+# NOTE: the engine FIELD is festival_or_ceremony; the VOCABULARY KEY is festival_ceremony.
+festival_ceremony:
+  - none-depicted
+  - harvest-festival
+  - wedding-ceremony
+  - religious-festival
+  - seasonal-ritual
+  - unclear

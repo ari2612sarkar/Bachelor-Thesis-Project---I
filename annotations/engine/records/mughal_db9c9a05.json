@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.084791+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_db9c9a05",
+    "filename": "mughal_db9c9a05.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_db9c9a05.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_PORTRAIT_OF_LUTFULLAH_KHAN_SADIQ.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY 2.5",
+    "title": "A PORTRAIT OF LUTFULLAH KHAN SADIQ",
+    "width": null,
+    "height": null,
+    "file_size": 215854,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "c28e8bb606750ebb1045abc6ae9895a700ac1aad",
+      "image_id": "mughal_db9c9a05",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_PORTRAIT_OF_LUTFULLAH_KHAN_SADIQ.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6beef7a1df21ffed005cf139612c2337",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f4d7fe679fee81f87d2b1d01000d1f19fa098343",
+      "image_id": "mughal_db9c9a05",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:615b6e10f3dc23dee648fe310d950490",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "91828e41fcbb8083563ab466616f1810cf509d9d",
+      "image_id": "mughal_db9c9a05",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ef46c453d08602cdb32ed083a9e937fb",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0f58521b2427496f06f38d2bca8f8765a5e78cd1",
+      "image_id": "mughal_db9c9a05",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1414988e8a43efd8ad3b6648539e88e3",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e4463628c5588dae9c180424e8f8a66869e48e42",
+      "image_id": "mughal_db9c9a05",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_PORTRAIT_OF_LUTFULLAH_KHAN_SADIQ.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2f575b51c6016c8649a6a73de25547ce",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e4463628c5588dae9c180424e8f8a66869e48e42"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e4463628c5588dae9c180424e8f8a66869e48e42"
+      ],
+      "weights_used": {
+        "e4463628c5588dae9c180424e8f8a66869e48e42": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c28e8bb606750ebb1045abc6ae9895a700ac1aad"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c28e8bb606750ebb1045abc6ae9895a700ac1aad"
+      ],
+      "weights_used": {
+        "c28e8bb606750ebb1045abc6ae9895a700ac1aad": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f4d7fe679fee81f87d2b1d01000d1f19fa098343"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f4d7fe679fee81f87d2b1d01000d1f19fa098343"
+      ],
+      "weights_used": {
+        "f4d7fe679fee81f87d2b1d01000d1f19fa098343": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0f58521b2427496f06f38d2bca8f8765a5e78cd1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0f58521b2427496f06f38d2bca8f8765a5e78cd1"
+      ],
+      "weights_used": {
+        "0f58521b2427496f06f38d2bca8f8765a5e78cd1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "91828e41fcbb8083563ab466616f1810cf509d9d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "91828e41fcbb8083563ab466616f1810cf509d9d"
+      ],
+      "weights_used": {
+        "91828e41fcbb8083563ab466616f1810cf509d9d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

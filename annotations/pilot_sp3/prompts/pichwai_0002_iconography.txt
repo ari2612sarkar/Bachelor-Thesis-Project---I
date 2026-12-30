@@ -1,0 +1,77 @@
+You are cataloguing a single artwork for an academic art-history dataset.
+
+ESTABLISHED FACTS (from the holding museum's catalogue — treat as given):
+  Style      : Pichwai
+  Year       : 1750
+  Collection : Wikimedia Commons
+  Catalogue title: Hanging (Pichwai) MET TR.554.1.2008 Page 1
+
+Do NOT question or re-identify the style. It is already established.
+Your task is to OBSERVE this image and describe what is visibly present.
+
+WHAT PICHWAI IS:
+  Large devotional cloth hangings made at Nathdwara in Rajasthan to hang behind the Srinathji idol, changed with the festival and the season. Srinathji — Krishna as the lifter of Mount Govardhan, shown frontally with the left arm raised — is the fixed centre. Around him are lotus ponds, ranks of cows, gopis, and festival iconography (Annakut food mountains, the Sharad Purnima moon). Rich, deep colour with extensive gold work.
+
+DISTINGUISHING IT FROM SIMILAR STYLES:
+  The frontal central Srinathji with one raised arm, surrounded by symmetrical ranks of cows and lotuses, with gold detailing, is decisive.
+
+Pass 1 already recorded: composition=?, figure_stylisation=?
+
+TASK 1 — describe the content. Return exactly these keys:
+  "subject_category": one of [mythological-religious, ritual-ceremony, daily-life, nature-flora-fauna, court-portrait, narrative-epic, abstract-decorative]
+  "human_figure_count_bucket": one of [0, 1, 2-5, 6-15, 16+]
+  "gender_cues": list, values from [attire-sari, attire-dhoti, attire-lehenga, attire-jama, jewellery, hairstyle-braid, hairstyle-bun, headgear-turban, headgear-crown, body-form, breast-indication, facial-hair, none-visible]
+  "gender_determinable": true or false
+  "figure_activity": list, values from [dancing, hunting, farming, procession, worship, music, combat, seated-court, domestic, riding, none]
+  "religious_tradition": one of [hindu, jain, buddhist, islamic, folk-animist, sikh, secular, unclear]
+  "epic_source": one of [Ramayana, Mahabharata, Bhagavata-Purana, Devi-Mahatmya, Puranic-other, folk-oral, none]
+  "narrative_episode": short free text (one sentence max, "" if nothing to say)
+  "animals": list of short lowercase-hyphenated terms
+  "flora": list of short lowercase-hyphenated terms
+  "objects": list of short lowercase-hyphenated terms
+  "architecture": list of short lowercase-hyphenated terms
+  "motif_tags": list, values from [srinathji-raised-arm, lotus-pond, cow-ranks, gopi-figures, govardhan-hill, annakut-festival, sharad-purnima-moon, peacock, plantain-tree, gold-detailing, border-band]
+  "ritual_function": one of [ritual-wall, scroll-performance, temple-hanging, manuscript-folio, commercial-decorative, unknown]
+  "content_notes": short free text (one sentence max, "" if nothing to say)
+
+TASK 2 — gender of the human figures.
+  Set "gender_determinable" to false when the figures are too abstract to
+  read — in Warli, Saura and Bhil work the human form is reduced to
+  triangles or sticks and gender genuinely CANNOT be determined. Saying so
+  is the correct answer there, not a failure. Only fill "figure_genders"
+  counts when you can point to a concrete cue, and list those cues in
+  "gender_cues".
+
+TASK 3 — identify deities, by evidence only.
+  These are the deities plausible for this style. For each one you claim,
+  you must cite at least TWO attributes you can actually SEE in the image.
+  If you cannot cite two, do not name the deity. An empty list is a
+  perfectly good answer — most images in this dataset show no deity at all.
+    "srinathji" (Srinathji): frontal-standing-figure, left-arm-raised-overhead, black-face, large-eyes, govardhan-hill, cows, lotus-surround, heavy-jewellery  [do not confuse with: krishna, jagannath]
+       NOTE: A specific Nathdwara manifestation of Krishna lifting Mount Govardhan. The single raised arm plus frontal rigidity distinguishes it from a generic flute-playing Krishna.
+    "krishna" (Krishna): blue-or-dark-skin, flute, peacock-feather-crown, yellow-dhoti, cows, gopi-companions, tribhanga-pose  [do not confuse with: rama, vishnu, srinathji, balarama]
+    "radha" (Radha): female-figure-beside-krishna, sari, elaborate-jewellery, nose-ring, braided-hair  [do not confuse with: gopi-generic, sita, lakshmi]
+    "yashoda" (Yashoda): woman-with-infant-krishna, churning-pot, butter, maternal-pose  [do not confuse with: radha, gopi-generic]
+    "balarama" (Balarama): pale-white-skin, plough-hala, pestle-musala, beside-krishna  [do not confuse with: krishna, balabhadra]
+
+  Emit "deities" as a list of objects:
+    {"name": <key from the list above>, "confidence": 0.0-1.0,
+     "attributes_observed": [<attributes from that deity's list>],
+     "vahana": <mount if visible, else "">,
+     "iconographic_evidence": "<one sentence: what in the image shows this>"}
+
+  Never invent a deity key that is not listed above. If a figure is clearly
+  divine but matches nothing listed, leave "deities" empty and describe the
+  figure in "content_notes" instead.
+
+Finally, add `"_uncertain"`: a list naming ONLY the fields above you are
+genuinely unsure about — because the image is small, damaged, cropped, or
+the feature simply is not legible. Use the exact field names. Return an
+empty list if you are confident in all of them. Be honest: an admitted
+uncertainty routes the field to a human, while a confident wrong answer
+costs that human far more time to undo.
+Optionally you may instead give `"_confidence"`: an object mapping field
+names to 0.0-1.0 values, if you can calibrate them meaningfully.
+
+Return ONE JSON object with the keys above plus "_uncertain".
+No prose, no markdown fence, no commentary outside the JSON.

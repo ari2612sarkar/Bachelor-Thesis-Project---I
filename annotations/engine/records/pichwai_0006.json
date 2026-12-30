@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.921367+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pichwai_0006",
+    "filename": "pichwai_0006.jpg",
+    "local_path": "dataset/pichwai/pichwai_0006.jpg",
+    "tradition_id": "pichwai",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_5.jpeg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Hanging (Pichwai) MET TR.554.1.2008 Page 5",
+    "width": 2200,
+    "height": 1700,
+    "file_size": 667916,
+    "format": "JPEG",
+    "sha256": "845022b3322cebbad159af7916fa453e5f194e28ff43ed9b3cd663785531eb08",
+    "phash": "af95c178901ec2cf",
+    "ahash": "ff818181818181ff",
+    "dhash": "333363692b0b2b23",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "b8fd66a7156f30404af265506f48d3bf4edb2f81",
+      "image_id": "pichwai_0006",
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_5.jpeg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e8328a5004c5bbc86650e246aebba04a",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1521940272bda0d9b5ae007cf6c663c0f5caa2a2",
+      "image_id": "pichwai_0006",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:64da577566adcf7796b4a1139f26a6d9",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    },
+    {
+      "claim_id": "336271ced352f0daf3dbd8a7099c589eca9682f0",
+      "image_id": "pichwai_0006",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_5.jpeg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:65b3664861cbce1162cbca03b64a5f3a",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1063053dfad03fc3963ba4f3e0a9d87e6e06e10e",
+      "image_id": "pichwai_0006",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:87a1ea35f675f941407408b0283441c1",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    },
+    {
+      "claim_id": "92d4700dd5defd313801f70025c336e7ac798fd8",
+      "image_id": "pichwai_0006",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:33046d10499c9f8bbaffba4fa75f8591",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b345630eee8f7ab0e2397c5331904a9082428b9b",
+      "image_id": "pichwai_0006",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1750); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2eb28f4a5dd746c6dad7560e38378324",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5ffbce4a8b93279eb157aa01e16b6a5b141de323",
+      "image_id": "pichwai_0006",
+      "field": "tradition_id",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Hanging_(Pichwai)_MET_TR.554.1.2008_Page_5.jpeg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a7ebd7436f334bc306e9ec2dd395a85e",
+      "timestamp": "2026-09-12T12:33:20.118282Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5ffbce4a8b93279eb157aa01e16b6a5b141de323"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5ffbce4a8b93279eb157aa01e16b6a5b141de323"
+      ],
+      "weights_used": {
+        "5ffbce4a8b93279eb157aa01e16b6a5b141de323": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b8fd66a7156f30404af265506f48d3bf4edb2f81"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b8fd66a7156f30404af265506f48d3bf4edb2f81"
+      ],
+      "weights_used": {
+        "b8fd66a7156f30404af265506f48d3bf4edb2f81": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1521940272bda0d9b5ae007cf6c663c0f5caa2a2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1521940272bda0d9b5ae007cf6c663c0f5caa2a2"
+      ],
+      "weights_used": {
+        "1521940272bda0d9b5ae007cf6c663c0f5caa2a2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b345630eee8f7ab0e2397c5331904a9082428b9b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b345630eee8f7ab0e2397c5331904a9082428b9b"
+      ],
+      "weights_used": {
+        "b345630eee8f7ab0e2397c5331904a9082428b9b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "92d4700dd5defd313801f70025c336e7ac798fd8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "92d4700dd5defd313801f70025c336e7ac798fd8"
+      ],
+      "weights_used": {
+        "92d4700dd5defd313801f70025c336e7ac798fd8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "336271ced352f0daf3dbd8a7099c589eca9682f0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "336271ced352f0daf3dbd8a7099c589eca9682f0"
+      ],
+      "weights_used": {
+        "336271ced352f0daf3dbd8a7099c589eca9682f0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1063053dfad03fc3963ba4f3e0a9d87e6e06e10e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1063053dfad03fc3963ba4f3e0a9d87e6e06e10e"
+      ],
+      "weights_used": {
+        "1063053dfad03fc3963ba4f3e0a9d87e6e06e10e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.346177Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

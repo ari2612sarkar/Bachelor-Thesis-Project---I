@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.174456+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_cb5fa902",
+    "filename": "mughal_cb5fa902.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_cb5fa902.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coin_of_Mughal_Emperor-1-Govt_Museum-egmore-chennai-India.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY 4.0",
+    "title": "Coin of Mughal Emperor-1-Govt Museum-egmore-chennai-India",
+    "width": null,
+    "height": null,
+    "file_size": 3215068,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "d0dfdb68a6cffb33c777eb0e5140e41aa06dd1be",
+      "image_id": "mughal_cb5fa902",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Coin_of_Mughal_Emperor-1-Govt_Museum-egmore-chennai-India.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:09452b235724ab53c52c6c8a99158b2d",
+      "timestamp": "2026-09-12T12:33:21.142042Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c28f5f0b730df9ab1b27f5a59f947e9186c7df99",
+      "image_id": "mughal_cb5fa902",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f87c49bee56a7e1fd1e3ad0f0162ef3b",
+      "timestamp": "2026-09-12T12:33:21.142042Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bee64ea80d9bdedeea6ab5d74c793671b4d9a2f0",
+      "image_id": "mughal_cb5fa902",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c9b9b617641fde83b0a3779ca4ed2457",
+      "timestamp": "2026-09-12T12:33:21.142042Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3e877bdcf4459a9384ba0b1df6cbc3cf525a9f25",
+      "image_id": "mughal_cb5fa902",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c4037677376feaf6441b110725ddb157",
+      "timestamp": "2026-09-12T12:33:21.142042Z",
+      "notes": null
+    },
+    {
+      "claim_id": "749d98ef09ec8500a32e8a2f7d803c11c3901b41",
+      "image_id": "mughal_cb5fa902",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Coin_of_Mughal_Emperor-1-Govt_Museum-egmore-chennai-India.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3136a6ec8e294c5d6ce41a4a5b485329",
+      "timestamp": "2026-09-12T12:33:21.142042Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "749d98ef09ec8500a32e8a2f7d803c11c3901b41"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "749d98ef09ec8500a32e8a2f7d803c11c3901b41"
+      ],
+      "weights_used": {
+        "749d98ef09ec8500a32e8a2f7d803c11c3901b41": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d0dfdb68a6cffb33c777eb0e5140e41aa06dd1be"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d0dfdb68a6cffb33c777eb0e5140e41aa06dd1be"
+      ],
+      "weights_used": {
+        "d0dfdb68a6cffb33c777eb0e5140e41aa06dd1be": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c28f5f0b730df9ab1b27f5a59f947e9186c7df99"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c28f5f0b730df9ab1b27f5a59f947e9186c7df99"
+      ],
+      "weights_used": {
+        "c28f5f0b730df9ab1b27f5a59f947e9186c7df99": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3e877bdcf4459a9384ba0b1df6cbc3cf525a9f25"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3e877bdcf4459a9384ba0b1df6cbc3cf525a9f25"
+      ],
+      "weights_used": {
+        "3e877bdcf4459a9384ba0b1df6cbc3cf525a9f25": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bee64ea80d9bdedeea6ab5d74c793671b4d9a2f0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bee64ea80d9bdedeea6ab5d74c793671b4d9a2f0"
+      ],
+      "weights_used": {
+        "bee64ea80d9bdedeea6ab5d74c793671b4d9a2f0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

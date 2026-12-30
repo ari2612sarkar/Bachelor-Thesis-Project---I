@@ -1,0 +1,105 @@
+# ============================================================================
+#  Tradition registry
+# ============================================================================
+#  The engine is tradition-agnostic: no tradition name appears in engine source
+#  code. Adding a tradition is an entry here plus, optionally, a canon block in
+#  scripts/annotate/vocab/styles.yaml (which the engine reads but does not own).
+#
+#  `unknown` is a real entry, not a sentinel hack. "This artwork's tradition is
+#  undetermined" is a claim someone can make, with evidence and confidence, and
+#  it needs somewhere to point.
+# ============================================================================
+
+traditions:
+  warli:
+    display_name: Warli
+    region: Maharashtra
+    country: India
+    family: tribal-ritual
+  saura:
+    display_name: Saura
+    region: Odisha
+    country: India
+    family: tribal-ritual
+  madhubani:
+    display_name: Madhubani (Mithila)
+    region: Bihar
+    country: India
+    family: domestic-ritual
+  gond:
+    display_name: Gond
+    region: Madhya Pradesh
+    country: India
+    family: tribal-contemporary
+  bhil:
+    display_name: Bhil
+    region: Madhya Pradesh / Rajasthan
+    country: India
+    family: tribal-ritual
+  pattachitra:
+    display_name: Pattachitra
+    region: Odisha / West Bengal
+    country: India
+    family: temple-scroll
+  kalamkari:
+    display_name: Kalamkari
+    region: Andhra Pradesh / Telangana
+    country: India
+    family: textile-narrative
+  phad:
+    display_name: Phad
+    region: Rajasthan
+    country: India
+    family: bardic-scroll
+  cheriyal:
+    display_name: Cheriyal
+    region: Telangana
+    country: India
+    family: bardic-scroll
+  kalighat:
+    display_name: Kalighat
+    region: West Bengal
+    country: India
+    family: urban-bazaar
+  pichwai:
+    display_name: Pichwai
+    region: Rajasthan (Nathdwara)
+    country: India
+    family: temple-hanging
+  mughal:
+    display_name: Mughal painting
+    region: North India
+    country: India
+    family: court-atelier
+  unknown:
+    display_name: Undetermined
+    region: null
+    country: null
+    family: unknown
+
+# ---------------------------------------------------------------------------
+#  Artist registry
+# ---------------------------------------------------------------------------
+#  Sparse on purpose. Phase 1 named an artist on 8 of 369 records, and folk
+#  works are commonly anonymous or communal, so an empty registry is the honest
+#  state rather than a gap to be filled with guesses.
+#
+#  This sparsity is exactly what the artist_similarity capability gate tests:
+#  with two artists on record the field cannot be answered, and the engine says
+#  so rather than producing a number.
+artists:
+  unknown:
+    display_name: Unknown / unattributed
+    tradition_id: null
+    note: >-
+      The default for folk works. Not a real artist; a placeholder that keeps
+      artist_id a valid registry reference instead of a null that downstream
+      code has to special-case.
+  shri-gobinda-chandra-roy:
+    display_name: Shri Gobinda Chandra Roy
+    tradition_id: pattachitra
+    source: phase1-catalogue
+  chokha:
+    display_name: Chokha
+    tradition_id: mughal
+    source: phase1-catalogue

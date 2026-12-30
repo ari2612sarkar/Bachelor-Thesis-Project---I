@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Annotation Dashboard{% endblock %} · Indian Traditional Art</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/images">Indian Traditional Art <span>Annotation Dashboard</span></a>
+    <nav class="topnav">
+      <a href="/images">Explorer</a>
+      <a href="/stats">Statistics</a>
+      <a href="/review">Review queue</a>
+    </nav>
+  </header>
+  <main class="page">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="footer">
+    Read-only view of the annotation engine's resolved output. Values, statuses and
+    confidence are produced entirely by the resolver; this page renders them and
+    computes nothing.
+  </footer>
+</body>
+</html>

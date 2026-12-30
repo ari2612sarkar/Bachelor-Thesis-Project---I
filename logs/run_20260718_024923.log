@@ -1,0 +1,752 @@
+2026-07-18 02:49:23 | DEBUG   | folkart | Logging initialised (run 20260718_024923)
+2026-07-18 02:49:23 | INFO    | folkart | ====================================================================
+2026-07-18 02:49:23 | INFO    | folkart | Indian Folk Art Dataset collector v1.0
+2026-07-18 02:49:23 | INFO    | folkart | Styles: warli, madhubani, gond, pattachitra, kalamkari, phad, bhil, saura, cheriyal, kalighat, pichwai
+2026-07-18 02:49:23 | INFO    | folkart | Sources enabled: met_museum, cleveland, art_institute, wikimedia
+2026-07-18 02:49:24 | INFO    | folkart.registry | Enabled source: met_museum (stars=5)
+2026-07-18 02:49:24 | INFO    | folkart.registry | Enabled source: cleveland (stars=5)
+2026-07-18 02:49:24 | INFO    | folkart.registry | Enabled source: art_institute (stars=5)
+2026-07-18 02:49:24 | INFO    | folkart.registry | Enabled source: wikimedia (stars=2)
+2026-07-18 02:49:24 | INFO    | folkart.pipeline | === Style: warli (have 0, want up to 100) ===
+2026-07-18 02:49:27 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854714
+2026-07-18 02:49:58 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/590699
+2026-07-18 02:50:01 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/207814
+2026-07-18 02:50:02 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/334030
+2026-07-18 02:50:02 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/451909
+2026-07-18 02:50:02 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/271942
+2026-07-18 02:50:03 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/271944
+2026-07-18 02:50:03 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/271945
+2026-07-18 02:50:03 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/156596
+2026-07-18 02:50:04 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437969
+2026-07-18 02:50:04 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437299
+2026-07-18 02:50:05 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/825591
+2026-07-18 02:50:05 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/488221
+2026-07-18 02:50:05 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/827937
+2026-07-18 02:50:06 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/727547
+2026-07-18 02:50:06 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/485339
+2026-07-18 02:50:07 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/438690
+2026-07-18 02:50:07 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436071
+2026-07-18 02:50:07 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436791
+2026-07-18 02:50:08 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436534
+2026-07-18 02:50:08 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436069
+2026-07-18 02:50:09 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/435658
+2026-07-18 02:50:09 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/825607
+2026-07-18 02:50:10 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/374013
+2026-07-18 02:50:10 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436947
+2026-07-18 02:50:10 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436703
+2026-07-18 02:50:11 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/362431
+2026-07-18 02:50:11 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437699
+2026-07-18 02:50:11 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/744322
+2026-07-18 02:50:12 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/13863
+2026-07-18 02:50:12 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/248500
+2026-07-18 02:50:13 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/228990
+2026-07-18 02:50:13 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/901512
+2026-07-18 02:50:13 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/454621
+2026-07-18 02:50:14 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/452143
+2026-07-18 02:50:14 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/377637
+2026-07-18 02:50:15 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/437675
+2026-07-18 02:50:15 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/12791
+2026-07-18 02:50:16 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/488055
+2026-07-18 02:50:16 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/283316
+2026-07-18 02:50:16 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/436575
+2026-07-18 02:50:17 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/24182
+2026-07-18 02:50:17 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/40007
+2026-07-18 02:50:17 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/931213
+2026-07-18 02:50:18 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/search
+2026-07-18 02:50:18 | DEBUG   | folkart.met_museum | Met: no hits for 'Warli tribal painting'
+2026-07-18 02:50:19 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli painting'
+2026-07-18 02:50:19 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli art'
+2026-07-18 02:50:20 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli tribal painting'
+2026-07-18 02:50:26 | INFO    | folkart.pipeline | [warli/wikimedia] 43 new candidates
+2026-07-18 02:50:27 | INFO    | folkart.pipeline |   + warli_0001    2638x1760 20260113 232910"వర్లి" చిత్రకళా శైలిలో తెలుగువారి సం
+2026-07-18 02:50:27 | INFO    | folkart.pipeline |   + warli_0002    1600x1200 A Warli painting by Jivya Soma Mashe, Thane district
+2026-07-18 02:50:27 | INFO    | folkart.pipeline |   + warli_0003    4096x3072 Adivasi art form cooking - Warli Art
+2026-07-18 02:50:28 | INFO    | folkart.pipeline |   + warli_0004    852x640   Anonymous Warli painting on paper, 64 x 86 cm
+2026-07-18 02:50:28 | INFO    | folkart.pipeline |   + warli_0005    4096x3072 Adivasi community Life Style - warli art from
+2026-07-18 02:50:29 | INFO    | folkart.pipeline |   + warli_0006    3068x2237 Crafts Museum New Delhi 3 Sep 2010-29
+2026-07-18 02:50:29 | INFO    | folkart.pipeline |   + warli_0007    3158x3287 Art of warli
+2026-07-18 02:50:30 | INFO    | folkart.pipeline |   + warli_0008    1040x780  Maharashtra-Gujarat pieces
+2026-07-18 02:50:31 | INFO    | folkart.pipeline |   + warli_0009    4096x1842 ITDA BCM inside wallyball court with Warli painting 
+2026-07-18 02:50:32 | INFO    | folkart.pipeline |   + warli_0010    3092x2288 New Doc 2018-02-07 2
+2026-07-18 02:50:32 | INFO    | folkart.pipeline |   + warli_0011    1349x896  Painted prayers, Warli paintings, at Sanskriti Kendr
+2026-07-18 02:50:32 | INFO    | folkart.pipeline |   + warli_0012    5184x3456 Exhibit exhibit at Sanyukta Maharashtra Smruti Dalan
+2026-07-18 02:50:32 | INFO    | folkart.pipeline |   + warli_0013    556x1044  Tarpa player
+2026-07-18 02:50:32 | INFO    | folkart.pipeline |   + warli_0014    3000x3000 Nakashikam (Warli painting)
+2026-07-18 02:50:33 | INFO    | folkart.http | Throttling upload.wikimedia.org: request spacing now 1.1s
+2026-07-18 02:50:33 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:50:34 | INFO    | folkart.http | Throttling upload.wikimedia.org: request spacing now 1.9s
+2026-07-18 02:50:34 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:50:35 | INFO    | folkart.http | Throttling upload.wikimedia.org: request spacing now 3.1s
+2026-07-18 02:50:35 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:50:37 | INFO    | folkart.http | Throttling upload.wikimedia.org: request spacing now 5.0s
+2026-07-18 02:50:37 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:50:40 | INFO    | folkart.http | Throttling upload.wikimedia.org: request spacing now 7.8s
+2026-07-18 02:50:40 | DEBUG   | folkart.http | Retry in 1.5s (HTTP 429)
+2026-07-18 02:50:48 | INFO    | folkart.pipeline |   + warli_0015    5184x3456 Traditional Tribal Warli Art with wooden Animal Scul
+2026-07-18 02:50:55 | INFO    | folkart.pipeline |   + warli_0016    4663x3109 Varli Painting Varli Community Gujrat
+2026-07-18 02:51:01 | INFO    | folkart.pipeline |   + warli_0017    2256x4000 Warli-Art
+2026-07-18 02:51:09 | INFO    | folkart.pipeline |   + warli_0018    2592x1952 Warli-art-1
+2026-07-18 02:51:16 | INFO    | folkart.pipeline |   + warli_0019    2592x1952 Warli-art-2
+2026-07-18 02:51:25 | INFO    | folkart.pipeline |   + warli_0020    1600x1200 Warli Art
+2026-07-18 02:51:25 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (20 rows)
+2026-07-18 02:51:25 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (20 rows)
+2026-07-18 02:51:34 | INFO    | folkart.pipeline |   + warli_0021    4096x3072 Warli Art form - Bull Cart
+2026-07-18 02:51:40 | INFO    | folkart.pipeline |   + warli_0022    3025x1495 Warli Paintings, Mysore
+2026-07-18 02:51:47 | INFO    | folkart.pipeline |   + warli_0023    3198x1730 Warli Paintings SGNP by Raju Kasambe DSCF0200 (1) 01
+2026-07-18 02:51:56 | INFO    | folkart.pipeline |   + warli_0024    2908x2234 Warli Paintings SGNP by Raju Kasambe DSCF0200 (1) 02
+2026-07-18 02:52:04 | INFO    | folkart.pipeline |   + warli_0025    3264x2448 Warli Paintings SGNP by Raju Kasambe DSCF0200 (1) 03
+2026-07-18 02:52:11 | INFO    | folkart.pipeline |   + warli_0026    2801x2099 Warli Paintings SGNP by Raju Kasambe DSCF0200 (1) 04
+2026-07-18 02:52:20 | INFO    | folkart.pipeline |   + warli_0027    3024x4032 Warli art001
+2026-07-18 02:52:26 | INFO    | folkart.pipeline |   + warli_0028    1050x853  Warli art01
+2026-07-18 02:52:34 | INFO    | folkart.pipeline |   + warli_0029    763x971   Warli art02
+2026-07-18 02:52:42 | INFO    | folkart.pipeline |   + warli_0030    3108x3220 Warli art - acrylic painting on canvas
+2026-07-18 02:52:50 | INFO    | folkart.pipeline |   + warli_0031    1200x795  Warli art form
+2026-07-18 02:52:59 | INFO    | folkart.pipeline |   + warli_0032    3840x5120 Warli art in Peace park (st aloysius college mangalo
+2026-07-18 02:53:05 | INFO    | folkart.pipeline |   + warli_0033    4128x2322 Warli art in a home
+2026-07-18 02:53:14 | INFO    | folkart.pipeline |   + warli_0034    1892x2588 Warli art on a house wall at Sanjay Gandhi National 
+2026-07-18 02:53:21 | INFO    | folkart.pipeline |   + warli_0035    3000x3000 Warli painting
+2026-07-18 02:53:28 | INFO    | folkart.pipeline |   + warli_0036    996x601   Warli painting in Warli
+2026-07-18 02:53:36 | INFO    | folkart.pipeline |   + warli_0037    3420x1924 Warli paintings at Nagasandra Metro Station, Bangalo
+2026-07-18 02:53:45 | INFO    | folkart.pipeline |   + warli_0038    4096x3072 Celebrations - marriages and other ritual events
+2026-07-18 02:53:52 | INFO    | folkart.pipeline |   + warli_0039    1600x1600 IMG-20260218-WA0059 "వర్లి" చిత్రకళా శైలిలో తెలుగువా
+2026-07-18 02:53:59 | INFO    | folkart.pipeline |   + warli_0040    1600x1200 Oeuvres de Jivya Soma Mashe (Musée du Quai Branly) (
+2026-07-18 02:53:59 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (40 rows)
+2026-07-18 02:53:59 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (40 rows)
+2026-07-18 02:54:09 | INFO    | folkart.pipeline |   + warli_0041    4080x3060 Peace park
+2026-07-18 02:54:15 | INFO    | folkart.pipeline |   + warli_0042    963x1280  Pixel Perfect
+2026-07-18 02:54:15 | INFO    | folkart.pipeline | === Style: madhubani (have 0, want up to 100) ===
+2026-07-18 02:54:16 | DEBUG   | folkart.met_museum | Met: no hits for 'Madhubani painting'
+2026-07-18 02:54:16 | DEBUG   | folkart.met_museum | Met: no hits for 'Mithila painting'
+2026-07-18 02:54:16 | DEBUG   | folkart.met_museum | Met: no hits for 'Madhubani art'
+2026-07-18 02:54:18 | INFO    | folkart.pipeline | [madhubani/cleveland] 11 new candidates
+2026-07-18 02:54:20 | INFO    | folkart.pipeline |   + madhubani_0001 2562x3400 Four-armed goddess, with hearts in margin
+2026-07-18 02:54:21 | INFO    | folkart.pipeline |   + madhubani_0002 2429x3400 Rider and four-legged bovine creature in mauve, char
+2026-07-18 02:54:21 | INFO    | folkart.pipeline |   + madhubani_0003 2243x3400 Shiva and Nandi
+2026-07-18 02:54:21 | INFO    | folkart.pipeline |   + madhubani_0004 2249x3400 Devotional painting (female figure)
+2026-07-18 02:54:22 | INFO    | folkart.pipeline |   + madhubani_0005 2990x3400 Two Women facing each other
+2026-07-18 02:54:22 | INFO    | folkart.pipeline |   + madhubani_0006 2498x3400 Large, multi-armed figure facing left
+2026-07-18 02:54:23 | INFO    | folkart.pipeline |   + madhubani_0007 2258x3400 Rider and four-legged bovine creature with border of
+2026-07-18 02:54:23 | INFO    | folkart.pipeline |   + madhubani_0008 2588x3400 Large, multi-armed figure facing out
+2026-07-18 02:54:23 | INFO    | folkart.pipeline |   + madhubani_0009 2257x3400 Woman in profile facing left  (by woman painter)
+2026-07-18 02:54:24 | INFO    | folkart.pipeline |   + madhubani_0010 2271x3400 Rider and four-legged creature with floral motif
+2026-07-18 02:54:24 | INFO    | folkart.pipeline |   + madhubani_0011 2984x3400 Three Figures: woman with two children playing ball
+2026-07-18 02:54:31 | INFO    | folkart.pipeline | [madhubani/wikimedia] 59 new candidates
+2026-07-18 02:54:33 | INFO    | folkart.pipeline |   + madhubani_0012 2336x3504 A13r
+2026-07-18 02:54:40 | INFO    | folkart.pipeline |   + madhubani_0013 3024x4032 Asha Jha Artist Madhubani Painting
+2026-07-18 02:54:48 | INFO    | folkart.pipeline |   + madhubani_0014 3000x4000 Asha Jha Madhubani Painting Artist India
+2026-07-18 02:54:55 | INFO    | folkart.pipeline |   + madhubani_0015 4032x3024 Asha Jha Madhubani Painting Artist with girls and wo
+2026-07-18 02:55:03 | INFO    | folkart.pipeline |   + madhubani_0016 1080x839  Asha Jha Madhubani Painting Artist with students
+2026-07-18 02:55:10 | INFO    | folkart.pipeline |   + madhubani_0017 960x1280  Asha Jha Madhubani Painting Bihar Artist
+2026-07-18 02:55:18 | INFO    | folkart.pipeline |   + madhubani_0018 4160x2773 Asha Jha National Awardee Madhubani Painting
+2026-07-18 02:55:18 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (60 rows)
+2026-07-18 02:55:18 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (18 rows)
+2026-07-18 02:55:18 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 02:55:25 | INFO    | folkart.pipeline |   + madhubani_0019 1132x1558 Certificate Innovation
+2026-07-18 02:55:34 | INFO    | folkart.pipeline |   + madhubani_0020 1024x1024 Colorful Madhubani painting
+2026-07-18 02:55:43 | INFO    | folkart.pipeline |   + madhubani_0021 3888x2592 Dilli Haat Madhubani Mithila Painting Artist
+2026-07-18 02:55:48 | INFO    | folkart.pipeline |   + madhubani_0022 1024x679  Framed Madhubani art in a shop
+2026-07-18 02:55:58 | INFO    | folkart.pipeline |   + madhubani_0023 4032x2268 Indian train decorated with Madhubani painting
+2026-07-18 02:56:05 | INFO    | folkart.pipeline |   + madhubani_0024 4320x3240 Jadupatua paintings and Madhubani paintings
+2026-07-18 02:56:12 | INFO    | folkart.pipeline |   + madhubani_0025 1170x640  Jharkhand village walls depicting tribal life by mad
+2026-07-18 02:56:20 | INFO    | folkart.pipeline |   + madhubani_0026 1500x2100 Krishan Kumar Kashyap
+2026-07-18 02:56:27 | INFO    | folkart.pipeline |   + madhubani_0027 1500x2100 Krishan Kumar Kashyap 2
+2026-07-18 02:56:36 | INFO    | folkart.pipeline |   + madhubani_0028 3096x4128 Little world, Aichi prefecture - Main exhibition hal
+2026-07-18 02:56:43 | INFO    | folkart.pipeline |   + madhubani_0029 1024x683  Madhubani
+2026-07-18 02:57:03 | INFO    | folkart.pipeline |   + madhubani_0030 623x850   Madhubani Mahavidyas
+2026-07-18 02:57:16 | INFO    | folkart.pipeline |   + madhubani_0031 2340x4160 Madhubani Painting 2
+2026-07-18 02:57:23 | INFO    | folkart.pipeline |   + madhubani_0032 2592x1456 Madhubani Painting Exhibition
+2026-07-18 02:57:31 | INFO    | folkart.pipeline |   + madhubani_0033 2789x3719 Madhubani Painting of Ram - Sita Vivah
+2026-07-18 02:57:38 | INFO    | folkart.pipeline |   + madhubani_0034 3264x1836 Madhubani art at Kochi
+2026-07-18 02:57:46 | INFO    | folkart.pipeline |   + madhubani_0035 4608x3456 Madhubani folk art
+2026-07-18 02:57:54 | INFO    | folkart.pipeline |   + madhubani_0036 831x1280  Madhubani folk art img02
+2026-07-18 02:58:01 | INFO    | folkart.pipeline |   + madhubani_0037 963x1280  Madhubani or tribal art forms on water Bottle
+2026-07-18 02:58:09 | INFO    | folkart.pipeline |   + madhubani_0038 2250x4000 Madhubani painiting
+2026-07-18 02:58:09 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (80 rows)
+2026-07-18 02:58:09 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (38 rows)
+2026-07-18 02:58:09 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 02:58:18 | INFO    | folkart.pipeline |   + madhubani_0039 3888x2592 Madhubani painting, Bihar
+2026-07-18 02:58:24 | INFO    | folkart.pipeline |   + madhubani_0040 4288x2848 Madhubani painting
+2026-07-18 02:58:33 | INFO    | folkart.pipeline |   + madhubani_0041 4000x2250 Madhubani painting at Koci
+2026-07-18 02:58:40 | INFO    | folkart.pipeline |   + madhubani_0042 2922x3762 Madhubani painting by Bhuvana Meenakshi
+2026-07-18 02:59:28 | INFO    | folkart.pipeline |   + madhubani_0043 3456x4608 Madhubani penting
+2026-07-18 02:59:35 | INFO    | folkart.pipeline |   + madhubani_0044 4000x2250 Madhubani style of painting restaurant of Kochi
+2026-07-18 03:07:25 | INFO    | folkart.pipeline |   + madhubani_0045 4000x2250 Maithili or Madhubani painting at Koch
+2026-07-18 05:37:29 | INFO    | folkart.pipeline |   + madhubani_0046 3547x1631 Mitahli Painting
+2026-07-18 05:37:37 | INFO    | folkart.pipeline |   + madhubani_0047 666x994   Shashi makes Dupatta
+2026-07-18 05:37:44 | INFO    | folkart.pipeline |   + madhubani_0048 1127x1127 Mithila-Madhubani Painting
+2026-07-18 05:37:53 | INFO    | folkart.pipeline |   + madhubani_0049 1024x781  Mithila Painting artist - Flickr - askmeaks
+2026-07-18 05:37:59 | INFO    | folkart.pipeline |   + madhubani_0050 3413x1664 Mithila Painting at Patna Junction
+2026-07-18 05:38:08 | INFO    | folkart.pipeline |   + madhubani_0051 1724x2384 Mithila-Craft-from-SunainaThakur-21-Apr
+2026-07-18 05:38:15 | INFO    | folkart.pipeline |   + madhubani_0052 2040x1524 Market area of Kaluahi town, Madhubani district, Bih
+2026-07-18 05:38:23 | INFO    | folkart.pipeline |   + madhubani_0053 1280x1280 Peace in Mithila Painting
+2026-07-18 05:38:36 | INFO    | folkart.pipeline |   + madhubani_0054 10745x6870 The Birth of Sita - Raja Janaka of Mithila carrying 
+2026-07-18 05:38:39 | INFO    | folkart.pipeline |   + madhubani_0055 4128x3096 12309 Rajdhani Express - with Madhubani Art
+2026-07-18 05:38:45 | INFO    | folkart.pipeline |   + madhubani_0056 942x1280  Bitia
+2026-07-18 05:38:53 | INFO    | folkart.pipeline |   + madhubani_0057 1593x2480 Craft-2-from-Sunaina-Thakur
+2026-07-18 05:39:01 | INFO    | folkart.pipeline |   + madhubani_0058 2400x1552 Craft-4-from-Sunaina-Thakur
+2026-07-18 05:39:01 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (100 rows)
+2026-07-18 05:39:01 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (58 rows)
+2026-07-18 05:39:01 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 05:39:09 | INFO    | folkart.pipeline |   + madhubani_0059 1551x2432 Craft-5-from-Sunaina-Thakur
+2026-07-18 05:39:16 | INFO    | folkart.pipeline |   + madhubani_0060 1080x1369 Devi4
+2026-07-18 05:39:25 | INFO    | folkart.pipeline |   + madhubani_0061 887x1230  Madhubani folk art (modern representation)
+2026-07-18 05:39:42 | INFO    | folkart.pipeline |   + madhubani_0062 1080x1920 मैथिली संस्कृति
+2026-07-18 05:39:42 | INFO    | folkart.pipeline | === Style: gond (have 0, want up to 100) ===
+2026-07-18 05:39:43 | DEBUG   | folkart.met_museum | Met: no hits for 'Gond painting'
+2026-07-18 05:39:43 | DEBUG   | folkart.met_museum | Met: no hits for 'Gond art'
+2026-07-18 05:39:47 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-18 05:39:55 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Gond painting'
+2026-07-18 05:39:56 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Gond art'
+2026-07-18 05:39:56 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Gondi tribal art'
+2026-07-18 05:40:06 | INFO    | folkart.pipeline | [gond/wikimedia] 38 new candidates
+2026-07-18 05:40:23 | INFO    | folkart.pipeline |   + gond_0001     2036x1230 Ang mus may2
+2026-07-18 05:40:32 | INFO    | folkart.pipeline |   + gond_0002     3351x2000 Angoulême 16 Musée Le Bac à Roffit L.-E. May 2011
+2026-07-18 05:40:46 | INFO    | folkart.pipeline |   + gond_0003     734x979   Gond Painting
+2026-07-18 05:40:53 | INFO    | folkart.pipeline |   + gond_0004     979x734   Gond Painting of MP1
+2026-07-18 05:41:01 | INFO    | folkart.pipeline |   + gond_0005     720x960   Gond Raja BakhtBuland Shah
+2026-07-18 05:41:24 | INFO    | folkart.pipeline |   + gond_0006     1596x2140 A Gond tribal lady's picture displayed in the Janapa
+2026-07-18 05:41:32 | INFO    | folkart.pipeline |   + gond_0007     1306x1841 Closeup of Gond art MG 8707
+2026-07-18 05:41:40 | INFO    | folkart.pipeline |   + gond_0008     4128x2322 Durga bai gond art part
+2026-07-18 05:41:48 | INFO    | folkart.pipeline |   + gond_0009     2812x3605 Gond Art IMG 8700
+2026-07-18 05:41:55 | INFO    | folkart.pipeline |   + gond_0010     2578x1959 Gond Art MG 8706
+2026-07-18 05:42:05 | INFO    | folkart.pipeline |   + gond_0011     4000x3000 Gond Art of a bird
+2026-07-18 05:42:13 | INFO    | folkart.pipeline |   + gond_0012     3000x4000 Gond Art of a cow feeding her calf
+2026-07-18 05:42:20 | INFO    | folkart.pipeline |   + gond_0013     4000x3000 Gond Art of a hen
+2026-07-18 05:42:27 | INFO    | folkart.pipeline |   + gond_0014     1536x2048 Gond Peacock (25949014412)
+2026-07-18 05:42:34 | INFO    | folkart.pipeline |   + gond_0015     2048x1681 Gond Tiger by Tiya (25439024973)
+2026-07-18 05:42:46 | INFO    | folkart.pipeline |   + gond_0016     4608x3456 Gond art
+2026-07-18 05:42:46 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (120 rows)
+2026-07-18 05:42:46 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (16 rows)
+2026-07-18 05:42:46 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 05:42:46 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 05:42:52 | INFO    | folkart.pipeline |   + gond_0017     3456x4608 Gond art -peacock
+2026-07-18 05:42:57 | INFO    | folkart.pipeline |   + gond_0018     3132x1852 Gond art IMG 8707
+2026-07-18 05:43:06 | INFO    | folkart.pipeline |   + gond_0019     3120x3540 Gond art is done to preserve and communicate the cul
+2026-07-18 05:43:14 | INFO    | folkart.pipeline |   + gond_0020     3328x4964 Gond art of India MG 8704
+2026-07-18 05:43:22 | INFO    | folkart.pipeline |   + gond_0021     4000x3000 Gond art of a peacock family
+2026-07-18 05:43:30 | INFO    | folkart.pipeline |   + gond_0022     4000x3000 Gond art of a tiger
+2026-07-18 05:43:38 | INFO    | folkart.pipeline |   + gond_0023     4000x3000 Gond art of an elephant
+2026-07-18 05:43:45 | INFO    | folkart.pipeline |   + gond_0024     4000x3000 Gond art of an elephant with tree
+2026-07-18 05:43:53 | INFO    | folkart.pipeline |   + gond_0025     3000x4000 Gond art of the God
+2026-07-18 05:44:00 | INFO    | folkart.pipeline |   + gond_0026     1519x2048 La rivière le Petit Morin à sa sortie des marais de 
+2026-07-18 05:44:09 | INFO    | folkart.pipeline |   + gond_0027     2560x1899 Les marais de Saint-Gond - A4997
+2026-07-18 05:44:16 | INFO    | folkart.pipeline |   + gond_0028     2560x1899 Les marais de Saint-Gond - A4998
+2026-07-18 05:44:24 | INFO    | folkart.pipeline |   + gond_0029     2560x1899 Les marais de Saint-Gond - A4999S
+2026-07-18 05:44:31 | INFO    | folkart.pipeline |   + gond_0030     2560x1899 Les marais de Saint-Gond - A5000
+2026-07-18 05:44:39 | INFO    | folkart.pipeline |   + gond_0031     2560x1899 Les marais de Saint-Gond - A5001
+2026-07-18 05:44:47 | INFO    | folkart.pipeline |   + gond_0032     2560x1899 Les marais de Saint-Gond - A73072XS
+2026-07-18 05:44:54 | INFO    | folkart.pipeline |   + gond_0033     2272x1704 MOME Gond-űző, 2025 Virányos
+2026-07-18 05:44:54 | INFO    | folkart.pipeline | === Style: pattachitra (have 0, want up to 100) ===
+2026-07-18 05:45:01 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854970
+2026-07-18 05:45:20 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/844492
+2026-07-18 05:45:22 | DEBUG   | folkart.met_museum | Met: no hits for 'Patachitra painting'
+2026-07-18 05:45:22 | DEBUG   | folkart.met_museum | Met: no hits for 'Odisha patta painting'
+2026-07-18 05:45:41 | DEBUG   | folkart.http | Retry in 1.5s (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-07-18 05:45:44 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pattachitra'
+2026-07-18 05:45:45 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Patachitra painting'
+2026-07-18 05:45:45 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Odisha patta painting'
+2026-07-18 05:45:52 | INFO    | folkart.pipeline | [pattachitra/wikimedia] 68 new candidates
+2026-07-18 05:46:02 | INFO    | folkart.pipeline |   + pattachitra_0001 5184x3888 Artist with Odisha Pattachitra DSCN1052 01
+2026-07-18 05:46:09 | INFO    | folkart.pipeline |   + pattachitra_0002 4032x2268 Easy Pattachitra of Lord Jagarnath
+2026-07-18 05:46:24 | INFO    | folkart.pipeline |   + pattachitra_0003 1200x790  Mathura Vijay - Pattachitra of Odisha
+2026-07-18 05:46:24 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (140 rows)
+2026-07-18 05:46:24 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 05:46:24 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 05:46:24 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (3 rows)
+2026-07-18 05:46:24 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 05:46:31 | INFO    | folkart.pipeline |   + pattachitra_0004 745x1100  Odisha Pattachitara Depicting Unconditional Love bet
+2026-07-18 05:46:40 | INFO    | folkart.pipeline |   + pattachitra_0005 3991x2737 Odisha Pattachitra DSCN1052 02
+2026-07-18 05:46:49 | INFO    | folkart.pipeline |   + pattachitra_0006 4889x2914 Odisha Pattachitra DSCN1052 04
+2026-07-18 05:46:56 | INFO    | folkart.pipeline |   + pattachitra_0007 3120x4160 Odisha Pattachitra DSCN1052 08
+2026-07-18 05:47:04 | INFO    | folkart.pipeline |   + pattachitra_0008 5184x3705 Odisha Pattachitra DSCN1052 09
+2026-07-18 05:47:11 | INFO    | folkart.pipeline |   + pattachitra_0009 4864x4000 Patta Chitra
+2026-07-18 05:47:25 | INFO    | folkart.pipeline |   + pattachitra_0010 6192x4128 Pattachitra, Art Of Bengal
+2026-07-18 05:47:26 | INFO    | folkart.pipeline |   + pattachitra_0011 667x1000  Pattachitra 01
+2026-07-18 05:47:34 | INFO    | folkart.pipeline |   + pattachitra_0012 1000x667  Pattachitra 02
+2026-07-18 05:47:42 | INFO    | folkart.pipeline |   + pattachitra_0013 1000x667  Pattachitra 03
+2026-07-18 05:47:50 | INFO    | folkart.pipeline |   + pattachitra_0014 1000x667  Pattachitra 04
+2026-07-18 08:13:46 | INFO    | folkart.pipeline |   + pattachitra_0015 667x1000  Pattachitra 05
+2026-07-18 08:14:01 | INFO    | folkart.pipeline |   + pattachitra_0016 1000x667  Pattachitra 06
+2026-07-18 08:14:09 | INFO    | folkart.pipeline |   + pattachitra_0017 1000x667  Pattachitra 06 2
+2026-07-18 08:14:40 | INFO    | folkart.pipeline |   + pattachitra_0018 1000x667  Pattachitra 11
+2026-07-18 08:14:48 | INFO    | folkart.pipeline |   + pattachitra_0019 2304x4096 Pattachitra Making
+2026-07-18 08:14:56 | INFO    | folkart.pipeline |   + pattachitra_0020 1536x2048 Pattachitra Painting (16419877184)
+2026-07-18 08:15:04 | INFO    | folkart.pipeline |   + pattachitra_0021 2048x1536 Pattachitra Painting (16419912954)
+2026-07-18 08:15:11 | INFO    | folkart.pipeline |   + pattachitra_0022 2048x1536 Pattachitra Painting (16419923734)
+2026-07-18 08:15:18 | INFO    | folkart.pipeline |   + pattachitra_0023 2048x1290 Pattachitra Painting (16422146763)
+2026-07-18 08:15:18 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (160 rows)
+2026-07-18 08:15:18 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 08:15:18 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 08:15:18 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (23 rows)
+2026-07-18 08:15:18 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 08:15:26 | INFO    | folkart.pipeline |   + pattachitra_0024 2048x578  Pattachitra Painting (16422156313)
+2026-07-18 08:15:35 | INFO    | folkart.pipeline |   + pattachitra_0025 2048x1472 Pattachitra Painting (16422248343)
+2026-07-18 08:15:42 | INFO    | folkart.pipeline |   + pattachitra_0026 2048x1152 Pattachitra Painting (16834889857)
+2026-07-18 08:15:50 | INFO    | folkart.pipeline |   + pattachitra_0027 2048x1107 Pattachitra Painting (16834900107)
+2026-07-18 08:15:57 | INFO    | folkart.pipeline |   + pattachitra_0028 2048x1536 Pattachitra Painting (16834997567)
+2026-07-18 08:16:05 | INFO    | folkart.pipeline |   + pattachitra_0029 2048x1467 Pattachitra Painting (16835015627)
+2026-07-18 08:16:13 | INFO    | folkart.pipeline |   + pattachitra_0030 1536x2048 Pattachitra Painting (16854531288)
+2026-07-18 08:16:22 | INFO    | folkart.pipeline |   + pattachitra_0031 2048x1197 Pattachitra Painting (16854885920)
+2026-07-18 08:16:29 | INFO    | folkart.pipeline |   + pattachitra_0032 1536x2048 Pattachitra Painting (16856118409)
+2026-07-18 08:16:36 | INFO    | folkart.pipeline |   + pattachitra_0033 2048x1536 Pattachitra Painting (16856215859)
+2026-07-18 08:16:43 | INFO    | folkart.pipeline |   + pattachitra_0034 2048x1536 Pattachitra Painting (17040932272)
+2026-07-18 08:16:52 | INFO    | folkart.pipeline |   + pattachitra_0035 1557x2048 Pattachitra Painting (17041493921)
+2026-07-18 08:16:59 | INFO    | folkart.pipeline |   + pattachitra_0036 2048x1553 Pattachitra Painting (17041543331)
+2026-07-18 08:17:07 | INFO    | folkart.pipeline |   + pattachitra_0037 1656x2048 Pattachitra Painting (17042344385)
+2026-07-18 08:17:15 | INFO    | folkart.pipeline |   + pattachitra_0038 2048x1465 Pattachitra Painting (17042370365)
+2026-07-18 08:17:23 | INFO    | folkart.pipeline |   + pattachitra_0039 1536x2048 Pattachitra Painting (17042427715)
+2026-07-18 08:17:31 | INFO    | folkart.pipeline |   + pattachitra_0040 2048x1751 Pattachitra Painting (17042441695)
+2026-07-18 08:17:40 | INFO    | folkart.pipeline |   + pattachitra_0041 4000x3000 Pattachitra artist at work in Odisha, India
+2026-07-18 08:17:47 | INFO    | folkart.pipeline |   + pattachitra_0042 2889x2160 Pattachitra at Book fair in Kolkata IMG 7102
+2026-07-18 08:17:54 | INFO    | folkart.pipeline |   + pattachitra_0043 5184x3456 Pattachitra at Book fair in Kolkata IMG 7105
+2026-07-18 08:17:54 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (180 rows)
+2026-07-18 08:17:54 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 08:17:54 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 08:17:54 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (43 rows)
+2026-07-18 08:17:54 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 08:18:01 | INFO    | folkart.pipeline |   + pattachitra_0044 1880x2746 Pattachitra at Book fair in Kolkata IMG 7110
+2026-07-18 08:18:10 | INFO    | folkart.pipeline |   + pattachitra_0045 4624x3468 Pattachitra of Akbar
+2026-07-18 08:18:18 | INFO    | folkart.pipeline |   + pattachitra_0046 4624x3468 Pattachitra of Behula
+2026-07-18 08:18:27 | INFO    | folkart.pipeline |   + pattachitra_0047 4521x2993 Pattachitra of Bengal
+2026-07-18 08:18:32 | INFO    | folkart.pipeline |   + pattachitra_0048 2228x3772 Pattachitra of Jagannath
+2026-07-18 08:18:40 | INFO    | folkart.pipeline |   + pattachitra_0049 1156x1156 Pattachitra on saree
+2026-07-18 08:18:49 | INFO    | folkart.pipeline |   + pattachitra_0050 4000x3000 Raghurajpur Pattachitra,ODISHA
+2026-07-18 08:18:56 | INFO    | folkart.pipeline |   + pattachitra_0051 1064x3704 Tala pattachitra from Odisha, ink on palm leaf, arti
+2026-07-18 08:19:03 | INFO    | folkart.pipeline |   + pattachitra_0052 960x1280  Dashavatar in Patachitra of Odisha
+2026-07-18 08:19:12 | INFO    | folkart.pipeline |   + pattachitra_0053 816x1280  Kalighat Patachitra of Maharaja Virendra Mohan Dar
+2026-07-18 08:19:19 | INFO    | folkart.pipeline |   + pattachitra_0054 1549x1060 Krishna Lila in Patachitra of Odisha
+2026-07-18 08:19:27 | INFO    | folkart.pipeline |   + pattachitra_0055 1308x949  Medinipur Patachitra - durga
+2026-07-18 08:19:34 | INFO    | folkart.pipeline |   + pattachitra_0056 1641x1080 PAINTING PATACHITRA
+2026-07-18 08:19:44 | INFO    | folkart.pipeline |   + pattachitra_0057 6000x4000 Arnab555 folk 1
+2026-07-18 08:19:49 | INFO    | folkart.pipeline |   + pattachitra_0058 666x816   Jayanta Meher
+2026-07-18 08:19:58 | INFO    | folkart.pipeline |   + pattachitra_0059 2337x858  Patta Chitra 01
+2026-07-18 08:20:06 | INFO    | folkart.pipeline |   + pattachitra_0060 2391x807  Patta Chitra 02
+2026-07-18 08:20:14 | INFO    | folkart.pipeline |   + pattachitra_0061 952x1571  Patta Chitra 03
+2026-07-18 08:20:22 | INFO    | folkart.pipeline |   + pattachitra_0062 3000x2000 Potua
+2026-07-18 08:20:22 | INFO    | folkart.pipeline | === Style: kalamkari (have 0, want up to 100) ===
+2026-07-18 08:20:31 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854970
+2026-07-18 08:20:50 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/844492
+2026-07-18 08:20:51 | INFO    | folkart.pipeline | [kalamkari/met_museum] 2 new candidates
+2026-07-18 08:20:51 | INFO    | folkart.pipeline |   + kalamkari_0001 1959x1384 Kalamkari Rumal
+2026-07-18 08:20:51 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (200 rows)
+2026-07-18 08:20:51 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 08:20:51 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (1 rows)
+2026-07-18 08:20:51 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 08:20:51 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 08:20:51 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 08:20:52 | INFO    | folkart.pipeline |   + kalamkari_0002 3296x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:20:54 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Kalamkari'
+2026-07-18 08:20:55 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Kalamkari painting'
+2026-07-18 08:20:55 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Kalamkari textile'
+2026-07-18 08:21:03 | INFO    | folkart.pipeline | [kalamkari/wikimedia] 58 new candidates
+2026-07-18 08:21:17 | INFO    | folkart.pipeline |   + kalamkari_0003 2695x2707 Dashavatara de kalamkari, British Museum
+2026-07-18 08:21:28 | INFO    | folkart.pipeline |   + kalamkari_0004 4032x1703 Kalamkari
+2026-07-18 08:21:36 | INFO    | folkart.pipeline |   + kalamkari_0005 2780x4032 Kalamkari Art
+2026-07-18 08:21:52 | INFO    | folkart.pipeline |   + kalamkari_0006 2998x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:00 | INFO    | folkart.pipeline |   + kalamkari_0007 2928x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:08 | INFO    | folkart.pipeline |   + kalamkari_0008 3084x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:14 | INFO    | folkart.pipeline |   + kalamkari_0009 2882x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:23 | INFO    | folkart.pipeline |   + kalamkari_0010 2921x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:30 | INFO    | folkart.pipeline |   + kalamkari_0011 3001x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:39 | INFO    | folkart.pipeline |   + kalamkari_0012 2907x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:46 | INFO    | folkart.pipeline |   + kalamkari_0013 3073x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:22:53 | INFO    | folkart.pipeline |   + kalamkari_0014 2922x3722 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 08:23:17 | INFO    | folkart.pipeline |   + kalamkari_0015 1150x1904 Kalamkari Panel with Niche MET DP272843
+2026-07-18 08:23:23 | INFO    | folkart.pipeline |   + kalamkari_0016 1272x2048 Kalamkari Panel with Niche MET wb-27.215.1
+2026-07-18 08:23:31 | INFO    | folkart.pipeline |   + kalamkari_0017 570x718   Kalamkari Rumal MET 71594
+2026-07-18 08:23:39 | INFO    | folkart.pipeline |   + kalamkari_0018 706x582   Kalamkari Rumal MET 71599
+2026-07-18 08:23:47 | INFO    | folkart.pipeline |   + kalamkari_0019 566x724   Kalamkari Rumal MET 71704
+2026-07-18 08:23:55 | INFO    | folkart.pipeline |   + kalamkari_0020 566x724   Kalamkari Rumal MET 71705
+2026-07-18 08:24:03 | INFO    | folkart.pipeline |   + kalamkari_0021 714x576   Kalamkari Rumal MET 71706
+2026-07-18 08:24:03 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (220 rows)
+2026-07-18 08:24:03 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 08:24:03 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (21 rows)
+2026-07-18 08:24:03 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 08:24:03 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 08:24:03 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 08:24:10 | INFO    | folkart.pipeline |   + kalamkari_0022 720x582   Kalamkari Rumal MET 71707
+2026-07-18 08:24:18 | INFO    | folkart.pipeline |   + kalamkari_0023 1400x1744 Kalamkari Rumal MET 71708
+2026-07-18 08:24:41 | INFO    | folkart.pipeline |   + kalamkari_0024 3913x2819 Kalamkari Rumal MET DP335159
+2026-07-18 08:24:45 | INFO    | folkart.pipeline |   + kalamkari_0025 3899x3091 Kalamkari Rumal MET DP335160
+2026-07-18 08:24:50 | INFO    | folkart.pipeline |   + kalamkari_0026 3811x2682 Kalamkari Rumal MET DT11759
+2026-07-18 08:25:19 | INFO    | folkart.pipeline |   + kalamkari_0027 512x768   Kalamkari Rumal MET SC98366
+2026-07-18 08:25:28 | INFO    | folkart.pipeline |   + kalamkari_0028 512x768   Kalamkari Rumal MET SC98367
+2026-07-18 08:25:35 | INFO    | folkart.pipeline |   + kalamkari_0029 768x512   Kalamkari Rumal MET SC98369
+2026-07-18 09:46:05 | INFO    | folkart.pipeline |   + kalamkari_0030 512x768   Kalamkari Rumal MET SC98375
+2026-07-18 09:46:13 | INFO    | folkart.pipeline |   + kalamkari_0031 2731x2122 Kalamkari Rumal MET TP312
+2026-07-18 09:46:20 | INFO    | folkart.pipeline |   + kalamkari_0032 512x768   Kalamkari Rumal MET SC98376
+2026-07-18 09:46:29 | INFO    | folkart.pipeline |   + kalamkari_0033 2851x2041 Kalamkari Rumal MET TP310
+2026-07-18 09:46:35 | INFO    | folkart.pipeline |   + kalamkari_0034 2734x1916 Kalamkari Rumal MET TP311
+2026-07-18 09:46:43 | INFO    | folkart.pipeline |   + kalamkari_0035 2048x1536 Kalamkari Rumal MET ad-28.159.2b
+2026-07-18 09:46:52 | INFO    | folkart.pipeline |   + kalamkari_0036 2048x1536 Kalamkari Rumal MET ad-28.159.2c
+2026-07-18 09:46:58 | INFO    | folkart.pipeline |   + kalamkari_0037 2048x1536 Kalamkari Rumal MET ad-28.159.3c
+2026-07-18 09:47:06 | INFO    | folkart.pipeline |   + kalamkari_0038 1848x984  Kalamkari Rumal MET wb-28.159.2i
+2026-07-18 09:47:16 | INFO    | folkart.pipeline |   + kalamkari_0039 1476x1973 Kalamkari Rumal MET wb-28.159.2j
+2026-07-18 09:47:24 | INFO    | folkart.pipeline |   + kalamkari_0040 4032x3024 Kalamkari at its best
+2026-07-18 09:47:30 | INFO    | folkart.pipeline |   + kalamkari_0041 4288x2848 Kalamkari painting
+2026-07-18 09:47:30 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (240 rows)
+2026-07-18 09:47:30 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 09:47:30 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (41 rows)
+2026-07-18 09:47:30 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 09:47:30 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 09:47:30 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 09:47:37 | INFO    | folkart.pipeline |   + kalamkari_0042 1493x2173 Kalamkari painting in progress
+2026-07-18 09:47:45 | INFO    | folkart.pipeline |   + kalamkari_0043 1000x879  Kalamkari painting of Lord Vishnu on serpent Ananta
+2026-07-18 09:47:56 | INFO    | folkart.pipeline |   + kalamkari_0044 7152x6920 Kalamkari sarees, Shilparamam
+2026-07-18 09:48:09 | INFO    | folkart.pipeline |   + kalamkari_0045 4032x3024 Kalamkari table cloth
+2026-07-18 09:48:18 | INFO    | folkart.pipeline |   + kalamkari_0046 4032x3024 Kalamkari table cloth 2
+2026-07-18 09:48:25 | INFO    | folkart.pipeline |   + kalamkari_0047 2700x2400 Persian kalamkari printer
+2026-07-18 09:48:32 | INFO    | folkart.pipeline |   + kalamkari_0048 2816x1799 Gita-kalamkari-painting
+2026-07-18 09:48:41 | INFO    | folkart.pipeline |   + kalamkari_0049 2961x4000 Kalamkari Hanging with Figures in an Architectural S
+2026-07-18 09:48:48 | INFO    | folkart.pipeline |   + kalamkari_0050 3803x5259 Patna Kalamkari painting
+2026-07-18 09:48:48 | INFO    | folkart.pipeline | === Style: phad (have 0, want up to 100) ===
+2026-07-18 09:48:49 | DEBUG   | folkart.met_museum | Met: no hits for 'Phad painting'
+2026-07-18 09:49:01 | DEBUG   | folkart.met_museum | Met: no hits for 'Pabuji Phad'
+2026-07-18 09:49:02 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Phad painting'
+2026-07-18 09:49:03 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Phad scroll Rajasthan'
+2026-07-18 09:49:04 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pabuji Phad'
+2026-07-18 09:49:10 | INFO    | folkart.pipeline | [phad/wikimedia] 17 new candidates
+2026-07-18 09:49:19 | INFO    | folkart.pipeline |   + phad_0001     759x1012  Devhasdin
+2026-07-18 09:49:27 | INFO    | folkart.pipeline |   + phad_0002     3182x2385 IMG Thai noodles
+2026-07-18 09:49:36 | INFO    | folkart.pipeline |   + phad_0003     4840x1685 Pabuji ka phad 01
+2026-07-18 09:49:43 | INFO    | folkart.pipeline |   + phad_0004     4769x1468 Pabuji ka phad 02
+2026-07-18 09:49:50 | INFO    | folkart.pipeline |   + phad_0005     3456x5184 Pabuji ka phad 03
+2026-07-18 09:49:59 | INFO    | folkart.pipeline |   + phad_0006     3156x1928 Pabuji ki phad
+2026-07-18 09:50:06 | INFO    | folkart.pipeline |   + phad_0007     4160x2352 Phad
+2026-07-18 09:50:14 | INFO    | folkart.pipeline |   + phad_0008     2449x1633 Phad Pichetbovornkul 2017 (Unsplash)
+2026-07-18 09:50:22 | INFO    | folkart.pipeline |   + phad_0009     3072x2304 Phad Thai (2817208262)
+2026-07-18 09:50:28 | INFO    | folkart.pipeline |   + phad_0010     1012x1800 Phap Fi Phrahat (nd, p 13)
+2026-07-18 09:50:36 | INFO    | folkart.pipeline |   + phad_0011     1100x825  Shri Devnarayan Bhagwan the imperialGurjar
+2026-07-18 09:50:36 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (260 rows)
+2026-07-18 09:50:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 09:50:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 09:50:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 09:50:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 09:50:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (11 rows)
+2026-07-18 09:50:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 09:50:43 | INFO    | folkart.pipeline |   + phad_0012     800x533   WLANL - MicheleLovesArt - Tropenmuseum - Pabuji-Vert
+2026-07-18 09:50:55 | INFO    | folkart.pipeline |   + phad_0013     7832x2423 WLANL - Pachango - Tropenmuseum - Pabuji-verteldoek 
+2026-07-18 09:51:00 | INFO    | folkart.pipeline |   + phad_0014     4752x3168 WLANL - mchangsp - Pabuji-verteldoek
+2026-07-18 09:51:15 | INFO    | folkart.pipeline | === Style: bhil (have 0, want up to 100) ===
+2026-07-18 09:51:16 | DEBUG   | folkart.met_museum | Met: no hits for 'Bhil painting'
+2026-07-18 09:51:25 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-18 09:51:36 | DEBUG   | folkart.met_museum | Met: no hits for 'Bhili art'
+2026-07-18 09:51:36 | INFO    | folkart.pipeline | [bhil/met_museum] 1 new candidates
+2026-07-18 09:51:36 | INFO    | folkart.pipeline |   + bhil_0001     2432x3815 "Bhil Couple Hunting Deer at Night", Folio from the 
+2026-07-18 09:52:06 | DEBUG   | folkart.http | Retry in 1.5s (HTTPSConnectionPool(host='openaccess-api.clevelandart.org', port=443): Read timed out. (read timeout=30))
+2026-07-18 09:52:38 | DEBUG   | folkart.http | Retry in 3.0s (HTTPSConnectionPool(host='openaccess-api.clevelandart.org', port=443): Read timed out. (read timeout=30))
+2026-07-18 09:53:24 | DEBUG   | folkart.http | Retry in 1.5s (HTTPSConnectionPool(host='openaccess-api.clevelandart.org', port=443): Read timed out. (read timeout=30))
+2026-07-18 09:53:48 | DEBUG   | folkart.http | HTTP 522 for https://openaccess-api.clevelandart.org/api/artworks/
+2026-07-18 09:53:48 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Bhil tribal art'
+2026-07-18 09:53:58 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Bhili art'
+2026-07-18 09:53:58 | INFO    | folkart.pipeline | [bhil/cleveland] 1 new candidates
+2026-07-18 09:54:28 | DEBUG   | folkart.http | Retry in 1.5s (HTTPSConnectionPool(host='openaccess-cdn.clevelandart.org', port=443): Read timed out. (read timeout=30))
+2026-07-18 09:55:00 | DEBUG   | folkart.http | Retry in 3.0s (HTTPSConnectionPool(host='openaccess-cdn.clevelandart.org', port=443): Read timed out. (read timeout=30))
+2026-07-18 09:55:05 | INFO    | folkart.pipeline |   + bhil_0002     3400x2438 Maharana Jagat Singh II of Mewar (r. 1734–51) Dresse
+2026-07-18 09:55:14 | INFO    | folkart.pipeline | [bhil/wikimedia] 9 new candidates
+2026-07-18 09:55:25 | INFO    | folkart.pipeline |   + bhil_0003     3744x5232 Bhil and Bhilni hunting deer at night
+2026-07-18 09:55:31 | INFO    | folkart.pipeline |   + bhil_0004     945x1417  Bhils camp and hunting scene. Mughal. 17th c. Musée 
+2026-07-18 09:55:48 | INFO    | folkart.pipeline |   + bhil_0005     1799x1193 Indian - A Deer Hunt - Walters W854
+2026-07-18 09:55:54 | INFO    | folkart.pipeline |   + bhil_0006     4288x2848 Pithora Painting at Crafts Museum
+2026-07-18 09:56:02 | INFO    | folkart.pipeline |   + bhil_0007     1200x798  Pithora art form
+2026-07-18 09:56:19 | INFO    | folkart.pipeline |   + bhil_0008     1061x2315 Tuntina
+2026-07-18 09:56:19 | INFO    | folkart.pipeline | === Style: saura (have 0, want up to 100) ===
+2026-07-18 09:56:22 | DEBUG   | folkart.met_museum | Met: no hits for 'Saura painting'
+2026-07-18 09:56:24 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-18 09:56:54 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/844492
+2026-07-18 09:57:04 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/727181
+2026-07-18 09:57:05 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/200668
+2026-07-18 09:57:05 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/776714
+2026-07-18 09:57:06 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/objects/39895
+2026-07-18 09:57:25 | DEBUG   | folkart.http | HTTP 522 for https://openaccess-api.clevelandart.org/api/artworks/
+2026-07-18 09:57:25 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Saura painting'
+2026-07-18 09:57:55 | DEBUG   | folkart.http | Retry in 1.5s (HTTPSConnectionPool(host='openaccess-api.clevelandart.org', port=443): Read timed out. (read timeout=30))
+2026-07-18 10:34:34 | DEBUG   | folkart.http | Retry in 3.0s (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-07-18 10:34:39 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Saura tribal art'
+2026-07-18 10:34:40 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Sora painting Odisha'
+2026-07-18 10:34:49 | INFO    | folkart.pipeline | [saura/wikimedia] 8 new candidates
+2026-07-18 10:34:53 | INFO    | folkart.pipeline |   + saura_0001    2872x3856 Domingo saura, riposo durante la fuga in egitto, 167
+2026-07-18 10:34:59 | INFO    | folkart.pipeline |   + saura_0002    768x971   SAURA INSPIRED ROYAL BLACK PATTACHITRA HANND-PAINTED
+2026-07-18 10:35:05 | INFO    | folkart.pipeline |   + saura_0003    768x1024  SAURA INSPIRED ROYAL BLACK PATTACHITRA HANND-PAINTED
+2026-07-18 10:35:14 | INFO    | folkart.pipeline |   + saura_0004    755x1273  Saura Pattachitra
+2026-07-18 10:35:21 | INFO    | folkart.pipeline |   + saura_0005    1920x1083 Saura Pattachitra showing Tribal life
+2026-07-18 10:35:30 | INFO    | folkart.pipeline |   + saura_0006    3550x4584 Saura painting of Odisha DSCN1052 05
+2026-07-18 10:35:38 | INFO    | folkart.pipeline |   + saura_0007    1920x1080 Namad Dalbehera painting Idital
+2026-07-18 10:35:45 | INFO    | folkart.pipeline |   + saura_0008    2995x1685 Namad Dalbehera painting an Idital painting
+2026-07-18 10:35:45 | INFO    | folkart.pipeline | === Style: cheriyal (have 0, want up to 100) ===
+2026-07-18 10:35:46 | DEBUG   | folkart.met_museum | Met: no hits for 'Cheriyal scroll'
+2026-07-18 10:35:46 | DEBUG   | folkart.met_museum | Met: no hits for 'Cheriyal painting'
+2026-07-18 10:35:46 | DEBUG   | folkart.met_museum | Met: no hits for 'Nakashi art'
+2026-07-18 10:35:48 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Cheriyal scroll'
+2026-07-18 10:35:48 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Cheriyal painting'
+2026-07-18 10:35:49 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Nakashi art'
+2026-07-18 10:35:57 | INFO    | folkart.pipeline | [cheriyal/wikimedia] 40 new candidates
+2026-07-18 10:36:45 | INFO    | folkart.pipeline |   + cheriyal_0001 4752x3168 Cheriyal mask paintings
+2026-07-18 10:36:45 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (280 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (1 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:36:45 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:36:53 | INFO    | folkart.pipeline |   + cheriyal_0002 1808x3264 Cheriyal painting - toddy tappers
+2026-07-18 10:37:11 | INFO    | folkart.pipeline |   + cheriyal_0003 4608x3456 Adventure world 2016 (28429255194)
+2026-07-18 10:37:18 | INFO    | folkart.pipeline |   + cheriyal_0004 4608x3456 Asakusa 浅草 (50289223736)
+2026-07-18 10:37:31 | INFO    | folkart.pipeline |   + cheriyal_0005 4608x3456 Asakusa 浅草 (50289370392)
+2026-07-18 10:37:33 | INFO    | folkart.pipeline |   + cheriyal_0006 4608x3456 Asakusa 浅草 (50289370877)
+2026-07-18 10:37:41 | INFO    | folkart.pipeline |   + cheriyal_0007 4608x3456 Boston 2016 (27709310096)
+2026-07-18 10:37:48 | INFO    | folkart.pipeline |   + cheriyal_0008 4032x3024 Cheryal Nakashi art toys
+2026-07-18 10:37:55 | INFO    | folkart.pipeline |   + cheriyal_0009 3264x2448 Curry ramen and rice at coco ichibanya, kichijoji (4
+2026-07-18 10:38:03 | INFO    | folkart.pipeline |   + cheriyal_0010 3264x2448 Ge ge ge no post at chofu (44079698355)
+2026-07-18 10:38:11 | INFO    | folkart.pipeline |   + cheriyal_0011 4608x3456 Hankyu train with art by Seizo Watase 7000 series 70
+2026-07-18 10:38:19 | INFO    | folkart.pipeline |   + cheriyal_0012 4608x3456 Hankyu train with art by Seizo Watase 7000 series 70
+2026-07-18 10:38:26 | INFO    | folkart.pipeline |   + cheriyal_0013 4608x3456 Hankyu train with art by Seizo Watase 7000 series 70
+2026-07-18 10:38:34 | INFO    | folkart.pipeline |   + cheriyal_0014 4608x3456 Hankyu train with art by Seizo Watase 7000 series 76
+2026-07-18 10:38:43 | INFO    | folkart.pipeline |   + cheriyal_0015 4608x3456 Hankyu train with art by Seizo Watase 7000 series 76
+2026-07-18 10:38:50 | INFO    | folkart.pipeline |   + cheriyal_0016 4608x3456 Hankyu train with art by Seizo Watase 7000 series 76
+2026-07-18 10:38:59 | INFO    | folkart.pipeline |   + cheriyal_0017 4608x3456 Hankyu train with art by Seizo Watase 8000 series 80
+2026-07-18 10:39:07 | INFO    | folkart.pipeline |   + cheriyal_0018 4608x3456 Hankyu train with art by Seizo Watase 8000 series 80
+2026-07-18 10:39:13 | INFO    | folkart.pipeline |   + cheriyal_0019 4608x3456 Hankyu train with art by Seizo Watase 8000 series 80
+2026-07-18 10:39:22 | INFO    | folkart.pipeline |   + cheriyal_0020 4608x3456 Hankyu train with art by Seizo Watase 8000 series 80
+2026-07-18 10:39:29 | INFO    | folkart.pipeline |   + cheriyal_0021 4608x3456 Hankyu train with art by Seizo Watase 8000 series 81
+2026-07-18 10:39:29 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (300 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (21 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:39:29 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:39:36 | INFO    | folkart.pipeline |   + cheriyal_0022 4608x3456 Kichijoji 吉祥寺 (49650155318)
+2026-07-18 10:39:43 | INFO    | folkart.pipeline |   + cheriyal_0023 4032x3024 National art center, tokyo 国立新美術館 庵野秀明展 hideaki anno
+2026-07-18 10:39:52 | INFO    | folkart.pipeline |   + cheriyal_0024 4608x3456 Okachimachi Panda Park Skate rink (38658796105)
+2026-07-18 10:40:01 | INFO    | folkart.pipeline |   + cheriyal_0025 4608x3456 Okachimachi ekimae dori (38658800565)
+2026-07-18 10:40:08 | INFO    | folkart.pipeline |   + cheriyal_0026 4032x3024 Ryogoku (47978110796)
+2026-07-18 10:40:14 | INFO    | folkart.pipeline |   + cheriyal_0027 960x652   SikhNakashi
+2026-07-18 10:40:24 | INFO    | folkart.pipeline |   + cheriyal_0028 4608x3456 The National Art Center, Tokyo 国立新美術館 2022-05-21
+2026-07-18 10:40:31 | INFO    | folkart.pipeline |   + cheriyal_0029 5184x3888 Verhuiswagen op de Waseda-straat in Arai 1-chōme in 
+2026-07-18 10:40:38 | INFO    | folkart.pipeline |   + cheriyal_0030 4608x3456 バレリオ (47938362673)
+2026-07-18 10:40:46 | INFO    | folkart.pipeline |   + cheriyal_0031 4608x3456 バレリオ (47938379571)
+2026-07-18 10:40:54 | INFO    | folkart.pipeline |   + cheriyal_0032 4608x3456 将棋日本シリーズ JT プロ公式戦 2014 (15800212441)
+2026-07-18 10:41:01 | INFO    | folkart.pipeline |   + cheriyal_0033 4608x3456 禁煙 (47935503688)
+2026-07-18 10:41:01 | INFO    | folkart.pipeline | === Style: kalighat (have 0, want up to 100) ===
+2026-07-18 10:41:05 | DEBUG   | folkart.met_museum | Met: no hits for 'Kalighat painting'
+2026-07-18 10:41:05 | DEBUG   | folkart.met_museum | Met: no hits for 'Kalighat pat'
+2026-07-18 10:41:06 | DEBUG   | folkart.met_museum | Met: no hits for 'Kalighat Kolkata'
+2026-07-18 10:41:25 | DEBUG   | folkart.http | Retry in 1.5s (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+2026-07-18 10:41:32 | INFO    | folkart.pipeline | [kalighat/cleveland] 105 new candidates
+2026-07-18 10:41:34 | INFO    | folkart.pipeline |   + kalighat_0001 2814x3400 Rama and Sita enthroned (recto), from a Kalighat alb
+2026-07-18 10:41:34 | INFO    | folkart.pipeline |   + kalighat_0002 2299x3400 Baby Krishna Asking for Butter from Yashoda, from a 
+2026-07-18 10:41:34 | INFO    | folkart.pipeline |   + kalighat_0003 2116x3400 Jatayu hinders Ravana’s chariot, trying to prevent t
+2026-07-18 10:41:35 | INFO    | folkart.pipeline |   + kalighat_0004 2065x3400 Rama and Sita enthroned with Lakshmana and Hanuman a
+2026-07-18 10:41:35 | INFO    | folkart.pipeline |   + kalighat_0005 2802x3400 Krishna quells the serpent Kaliya (verso), from a Ka
+2026-07-18 10:41:36 | INFO    | folkart.pipeline |   + kalighat_0006 2083x3400 Hanuman with Rama and Lakshmana on his shoulders, fr
+2026-07-18 10:41:36 | INFO    | folkart.pipeline |   + kalighat_0007 2177x3400 Ganesh
+2026-07-18 10:41:36 | INFO    | folkart.pipeline |   + kalighat_0008 2082x3400 Kartikeya, from a Kalighat album
+2026-07-18 10:41:36 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (320 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (8 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:41:36 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:41:37 | INFO    | folkart.pipeline |   + kalighat_0009 2164x3400 Yasoda with Krishna Churning Butter
+2026-07-18 10:41:37 | INFO    | folkart.pipeline |   + kalighat_0010 3400x2461 Das Avataras, Ten Incarnations of Vishnu (verso), fr
+2026-07-18 10:41:38 | INFO    | folkart.pipeline |   + kalighat_0011 2281x3400 Maid bringing a hookah to a lady (recto), from a Kal
+2026-07-18 10:41:38 | INFO    | folkart.pipeline |   + kalighat_0012 2122x3400 The Goddess Kali (recto), from a Kalighat album
+2026-07-18 10:41:38 | INFO    | folkart.pipeline |   + kalighat_0013 2051x3400 Kali Standing on Shiva (verso), from a Kalighat albu
+2026-07-18 10:41:39 | INFO    | folkart.pipeline |   + kalighat_0014 2084x3400 Brahma
+2026-07-18 10:41:39 | INFO    | folkart.pipeline |   + kalighat_0015 2120x3400 Ganesha
+2026-07-18 10:41:40 | INFO    | folkart.pipeline |   + kalighat_0016 3400x2738 Leaf from a Kalighat album: The Goddess Kali (recto)
+2026-07-18 10:41:40 | INFO    | folkart.pipeline |   + kalighat_0017 3400x2166 Leaf from a Kalighat album: Maid bringing a hookah t
+2026-07-18 10:41:40 | INFO    | folkart.pipeline |   + kalighat_0018 2150x3400 Goddesses Lakshmi and Sarasvati (verso), from a Kali
+2026-07-18 10:41:41 | INFO    | folkart.pipeline |   + kalighat_0019 2181x3400 Sheetaladevi: The Smallpox Goddess (recto), from a K
+2026-07-18 10:41:41 | INFO    | folkart.pipeline |   + kalighat_0020 2252x3400 Jatayu hinders Ravana’s chariot trying to prevent Si
+2026-07-18 10:41:42 | INFO    | folkart.pipeline |   + kalighat_0021 2105x3400 Radha and Krishna (verso), from a Kalighat album
+2026-07-18 10:41:42 | INFO    | folkart.pipeline |   + kalighat_0022 2096x3400 Durga Killing the Demon Mahisha
+2026-07-18 10:41:42 | INFO    | folkart.pipeline |   + kalighat_0023 2157x3400 Krishna Stroking Radha's Feet (verso), from a Kaligh
+2026-07-18 10:41:43 | INFO    | folkart.pipeline |   + kalighat_0024 3400x2687 Leaf from a Kalighat album: Sheetaladevi: The Smallp
+2026-07-18 10:41:43 | INFO    | folkart.pipeline |   + kalighat_0025 2127x3400 Garuda Carrying Balarama and Krishna (verso), from a
+2026-07-18 10:41:44 | INFO    | folkart.pipeline |   + kalighat_0026 2128x3400 Barber Cleaning a Woman’s Ear
+2026-07-18 10:41:44 | INFO    | folkart.pipeline |   + kalighat_0027 2293x3400 Krishna as Kali worshipped by Radha (recto), from a 
+2026-07-18 10:41:44 | INFO    | folkart.pipeline |   + kalighat_0028 2024x3400 Krishna Steals the Clothes of the Cowgirls (Gopis) (
+2026-07-18 10:41:44 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (340 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (28 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:41:44 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:41:45 | INFO    | folkart.pipeline |   + kalighat_0029 3400x2928 Kalighat Painting
+2026-07-18 10:41:46 | INFO    | folkart.pipeline |   + kalighat_0030 2266x3400 Jailer Receiving the Mahant of Tarakeshwar in Prison
+2026-07-18 10:41:46 | INFO    | folkart.pipeline |   + kalighat_0031 3400x2755 Krishna Ferrying Radha Across the Yamuna River (rect
+2026-07-18 10:41:46 | INFO    | folkart.pipeline |   + kalighat_0032 1946x3400 A Serpent Protects Vasudeva Taking His Infant Son Kr
+2026-07-18 10:41:46 | INFO    | folkart.pipeline |   + kalighat_0033 2923x3400 Dushyanta watching his son Bharat playing with the t
+2026-07-18 10:41:47 | INFO    | folkart.pipeline |   + kalighat_0034 3400x2326 Leaf from a Kalighat album: Krishna Steals the Cloth
+2026-07-18 10:41:47 | INFO    | folkart.pipeline |   + kalighat_0035 1987x3400 English Babu (Native Indian Clerk) Holding a Hookah
+2026-07-18 10:41:48 | INFO    | folkart.pipeline |   + kalighat_0036 3400x2700 Leaf from a Kalighat album: Jatayu hinders Ravana’s 
+2026-07-18 10:41:48 | INFO    | folkart.pipeline |   + kalighat_0037 2667x3400 Vaishnava Devotee with Two Women
+2026-07-18 10:41:48 | INFO    | folkart.pipeline |   + kalighat_0038 3400x2490 Leaf from a Kalighat album: Krishna as Kali worshipp
+2026-07-18 10:41:49 | INFO    | folkart.pipeline |   + kalighat_0039 2113x3400 Mahant of Tarakeshwar Rides on an Elephant
+2026-07-18 10:41:49 | INFO    | folkart.pipeline |   + kalighat_0040 3400x2408 Kalighat Painting
+2026-07-18 10:41:50 | INFO    | folkart.pipeline |   + kalighat_0041 3400x2917 Leaf from a Kalighat album: Two Aspects of Kali
+2026-07-18 10:41:50 | INFO    | folkart.pipeline |   + kalighat_0042 2374x3400 Krishna Ferrying Radha Across the Yamuna River
+2026-07-18 10:41:50 | INFO    | folkart.pipeline |   + kalighat_0043 2086x3400 Kali Dancing on Shiva (recto), from a Kalighat album
+2026-07-18 10:41:51 | INFO    | folkart.pipeline |   + kalighat_0044 2244x3400 Diana or Artemis, Goddess of the Hunt
+2026-07-18 10:41:51 | INFO    | folkart.pipeline |   + kalighat_0045 2131x3400 Balarama and Krishna
+2026-07-18 10:41:52 | INFO    | folkart.pipeline |   + kalighat_0046 2265x3400 Nitai and Gaur
+2026-07-18 10:41:52 | INFO    | folkart.pipeline |   + kalighat_0047 2125x3400 Hari-Hara (recto), from a Kalighat album
+2026-07-18 10:41:52 | INFO    | folkart.pipeline |   + kalighat_0048 2048x3400 Yasoda Churning Butter (verso), from a Kalighat albu
+2026-07-18 10:41:52 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (360 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (48 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:41:52 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:41:53 | INFO    | folkart.pipeline |   + kalighat_0049 2209x3400 Ganesha-Janani (Mother of Ganesh)
+2026-07-18 10:41:53 | INFO    | folkart.pipeline |   + kalighat_0050 2258x3400 Gajalakshmi: Lakshmi with Elephants
+2026-07-18 10:41:54 | INFO    | folkart.pipeline |   + kalighat_0051 2072x3400 Shiva Bearing Aloft the Body of His Sati
+2026-07-18 10:41:54 | INFO    | folkart.pipeline |   + kalighat_0052 2081x3400 Seven Heroes or Warriors Killing Abhimanya, Son of A
+2026-07-18 10:41:54 | INFO    | folkart.pipeline |   + kalighat_0053 2031x3400 Krishna Ferrying Radha Across the Yamuna River (rect
+2026-07-18 10:41:54 | INFO    | folkart.pipeline |   + kalighat_0054 2089x3400 Annapurna and Shiva
+2026-07-18 10:41:55 | INFO    | folkart.pipeline |   + kalighat_0055 2069x3400 Durga (verso), from a Kalighat album
+2026-07-18 10:41:56 | INFO    | folkart.pipeline |   + kalighat_0056 2067x3400 Vishnu and Lakshmi
+2026-07-18 10:41:56 | INFO    | folkart.pipeline |   + kalighat_0057 2082x3400 The Mutiny of the Heroine Rani Lakshmi Bai of Jhansi
+2026-07-18 10:41:57 | INFO    | folkart.pipeline |   + kalighat_0058 2278x3400 A Barber Cleaning the Ear of a Courtesan
+2026-07-18 10:41:57 | INFO    | folkart.pipeline |   + kalighat_0059 2067x3400 Man Seated in a European Chair Smoking a Margila Pip
+2026-07-18 10:41:57 | INFO    | folkart.pipeline |   + kalighat_0060 2106x3400 Parvati Placing a Wedding Garland on Shiva (recto), 
+2026-07-18 10:41:58 | INFO    | folkart.pipeline |   + kalighat_0061 2782x3400 Worship of the Infant Krishna, from a Kalighat album
+2026-07-18 10:41:58 | INFO    | folkart.pipeline |   + kalighat_0062 2987x3400 Kali Enshrined (verso), from a Kalighat album
+2026-07-18 10:41:58 | INFO    | folkart.pipeline |   + kalighat_0063 2818x3400 Woman Playing Music (recto), from a Kalighat album
+2026-07-18 10:41:59 | INFO    | folkart.pipeline |   + kalighat_0064 3400x2649 Leaf from a Kalighat album: Woman Playing Music (rec
+2026-07-18 10:41:59 | INFO    | folkart.pipeline |   + kalighat_0065 3400x2651 Leaf from a Kalighat album: Hanuman attacks Indrajit
+2026-07-18 10:42:00 | INFO    | folkart.pipeline |   + kalighat_0066 2557x3400 The Goddess Ganga, from a Kalighat album
+2026-07-18 10:42:00 | INFO    | folkart.pipeline |   + kalighat_0067 2106x3400 Vasudeva (Krishna's Father) Fleeing with Krishna Enc
+2026-07-18 10:42:00 | INFO    | folkart.pipeline |   + kalighat_0068 3400x2687 Leaf from a Kalighat album: Rama and Sita enthroned 
+2026-07-18 10:42:00 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (380 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (68 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:42:00 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:42:01 | INFO    | folkart.pipeline |   + kalighat_0069 3400x2701 Leaf from a Kalighat album: Hari-Hara (recto); Vasud
+2026-07-18 10:42:01 | INFO    | folkart.pipeline |   + kalighat_0070 2742x3400 Rai Raja, from a Kalighat album
+2026-07-18 10:42:02 | INFO    | folkart.pipeline |   + kalighat_0071 3400x2524 Battle Scene at Kurukshetra from the Mahabharata War
+2026-07-18 10:42:02 | INFO    | folkart.pipeline |   + kalighat_0072 3400x2456 Krishna weighed against precious objects(?) (verso),
+2026-07-18 10:42:03 | INFO    | folkart.pipeline |   + kalighat_0073 3400x2742 Leaf from a Kalighat album: Parvati Placing a Weddin
+2026-07-18 10:42:03 | INFO    | folkart.pipeline |   + kalighat_0074 2805x3400 Hanuman attacks Indrajit holding an apparition of Si
+2026-07-18 10:42:03 | INFO    | folkart.pipeline |   + kalighat_0075 2079x3400 Hanuman
+2026-07-18 10:42:03 | INFO    | folkart.pipeline |   + kalighat_0076 2117x3400 Parivati Placing a Wedding Garland on Shiva (verso)
+2026-07-18 10:42:04 | INFO    | folkart.pipeline |   + kalighat_0077 3400x2764 Winged Apsara with a Horn (recto); Jagannatha Trio (
+2026-07-18 10:42:04 | INFO    | folkart.pipeline |   + kalighat_0078 2361x3400 Winged Apsara with a Horn (recto)
+2026-07-18 10:42:05 | INFO    | folkart.pipeline |   + kalighat_0079 2398x3400 Radha and Krishna
+2026-07-18 10:42:05 | INFO    | folkart.pipeline |   + kalighat_0080 2069x3400 Jagannatha Trio (verso)
+2026-07-18 10:42:06 | INFO    | folkart.pipeline |   + kalighat_0081 2202x3400 Pravira Kneeling at the Feet of Jana
+2026-07-18 10:42:06 | INFO    | folkart.pipeline |   + kalighat_0082 2084x3400 Yasoda and Krishna
+2026-07-18 10:42:06 | INFO    | folkart.pipeline |   + kalighat_0083 2131x3400 Kali
+2026-07-18 10:42:07 | INFO    | folkart.pipeline |   + kalighat_0084 2239x3400 Krishna Standing by Radha who is Seated on a Chair
+2026-07-18 10:42:07 | INFO    | folkart.pipeline |   + kalighat_0085 2302x3400 Krishna Stroking Radha's Feet
+2026-07-18 10:42:08 | INFO    | folkart.pipeline |   + kalighat_0086 2143x3400 Hari-Hara
+2026-07-18 10:42:08 | INFO    | folkart.pipeline |   + kalighat_0087 2188x3400 Dusmanta Garlanding Shakumtala
+2026-07-18 10:42:08 | INFO    | folkart.pipeline |   + kalighat_0088 2101x3400 Megha-Nada (Indrajit, Son of Radha)
+2026-07-18 10:42:08 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (400 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (88 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:42:08 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:42:08 | INFO    | folkart.pipeline |   + kalighat_0089 2024x3400 Matsya, Fish Avatara of Vishnu
+2026-07-18 10:42:09 | INFO    | folkart.pipeline |   + kalighat_0090 2854x3400 Yasoda Holding Krishna and Radha
+2026-07-18 10:42:09 | INFO    | folkart.pipeline |   + kalighat_0091 2746x3400 Yasoda Taking the Infant Krishna for a Walk
+2026-07-18 10:42:10 | INFO    | folkart.pipeline |   + kalighat_0092 2465x3400 Manasa, The Snake Goddess
+2026-07-18 10:42:11 | INFO    | folkart.pipeline |   + kalighat_0093 2809x3400 Lakshmi and Sarasvati
+2026-07-18 10:42:11 | INFO    | folkart.pipeline |   + kalighat_0094 2806x3400 Vishnu in Female Form of Mohini Carrying Amrita for 
+2026-07-18 10:42:12 | INFO    | folkart.pipeline |   + kalighat_0095 2435x3400 The Goddess Ganga
+2026-07-18 10:42:12 | INFO    | folkart.pipeline |   + kalighat_0096 2188x3400 Raja Riding a Horse
+2026-07-18 10:42:12 | INFO    | folkart.pipeline |   + kalighat_0097 2198x3400 Kalaketu Receiving a Boon from the Goddess Chandi
+2026-07-18 10:42:12 | INFO    | folkart.pipeline |   + kalighat_0098 2058x3400 Kali
+2026-07-18 10:42:13 | INFO    | folkart.pipeline |   + kalighat_0099 2129x3400 Trivikramapada (Three Steps of Vishnu)
+2026-07-18 10:42:13 | INFO    | folkart.pipeline |   + kalighat_0100 3400x2437 Rama and Sita in the royal palace (recto), from a Ka
+2026-07-18 10:42:15 | INFO    | folkart.pipeline | === Style: pichwai (have 0, want up to 100) ===
+2026-07-18 10:42:23 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854970
+2026-07-18 10:42:41 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/844492
+2026-07-18 10:42:43 | DEBUG   | folkart.met_museum | Met: no hits for 'Nathdwara Pichwai'
+2026-07-18 10:42:44 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pichwai painting'
+2026-07-18 10:42:44 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pichhwai'
+2026-07-18 10:42:45 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Nathdwara Pichwai'
+2026-07-18 10:42:47 | INFO    | folkart.pipeline | [pichwai/art_institute] 1 new candidates
+2026-07-18 10:42:48 | DEBUG   | folkart.http | HTTP 403 downloading https://www.artic.edu/iiif/2/c287089b-c740-d7ed-451a-b9b84b80d9ef/full/1686,/0/default.jpg
+2026-07-18 10:42:52 | INFO    | folkart.pipeline | [pichwai/wikimedia] 16 new candidates
+2026-07-18 10:42:52 | INFO    | folkart.pipeline |   + pichwai_0001  512x718   A pichhvai of the Vraj Parikrama 19th c., showing Kr
+2026-07-18 10:43:00 | INFO    | folkart.pipeline |   + pichwai_0002  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 1
+2026-07-18 10:43:08 | INFO    | folkart.pipeline |   + pichwai_0003  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 2
+2026-07-18 10:43:16 | INFO    | folkart.pipeline |   + pichwai_0004  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 3
+2026-07-18 10:43:24 | INFO    | folkart.pipeline |   + pichwai_0005  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 4
+2026-07-18 10:43:32 | INFO    | folkart.pipeline |   + pichwai_0006  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 5
+2026-07-18 10:43:40 | INFO    | folkart.pipeline |   + pichwai_0007  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 6
+2026-07-18 10:43:48 | INFO    | folkart.pipeline |   + pichwai_0008  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 7
+2026-07-18 10:43:48 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (420 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (100 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pichwai.csv (8 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:43:48 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:43:55 | INFO    | folkart.pipeline |   + pichwai_0009  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 8
+2026-07-18 10:44:03 | INFO    | folkart.pipeline |   + pichwai_0010  2200x1700 Hanging (Pichwai) MET TR.554.1.2008 Page 9
+2026-07-18 10:44:19 | INFO    | folkart.pipeline |   + pichwai_0011  860x1599  Pichwai by unknown Rajasthani artist
+2026-07-18 10:44:20 | INFO    | folkart.pipeline |   + pichwai_0012  3893x3749 MET DP156677
+2026-07-18 10:44:28 | INFO    | folkart.pipeline |   + pichwai_0013  3157x3743 Pichwai painting, made in net, National Museum, New 
+2026-07-18 10:44:35 | INFO    | folkart.pipeline |   + pichwai_0014  2930x2345 Playful Gifts and other Gopi Scenes, 'pichwai' from 
+2026-07-18 10:44:41 | INFO    | folkart.pipeline |   + pichwai_0015  1024x768  WLA haa Altar Hanging Pichwai
+2026-07-18 10:44:49 | INFO    | folkart.pipeline |   + pichwai_0016  2735x3767 Shrinathji Vitthalanath Birthday Shringar
+2026-07-18 10:44:49 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (428 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (8 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (33 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (33 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (50 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (100 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (62 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (62 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (14 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pichwai.csv (16 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (8 rows)
+2026-07-18 10:44:49 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (42 rows)
+2026-07-18 10:44:52 | INFO    | folkart.report | Wrote summary report: D:\BTP 1\reports\dataset_summary.md
+2026-07-18 10:44:52 | INFO    | folkart.report | Wrote duplicate report: D:\BTP 1\reports\duplicates.md
+2026-07-18 10:44:52 | INFO    | folkart.pipeline | Run stats: {'downloaded': 471, 'accepted': 428, 'rejected': 36, 'duplicates': 7, 'download_failed': 1, 'skipped_processed': 4563}
+2026-07-18 10:44:52 | INFO    | folkart | Done. Accepted 428 images. Master CSV: D:\BTP 1\metadata.csv
+2026-07-18 10:44:52 | INFO    | folkart | Summary report: D:\BTP 1\reports\dataset_summary.md

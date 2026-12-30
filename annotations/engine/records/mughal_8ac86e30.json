@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.176461+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_8ac86e30",
+    "filename": "mughal_8ac86e30.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_8ac86e30.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dagger_of_Mughal_Emperor_Aurangzeb_with_jade_hilt_-_17th_Century.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Dagger of Mughal Emperor Aurangzeb with jade hilt - 17th Century",
+    "width": null,
+    "height": null,
+    "file_size": 133918,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "e790d239a83510f942d0ab30cf307dc9ea0ea859",
+      "image_id": "mughal_8ac86e30",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Dagger_of_Mughal_Emperor_Aurangzeb_with_jade_hilt_-_17th_Century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:36a6ab14a984cca92a04c13020abca0e",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    },
+    {
+      "claim_id": "eff32c54193e5e29ba607f9a60934dd01044b92f",
+      "image_id": "mughal_8ac86e30",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0b21463598c8a7fefaf56890e5a19f58",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    },
+    {
+      "claim_id": "22cceeed9ea47d66d357be213ccbd1df8503583a",
+      "image_id": "mughal_8ac86e30",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:afbb9494d45bb21c4d64d85a3db79130",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c8a5a14cdfcb77c8f83d4f3c1d45b779ad5fa478",
+      "image_id": "mughal_8ac86e30",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d085f14c3b92dd24a942f4491eacbaa3",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ad2ce3acf73cae8d88360bd22e99ff09181ccda4",
+      "image_id": "mughal_8ac86e30",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Dagger_of_Mughal_Emperor_Aurangzeb_with_jade_hilt_-_17th_Century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:573e53ae8ef6b60b70c2bc8398435bff",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ad2ce3acf73cae8d88360bd22e99ff09181ccda4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ad2ce3acf73cae8d88360bd22e99ff09181ccda4"
+      ],
+      "weights_used": {
+        "ad2ce3acf73cae8d88360bd22e99ff09181ccda4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e790d239a83510f942d0ab30cf307dc9ea0ea859"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e790d239a83510f942d0ab30cf307dc9ea0ea859"
+      ],
+      "weights_used": {
+        "e790d239a83510f942d0ab30cf307dc9ea0ea859": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eff32c54193e5e29ba607f9a60934dd01044b92f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eff32c54193e5e29ba607f9a60934dd01044b92f"
+      ],
+      "weights_used": {
+        "eff32c54193e5e29ba607f9a60934dd01044b92f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c8a5a14cdfcb77c8f83d4f3c1d45b779ad5fa478"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c8a5a14cdfcb77c8f83d4f3c1d45b779ad5fa478"
+      ],
+      "weights_used": {
+        "c8a5a14cdfcb77c8f83d4f3c1d45b779ad5fa478": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "22cceeed9ea47d66d357be213ccbd1df8503583a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "22cceeed9ea47d66d357be213ccbd1df8503583a"
+      ],
+      "weights_used": {
+        "22cceeed9ea47d66d357be213ccbd1df8503583a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.411166Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

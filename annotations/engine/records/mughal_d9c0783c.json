@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.038749+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_d9c0783c",
+    "filename": "mughal_d9c0783c.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_d9c0783c.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bhils_camp_and_hunting_scene._Mughal._17th_c._Mus%C3%A9e_Guimet.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Bhils camp and hunting scene. Mughal. 17th c. Musée Guimet",
+    "width": null,
+    "height": null,
+    "file_size": 850937,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "79e381d0b26ca1be53b2d9bde5b18f60407b6764",
+      "image_id": "mughal_d9c0783c",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Bhils_camp_and_hunting_scene._Mughal._17th_c._Mus%C3%A9e_Guimet.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c403e0db40956bda1a92cb2ddff9cea3",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5953b6549a1326820b10777e622124a8b892a263",
+      "image_id": "mughal_d9c0783c",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3bca4d5058c9ab06250b03366c565199",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3d83ac121b24668d1338477b1b4fde888d2876d3",
+      "image_id": "mughal_d9c0783c",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b567df18ff10065d3ce145822b7232b9",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e0f2097eb526f18cc0251819529c18cd1ea54ae2",
+      "image_id": "mughal_d9c0783c",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0a0755522d74e4e4df2654a8702c5552",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "af10ca7ceb39d83612c8d9d1aa11fee209beac95",
+      "image_id": "mughal_d9c0783c",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Bhils_camp_and_hunting_scene._Mughal._17th_c._Mus%C3%A9e_Guimet.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dc0fc3007236da4ce8ca369c5e542b30",
+      "timestamp": "2026-09-12T12:33:21.054478Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "af10ca7ceb39d83612c8d9d1aa11fee209beac95"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "af10ca7ceb39d83612c8d9d1aa11fee209beac95"
+      ],
+      "weights_used": {
+        "af10ca7ceb39d83612c8d9d1aa11fee209beac95": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "79e381d0b26ca1be53b2d9bde5b18f60407b6764"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "79e381d0b26ca1be53b2d9bde5b18f60407b6764"
+      ],
+      "weights_used": {
+        "79e381d0b26ca1be53b2d9bde5b18f60407b6764": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5953b6549a1326820b10777e622124a8b892a263"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5953b6549a1326820b10777e622124a8b892a263"
+      ],
+      "weights_used": {
+        "5953b6549a1326820b10777e622124a8b892a263": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e0f2097eb526f18cc0251819529c18cd1ea54ae2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e0f2097eb526f18cc0251819529c18cd1ea54ae2"
+      ],
+      "weights_used": {
+        "e0f2097eb526f18cc0251819529c18cd1ea54ae2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3d83ac121b24668d1338477b1b4fde888d2876d3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3d83ac121b24668d1338477b1b4fde888d2876d3"
+      ],
+      "weights_used": {
+        "3d83ac121b24668d1338477b1b4fde888d2876d3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.375454Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

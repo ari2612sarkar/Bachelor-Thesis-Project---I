@@ -1,0 +1,1891 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.914718+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pichwai_0001",
+    "filename": "pichwai_0001.jpg",
+    "local_path": "dataset/pichwai/pichwai_0001.jpg",
+    "tradition_id": "pichwai",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_pichhvai_of_the_Vraj_Parikrama_19th_c.,_showing_Krishna_as_Shrinathji.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "Public domain",
+    "title": "A pichhvai of the Vraj Parikrama 19th c., showing Krishna as Shrinathji",
+    "width": 512,
+    "height": 718,
+    "file_size": 128389,
+    "format": "JPEG",
+    "sha256": "470b298e68470167d22f180663aa7a0168773d7d3673f65b2f4f4cf5f996967f",
+    "phash": "ed745650d89f38d0",
+    "ahash": "c0e383fbfb81b0a3",
+    "dhash": "2406366292554446",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "1ac1f89ccc09f2fb566471daebccb4589d8003a0",
+      "image_id": "pichwai_0001",
+      "field": "authenticity_confidence",
+      "value": 0.66,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:6e0787f9799771d4df8b1f7c4342904f",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'authenticity_confidence'"
+    },
+    {
+      "claim_id": "a103916411a2a088e92e9d7078fe6f51cd98e237",
+      "image_id": "pichwai_0001",
+      "field": "border_usage",
+      "value": "plain",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:09784a4a5be4359f51804c9fcb21d232",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'border_style'"
+    },
+    {
+      "claim_id": "8c03e7aa3f55ab2321730bee6f0b695382fd3dee",
+      "image_id": "pichwai_0001",
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:A_pichhvai_of_the_Vraj_Parikrama_19th_c.,_showing_Krishna_as_Shrinathji.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1c7f15aec09bd9fd562651169847cf97",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "01e49372afe0b5fde7759f4d5ac1dd81b4ab1936",
+      "image_id": "pichwai_0001",
+      "field": "composition_alignment",
+      "value": 0.6,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:9e3e0c7e33e493f60c3107f753b0ffda",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'composition_conformity'"
+    },
+    {
+      "claim_id": "383b346ac5a48e6bc0446a3fc1b2e0cb1b53edb5",
+      "image_id": "pichwai_0001",
+      "field": "composition_type",
+      "value": "dense-narrative",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:5f4eafa18469a0f58765410b266d2a1b",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'composition'"
+    },
+    {
+      "claim_id": "3100dd22922da1d1c3cac58790505abaafdfb062",
+      "image_id": "pichwai_0001",
+      "field": "cultural_notes",
+      "value": "A map-like depiction of the pilgrimage route with the deity Srinathji centrally located within a temple complex.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:6be5b5ff7d10dd764a6fb0ce503b8c58",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'content_notes'"
+    },
+    {
+      "claim_id": "3f947dee085f31e80c40c3f55a44f5c3190bf55b",
+      "image_id": "pichwai_0001",
+      "field": "cultural_theme",
+      "value": "mythological-religious",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:6724cc05d5adad9c29e6fd1883a9edfa",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'subject_category'"
+    },
+    {
+      "claim_id": "2229926ede66ac38040ef231fe27da16ba2b8253",
+      "image_id": "pichwai_0001",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:072fd763c2301e17684db60e2e2caa27",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "341df353c7e1bd4548030bbdd0fd4d4b8a8c1fa9",
+      "image_id": "pichwai_0001",
+      "field": "deities",
+      "value": [
+        {
+          "name": "srinathji",
+          "confidence": 1.0,
+          "attributes_observed": [
+            "frontal-standing-figure",
+            "left-arm-raised-overhead",
+            "black-face",
+            "large-eyes",
+            "govardhan-hill",
+            "heavy-jewellery"
+          ],
+          "vahana": "",
+          "iconographic_evidence": "The central figure is a dark-skinned deity standing frontally with the left arm raised holding a mountain, surrounded by a temple and devotees."
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "confirm-or-reject deity identification; entries below the two-cited-attribute minimum are dropped, not promoted",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:3a9204e42c12709966ac16c2f95f8fc8",
+      "timestamp": "2026-09-12T12:33:21.776889Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'deities'"
+    },
+    {
+      "claim_id": "46d70c8ca4af70c8475c7b2930a810ba2599c84c",
+      "image_id": "pichwai_0001",
+      "field": "density",
+      "value": "hyper-dense",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b5a8ea51ef4f83533be6c691fc8974f1",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'detail_density'"
+    },
+    {
+      "claim_id": "5f568d53808568047e1a82fc4dbdbc6e74396753",
+      "image_id": "pichwai_0001",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#6f6a4c",
+          "name": "green",
+          "coverage_pct": 28.13
+        },
+        {
+          "hex": "#888160",
+          "name": "grey",
+          "coverage_pct": 22.89
+        },
+        {
+          "hex": "#443f28",
+          "name": "charcoal",
+          "coverage_pct": 21.29
+        },
+        {
+          "hex": "#a29671",
+          "name": "grey",
+          "coverage_pct": 15.56
+        },
+        {
+          "hex": "#c3b292",
+          "name": "skin-tan",
+          "coverage_pct": 12.13
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:88ab8f8905a120c1327f5c45d24678a6",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "4f757fd607cf6b39c2dc1b6a28f94142a2763745",
+      "image_id": "pichwai_0001",
+      "field": "epic_source",
+      "value": "Bhagavata-Purana",
+      "confidence": 0.85,
+      "evidence": "The Vraj Parikrama pilgrimage route surrounding the central shrine of Srinathji.",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:870b04aeb45bc5903f5f544f6b52bb23",
+      "timestamp": "2026-09-12T12:33:21.776889Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'epic_source'"
+    },
+    {
+      "claim_id": "7ef20717adf6fbc789169e0d0738b20eea6e6f50",
+      "image_id": "pichwai_0001",
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "worship"
+        }
+      ],
+      "confidence": null,
+      "evidence": "best-effort aggregate synthesised from legacy Phase 2 whole-image gender_cues/gender_determinable/figure_genders/figure_activity fields -- not a genuine per-figure observation",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:e4ebcbde57ad9fbb96ffbddb6bad7b29",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "synthesised from annotations/folk.jsonl's legacy gender/activity fields"
+    },
+    {
+      "claim_id": "5860f90166d151787f855e844c6660b180278982",
+      "image_id": "pichwai_0001",
+      "field": "foreground_background_structure",
+      "value": "narrative-dense",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:f95b020c1815d976368314471dd9c6da",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'background_treatment'"
+    },
+    {
+      "claim_id": "7b3b803d210470b41c9d7f87c7e69b39840d6fa5",
+      "image_id": "pichwai_0001",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:A_pichhvai_of_the_Vraj_Parikrama_19th_c.,_showing_Krishna_as_Shrinathji.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ec96ee74129d6f545986b0244746dfd8",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d42d4f79d9e1c77f618cb309a13aa3f341b9313d",
+      "image_id": "pichwai_0001",
+      "field": "human_figure_structure",
+      "value": "stylised-flat",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:3e8e5727f1cdd8eedfe40421e0d258a6",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'figure_stylisation'"
+    },
+    {
+      "claim_id": "2b164f73c9e7199e1f5fa60bcf38c7da30c72feb",
+      "image_id": "pichwai_0001",
+      "field": "line_quality",
+      "value": "fine-detail-fill",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:72ec2d7d11c8b72c13ad75077e09a56d",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'line_style'"
+    },
+    {
+      "claim_id": "5bf291433f4926de2aef09311468d3249433cd1a",
+      "image_id": "pichwai_0001",
+      "field": "mark_making",
+      "value": "flat-fill",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:7a5b4fa32438ef3362b8cb8cb84704c9",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'fill_technique'"
+    },
+    {
+      "claim_id": "60a72fc21e6153bc38414037e3795a44666a0a8e",
+      "image_id": "pichwai_0001",
+      "field": "motif_tags",
+      "value": [
+        "srinathji-raised-arm",
+        "lotus-pond",
+        "cow-ranks",
+        "gopi-figures",
+        "gold-detailing",
+        "border-band"
+      ],
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:ee71a725442a91a77c76f065230b5e34",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'motif_tags'"
+    },
+    {
+      "claim_id": "9276af58975de313387c34aa2d16c73472a350bf",
+      "image_id": "pichwai_0001",
+      "field": "narrative_theme",
+      "value": "The Vraj Parikrama pilgrimage route surrounding the central shrine of Srinathji.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:5ff759c425ecee47fba93b86959c93ad",
+      "timestamp": "2026-09-12T12:33:21.776889Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'narrative_episode'"
+    },
+    {
+      "claim_id": "9dde5ebd5c8708f712fb9f51badacc1195b4ebe2",
+      "image_id": "pichwai_0001",
+      "field": "palette_family",
+      "value": "polychrome-bright",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:972a8026d4b36fb20aa7ed757ea6a430",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'palette_family'"
+    },
+    {
+      "claim_id": "121b3dadc2461edb6e25e4d0b4138dcb7d8c5493",
+      "image_id": "pichwai_0001",
+      "field": "person_count_bucket",
+      "value": "16+",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:facb5ede79570cba029c74b3be0c97e2",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'human_figure_count_bucket'"
+    },
+    {
+      "claim_id": "f9a55890395023f62310e1b7b514c16d1776d614",
+      "image_id": "pichwai_0001",
+      "field": "pigment_type",
+      "value": "gouache-opaque",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b2e69c9598cb993b6005e20e73a621a5",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'pigment_type'"
+    },
+    {
+      "claim_id": "a519078755751433499a23bc1fe3776fbfb9d733",
+      "image_id": "pichwai_0001",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:29ac85511fdd5319d723d7e45ee35e3d",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "535792d5161409266fde2a39dd8daa4b4119bb29",
+      "image_id": "pichwai_0001",
+      "field": "religious_tradition",
+      "value": "hindu",
+      "confidence": 0.85,
+      "evidence": "The Vraj Parikrama pilgrimage route surrounding the central shrine of Srinathji.",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:064a5423e17be839ee4ecd82b8f8b727",
+      "timestamp": "2026-09-12T12:33:21.776889Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'religious_tradition'"
+    },
+    {
+      "claim_id": "ef549e40f318c8b146874e6811acc9e36914742a",
+      "image_id": "pichwai_0001",
+      "field": "ritual_context",
+      "value": "temple-hanging",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:90a586f6d44af45aeae2283a288fc18f",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'ritual_function'"
+    },
+    {
+      "claim_id": "9bbc295625c89ea9fb47119a103a23f68c96981c",
+      "image_id": "pichwai_0001",
+      "field": "saturation",
+      "value": 0.3326,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:c5863b1e30af061915543d17802b81b9",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "5848bce0d2a37c03a9a72289a19f4a0d94617f19",
+      "image_id": "pichwai_0001",
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "worship"
+        },
+        {
+          "identity": "procession"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'figure_activity'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:4a7d732d30a60f9b0961f407846c1bec",
+      "timestamp": "2026-09-12T12:33:21.776889Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'figure_activity'"
+    },
+    {
+      "claim_id": "9421418822154b7c245448ed4d4d21a70be4d1c2",
+      "image_id": "pichwai_0001",
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "cow"
+        },
+        {
+          "identity": "elephant"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "identity recorded; representation_mode left unassessed",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:545948a37338f8dddd48c32144d8d2fd",
+      "timestamp": "2026-09-12T12:33:21.776889Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'animals'"
+    },
+    {
+      "claim_id": "0d682e9ccf4b9ed01e8baa441dbbea1638369cb1",
+      "image_id": "pichwai_0001",
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "temple"
+        },
+        {
+          "identity": "palace"
+        },
+        {
+          "identity": "bridge"
+        },
+        {
+          "identity": "fort"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'architecture'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b19b53be6eade5788983e6784a8c95f8",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'architecture'"
+    },
+    {
+      "claim_id": "b5de4086c054898d8212e3ac6f3f03817ad466ab",
+      "image_id": "pichwai_0001",
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "mountain"
+        },
+        {
+          "identity": "umbrella"
+        },
+        {
+          "identity": "jewellery"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'objects'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:dfa73d7d01db0701e7d7445b84872d31",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'objects'"
+    },
+    {
+      "claim_id": "6d4c2d945a669ac1eac9f0adbdc0ae70fa80533f",
+      "image_id": "pichwai_0001",
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "lotus"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'flora'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:ffb619bddf7ed01896ad02ded2442b95",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'flora'"
+    },
+    {
+      "claim_id": "ec8e372120dc7907a8a8d76d190e4cacd05cad66",
+      "image_id": "pichwai_0001",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ffd00f454e362b3e166968e74ac9040e",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9c3de39fb4466a5e6717aae4507a15373ff051c5",
+      "image_id": "pichwai_0001",
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:e5c9e9e9130fe80dfa6ad8558d5be76e",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'perspective'"
+    },
+    {
+      "claim_id": "768fa6fd57594a32aec7e2544916b5db9262b5ec",
+      "image_id": "pichwai_0001",
+      "field": "support_medium",
+      "value": "cloth",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:a06ba7701584d9bfafa6ef35943ff73d",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'support_medium'"
+    },
+    {
+      "claim_id": "b0d3eacb32d89f98fc20817cf14921a5e78235e0",
+      "image_id": "pichwai_0001",
+      "field": "symmetry",
+      "value": "none",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:cc65f413bb6de18810616cc676f90ca1",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'symmetry'"
+    },
+    {
+      "claim_id": "209e7399ad7628a4a5b7ac0ee10ad8e9d83a60ad",
+      "image_id": "pichwai_0001",
+      "field": "technique_alignment",
+      "value": 0.8,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:86cb698d87900351b136ee195c096bba",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'line_conformity'"
+    },
+    {
+      "claim_id": "fb5815ddfa88bfa90b260056752bdb17e9eef348",
+      "image_id": "pichwai_0001",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1850); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:225ac7cd39c13907f20478746b6cd3e7",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e9a772c9e7dd02c211c0488f254f481265bcf7e3",
+      "image_id": "pichwai_0001",
+      "field": "tradition_alignment_score",
+      "value": 75,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:6b57b407c96b8adbfb55701022e3d783",
+      "timestamp": "2026-09-12T12:33:21.777204Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'style_alignment_score'"
+    },
+    {
+      "claim_id": "66765841b18c84905768b6afe93d196c420dc11e",
+      "image_id": "pichwai_0001",
+      "field": "tradition_id",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:A_pichhvai_of_the_Vraj_Parikrama_19th_c.,_showing_Krishna_as_Shrinathji.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d6e2d826b61fdb676ed48720da91673a",
+      "timestamp": "2026-09-12T12:33:20.117777Z",
+      "notes": null
+    },
+    {
+      "claim_id": "199c72c3296f0addf642b33259fef6f54564e1a0",
+      "image_id": "pichwai_0001",
+      "field": "traditional_palette_alignment",
+      "value": 0.72,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:1f18bb2d652f184f1b5de933e0daaffe",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'palette_conformity'"
+    },
+    {
+      "claim_id": "42961df43f8b0319ce53e002a2ff20cfaae8d429",
+      "image_id": "pichwai_0001",
+      "field": "visual_grammar_alignment",
+      "value": 0.88,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:8bd04ab9bce4a9da0ff2d0390ae63d68",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'motif_conformity'"
+    },
+    {
+      "claim_id": "974991e40158e5d30971376040b2ccc769cd4476",
+      "image_id": "pichwai_0001",
+      "field": "visual_notes",
+      "value": "A map-like depiction of the Vraj Parikrama pilgrimage route featuring a winding river and dense clusters of temples and trees.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:ef5e947c346918b02cb79bba9b29c6f7",
+      "timestamp": "2026-09-12T12:33:21.775892Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'form_notes'"
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "66765841b18c84905768b6afe93d196c420dc11e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "66765841b18c84905768b6afe93d196c420dc11e"
+      ],
+      "weights_used": {
+        "66765841b18c84905768b6afe93d196c420dc11e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8c03e7aa3f55ab2321730bee6f0b695382fd3dee"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8c03e7aa3f55ab2321730bee6f0b695382fd3dee"
+      ],
+      "weights_used": {
+        "8c03e7aa3f55ab2321730bee6f0b695382fd3dee": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2229926ede66ac38040ef231fe27da16ba2b8253"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2229926ede66ac38040ef231fe27da16ba2b8253"
+      ],
+      "weights_used": {
+        "2229926ede66ac38040ef231fe27da16ba2b8253": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fb5815ddfa88bfa90b260056752bdb17e9eef348"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fb5815ddfa88bfa90b260056752bdb17e9eef348"
+      ],
+      "weights_used": {
+        "fb5815ddfa88bfa90b260056752bdb17e9eef348": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ec8e372120dc7907a8a8d76d190e4cacd05cad66"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ec8e372120dc7907a8a8d76d190e4cacd05cad66"
+      ],
+      "weights_used": {
+        "ec8e372120dc7907a8a8d76d190e4cacd05cad66": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7b3b803d210470b41c9d7f87c7e69b39840d6fa5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7b3b803d210470b41c9d7f87c7e69b39840d6fa5"
+      ],
+      "weights_used": {
+        "7b3b803d210470b41c9d7f87c7e69b39840d6fa5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a519078755751433499a23bc1fe3776fbfb9d733"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a519078755751433499a23bc1fe3776fbfb9d733"
+      ],
+      "weights_used": {
+        "a519078755751433499a23bc1fe3776fbfb9d733": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#6f6a4c",
+          "name": "green",
+          "coverage_pct": 28.13
+        },
+        {
+          "hex": "#888160",
+          "name": "grey",
+          "coverage_pct": 22.89
+        },
+        {
+          "hex": "#443f28",
+          "name": "charcoal",
+          "coverage_pct": 21.29
+        },
+        {
+          "hex": "#a29671",
+          "name": "grey",
+          "coverage_pct": 15.56
+        },
+        {
+          "hex": "#c3b292",
+          "name": "skin-tan",
+          "coverage_pct": 12.13
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "5f568d53808568047e1a82fc4dbdbc6e74396753"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5f568d53808568047e1a82fc4dbdbc6e74396753"
+      ],
+      "weights_used": {
+        "5f568d53808568047e1a82fc4dbdbc6e74396753": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.3326,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "9bbc295625c89ea9fb47119a103a23f68c96981c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9bbc295625c89ea9fb47119a103a23f68c96981c"
+      ],
+      "weights_used": {
+        "9bbc295625c89ea9fb47119a103a23f68c96981c": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "support_medium": {
+      "field": "support_medium",
+      "value": "cloth",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "768fa6fd57594a32aec7e2544916b5db9262b5ec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "768fa6fd57594a32aec7e2544916b5db9262b5ec"
+      ],
+      "weights_used": {
+        "768fa6fd57594a32aec7e2544916b5db9262b5ec": 0.374625
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "pigment_type": {
+      "field": "pigment_type",
+      "value": "gouache-opaque",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "f9a55890395023f62310e1b7b514c16d1776d614"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f9a55890395023f62310e1b7b514c16d1776d614"
+      ],
+      "weights_used": {
+        "f9a55890395023f62310e1b7b514c16d1776d614": 0.24975
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "line_quality": {
+      "field": "line_quality",
+      "value": "fine-detail-fill",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "2b164f73c9e7199e1f5fa60bcf38c7da30c72feb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2b164f73c9e7199e1f5fa60bcf38c7da30c72feb"
+      ],
+      "weights_used": {
+        "2b164f73c9e7199e1f5fa60bcf38c7da30c72feb": 0.312188
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "mark_making": {
+      "field": "mark_making",
+      "value": "flat-fill",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "5bf291433f4926de2aef09311468d3249433cd1a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5bf291433f4926de2aef09311468d3249433cd1a"
+      ],
+      "weights_used": {
+        "5bf291433f4926de2aef09311468d3249433cd1a": 0.24975
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "palette_family": {
+      "field": "palette_family",
+      "value": "polychrome-bright",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "9dde5ebd5c8708f712fb9f51badacc1195b4ebe2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9dde5ebd5c8708f712fb9f51badacc1195b4ebe2"
+      ],
+      "weights_used": {
+        "9dde5ebd5c8708f712fb9f51badacc1195b4ebe2": 0.374625
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "foreground_background_structure": {
+      "field": "foreground_background_structure",
+      "value": "narrative-dense",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "5860f90166d151787f855e844c6660b180278982"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5860f90166d151787f855e844c6660b180278982"
+      ],
+      "weights_used": {
+        "5860f90166d151787f855e844c6660b180278982": 0.24975
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "composition_type": {
+      "field": "composition_type",
+      "value": "dense-narrative",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "383b346ac5a48e6bc0446a3fc1b2e0cb1b53edb5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "383b346ac5a48e6bc0446a3fc1b2e0cb1b53edb5"
+      ],
+      "weights_used": {
+        "383b346ac5a48e6bc0446a3fc1b2e0cb1b53edb5": 0.356786
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.343181Z"
+    },
+    "symmetry": {
+      "field": "symmetry",
+      "value": "none",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "b0d3eacb32d89f98fc20817cf14921a5e78235e0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b0d3eacb32d89f98fc20817cf14921a5e78235e0"
+      ],
+      "weights_used": {
+        "b0d3eacb32d89f98fc20817cf14921a5e78235e0": 0.374625
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "border_usage": {
+      "field": "border_usage",
+      "value": "plain",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "a103916411a2a088e92e9d7078fe6f51cd98e237"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a103916411a2a088e92e9d7078fe6f51cd98e237"
+      ],
+      "weights_used": {
+        "a103916411a2a088e92e9d7078fe6f51cd98e237": 0.187312
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "human_figure_structure": {
+      "field": "human_figure_structure",
+      "value": "stylised-flat",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "d42d4f79d9e1c77f618cb309a13aa3f341b9313d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d42d4f79d9e1c77f618cb309a13aa3f341b9313d"
+      ],
+      "weights_used": {
+        "d42d4f79d9e1c77f618cb309a13aa3f341b9313d": 0.374625
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "spatial_convention": {
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "9c3de39fb4466a5e6717aae4507a15373ff051c5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9c3de39fb4466a5e6717aae4507a15373ff051c5"
+      ],
+      "weights_used": {
+        "9c3de39fb4466a5e6717aae4507a15373ff051c5": 0.437063
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "density": {
+      "field": "density",
+      "value": "hyper-dense",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "46d70c8ca4af70c8475c7b2930a810ba2599c84c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "46d70c8ca4af70c8475c7b2930a810ba2599c84c"
+      ],
+      "weights_used": {
+        "46d70c8ca4af70c8475c7b2930a810ba2599c84c": 0.187312
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "visual_notes": {
+      "field": "visual_notes",
+      "value": "A map-like depiction of the Vraj Parikrama pilgrimage route featuring a winding river and dense clusters of temples and trees.",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "974991e40158e5d30971376040b2ccc769cd4476"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "974991e40158e5d30971376040b2ccc769cd4476"
+      ],
+      "weights_used": {
+        "974991e40158e5d30971376040b2ccc769cd4476": 0.237263
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "technique_alignment": {
+      "field": "technique_alignment",
+      "value": 0.8,
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "209e7399ad7628a4a5b7ac0ee10ad8e9d83a60ad"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "209e7399ad7628a4a5b7ac0ee10ad8e9d83a60ad"
+      ],
+      "weights_used": {
+        "209e7399ad7628a4a5b7ac0ee10ad8e9d83a60ad": 0.478687
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "traditional_palette_alignment": {
+      "field": "traditional_palette_alignment",
+      "value": 0.72,
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "199c72c3296f0addf642b33259fef6f54564e1a0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "199c72c3296f0addf642b33259fef6f54564e1a0"
+      ],
+      "weights_used": {
+        "199c72c3296f0addf642b33259fef6f54564e1a0": 0.63825
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "visual_grammar_alignment": {
+      "field": "visual_grammar_alignment",
+      "value": 0.88,
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "42961df43f8b0319ce53e002a2ff20cfaae8d429"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "42961df43f8b0319ce53e002a2ff20cfaae8d429"
+      ],
+      "weights_used": {
+        "42961df43f8b0319ce53e002a2ff20cfaae8d429": 0.398906
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "composition_alignment": {
+      "field": "composition_alignment",
+      "value": 0.6,
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "01e49372afe0b5fde7759f4d5ac1dd81b4ab1936"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "01e49372afe0b5fde7759f4d5ac1dd81b4ab1936"
+      ],
+      "weights_used": {
+        "01e49372afe0b5fde7759f4d5ac1dd81b4ab1936": 0.63825
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "cultural_theme": {
+      "field": "cultural_theme",
+      "value": "mythological-religious",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "3f947dee085f31e80c40c3f55a44f5c3190bf55b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3f947dee085f31e80c40c3f55a44f5c3190bf55b"
+      ],
+      "weights_used": {
+        "3f947dee085f31e80c40c3f55a44f5c3190bf55b": 0.24975
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "person_count_bucket": {
+      "field": "person_count_bucket",
+      "value": "16+",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "121b3dadc2461edb6e25e4d0b4138dcb7d8c5493"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "121b3dadc2461edb6e25e4d0b4138dcb7d8c5493"
+      ],
+      "weights_used": {
+        "121b3dadc2461edb6e25e4d0b4138dcb7d8c5493": 0.237263
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "semantic_activities": {
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "worship"
+        },
+        {
+          "identity": "procession"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "5848bce0d2a37c03a9a72289a19f4a0d94617f19"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5848bce0d2a37c03a9a72289a19f4a0d94617f19"
+      ],
+      "weights_used": {
+        "5848bce0d2a37c03a9a72289a19f4a0d94617f19": 0.285693
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "religious_tradition": {
+      "field": "religious_tradition",
+      "value": "hindu",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "535792d5161409266fde2a39dd8daa4b4119bb29"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "535792d5161409266fde2a39dd8daa4b4119bb29"
+      ],
+      "weights_used": {
+        "535792d5161409266fde2a39dd8daa4b4119bb29": 0.303169
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "deities": {
+      "field": "deities",
+      "value": [
+        {
+          "name": "srinathji",
+          "confidence": 1.0,
+          "attributes_observed": [
+            "frontal-standing-figure",
+            "left-arm-raised-overhead",
+            "black-face",
+            "large-eyes",
+            "govardhan-hill",
+            "heavy-jewellery"
+          ],
+          "vahana": "",
+          "iconographic_evidence": "The central figure is a dark-skinned deity standing frontally with the left arm raised holding a mountain, surrounded by a temple and devotees."
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "341df353c7e1bd4548030bbdd0fd4d4b8a8c1fa9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "341df353c7e1bd4548030bbdd0fd4d4b8a8c1fa9"
+      ],
+      "weights_used": {
+        "341df353c7e1bd4548030bbdd0fd4d4b8a8c1fa9": 0.303169
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "epic_source": {
+      "field": "epic_source",
+      "value": "Bhagavata-Purana",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "4f757fd607cf6b39c2dc1b6a28f94142a2763745"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4f757fd607cf6b39c2dc1b6a28f94142a2763745"
+      ],
+      "weights_used": {
+        "4f757fd607cf6b39c2dc1b6a28f94142a2763745": 0.303169
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "narrative_theme": {
+      "field": "narrative_theme",
+      "value": "The Vraj Parikrama pilgrimage route surrounding the central shrine of Srinathji.",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "9276af58975de313387c34aa2d16c73472a350bf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9276af58975de313387c34aa2d16c73472a350bf"
+      ],
+      "weights_used": {
+        "9276af58975de313387c34aa2d16c73472a350bf": 0.237263
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "semantic_animals": {
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "cow"
+        },
+        {
+          "identity": "elephant"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "9421418822154b7c245448ed4d4d21a70be4d1c2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9421418822154b7c245448ed4d4d21a70be4d1c2"
+      ],
+      "weights_used": {
+        "9421418822154b7c245448ed4d4d21a70be4d1c2": 0.198187
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "semantic_plants": {
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "lotus"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "6d4c2d945a669ac1eac9f0adbdc0ae70fa80533f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6d4c2d945a669ac1eac9f0adbdc0ae70fa80533f"
+      ],
+      "weights_used": {
+        "6d4c2d945a669ac1eac9f0adbdc0ae70fa80533f": 0.124611
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.344176Z"
+    },
+    "semantic_objects": {
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "mountain"
+        },
+        {
+          "identity": "umbrella"
+        },
+        {
+          "identity": "jewellery"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "b5de4086c054898d8212e3ac6f3f03817ad466ab"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b5de4086c054898d8212e3ac6f3f03817ad466ab"
+      ],
+      "weights_used": {
+        "b5de4086c054898d8212e3ac6f3f03817ad466ab": 0.133077
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "semantic_architecture": {
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "temple"
+        },
+        {
+          "identity": "palace"
+        },
+        {
+          "identity": "bridge"
+        },
+        {
+          "identity": "fort"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "0d682e9ccf4b9ed01e8baa441dbbea1638369cb1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0d682e9ccf4b9ed01e8baa441dbbea1638369cb1"
+      ],
+      "weights_used": {
+        "0d682e9ccf4b9ed01e8baa441dbbea1638369cb1": 0.01
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "motif_tags": {
+      "field": "motif_tags",
+      "value": [
+        "srinathji-raised-arm",
+        "lotus-pond",
+        "cow-ranks",
+        "gopi-figures",
+        "gold-detailing",
+        "border-band"
+      ],
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "60a72fc21e6153bc38414037e3795a44666a0a8e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "60a72fc21e6153bc38414037e3795a44666a0a8e"
+      ],
+      "weights_used": {
+        "60a72fc21e6153bc38414037e3795a44666a0a8e": 0.237263
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "ritual_context": {
+      "field": "ritual_context",
+      "value": "temple-hanging",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "ef549e40f318c8b146874e6811acc9e36914742a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ef549e40f318c8b146874e6811acc9e36914742a"
+      ],
+      "weights_used": {
+        "ef549e40f318c8b146874e6811acc9e36914742a": 0.428143
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "cultural_notes": {
+      "field": "cultural_notes",
+      "value": "A map-like depiction of the pilgrimage route with the deity Srinathji centrally located within a temple complex.",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "3100dd22922da1d1c3cac58790505abaafdfb062"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3100dd22922da1d1c3cac58790505abaafdfb062"
+      ],
+      "weights_used": {
+        "3100dd22922da1d1c3cac58790505abaafdfb062": 0.237263
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "tradition_alignment_score": {
+      "field": "tradition_alignment_score",
+      "value": 75,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "e9a772c9e7dd02c211c0488f254f481265bcf7e3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e9a772c9e7dd02c211c0488f254f481265bcf7e3"
+      ],
+      "weights_used": {
+        "e9a772c9e7dd02c211c0488f254f481265bcf7e3": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "authenticity_confidence": {
+      "field": "authenticity_confidence",
+      "value": 0.66,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "1ac1f89ccc09f2fb566471daebccb4589d8003a0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1ac1f89ccc09f2fb566471daebccb4589d8003a0"
+      ],
+      "weights_used": {
+        "1ac1f89ccc09f2fb566471daebccb4589d8003a0": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    },
+    "figure_details": {
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "worship"
+        }
+      ],
+      "status": "HUMAN_REQUIRED",
+      "confidence": null,
+      "supporting": [
+        "7ef20717adf6fbc789169e0d0738b20eea6e6f50"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7ef20717adf6fbc789169e0d0738b20eea6e6f50"
+      ],
+      "weights_used": {
+        "7ef20717adf6fbc789169e0d0738b20eea6e6f50": 0.245812
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "1 claim(s) agree but none states a confidence, so the result cannot be routed automatically.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.345178Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 43,
+    "annotators": 3,
+    "fields_with_claims": 43,
+    "fields_resolved": 43,
+    "fields_with_dissent": 0
+  }
+}

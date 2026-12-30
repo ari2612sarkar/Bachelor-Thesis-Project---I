@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.161901+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_13cae35a",
+    "filename": "mughal_13cae35a.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_13cae35a.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arakanese_Galleass_at_Ichamatic_River_near_Pipli,_West_Bengal_was_in_Battlefields_Ready_Position_against_Moguls_Cavalry.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Arakanese Galleass at Ichamatic River near Pipli, West Bengal was in Battlefields Ready Position aga",
+    "width": null,
+    "height": null,
+    "file_size": 1859961,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "7259e96927f84b173c3824e506f549524d509510",
+      "image_id": "mughal_13cae35a",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Arakanese_Galleass_at_Ichamatic_River_near_Pipli,_West_Bengal_was_in_Battlefields_Ready_Position_against_Moguls_Cavalry.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6f5a2bf3c44f1dc0589aa17b1f4c6a37",
+      "timestamp": "2026-09-12T12:33:21.133741Z",
+      "notes": null
+    },
+    {
+      "claim_id": "76ef27f03a3985352d5e500dd68d07c4b3db1ba6",
+      "image_id": "mughal_13cae35a",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1fa82ccb8ab7c22c7eac1ffc535a386b",
+      "timestamp": "2026-09-12T12:33:21.133741Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7fd565ec29a178f241e2e80105994e5adc24651f",
+      "image_id": "mughal_13cae35a",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:390454920cb3ffc9b6487b6c4179c481",
+      "timestamp": "2026-09-12T12:33:21.133741Z",
+      "notes": null
+    },
+    {
+      "claim_id": "da35df8aaac47d7d6fbad8645f2c9db956c9d112",
+      "image_id": "mughal_13cae35a",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:267b1bcd853284719ee2b754d59e2103",
+      "timestamp": "2026-09-12T12:33:21.133741Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5fc4294cc1447f0e01c752e30652663cbf176187",
+      "image_id": "mughal_13cae35a",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Arakanese_Galleass_at_Ichamatic_River_near_Pipli,_West_Bengal_was_in_Battlefields_Ready_Position_against_Moguls_Cavalry.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:10ad8231e2db6920268d5c5ddcdf5eba",
+      "timestamp": "2026-09-12T12:33:21.133741Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5fc4294cc1447f0e01c752e30652663cbf176187"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5fc4294cc1447f0e01c752e30652663cbf176187"
+      ],
+      "weights_used": {
+        "5fc4294cc1447f0e01c752e30652663cbf176187": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.408157Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7259e96927f84b173c3824e506f549524d509510"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7259e96927f84b173c3824e506f549524d509510"
+      ],
+      "weights_used": {
+        "7259e96927f84b173c3824e506f549524d509510": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.408157Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "76ef27f03a3985352d5e500dd68d07c4b3db1ba6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "76ef27f03a3985352d5e500dd68d07c4b3db1ba6"
+      ],
+      "weights_used": {
+        "76ef27f03a3985352d5e500dd68d07c4b3db1ba6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.409165Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "da35df8aaac47d7d6fbad8645f2c9db956c9d112"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "da35df8aaac47d7d6fbad8645f2c9db956c9d112"
+      ],
+      "weights_used": {
+        "da35df8aaac47d7d6fbad8645f2c9db956c9d112": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.409165Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7fd565ec29a178f241e2e80105994e5adc24651f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7fd565ec29a178f241e2e80105994e5adc24651f"
+      ],
+      "weights_used": {
+        "7fd565ec29a178f241e2e80105994e5adc24651f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.409165Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

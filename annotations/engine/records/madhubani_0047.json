@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.605302+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0047",
+    "filename": "madhubani_0047.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0047.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mitahli_Painting.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Mitahli Painting",
+    "width": 3547,
+    "height": 1631,
+    "file_size": 4895866,
+    "format": "JPEG",
+    "sha256": "c36b309abab0c5392fdc9d79d30d3c8bde46957066830927e774b6a006f2e89f",
+    "phash": "9a58ec4dde38d924",
+    "ahash": "183c0c1c242c0dff",
+    "dhash": "b1e9d8f949d85d29",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "9362ce170485b2459f5f97ec3703a98bbe134144",
+      "image_id": "madhubani_0047",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Mitahli_Painting.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:149d1e1634b567a32fc771554681e72a",
+      "timestamp": "2026-09-12T12:33:20.058531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d5909894bdb586de164a98229dd6ff4784b454a4",
+      "image_id": "madhubani_0047",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b4ce9395b18249887ec0582c01370f49",
+      "timestamp": "2026-09-12T12:33:20.058531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ce9d6169bac92697b970c8859cb44a346005779f",
+      "image_id": "madhubani_0047",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Mitahli_Painting.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:15c368e25ce7a537e4962e4702c52292",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0d6e43998d220e8a935736cae75afa64cd208751",
+      "image_id": "madhubani_0047",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ab1a1c0a2d2edff74038daa490f1ee2c",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "aeeba6f0cd13a3265f9af0f141a1504e02aa4808",
+      "image_id": "madhubani_0047",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f3a59014cdeaed2d24b2006f7fca9bd4",
+      "timestamp": "2026-09-12T12:33:20.058531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a7c45126a6db8d818b494fccd7356ef3eb1fa8ff",
+      "image_id": "madhubani_0047",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2024); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f6fb0db728d8d8e50cccd9da141d7e0b",
+      "timestamp": "2026-09-12T12:33:20.058531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d07ad81c964f47d3453f703615d1139b796872fc",
+      "image_id": "madhubani_0047",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Mitahli_Painting.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6d635452512e88f4712b7dc20095a06a",
+      "timestamp": "2026-09-12T12:33:20.058531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d07ad81c964f47d3453f703615d1139b796872fc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d07ad81c964f47d3453f703615d1139b796872fc"
+      ],
+      "weights_used": {
+        "d07ad81c964f47d3453f703615d1139b796872fc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9362ce170485b2459f5f97ec3703a98bbe134144"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9362ce170485b2459f5f97ec3703a98bbe134144"
+      ],
+      "weights_used": {
+        "9362ce170485b2459f5f97ec3703a98bbe134144": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d5909894bdb586de164a98229dd6ff4784b454a4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d5909894bdb586de164a98229dd6ff4784b454a4"
+      ],
+      "weights_used": {
+        "d5909894bdb586de164a98229dd6ff4784b454a4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a7c45126a6db8d818b494fccd7356ef3eb1fa8ff"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a7c45126a6db8d818b494fccd7356ef3eb1fa8ff"
+      ],
+      "weights_used": {
+        "a7c45126a6db8d818b494fccd7356ef3eb1fa8ff": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "aeeba6f0cd13a3265f9af0f141a1504e02aa4808"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "aeeba6f0cd13a3265f9af0f141a1504e02aa4808"
+      ],
+      "weights_used": {
+        "aeeba6f0cd13a3265f9af0f141a1504e02aa4808": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ce9d6169bac92697b970c8859cb44a346005779f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ce9d6169bac92697b970c8859cb44a346005779f"
+      ],
+      "weights_used": {
+        "ce9d6169bac92697b970c8859cb44a346005779f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0d6e43998d220e8a935736cae75afa64cd208751"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0d6e43998d220e8a935736cae75afa64cd208751"
+      ],
+      "weights_used": {
+        "0d6e43998d220e8a935736cae75afa64cd208751": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.241496Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

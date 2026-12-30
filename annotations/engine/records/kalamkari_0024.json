@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.728724+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "kalamkari_0024",
+    "filename": "kalamkari_0024.jpg",
+    "local_path": "dataset/kalamkari/kalamkari_0024.jpg",
+    "tradition_id": "kalamkari",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kalamkari_Rumal_MET_DP335160.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Kalamkari Rumal MET DP335160",
+    "width": 3899,
+    "height": 3091,
+    "file_size": 4753147,
+    "format": "JPEG",
+    "sha256": "80eaeb0486837665ffd275ec252d217963fd41f8a509374a9dfa1f65713a4b51",
+    "phash": "e22a8db1b9b78562",
+    "ahash": "ffc0a085e0e2e6ff",
+    "dhash": "5909454d8d044c81",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "149ef8084efc490cad60faf4c870d26fab853760",
+      "image_id": "kalamkari_0024",
+      "field": "claimed_tradition",
+      "value": "kalamkari",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Kalamkari_Rumal_MET_DP335160.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1c0ea956576e4679e74c579705de356a",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3628cc988dcf1303cbc359a4b21c8ee58771123b",
+      "image_id": "kalamkari_0024",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dd8d49e7d172a797eeef22a958ca9370",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ad3ef4ec8ca4d79ce770d07bc0f16126e01b9f7c",
+      "image_id": "kalamkari_0024",
+      "field": "geographic_context",
+      "value": "South India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Kalamkari_Rumal_MET_DP335160.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:248ec58b29aa2aed3604cad2fde06a9d",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    },
+    {
+      "claim_id": "19589b8bbe59af061d37456b76648064b6f501b4",
+      "image_id": "kalamkari_0024",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:38f711d2c0ea55a0629e7a8dd327684f",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f28e83dff053f290007e4b38fd767f5d3218cd0b",
+      "image_id": "kalamkari_0024",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:28e14d324a29efe45873b238cf40d3db",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    },
+    {
+      "claim_id": "33b71e6d3135861b7bada9fe66c3cdef7a0cf803",
+      "image_id": "kalamkari_0024",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1640); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:205188d61e3141b08a614eef55ca6355",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8eae6e634a1728d777abbaa5e1b9dd3c03d55b04",
+      "image_id": "kalamkari_0024",
+      "field": "tradition_id",
+      "value": "kalamkari",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Kalamkari_Rumal_MET_DP335160.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a53c5ceac64ce61bc7ee052cef61d70a",
+      "timestamp": "2026-09-12T12:33:20.080926Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "kalamkari",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8eae6e634a1728d777abbaa5e1b9dd3c03d55b04"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8eae6e634a1728d777abbaa5e1b9dd3c03d55b04"
+      ],
+      "weights_used": {
+        "8eae6e634a1728d777abbaa5e1b9dd3c03d55b04": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "kalamkari",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "149ef8084efc490cad60faf4c870d26fab853760"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "149ef8084efc490cad60faf4c870d26fab853760"
+      ],
+      "weights_used": {
+        "149ef8084efc490cad60faf4c870d26fab853760": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3628cc988dcf1303cbc359a4b21c8ee58771123b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3628cc988dcf1303cbc359a4b21c8ee58771123b"
+      ],
+      "weights_used": {
+        "3628cc988dcf1303cbc359a4b21c8ee58771123b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "33b71e6d3135861b7bada9fe66c3cdef7a0cf803"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "33b71e6d3135861b7bada9fe66c3cdef7a0cf803"
+      ],
+      "weights_used": {
+        "33b71e6d3135861b7bada9fe66c3cdef7a0cf803": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f28e83dff053f290007e4b38fd767f5d3218cd0b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f28e83dff053f290007e4b38fd767f5d3218cd0b"
+      ],
+      "weights_used": {
+        "f28e83dff053f290007e4b38fd767f5d3218cd0b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "South India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ad3ef4ec8ca4d79ce770d07bc0f16126e01b9f7c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ad3ef4ec8ca4d79ce770d07bc0f16126e01b9f7c"
+      ],
+      "weights_used": {
+        "ad3ef4ec8ca4d79ce770d07bc0f16126e01b9f7c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "19589b8bbe59af061d37456b76648064b6f501b4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "19589b8bbe59af061d37456b76648064b6f501b4"
+      ],
+      "weights_used": {
+        "19589b8bbe59af061d37456b76648064b6f501b4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.274795Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

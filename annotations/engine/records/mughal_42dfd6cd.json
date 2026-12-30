@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.101800+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_42dfd6cd",
+    "filename": "mughal_42dfd6cd.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_42dfd6cd.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basawan_-_A_Mughal_and_a_Rajput_Converse_at_Dusk_-_1999.295_-_Harvard_Art_Museums.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-bloc",
+    "width": null,
+    "height": null,
+    "file_size": 190584,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "e47fff68edaf04a87e5e838339660944b63594ab",
+      "image_id": "mughal_42dfd6cd",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Basawan_-_A_Mughal_and_a_Rajput_Converse_at_Dusk_-_1999.295_-_Harvard_Art_Museums.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:71418ca67a4472ab79f5076d931bf235",
+      "timestamp": "2026-09-12T12:33:21.096186Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c0fdda3128513fa8a36f4e8c3b341e36634b7ea8",
+      "image_id": "mughal_42dfd6cd",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:22ed677086e66bc7285f7ebec7f0359f",
+      "timestamp": "2026-09-12T12:33:21.096186Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3ce0d1b118641364489b40464a27f2c0cbae5504",
+      "image_id": "mughal_42dfd6cd",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b81fe221e34e057dfabdd8711252f986",
+      "timestamp": "2026-09-12T12:33:21.096186Z",
+      "notes": null
+    },
+    {
+      "claim_id": "27d81672ada8dffc175d23c815cf4edb746db966",
+      "image_id": "mughal_42dfd6cd",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:190c9dfb908f2d44bc0e57178d840fd8",
+      "timestamp": "2026-09-12T12:33:21.096186Z",
+      "notes": null
+    },
+    {
+      "claim_id": "de1050136fdf8016178eafd2fcc9cddd01ee9c50",
+      "image_id": "mughal_42dfd6cd",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Basawan_-_A_Mughal_and_a_Rajput_Converse_at_Dusk_-_1999.295_-_Harvard_Art_Museums.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:433ba13b498ddc45629d3e3c9d41b28b",
+      "timestamp": "2026-09-12T12:33:21.096186Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "de1050136fdf8016178eafd2fcc9cddd01ee9c50"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "de1050136fdf8016178eafd2fcc9cddd01ee9c50"
+      ],
+      "weights_used": {
+        "de1050136fdf8016178eafd2fcc9cddd01ee9c50": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e47fff68edaf04a87e5e838339660944b63594ab"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e47fff68edaf04a87e5e838339660944b63594ab"
+      ],
+      "weights_used": {
+        "e47fff68edaf04a87e5e838339660944b63594ab": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c0fdda3128513fa8a36f4e8c3b341e36634b7ea8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c0fdda3128513fa8a36f4e8c3b341e36634b7ea8"
+      ],
+      "weights_used": {
+        "c0fdda3128513fa8a36f4e8c3b341e36634b7ea8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "27d81672ada8dffc175d23c815cf4edb746db966"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "27d81672ada8dffc175d23c815cf4edb746db966"
+      ],
+      "weights_used": {
+        "27d81672ada8dffc175d23c815cf4edb746db966": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3ce0d1b118641364489b40464a27f2c0cbae5504"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3ce0d1b118641364489b40464a27f2c0cbae5504"
+      ],
+      "weights_used": {
+        "3ce0d1b118641364489b40464a27f2c0cbae5504": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

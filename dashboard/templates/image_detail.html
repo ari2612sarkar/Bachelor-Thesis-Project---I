@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% from "_field_row.html" import field_row %}
+{% from "_entry_field.html" import entry_field %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+
+<div class="nav-links">
+  {% if prev_id %}<a href="/image/{{ prev_id }}">&larr; Previous</a>{% endif %}
+  <a href="/images">All images</a>
+  {% if next_id %}<a href="/image/{{ next_id }}">Next &rarr;</a>{% endif %}
+</div>
+
+<div class="artwork-hero">
+  {% if media_url %}
+    <img src="{{ media_url }}" alt="{{ title }}">
+  {% endif %}
+  <div class="artwork-meta">
+    <h1>{{ title }}</h1>
+    <div class="subtitle">{{ image_id }}</div>
+
+    <div class="field-row">
+      <div class="label">Tradition (catalogue filing)</div>
+      <div class="value-wrap"><span class="value">{{ identity.tradition_id or '—' }}</span></div>
+    </div>
+    {{ field_row(tradition_row, image_id) }}
+    {{ field_row(claimed_tradition_row, image_id) }}
+    <div class="field-row">
+      <div class="label">Artist</div>
+      <div class="value-wrap"><span class="value">
+        {{ identity.artist_id if identity.artist_id and identity.artist_id != 'unknown' else 'Unattributed' }}
+      </span></div>
+    </div>
+    <div class="field-row">
+      <div class="label">Source</div>
+      <div class="value-wrap"><span class="value">
+        {% if identity.source_url %}<a href="{{ identity.source_url }}" target="_blank" rel="noopener">{{ identity.source or identity.museum or 'link' }}</a>
+        {% else %}{{ identity.source or identity.museum or '—' }}{% endif %}
+      </span></div>
+    </div>
+    <div class="field-row">
+      <div class="label">Dimensions</div>
+      <div class="value-wrap"><span class="value">
+        {% if identity.width and identity.height %}{{ identity.width }} &times; {{ identity.height }} px{% else %}—{% endif %}
+      </span></div>
+    </div>
+
+    <div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap;">
+      <span class="badge {{ 'status-conflict' if conflict_fields else 'status-accepted' }}">
+        {{ conflict_fields|length }} conflict{{ 's' if conflict_fields|length != 1 else '' }}
+      </span>
+      <span class="badge {{ 'status-review' if unresolved_fields else 'status-accepted' }}">
+        {{ unresolved_fields|length }} field{{ 's' if unresolved_fields|length != 1 else '' }} awaiting resolution
+      </span>
+      <span class="badge status-unknown">{{ counts.claims }} claims &middot; {{ counts.fields_resolved }} fields resolved</span>
+    </div>
+  </div>
+</div>
+
+<div class="section-nav">
+  {% for sec in sections %}
+  <a href="#sec-{{ loop.index }}">{{ sec.heading }}</a>
+  {% endfor %}
+  <a href="#provenance-note">About provenance</a>
+</div>
+
+{% for sec in sections %}
+<div class="card" id="sec-{{ loop.index }}">
+  <h2>{{ sec.heading }}{% if not sec.any_available %} <small>&middot; not available for this image</small>{% endif %}</h2>
+  {% for row in sec.rows %}
+    {{ field_row(row, image_id) }}
+  {% endfor %}
+  {% if sec.entries %}
+    {% for ef in sec.entries %}
+      {{ entry_field(ef, image_id) }}
+    {% endfor %}
+  {% endif %}
+</div>
+{% endfor %}
+
+<div class="card" id="provenance-note">
+  <h2>About provenance and confidence</h2>
+  <p style="font-size:.9rem; color:var(--ink-soft);">
+    Every value above was produced by the annotation engine's resolver from one or more
+    raw claims (metadata records, deterministic pixel measurements, model output, or
+    human review) -- this page never computes a value, a status, or a confidence score
+    itself. Expand &ldquo;Provenance &amp; confidence&rdquo; under any field to see the
+    resolution method and reason, then follow &ldquo;View raw claims&rdquo; for the full
+    supporting and dissenting evidence. Gender presentation, age group, and gender-role
+    interpretation are governed by a standing policy that never lets them resolve above
+    <em>Review</em> automatically, however well corroborated -- a human always confirms
+    them before they are treated as settled. &ldquo;Authenticity signal&rdquo; is an
+    analytical measure of visual consistency with the claimed tradition; it is not, and is
+    never presented as, proof that an object is genuine.
+  </p>
+  {% if capability_gates %}
+  <h3 style="font-size:.85rem; margin-top:14px;">Fields the corpus cannot currently support</h3>
+  <ul style="font-size:.82rem; color:var(--ink-soft);">
+    {% for field, gate in capability_gates.items() %}
+      {% if not gate.met %}<li><strong>{{ field|humanize }}</strong>: {{ gate.detail }}</li>{% endif %}
+    {% endfor %}
+  </ul>
+  {% endif %}
+</div>
+
+{% endblock %}

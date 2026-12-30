@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.963764+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_869b6adc",
+    "filename": "mughal_869b6adc.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_869b6adc.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Homme_de_profil_au_jama_vert.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Homme de profil au jama vert",
+    "width": null,
+    "height": null,
+    "file_size": 333117,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "3a3bfb7885ccd35024011b7b646ff0e1bb4567f2",
+      "image_id": "mughal_869b6adc",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Homme_de_profil_au_jama_vert.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:84019905ffba86ce0490f710eca5432c",
+      "timestamp": "2026-09-12T12:33:21.017479Z",
+      "notes": null
+    },
+    {
+      "claim_id": "48c2929ce4891785ef9267bba8d42482c3361220",
+      "image_id": "mughal_869b6adc",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:05f871ad5a1c2fc9ea18058b2d382553",
+      "timestamp": "2026-09-12T12:33:21.017479Z",
+      "notes": null
+    },
+    {
+      "claim_id": "da11e741bf60091b234ba063159b4bf2423d2c1e",
+      "image_id": "mughal_869b6adc",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:50ab4ed6a442aa4e6b092b040c81d94e",
+      "timestamp": "2026-09-12T12:33:21.017479Z",
+      "notes": null
+    },
+    {
+      "claim_id": "870dce85c7bae1b73c5296f684a99b43d359d8c4",
+      "image_id": "mughal_869b6adc",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9858c64259d9698972784a23bed504d2",
+      "timestamp": "2026-09-12T12:33:21.017479Z",
+      "notes": null
+    },
+    {
+      "claim_id": "94af9705c3829fcf557ab0f90572377438cb8f5c",
+      "image_id": "mughal_869b6adc",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Homme_de_profil_au_jama_vert.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a00309a7c740a9cb3e66295e58c7fe72",
+      "timestamp": "2026-09-12T12:33:21.017479Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "94af9705c3829fcf557ab0f90572377438cb8f5c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "94af9705c3829fcf557ab0f90572377438cb8f5c"
+      ],
+      "weights_used": {
+        "94af9705c3829fcf557ab0f90572377438cb8f5c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3a3bfb7885ccd35024011b7b646ff0e1bb4567f2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3a3bfb7885ccd35024011b7b646ff0e1bb4567f2"
+      ],
+      "weights_used": {
+        "3a3bfb7885ccd35024011b7b646ff0e1bb4567f2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "48c2929ce4891785ef9267bba8d42482c3361220"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "48c2929ce4891785ef9267bba8d42482c3361220"
+      ],
+      "weights_used": {
+        "48c2929ce4891785ef9267bba8d42482c3361220": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "870dce85c7bae1b73c5296f684a99b43d359d8c4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "870dce85c7bae1b73c5296f684a99b43d359d8c4"
+      ],
+      "weights_used": {
+        "870dce85c7bae1b73c5296f684a99b43d359d8c4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "da11e741bf60091b234ba063159b4bf2423d2c1e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "da11e741bf60091b234ba063159b4bf2423d2c1e"
+      ],
+      "weights_used": {
+        "da11e741bf60091b234ba063159b4bf2423d2c1e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

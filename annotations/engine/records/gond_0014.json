@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.631412+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0014",
+    "filename": "gond_0014.jpg",
+    "local_path": "dataset/gond/modern/gond_0014.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_art_-peacock.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "title": "Gond art -peacock",
+    "width": 3456,
+    "height": 4608,
+    "file_size": 6167006,
+    "format": "JPEG",
+    "sha256": "26f27b22694130a35ba4349b8557bce7383def90d3b15175432ca31eb66cb9bb",
+    "phash": "d7c129b22e6d3478",
+    "ahash": "007c7e7ee6e6a000",
+    "dhash": "58ccd4c4cccc5804",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "fad200df90555e0c5fc8637ed44af593339da4c9",
+      "image_id": "gond_0014",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_-peacock.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a87ed99f7f7318e2d37538a048b7c23a",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "54cea05cd9e50be35a8c2c1da1bf2c9443077a79",
+      "image_id": "gond_0014",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1481400ead97dc0413661e7c4e6a7dee",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ce968133248421fb55e968a2b407914ca6e565df",
+      "image_id": "gond_0014",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_-peacock.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:269ba186b6384102c79f757ffe136812",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d2e3ec5bfaa38dc1ae2d25d4197939fdaecf2d55",
+      "image_id": "gond_0014",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9010d5e1397c02bf2aeb9f79d2eca52f",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b9f1172abd8f350072eec34964cd42d22bc5cfc5",
+      "image_id": "gond_0014",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:70d45fff1d3b250164c0fb9330a5667e",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f02c5b5deb15d7cc70d458b9440a6fff06d72e85",
+      "image_id": "gond_0014",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2024); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6fdec7256c841c1bc7c1fbb0bc3db116",
+      "timestamp": "2026-09-12T12:33:20.064041Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ae0f2d331cc847fc756b27b5fc8fe4e6b134c1f7",
+      "image_id": "gond_0014",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_art_-peacock.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9916bf1a4a00fc2281b11ce325790a9e",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ae0f2d331cc847fc756b27b5fc8fe4e6b134c1f7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ae0f2d331cc847fc756b27b5fc8fe4e6b134c1f7"
+      ],
+      "weights_used": {
+        "ae0f2d331cc847fc756b27b5fc8fe4e6b134c1f7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fad200df90555e0c5fc8637ed44af593339da4c9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fad200df90555e0c5fc8637ed44af593339da4c9"
+      ],
+      "weights_used": {
+        "fad200df90555e0c5fc8637ed44af593339da4c9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "54cea05cd9e50be35a8c2c1da1bf2c9443077a79"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "54cea05cd9e50be35a8c2c1da1bf2c9443077a79"
+      ],
+      "weights_used": {
+        "54cea05cd9e50be35a8c2c1da1bf2c9443077a79": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f02c5b5deb15d7cc70d458b9440a6fff06d72e85"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f02c5b5deb15d7cc70d458b9440a6fff06d72e85"
+      ],
+      "weights_used": {
+        "f02c5b5deb15d7cc70d458b9440a6fff06d72e85": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b9f1172abd8f350072eec34964cd42d22bc5cfc5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b9f1172abd8f350072eec34964cd42d22bc5cfc5"
+      ],
+      "weights_used": {
+        "b9f1172abd8f350072eec34964cd42d22bc5cfc5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ce968133248421fb55e968a2b407914ca6e565df"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ce968133248421fb55e968a2b407914ca6e565df"
+      ],
+      "weights_used": {
+        "ce968133248421fb55e968a2b407914ca6e565df": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d2e3ec5bfaa38dc1ae2d25d4197939fdaecf2d55"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d2e3ec5bfaa38dc1ae2d25d4197939fdaecf2d55"
+      ],
+      "weights_used": {
+        "d2e3ec5bfaa38dc1ae2d25d4197939fdaecf2d55": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.248495Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

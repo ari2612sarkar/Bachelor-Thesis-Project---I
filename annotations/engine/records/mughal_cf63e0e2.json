@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.941634+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_cf63e0e2",
+    "filename": "mughal_cf63e0e2.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_cf63e0e2.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Official Museum API",
+    "source_url": "https://www.metmuseum.org/art/collection/search/38012",
+    "museum": "Metropolitan Museum of Art",
+    "collection": null,
+    "license": "Public Domain (CC0)",
+    "title": "Melancholy Courtesan",
+    "width": null,
+    "height": null,
+    "file_size": 3136722,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "6d71db70475e53275fbd96cddfe7c1c65abc35f0",
+      "image_id": "mughal_cf63e0e2",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://www.metmuseum.org/art/collection/search/38012",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:729cd13e292ddcc12ce6eb28cb0d249c",
+      "timestamp": "2026-09-12T12:33:21.005808Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4813ab9909b3c79665b731372257f04b2b82ff4b",
+      "image_id": "mughal_cf63e0e2",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:66c63f24e18ef086c29cdda28ee1c3c0",
+      "timestamp": "2026-09-12T12:33:21.005808Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5607fc455ab3a5e8ad5e511cbe90d8f33305a8eb",
+      "image_id": "mughal_cf63e0e2",
+      "field": "geographic_context",
+      "value": "India (Rajasthan, Bundi, or Kota [?])",
+      "confidence": null,
+      "evidence": "region recorded by unknown source record https://www.metmuseum.org/art/collection/search/38012",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9f50e57ed784dbd21800dea04bafc41a",
+      "timestamp": "2026-09-12T12:33:21.005808Z",
+      "notes": null
+    },
+    {
+      "claim_id": "941aff13240cbd53a3ef424245cb4670037bbdba",
+      "image_id": "mughal_cf63e0e2",
+      "field": "provenance_strength",
+      "value": "strong",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'high' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:91629f532aa1dd728c185b5ec8a0df09",
+      "timestamp": "2026-09-12T12:33:21.005808Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0fa9d768572ec6013815bf570868b16853869fbd",
+      "image_id": "mughal_cf63e0e2",
+      "field": "source_context",
+      "value": "museum-collection",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0f1ca5282c6745fba05dd9a82c47b882",
+      "timestamp": "2026-09-12T12:33:21.005808Z",
+      "notes": null
+    },
+    {
+      "claim_id": "57cfa347d5fa8301fc724fe18d399e30e52608a8",
+      "image_id": "mughal_cf63e0e2",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://www.metmuseum.org/art/collection/search/38012",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f02b0460643b93b750e0ad2b33389632",
+      "timestamp": "2026-09-12T12:33:21.005808Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "57cfa347d5fa8301fc724fe18d399e30e52608a8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "57cfa347d5fa8301fc724fe18d399e30e52608a8"
+      ],
+      "weights_used": {
+        "57cfa347d5fa8301fc724fe18d399e30e52608a8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6d71db70475e53275fbd96cddfe7c1c65abc35f0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6d71db70475e53275fbd96cddfe7c1c65abc35f0"
+      ],
+      "weights_used": {
+        "6d71db70475e53275fbd96cddfe7c1c65abc35f0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4813ab9909b3c79665b731372257f04b2b82ff4b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4813ab9909b3c79665b731372257f04b2b82ff4b"
+      ],
+      "weights_used": {
+        "4813ab9909b3c79665b731372257f04b2b82ff4b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "museum-collection",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0fa9d768572ec6013815bf570868b16853869fbd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0fa9d768572ec6013815bf570868b16853869fbd"
+      ],
+      "weights_used": {
+        "0fa9d768572ec6013815bf570868b16853869fbd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "India (Rajasthan, Bundi, or Kota [?])",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5607fc455ab3a5e8ad5e511cbe90d8f33305a8eb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5607fc455ab3a5e8ad5e511cbe90d8f33305a8eb"
+      ],
+      "weights_used": {
+        "5607fc455ab3a5e8ad5e511cbe90d8f33305a8eb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "strong",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "941aff13240cbd53a3ef424245cb4670037bbdba"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "941aff13240cbd53a3ef424245cb4670037bbdba"
+      ],
+      "weights_used": {
+        "941aff13240cbd53a3ef424245cb4670037bbdba": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

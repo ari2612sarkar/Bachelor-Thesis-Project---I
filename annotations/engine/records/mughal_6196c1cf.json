@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.094774+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_6196c1cf",
+    "filename": "mughal_6196c1cf.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_6196c1cf.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:An_elderly_woman,_Bibi_Juliyana_(Juliana_Dias_da_Costa),_a_former_attendant_of_the_Mughal_Emperors,_Mughal,_circa_1730-50.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "An elderly woman, Bibi Juliyana (Juliana Dias da Costa), a former attendant of the Mughal Emperors, ",
+    "width": null,
+    "height": null,
+    "file_size": 936449,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "989abc2fa92df1123a149356cc088d028356c453",
+      "image_id": "mughal_6196c1cf",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:An_elderly_woman,_Bibi_Juliyana_(Juliana_Dias_da_Costa),_a_former_attendant_of_the_Mughal_Emperors,_Mughal,_circa_1730-50.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ebc74572c153f6f568b5d98c5877227b",
+      "timestamp": "2026-09-12T12:33:21.090177Z",
+      "notes": null
+    },
+    {
+      "claim_id": "31fefdaf11a51937e5c8e99a6979244c92ab4e8e",
+      "image_id": "mughal_6196c1cf",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:81dd0179a184659c1f35f9828a3b6286",
+      "timestamp": "2026-09-12T12:33:21.090177Z",
+      "notes": null
+    },
+    {
+      "claim_id": "02735df524c52471aa4a101f6a3e7ab4764d79b4",
+      "image_id": "mughal_6196c1cf",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0aabc54e2b0cba85162abd3e3c7353a5",
+      "timestamp": "2026-09-12T12:33:21.090177Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2f3f75508ebb7aed252a7ca8d15373733475e4a2",
+      "image_id": "mughal_6196c1cf",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2ea11b1b72a7313755f34f92a46122ff",
+      "timestamp": "2026-09-12T12:33:21.090177Z",
+      "notes": null
+    },
+    {
+      "claim_id": "aa19e50bafac471759131f6d1aff4030bea0fec9",
+      "image_id": "mughal_6196c1cf",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:An_elderly_woman,_Bibi_Juliyana_(Juliana_Dias_da_Costa),_a_former_attendant_of_the_Mughal_Emperors,_Mughal,_circa_1730-50.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d6eb3949a68995d7591ed49b7b027a23",
+      "timestamp": "2026-09-12T12:33:21.090177Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "aa19e50bafac471759131f6d1aff4030bea0fec9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "aa19e50bafac471759131f6d1aff4030bea0fec9"
+      ],
+      "weights_used": {
+        "aa19e50bafac471759131f6d1aff4030bea0fec9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "989abc2fa92df1123a149356cc088d028356c453"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "989abc2fa92df1123a149356cc088d028356c453"
+      ],
+      "weights_used": {
+        "989abc2fa92df1123a149356cc088d028356c453": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "31fefdaf11a51937e5c8e99a6979244c92ab4e8e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "31fefdaf11a51937e5c8e99a6979244c92ab4e8e"
+      ],
+      "weights_used": {
+        "31fefdaf11a51937e5c8e99a6979244c92ab4e8e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2f3f75508ebb7aed252a7ca8d15373733475e4a2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2f3f75508ebb7aed252a7ca8d15373733475e4a2"
+      ],
+      "weights_used": {
+        "2f3f75508ebb7aed252a7ca8d15373733475e4a2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "02735df524c52471aa4a101f6a3e7ab4764d79b4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "02735df524c52471aa4a101f6a3e7ab4764d79b4"
+      ],
+      "weights_used": {
+        "02735df524c52471aa4a101f6a3e7ab4764d79b4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

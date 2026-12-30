@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.184978+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_36c87fd4",
+    "filename": "mughal_36c87fd4.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_36c87fd4.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mughal_Family_Tree.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Mughal Family Tree",
+    "width": null,
+    "height": null,
+    "file_size": 544310,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "60121397f927ea496d064427e8338b39c991822e",
+      "image_id": "mughal_36c87fd4",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Mughal_Family_Tree.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f8ec7fc866347e0402382e599a16b5cf",
+      "timestamp": "2026-09-12T12:33:21.146584Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ab1e6b2c9ba60946ddf6bac5da57fe1be68c48f6",
+      "image_id": "mughal_36c87fd4",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5ca603c279f757875b0588b6bcb72c88",
+      "timestamp": "2026-09-12T12:33:21.146584Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d12cae47a3ce9d2e5fd88d6412313fea38052e1a",
+      "image_id": "mughal_36c87fd4",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:07675a053f81f4674b55b4b80a257bbe",
+      "timestamp": "2026-09-12T12:33:21.146584Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c3c236016e43b5440995db0d03c3d0dbc853524f",
+      "image_id": "mughal_36c87fd4",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c81f786112e932e4da911cf62a13f2a2",
+      "timestamp": "2026-09-12T12:33:21.146584Z",
+      "notes": null
+    },
+    {
+      "claim_id": "68d142f002ac7c8a347953553ada20c7940ebc08",
+      "image_id": "mughal_36c87fd4",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2015); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:185de98d41b33bf5b2464605f77402b6",
+      "timestamp": "2026-09-12T12:33:21.146584Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8091d98860d26ab069cb5126662511ae677e8194",
+      "image_id": "mughal_36c87fd4",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Mughal_Family_Tree.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:606289f1228f71b05c3525caeaae1d8a",
+      "timestamp": "2026-09-12T12:33:21.146584Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8091d98860d26ab069cb5126662511ae677e8194"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8091d98860d26ab069cb5126662511ae677e8194"
+      ],
+      "weights_used": {
+        "8091d98860d26ab069cb5126662511ae677e8194": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.413165Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "60121397f927ea496d064427e8338b39c991822e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "60121397f927ea496d064427e8338b39c991822e"
+      ],
+      "weights_used": {
+        "60121397f927ea496d064427e8338b39c991822e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.413165Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ab1e6b2c9ba60946ddf6bac5da57fe1be68c48f6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ab1e6b2c9ba60946ddf6bac5da57fe1be68c48f6"
+      ],
+      "weights_used": {
+        "ab1e6b2c9ba60946ddf6bac5da57fe1be68c48f6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.413165Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "68d142f002ac7c8a347953553ada20c7940ebc08"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "68d142f002ac7c8a347953553ada20c7940ebc08"
+      ],
+      "weights_used": {
+        "68d142f002ac7c8a347953553ada20c7940ebc08": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.413165Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c3c236016e43b5440995db0d03c3d0dbc853524f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c3c236016e43b5440995db0d03c3d0dbc853524f"
+      ],
+      "weights_used": {
+        "c3c236016e43b5440995db0d03c3d0dbc853524f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.413165Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d12cae47a3ce9d2e5fd88d6412313fea38052e1a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d12cae47a3ce9d2e5fd88d6412313fea38052e1a"
+      ],
+      "weights_used": {
+        "d12cae47a3ce9d2e5fd88d6412313fea38052e1a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.413165Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

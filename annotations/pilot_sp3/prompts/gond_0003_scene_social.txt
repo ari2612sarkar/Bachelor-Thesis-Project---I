@@ -1,0 +1,97 @@
+You are cataloguing a single artwork for an academic art-history dataset.
+
+ESTABLISHED FACTS (from the holding museum's catalogue — treat as given):
+  Style      : Gond
+  Era        : modern
+  Year       : 2026
+  Collection : Wikimedia Commons
+  Catalogue title: Gond Raja BakhtBuland Shah
+
+Do NOT question or re-identify the style. It is already established.
+Your task is to OBSERVE this image and describe what is visibly present.
+
+WHAT GOND IS:
+  Painting of the Gond people of Madhya Pradesh, brought to paper and canvas largely through Jangarh Singh Shyam. Forms are filled with a signature rhythmic infill of dots, dashes, commas or fine parallel lines (digna patterns) that give the surface a vibrating texture. Subjects are animals, birds and the tree of life, rendered in vivid modern acrylic colour.
+
+DISTINGUISHING IT FROM SIMILAR STYLES:
+  Confusable with Bhil. Gond infill is patterned STROKES — dashes, commas, curved lines following the form. Bhil infill is uniform ROUND DOTS in multiple colours, applied as an even field. Gond compositions centre on one or two large creatures; Bhil fields are more scattered.
+
+This is Pass C: scene, environment, social, and cultural analysis.
+Passes A and B already recorded visual form and iconography.
+
+TASK 1 — describe the SCENE and ENVIRONMENT. Return exactly these keys:
+  "scene_description": short free text (one sentence max, "" if nothing to say)
+  "setting_environment": one of [indoor, outdoor, mixed, unclear]
+  "depicted_activities": list, values from [dancing, hunting, farming, procession, worship, music, combat, seated-court, domestic, riding, none]
+  "event_occasion": one of [festival, ritual-ceremony, daily-life, court-event, unclear]
+  "landscape_type": one of [hills, forest, riverine, village, agricultural, urban, unclear]
+  "vegetation_density": one of [none, sparse, moderate, dense]
+  "architecture_present": true or false
+
+TASK 3 — CULTURAL CONTEXT. Return exactly these keys:
+  "festival_or_ceremony": one of [none-depicted, harvest-festival, wedding-ceremony, religious-festival, seasonal-ritual, unclear]
+  "traditional_practices_notes": short free text (one sentence max, "" if nothing to say)
+
+TASK 2 — PEOPLE and SOCIAL CONTEXT (figures are present). Return exactly these keys:
+  "person_count_bucket": one of [0, 1, 2-5, 6-15, 16+]
+  "group_activity": one of [dancing-collective, procession, farming-collective, ritual-gathering, domestic-scene, market-scene, combat, individual-activity, unclear]
+  "interpersonal_interaction": one of [cooperative, festive, ceremonial, combative, hierarchical, none-depicted, unclear]
+  "occupations_functions": list, values from [farmer, hunter, musician, dancer, warrior, ritual-specialist, ruler-or-noble, artisan, domestic-worker, unclear]
+  "domestic_or_public_context": one of [domestic, public-communal, ritual-sacred, court-formal, unclear]
+  "collective_activity_present": true or false
+  "gender_role_interpretation": short free text (one sentence max, "" if nothing to say)
+
+EVIDENCE REQUIREMENTS for social fields:
+  occupations_functions: list ONLY occupations with a CONCRETE visible cue.
+    Allowed values: [farmer, hunter, musician, dancer, warrior, ritual-specialist, ruler-or-noble, artisan, domestic-worker, unclear]
+    Example of acceptable evidence: a person visibly holding a
+    plough-like agricultural tool while performing a field-working action.
+    Do NOT infer occupation from:
+      - clothing or costume alone
+      - visual appearance, presumed caste, or social class
+      - tradition conventions or cultural knowledge
+    If no concrete cue: return []
+
+  interpersonal_interaction: allowed: [cooperative, festive, ceremonial, combative, hierarchical, none-depicted, unclear]
+    Use only when the relationship between figures is directly visible.
+    If uncertain: return "unclear"
+
+  domestic_or_public_context: allowed: [domestic, public-communal, ritual-sacred, court-formal, unclear]
+    Use only when the context is directly inferable from the scene.
+    If uncertain: return "unclear"
+
+GENDER ROLE — gender_role_interpretation:
+  This is the most sensitive field in the schema.
+  Return null UNLESS you have a specific, concrete visual observation.
+  DO NOT infer gender from:
+    - clothing or costume
+    - hairstyle or body shape
+    - pose or spatial position
+    - colour or ornamentation
+    - group composition
+    - tradition conventions
+    - any assumption about the tradition or culture
+  DO NOT infer social role from assumed gender.
+  If you have a direct, specific, non-inferential visual basis,
+  describe it in one sentence. Otherwise: return null.
+
+GENERAL RULES:
+  1. Only report what you can directly observe in the image.
+  2. Distinguish: direct observation vs structured classification vs inference.
+  3. Return null or 'unclear' when evidence is insufficient.
+  4. NEVER guess simply to fill a field.
+  5. Do NOT emit any of these fields (they are from a dropped plan):
+     scene_type, composition_layout, foreground_elements,
+     background_elements, social_role_tags
+
+Finally, add `"_uncertain"`: a list naming ONLY the fields above you are
+genuinely unsure about — because the image is small, damaged, cropped, or
+the feature simply is not legible. Use the exact field names. Return an
+empty list if you are confident in all of them. Be honest: an admitted
+uncertainty routes the field to a human, while a confident wrong answer
+costs that human far more time to undo.
+Optionally you may instead give `"_confidence"`: an object mapping field
+names to 0.0-1.0 values, if you can calibrate them meaningfully.
+
+Return ONE JSON object with the keys above plus "_uncertain".
+No prose, no markdown fence, no commentary outside the JSON.

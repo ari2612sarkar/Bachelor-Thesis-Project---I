@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.007239+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_0a644902",
+    "filename": "mughal_0a644902.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_0a644902.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shah_Abbas_Receiving_Khan_Alam_in_1618,_Mughal_period,_18th-19th_century.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Shah Abbas Receiving Khan Alam in 1618, Mughal period, 18th-19th century",
+    "width": null,
+    "height": null,
+    "file_size": 171443,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "016620dcf2618c9542401d8e3e1e69a4bfe9afa2",
+      "image_id": "mughal_0a644902",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Shah_Abbas_Receiving_Khan_Alam_in_1618,_Mughal_period,_18th-19th_century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0de90ab2addf5364e84b236a69fba95d",
+      "timestamp": "2026-09-12T12:33:21.038084Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9b08ce01949953816395cfa54eb909fb151fd995",
+      "image_id": "mughal_0a644902",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:08b258cea95525d0fed19d80fca0d125",
+      "timestamp": "2026-09-12T12:33:21.038084Z",
+      "notes": null
+    },
+    {
+      "claim_id": "773440d0271949251de067bb829ebe6d9a08466c",
+      "image_id": "mughal_0a644902",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c48cf96e02e33c6793353c6b2e6392c9",
+      "timestamp": "2026-09-12T12:33:21.038084Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5657a0b4e88084622ca3653291beebfd0d35090c",
+      "image_id": "mughal_0a644902",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fa33a12905b4c0a96a37164e9ebfa25a",
+      "timestamp": "2026-09-12T12:33:21.038084Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ca455f02ae3575c1fbaae7d64637292ee6bb9779",
+      "image_id": "mughal_0a644902",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Shah_Abbas_Receiving_Khan_Alam_in_1618,_Mughal_period,_18th-19th_century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5a7a33842fb0f09088f051431a69e241",
+      "timestamp": "2026-09-12T12:33:21.038084Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ca455f02ae3575c1fbaae7d64637292ee6bb9779"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ca455f02ae3575c1fbaae7d64637292ee6bb9779"
+      ],
+      "weights_used": {
+        "ca455f02ae3575c1fbaae7d64637292ee6bb9779": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.365854Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "016620dcf2618c9542401d8e3e1e69a4bfe9afa2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "016620dcf2618c9542401d8e3e1e69a4bfe9afa2"
+      ],
+      "weights_used": {
+        "016620dcf2618c9542401d8e3e1e69a4bfe9afa2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.365854Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9b08ce01949953816395cfa54eb909fb151fd995"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9b08ce01949953816395cfa54eb909fb151fd995"
+      ],
+      "weights_used": {
+        "9b08ce01949953816395cfa54eb909fb151fd995": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.365854Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5657a0b4e88084622ca3653291beebfd0d35090c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5657a0b4e88084622ca3653291beebfd0d35090c"
+      ],
+      "weights_used": {
+        "5657a0b4e88084622ca3653291beebfd0d35090c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.365854Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "773440d0271949251de067bb829ebe6d9a08466c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "773440d0271949251de067bb829ebe6d9a08466c"
+      ],
+      "weights_used": {
+        "773440d0271949251de067bb829ebe6d9a08466c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.365854Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.788556+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "cheriyal_0001",
+    "filename": "cheriyal_0001.jpg",
+    "local_path": "dataset/cheriyal/cheriyal_0001.jpg",
+    "tradition_id": "cheriyal",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cheriyal_painting_-_toddy_tappers.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "title": "Cheriyal painting - toddy tappers",
+    "width": 1808,
+    "height": 3264,
+    "file_size": 1613375,
+    "format": "JPEG",
+    "sha256": "2a5b2fc433d41c2991492c61364d9c6632f81d587927a4b2ed26ec9bfc014d1b",
+    "phash": "d7d55dd66320960a",
+    "ahash": "80bcfef3fefe8000",
+    "dhash": "30307046682c3049",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8a22ea06db332cba5b681f0821171e4748dbd548",
+      "image_id": "cheriyal_0001",
+      "field": "claimed_tradition",
+      "value": "cheriyal",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Cheriyal_painting_-_toddy_tappers.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:79e7565184abd628cf5b444b9dc2108c",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9bf08a922ce3a173d67141058c829fd9f28ff53c",
+      "image_id": "cheriyal_0001",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0af6364a78abd958d864137dcddfde59",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c6bf03eeb6cbac3006487d931bc52b79ff8253d2",
+      "image_id": "cheriyal_0001",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#adac8d",
+          "name": "skin-tan",
+          "coverage_pct": 24.29
+        },
+        {
+          "hex": "#958d76",
+          "name": "grey",
+          "coverage_pct": 22.51
+        },
+        {
+          "hex": "#9e6d61",
+          "name": "terracotta",
+          "coverage_pct": 21.1
+        },
+        {
+          "hex": "#7d504a",
+          "name": "brown-earth",
+          "coverage_pct": 17.88
+        },
+        {
+          "hex": "#6d705f",
+          "name": "green",
+          "coverage_pct": 14.22
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:190522b14ecc774e896e29245d6fdda9",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "39df5bb57e9b402d09237a2dfed34cc01e8c33bc",
+      "image_id": "cheriyal_0001",
+      "field": "geographic_context",
+      "value": "South India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Cheriyal_painting_-_toddy_tappers.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6511957b377efd1d9ffde96087f7b295",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7e5189cb2f4f5ba01448870eb82a61670dc8abef",
+      "image_id": "cheriyal_0001",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ac3c21ec1ba02322f9e2f6bc88309730",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f601cd64b29306a9fb0aae83dbc9f606d2b6fc43",
+      "image_id": "cheriyal_0001",
+      "field": "saturation",
+      "value": 0.3041,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6e00b98b4133a9b68cb4b347cdec9e3d",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "4f9a45149fefb124162a6c6fb25dcdf5f9991e8d",
+      "image_id": "cheriyal_0001",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a58b20692b98ebd91fa5bb72e6f6d895",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8b052103e8866e2b6f2339130c472bbd7ec94c9a",
+      "image_id": "cheriyal_0001",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2013); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9db6c4d9c5e9b0b1017e8a06351cb7c2",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5f8bb296ce47f91bfbb9b663255202232784a0a9",
+      "image_id": "cheriyal_0001",
+      "field": "tradition_id",
+      "value": "cheriyal",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Cheriyal_painting_-_toddy_tappers.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5fa6074c439ba2b67157842d3420d678",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "cheriyal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5f8bb296ce47f91bfbb9b663255202232784a0a9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5f8bb296ce47f91bfbb9b663255202232784a0a9"
+      ],
+      "weights_used": {
+        "5f8bb296ce47f91bfbb9b663255202232784a0a9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "cheriyal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8a22ea06db332cba5b681f0821171e4748dbd548"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8a22ea06db332cba5b681f0821171e4748dbd548"
+      ],
+      "weights_used": {
+        "8a22ea06db332cba5b681f0821171e4748dbd548": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9bf08a922ce3a173d67141058c829fd9f28ff53c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9bf08a922ce3a173d67141058c829fd9f28ff53c"
+      ],
+      "weights_used": {
+        "9bf08a922ce3a173d67141058c829fd9f28ff53c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8b052103e8866e2b6f2339130c472bbd7ec94c9a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8b052103e8866e2b6f2339130c472bbd7ec94c9a"
+      ],
+      "weights_used": {
+        "8b052103e8866e2b6f2339130c472bbd7ec94c9a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4f9a45149fefb124162a6c6fb25dcdf5f9991e8d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4f9a45149fefb124162a6c6fb25dcdf5f9991e8d"
+      ],
+      "weights_used": {
+        "4f9a45149fefb124162a6c6fb25dcdf5f9991e8d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "South India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "39df5bb57e9b402d09237a2dfed34cc01e8c33bc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "39df5bb57e9b402d09237a2dfed34cc01e8c33bc"
+      ],
+      "weights_used": {
+        "39df5bb57e9b402d09237a2dfed34cc01e8c33bc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7e5189cb2f4f5ba01448870eb82a61670dc8abef"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7e5189cb2f4f5ba01448870eb82a61670dc8abef"
+      ],
+      "weights_used": {
+        "7e5189cb2f4f5ba01448870eb82a61670dc8abef": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#adac8d",
+          "name": "skin-tan",
+          "coverage_pct": 24.29
+        },
+        {
+          "hex": "#958d76",
+          "name": "grey",
+          "coverage_pct": 22.51
+        },
+        {
+          "hex": "#9e6d61",
+          "name": "terracotta",
+          "coverage_pct": 21.1
+        },
+        {
+          "hex": "#7d504a",
+          "name": "brown-earth",
+          "coverage_pct": 17.88
+        },
+        {
+          "hex": "#6d705f",
+          "name": "green",
+          "coverage_pct": 14.22
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "c6bf03eeb6cbac3006487d931bc52b79ff8253d2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c6bf03eeb6cbac3006487d931bc52b79ff8253d2"
+      ],
+      "weights_used": {
+        "c6bf03eeb6cbac3006487d931bc52b79ff8253d2": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.3041,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "f601cd64b29306a9fb0aae83dbc9f606d2b6fc43"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f601cd64b29306a9fb0aae83dbc9f606d2b6fc43"
+      ],
+      "weights_used": {
+        "f601cd64b29306a9fb0aae83dbc9f606d2b6fc43": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

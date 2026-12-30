@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.055270+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_17e2677d",
+    "filename": "mughal_17e2677d.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_17e2677d.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Prince_seated_conversing_with_two_courtiers_on_a_terrace_(6124544423).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Prince seated conversing with two courtiers on a terrace (6124544423)",
+    "width": null,
+    "height": null,
+    "file_size": 577105,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "269b699eacf0af0c6bb68c1c0968f88696078670",
+      "image_id": "mughal_17e2677d",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Prince_seated_conversing_with_two_courtiers_on_a_terrace_(6124544423).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c1505edba44ccd60622adc2e23072d9f",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "017f393454bd2d25a1ae88af76d05a88280f6e37",
+      "image_id": "mughal_17e2677d",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b96258a8edf83fdbf95199c9e44b57a8",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2549cb0a17a4244dc1e2282c4620001ca68ab9ef",
+      "image_id": "mughal_17e2677d",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d92197bddf2935d4603232d2e046fe50",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1de533d05fd13c38cd6b02957dec08eab90d35db",
+      "image_id": "mughal_17e2677d",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6cc279dec325701f4dbaec63c3abc1de",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "45eaf5828ae5cd4cacd5b5082739175d8df759a4",
+      "image_id": "mughal_17e2677d",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Prince_seated_conversing_with_two_courtiers_on_a_terrace_(6124544423).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:224952e22d0fdb73d6a076d9375df337",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "45eaf5828ae5cd4cacd5b5082739175d8df759a4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "45eaf5828ae5cd4cacd5b5082739175d8df759a4"
+      ],
+      "weights_used": {
+        "45eaf5828ae5cd4cacd5b5082739175d8df759a4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "269b699eacf0af0c6bb68c1c0968f88696078670"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "269b699eacf0af0c6bb68c1c0968f88696078670"
+      ],
+      "weights_used": {
+        "269b699eacf0af0c6bb68c1c0968f88696078670": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "017f393454bd2d25a1ae88af76d05a88280f6e37"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "017f393454bd2d25a1ae88af76d05a88280f6e37"
+      ],
+      "weights_used": {
+        "017f393454bd2d25a1ae88af76d05a88280f6e37": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1de533d05fd13c38cd6b02957dec08eab90d35db"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1de533d05fd13c38cd6b02957dec08eab90d35db"
+      ],
+      "weights_used": {
+        "1de533d05fd13c38cd6b02957dec08eab90d35db": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2549cb0a17a4244dc1e2282c4620001ca68ab9ef"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2549cb0a17a4244dc1e2282c4620001ca68ab9ef"
+      ],
+      "weights_used": {
+        "2549cb0a17a4244dc1e2282c4620001ca68ab9ef": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

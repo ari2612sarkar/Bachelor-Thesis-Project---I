@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.534367+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0017",
+    "filename": "warli_0017.jpg",
+    "local_path": "dataset/warli/modern/warli_0017.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warli-Art.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Warli-Art",
+    "width": 2256,
+    "height": 4000,
+    "file_size": 3456607,
+    "format": "JPEG",
+    "sha256": "29dbc5d9aa3d905c7be6ac686fd182160fd54eebd14fbaa2f84a895b72807774",
+    "phash": "d57429b532b1322f",
+    "ahash": "0038fcfefefe3800",
+    "dhash": "a4e0b4d44458e2f1",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "4f799822921dd7b5dfa3810d0d9114736d904421",
+      "image_id": "warli_0017",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Warli-Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4f549237e3bca421093a81dd13d60c30",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ae3044278eabbbbf3d34a84641956971ac5097a6",
+      "image_id": "warli_0017",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ce06f442efaa0d35abe844eec9f0f756",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c199c4419239021baba6baa94b06b9aabcd359cd",
+      "image_id": "warli_0017",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Warli-Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:417f86162ab871b30c90a64ca4706ec7",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "24e4898286521c50af2d49290f901212cd77e617",
+      "image_id": "warli_0017",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:152faf5bc524a1bf5f6188d9fde40ab4",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4aa0931acf080a33dbf5436e3fbe5e8fa387aa94",
+      "image_id": "warli_0017",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:abb62e21a6ee6a4ff949b58253827e55",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4e63ee3e674c200ca57daf48e1b321c2517140f8",
+      "image_id": "warli_0017",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2024); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dd26719321789558c3b0b1775a6a7978",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cf3b823dbaf18e016357d3aa70c3e5b362237047",
+      "image_id": "warli_0017",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Warli-Art.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8de024d69d00989c85ab03d87928d56f",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cf3b823dbaf18e016357d3aa70c3e5b362237047"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cf3b823dbaf18e016357d3aa70c3e5b362237047"
+      ],
+      "weights_used": {
+        "cf3b823dbaf18e016357d3aa70c3e5b362237047": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4f799822921dd7b5dfa3810d0d9114736d904421"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4f799822921dd7b5dfa3810d0d9114736d904421"
+      ],
+      "weights_used": {
+        "4f799822921dd7b5dfa3810d0d9114736d904421": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ae3044278eabbbbf3d34a84641956971ac5097a6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ae3044278eabbbbf3d34a84641956971ac5097a6"
+      ],
+      "weights_used": {
+        "ae3044278eabbbbf3d34a84641956971ac5097a6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4e63ee3e674c200ca57daf48e1b321c2517140f8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4e63ee3e674c200ca57daf48e1b321c2517140f8"
+      ],
+      "weights_used": {
+        "4e63ee3e674c200ca57daf48e1b321c2517140f8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4aa0931acf080a33dbf5436e3fbe5e8fa387aa94"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4aa0931acf080a33dbf5436e3fbe5e8fa387aa94"
+      ],
+      "weights_used": {
+        "4aa0931acf080a33dbf5436e3fbe5e8fa387aa94": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c199c4419239021baba6baa94b06b9aabcd359cd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c199c4419239021baba6baa94b06b9aabcd359cd"
+      ],
+      "weights_used": {
+        "c199c4419239021baba6baa94b06b9aabcd359cd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "24e4898286521c50af2d49290f901212cd77e617"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "24e4898286521c50af2d49290f901212cd77e617"
+      ],
+      "weights_used": {
+        "24e4898286521c50af2d49290f901212cd77e617": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

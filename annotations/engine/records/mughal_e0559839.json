@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.095779+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e0559839",
+    "filename": "mughal_e0559839.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e0559839.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_of_a_Ladakhi_Mountain_Goat_-_1919.944_-_Art_Institute_of_Chicago.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-bloc",
+    "width": null,
+    "height": null,
+    "file_size": 2438046,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "970fb0156ffde76c9f356bb1b533cb963640d891",
+      "image_id": "mughal_e0559839",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_of_a_Ladakhi_Mountain_Goat_-_1919.944_-_Art_Institute_of_Chicago.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1600f962eafcdf1ab63f68be479003b4",
+      "timestamp": "2026-09-12T12:33:21.091202Z",
+      "notes": null
+    },
+    {
+      "claim_id": "395c836eb224b17e346eae937dd373613163919d",
+      "image_id": "mughal_e0559839",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:73f9e105fc2032964706e328a2bd4fde",
+      "timestamp": "2026-09-12T12:33:21.091202Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8b6d17f6a9ec6c934dedbe1ca2acc9b67a8d25c4",
+      "image_id": "mughal_e0559839",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:91002351633bd0a7b1999cf2131e615b",
+      "timestamp": "2026-09-12T12:33:21.091202Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ae734e500d2c49ca678dc2933626cd86ad8e29ee",
+      "image_id": "mughal_e0559839",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9e2545832d5068ecaa24d32eb722455e",
+      "timestamp": "2026-09-12T12:33:21.091202Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6202c834f8c575da35ce62f3a3503cc46a2495c9",
+      "image_id": "mughal_e0559839",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_of_a_Ladakhi_Mountain_Goat_-_1919.944_-_Art_Institute_of_Chicago.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:75cfab5f2554052d4544a4fd98d608bb",
+      "timestamp": "2026-09-12T12:33:21.091202Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6202c834f8c575da35ce62f3a3503cc46a2495c9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6202c834f8c575da35ce62f3a3503cc46a2495c9"
+      ],
+      "weights_used": {
+        "6202c834f8c575da35ce62f3a3503cc46a2495c9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "970fb0156ffde76c9f356bb1b533cb963640d891"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "970fb0156ffde76c9f356bb1b533cb963640d891"
+      ],
+      "weights_used": {
+        "970fb0156ffde76c9f356bb1b533cb963640d891": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "395c836eb224b17e346eae937dd373613163919d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "395c836eb224b17e346eae937dd373613163919d"
+      ],
+      "weights_used": {
+        "395c836eb224b17e346eae937dd373613163919d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ae734e500d2c49ca678dc2933626cd86ad8e29ee"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ae734e500d2c49ca678dc2933626cd86ad8e29ee"
+      ],
+      "weights_used": {
+        "ae734e500d2c49ca678dc2933626cd86ad8e29ee": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8b6d17f6a9ec6c934dedbe1ca2acc9b67a8d25c4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8b6d17f6a9ec6c934dedbe1ca2acc9b67a8d25c4"
+      ],
+      "weights_used": {
+        "8b6d17f6a9ec6c934dedbe1ca2acc9b67a8d25c4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

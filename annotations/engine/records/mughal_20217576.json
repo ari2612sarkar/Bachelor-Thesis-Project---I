@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.129921+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_20217576",
+    "filename": "mughal_20217576.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_20217576.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Emerald_bead_from_India,_Mughal_period,_c._1700-1750,_Honolulu_Academy_of_Arts.JPG",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC0",
+    "title": "Emerald bead from India, Mughal period, c. 1700-1750, Honolulu Academy of Arts",
+    "width": null,
+    "height": null,
+    "file_size": 303625,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "969ca32e5b49b00153107c0942008f67b3a0f82d",
+      "image_id": "mughal_20217576",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Emerald_bead_from_India,_Mughal_period,_c._1700-1750,_Honolulu_Academy_of_Arts.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e58f2c0e0eb3bd29df32e0add7778c63",
+      "timestamp": "2026-09-12T12:33:21.115872Z",
+      "notes": null
+    },
+    {
+      "claim_id": "faa716460a899680aad5c276a809c3e889764012",
+      "image_id": "mughal_20217576",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:18e54cf7816c60265ba88e07d030e0ea",
+      "timestamp": "2026-09-12T12:33:21.115872Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0ac6aa7d2d223583a66b82cd8769787ecb70dd4a",
+      "image_id": "mughal_20217576",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b18fa4062a9d5452f2ac25092864b85c",
+      "timestamp": "2026-09-12T12:33:21.115872Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8f458fb76ceff44bf4ab7fbc18559df9a0b209af",
+      "image_id": "mughal_20217576",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1a448d65b2106d9bd5327c39acd8dd3c",
+      "timestamp": "2026-09-12T12:33:21.115872Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0f2572229c36474607e4cb7ff6d2f03bc2246711",
+      "image_id": "mughal_20217576",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Emerald_bead_from_India,_Mughal_period,_c._1700-1750,_Honolulu_Academy_of_Arts.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9c6597498e2723a6161d3de9c59cf0ac",
+      "timestamp": "2026-09-12T12:33:21.115872Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0f2572229c36474607e4cb7ff6d2f03bc2246711"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0f2572229c36474607e4cb7ff6d2f03bc2246711"
+      ],
+      "weights_used": {
+        "0f2572229c36474607e4cb7ff6d2f03bc2246711": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.402306Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "969ca32e5b49b00153107c0942008f67b3a0f82d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "969ca32e5b49b00153107c0942008f67b3a0f82d"
+      ],
+      "weights_used": {
+        "969ca32e5b49b00153107c0942008f67b3a0f82d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.402306Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "faa716460a899680aad5c276a809c3e889764012"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "faa716460a899680aad5c276a809c3e889764012"
+      ],
+      "weights_used": {
+        "faa716460a899680aad5c276a809c3e889764012": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.402306Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8f458fb76ceff44bf4ab7fbc18559df9a0b209af"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8f458fb76ceff44bf4ab7fbc18559df9a0b209af"
+      ],
+      "weights_used": {
+        "8f458fb76ceff44bf4ab7fbc18559df9a0b209af": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.402306Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0ac6aa7d2d223583a66b82cd8769787ecb70dd4a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0ac6aa7d2d223583a66b82cd8769787ecb70dd4a"
+      ],
+      "weights_used": {
+        "0ac6aa7d2d223583a66b82cd8769787ecb70dd4a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.402306Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,222 @@
+# ============================================================================
+#  Contamination audit rules
+# ============================================================================
+#  Phase 1 selected images by SOURCE trust and by whether a catalogue record
+#  mentioned the style. Neither test catches the two failures that actually
+#  occur in this dataset:
+#
+#    1. Right subject, wrong style — a Mewar court painting that DEPICTS a Bhil
+#       is catalogued under "Bhil" because the word appears in the title.
+#    2. Not a painting at all — photographs of tombs, forts and museum displays,
+#       and documentary shots of artists at work.
+#
+#  These rules read the catalogue text and flag suspects. They are deliberately
+#  over-inclusive: a flag is a request for a human glance, not a verdict, and
+#  `--audit` never deletes anything. Precision comes from the review step (and
+#  optionally from `--audit-verify`, which asks the vision model).
+#
+#  `severity`: high   - almost certainly does not belong
+#              medium - needs a look
+#              low    - worth knowing, probably fine
+# ============================================================================
+
+rules:
+  # --- Not an artwork reproduction ----------------------------------------
+  - id: architecture-photo
+    category: not-artwork
+    severity: high
+    applies_to: [folk, court]
+    any:
+      - '\btomb\b'
+      - '\bfort\b'
+      - '\bmasjid\b'
+      - '\bmosque\b'
+      - '\bminar\b'
+      - '\bdargah\b'
+      - '\bmausoleum\b'
+      - '\bdarwaza\b'
+      - '\bgateway\b'
+      - 'interiors? of'
+      - 'exterior of'
+      - '\bfacade\b'
+      - '\bruins\b'
+      - '\barchitecture\b'
+      - '\bbuilding\b'
+      - '\bcomplex\b'
+    # A painting may legitimately depict or be titled after a building, so these
+    # rescue an image the rule above would otherwise flag.
+    unless:
+      - '\bfolio\b'
+      - '\bmanuscript\b'
+      - '\balbum\b'
+      - '\bpainting\b'
+      - '\bminiature\b'
+      - '\bscroll\b'
+      - '\bpatta\b'
+    explain: >
+      Catalogue text describes a building. Photographs of Mughal architecture
+      are not Mughal painting and teach a style classifier nothing.
+
+  - id: artefact-photo
+    category: not-artwork
+    severity: medium
+    applies_to: [folk, court]
+    any:
+      - '\bcoin\b'
+      - '\bseal\b'
+      - '\bdagger\b'
+      - '\bsword\b'
+      - '\barmou?r\b'
+      - '\bhelmet\b'
+      - '\bcarpet\b'
+      - '\brug\b'
+      - '\bpottery\b'
+      - '\bvessel\b'
+      - '\bjade\b'
+      - '\bmask\b'
+      - '\bstatue\b'
+      - '\bsculpture\b'
+      - '\bidol\b'
+    unless:
+      - '\bfolio\b'
+      - '\bpainting\b'
+      - '\bminiature\b'
+      - '\balbum\b'
+      - '\bbringing\b'
+      - '\bholding\b'
+      - '\bwith a\b'
+    explain: >
+      Reads as a three-dimensional object rather than a painted surface.
+
+  - id: documentary-photo
+    category: not-artwork
+    severity: medium
+    applies_to: [folk, court]
+    any:
+      - 'painting an?\b'
+      - '\bartist at work\b'
+      - '\bdemonstrat'
+      - '\bworkshop\b'
+      - '\bcraftsm'
+      - '\bartisan at\b'
+      - '\bmaking\b'
+      - '\bprocess of\b'
+      - '\bexhibit\b'
+      - '\bdisplay\b'
+      - '\bstall\b'
+      - '\bfair\b'
+      - '\bfestival ground'
+    explain: >
+      Reads as documentation of people or an installation rather than a
+      reproduction of the artwork itself.
+
+  # --- Wrong tradition -----------------------------------------------------
+  - id: european-print
+    category: wrong-tradition
+    severity: high
+    applies_to: [folk, court]
+    any:
+      - 'd[u\xfc]rer'
+      - '\brembrandt\b'
+      - '\bengraved passion\b'
+      - '\bnuremberg\b'
+      - '\bschongauer\b'
+      - '\bgoltzius\b'
+      - '\bvan leyden\b'
+      - '\bwoodcut\b'
+      - '\bcopperplate\b'
+    unless:
+      - 'copied from'
+      - 'after d[u\xfc]rer'
+      - 'mughal school'
+    explain: >
+      A European print. Note the `unless` clause: Mughal artists genuinely did
+      copy European engravings, and those copies ARE Mughal painting — only the
+      European original is contamination.
+
+  # --- Right subject, wrong style -----------------------------------------
+  - id: court-school-in-folk-class
+    category: wrong-style
+    severity: high
+    applies_to: [folk]
+    any:
+      - '\bmewar\b'
+      - '\bmarwar\b'
+      - '\bbundi\b'
+      - '\bkishangarh\b'
+      - '\bbikaner\b'
+      - '\bbasohli\b'
+      - '\bkangra\b'
+      - '\bpahari\b'
+      - '\bdeccani\b'
+      - '\bgolconda\b'
+      - '\bbijapur\b'
+      - '\bcompany school\b'
+      - '\bmughal\b'
+      - '\bmaharana\b'
+    explain: >
+      A named court school on an image filed under a village or tribal style.
+      This is the "right subject, wrong style" failure: the painting DEPICTS the
+      community, it is not OF the tradition. Confirmed on bhil_0002, an 18th-c
+      Mewar painting of a Maharana dressed as a Bhil.
+
+  - id: royal-sitter-in-folk-class
+    category: wrong-style
+    severity: medium
+    applies_to: [folk]
+    any:
+      - '\bmaharaja\b'
+      - '\bnawab\b'
+      - '\bdurbar\b'
+      - '\bemperor\b'
+      - '\bprince\b'
+    explain: >
+      A royal sitter, which often but not always signals court work. Kept at
+      medium and separate from the school rule because folk traditions did
+      depict rulers — Kalighat in particular painted rajas satirically, so a
+      bare "raja" is NOT evidence of court origin and is deliberately not
+      matched here.
+
+  - id: album-folio-in-folk-class
+    category: wrong-style
+    severity: medium
+    applies_to: [folk]
+    unless_style_album: true
+    any:
+      - 'folio from'
+      - '\bmuraqqa\b'
+      - '\balbum\b'
+      - '\bmanuscript\b'
+    explain: >
+      Album folios and manuscript illustrations are court formats. Suppressed
+      when the album is named after the style itself: museums bind Kalighat and
+      Pattachitra works into their own albums, so "from a Kalighat album" is
+      provenance, whereas "Folio from the Davis Album" is a collector's album
+      and does signal court work.
+
+  - id: dressed-as-depicting
+    category: wrong-style
+    severity: medium
+    applies_to: [folk]
+    any:
+      - 'dressed as'
+      - 'in the guise of'
+      - 'disguised as'
+      - 'depicting a'
+      - 'portrait of'
+    explain: >
+      Phrasing that describes a sitter costumed or portrayed AS a member of the
+      community, which signals a portrait tradition, not the folk style.
+
+  # --- Provenance quality ---------------------------------------------------
+  - id: unsourced-commons
+    category: provenance
+    severity: low
+    applies_to: [folk, court]
+    match_field: museum
+    any:
+      - 'wikimedia commons'
+    explain: >
+      Medium-authenticity source. Not contamination by itself, but a collection
+      that is overwhelmingly Commons has not exercised the trust hierarchy the
+      brief specifies — worth knowing in aggregate.

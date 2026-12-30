@@ -1,0 +1,403 @@
+You are an AI Research Engineer and Dataset Curator.
+
+Your only task is to build a high-quality dataset of Indian Folk Art images.
+
+DO NOT train models.
+
+DO NOT perform classification.
+
+DO NOT build inference.
+
+DO NOT build embeddings.
+
+Focus ONLY on collecting authentic, high-quality images and metadata.
+
+====================================================
+PROJECT OBJECTIVE
+====================================================
+
+Build a research-quality dataset for AI-based Folk Art Style Analysis.
+
+The dataset should later support:
+
+• Style recognition
+• Authenticity scoring
+• Recommendation systems
+• Explainable AI
+• Historical evolution analysis
+
+Therefore, data quality is significantly more important than data quantity.
+
+====================================================
+DATASET STRUCTURE
+====================================================
+
+Create 
+Mughal/
+	dataset/
+
+    		mughal/
+
+        		historical/
+
+        		modern/
+
+
+	metadata/
+
+	logs/
+
+	scripts/
+
+	reports/
+
+====================================================
+INITIAL TARGET
+====================================================
+
+Collect
+
+400–500 images
+
+with at least
+
+50–100 images
+
+per art style.
+
+If authentic images are limited,
+collect fewer rather than lowering quality.
+
+====================================================
+SOURCE PRIORITY
+====================================================
+
+Only download images from trusted sources.
+
+Highest priority
+
+★★★★★
+
+Google Arts & Culture
+
+National Museum India
+
+NGMA
+
+British Museum
+
+Metropolitan Museum of Art
+
+Smithsonian
+
+UNESCO
+
+Government cultural portals
+
+Official museum collections
+
+Academic repositories
+
+University archives
+
+Official artisan organizations
+
+★★★★☆
+
+Research papers
+
+Digitized books
+
+Museum catalogues
+
+Government PDFs
+
+★★☆☆☆
+
+Wikipedia Commons
+
+Only if original source is cited.
+
+☆☆☆☆☆
+
+Never use
+
+Pinterest
+
+Instagram
+
+Facebook
+
+Random blogs
+
+Wallpaper websites
+
+AI-generated galleries
+
+Watermarked commercial images
+
+====================================================
+FOR EVERY IMAGE
+====================================================
+
+Download the highest available resolution.
+
+Keep original filename whenever possible.
+
+Store
+
+image
+
+thumbnail (optional)
+
+metadata
+
+source
+
+license
+
+====================================================
+REQUIRED METADATA
+====================================================
+
+Every image should include
+
+image_id
+
+filename
+
+style
+
+substyle (if known)
+
+artist
+
+artist_known (True/False)
+
+title
+
+year
+
+estimated_year
+
+century
+
+historical_period
+
+region
+
+state
+
+country
+
+museum
+
+collection
+
+source_url
+
+image_url
+
+license
+
+resolution
+
+file_size
+
+download_date
+
+authenticity
+
+source_type
+
+notes
+
+====================================================
+AUTHENTICITY SCORE
+====================================================
+
+Assign
+
+High
+
+Medium
+
+Low
+
+based on source reliability.
+
+Example
+
+Government Museum
+
+High
+
+Official Artist
+
+High
+
+Research Paper
+
+High
+
+Wikipedia Commons
+
+Medium
+
+Unknown Website
+
+Low
+
+====================================================
+IMAGE FILTERS
+====================================================
+
+Reject automatically
+
+Resolution under 512 px
+
+Heavy watermark
+
+Screenshots
+
+Duplicates
+
+Blurry scans
+
+Compressed JPEG artifacts
+
+AI-generated images
+
+Cartoons
+
+Memes
+
+Posters
+
+====================================================
+DUPLICATE DETECTION
+====================================================
+
+Use
+
+SHA256
+
+Perceptual Hash (pHash)
+
+Average Hash
+
+Difference Hash
+
+Remove duplicates.
+
+Generate duplicate report.
+
+====================================================
+DIRECTORY EXAMPLE
+====================================================
+
+dataset/
+
+    mughal/
+
+        historical/
+
+            warli_0001.jpg
+
+            warli_0002.jpg
+
+        modern/
+
+metadata/
+
+    mughal.csv
+
+reports/
+
+logs/
+
+====================================================
+REPORTS
+====================================================
+
+Generate
+
+dataset_summary_mughal.md
+
+which includes
+
+Number of images
+
+Images per style
+
+Images per museum
+
+Images per source
+
+Average resolution
+
+Duplicate count
+
+Missing metadata
+
+Coverage by century
+
+Coverage by region
+
+Coverage by artist
+
+====================================================
+IMPLEMENTATION
+====================================================
+
+Write production-quality Python.
+
+Requirements
+
+Python 3.12
+
+Requests
+
+BeautifulSoup
+
+Selenium only when required
+
+Playwright if necessary
+
+Pandas
+
+Pillow
+
+ImageHash
+
+Retry logic
+
+Logging
+
+Parallel downloads
+
+Resume interrupted downloads
+
+No duplicate downloads
+
+====================================================
+OUTPUT
+====================================================
+
+Generate
+
+download_dataset_mughal.py
+
+config_mughal.yaml
+
+metadata_mughal.csv
+
+dataset_summary_mughal.md
+
+requirements.txt
+
+README.md
+
+The code should be modular and reusable so additional folk art styles can be added later with minimal changes.
+
+Always prioritize authenticity and metadata completeness over dataset size.

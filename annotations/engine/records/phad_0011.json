@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.765916+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "phad_0011",
+    "filename": "phad_0011.jpg",
+    "local_path": "dataset/phad/phad_0011.jpg",
+    "tradition_id": "phad",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Pabuji-verteldoek.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "title": "WLANL - mchangsp - Pabuji-verteldoek",
+    "width": 4752,
+    "height": 3168,
+    "file_size": 2645341,
+    "format": "JPEG",
+    "sha256": "2766c60d0f3ce7c7d1d2c26fe884e462e7b201d1b9541a249aad6d4985473f65",
+    "phash": "a0351f766a5f4ad0",
+    "ahash": "00037f73c3ffff03",
+    "dhash": "369ef2868ea6ce57",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "049103b5a04a6c53fa765e6960d8fafec69f393e",
+      "image_id": "phad_0011",
+      "field": "claimed_tradition",
+      "value": "phad",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Pabuji-verteldoek.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:168c3acc4f94ca94a36d4651cfe7a9ac",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d801b25263b025828ecb1117c26ecc65f0d0c89a",
+      "image_id": "phad_0011",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cd2399db047f014e9f5007e544e29d4c",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b16f1a882e98b1393d4aed37c459822c495fbdad",
+      "image_id": "phad_0011",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Pabuji-verteldoek.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e634c3db4bf80a79f7a3d0e8b8ee2a66",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1e23ebd4fa4ed42884c486586ab3d1898b2bb38d",
+      "image_id": "phad_0011",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:03e02c52631466c3b5ffe5a11cafedea",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0d1489a3db85d59fc7aea117cb790e7d855407e7",
+      "image_id": "phad_0011",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:021c730d090387dbafa5bf279ac144e6",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "310a4f3afa219188000976a5bb3eefcf9e7a24d0",
+      "image_id": "phad_0011",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2009); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8314ba66bf503ad77b5930c57a2ff8aa",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "74038542f23481833a9d18da1f5c4c9f5fbc7e54",
+      "image_id": "phad_0011",
+      "field": "tradition_id",
+      "value": "phad",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:WLANL_-_mchangsp_-_Pabuji-verteldoek.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e1e015511c6a9e213d29cb286f7ad94c",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "phad",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "74038542f23481833a9d18da1f5c4c9f5fbc7e54"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "74038542f23481833a9d18da1f5c4c9f5fbc7e54"
+      ],
+      "weights_used": {
+        "74038542f23481833a9d18da1f5c4c9f5fbc7e54": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283856Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "phad",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "049103b5a04a6c53fa765e6960d8fafec69f393e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "049103b5a04a6c53fa765e6960d8fafec69f393e"
+      ],
+      "weights_used": {
+        "049103b5a04a6c53fa765e6960d8fafec69f393e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283856Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d801b25263b025828ecb1117c26ecc65f0d0c89a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d801b25263b025828ecb1117c26ecc65f0d0c89a"
+      ],
+      "weights_used": {
+        "d801b25263b025828ecb1117c26ecc65f0d0c89a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283856Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "310a4f3afa219188000976a5bb3eefcf9e7a24d0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "310a4f3afa219188000976a5bb3eefcf9e7a24d0"
+      ],
+      "weights_used": {
+        "310a4f3afa219188000976a5bb3eefcf9e7a24d0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283856Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0d1489a3db85d59fc7aea117cb790e7d855407e7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0d1489a3db85d59fc7aea117cb790e7d855407e7"
+      ],
+      "weights_used": {
+        "0d1489a3db85d59fc7aea117cb790e7d855407e7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b16f1a882e98b1393d4aed37c459822c495fbdad"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b16f1a882e98b1393d4aed37c459822c495fbdad"
+      ],
+      "weights_used": {
+        "b16f1a882e98b1393d4aed37c459822c495fbdad": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1e23ebd4fa4ed42884c486586ab3d1898b2bb38d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e23ebd4fa4ed42884c486586ab3d1898b2bb38d"
+      ],
+      "weights_used": {
+        "1e23ebd4fa4ed42884c486586ab3d1898b2bb38d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

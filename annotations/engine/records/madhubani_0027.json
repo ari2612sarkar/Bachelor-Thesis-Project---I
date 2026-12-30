@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.585027+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0027",
+    "filename": "madhubani_0027.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0027.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Little_world,_Aichi_prefecture_-_Main_exhibition_hall_-_Mithila_Painting,_India_-_Krishna_and_Radha.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "title": "Little world, Aichi prefecture - Main exhibition hall - Mithila Painting, India - Krishna and Radha",
+    "width": 3096,
+    "height": 4128,
+    "file_size": 1529676,
+    "format": "JPEG",
+    "sha256": "dd72a8cc10c0b3820658104a4601b3681d4285c415286c4e5f31f56b0c6aa343",
+    "phash": "9bd1456e2c6c2727",
+    "ahash": "003cbfbfbf3c0000",
+    "dhash": "7150595979697162",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8eaa69be8b2993c5fb89606efc3d9d25c6206070",
+      "image_id": "madhubani_0027",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Little_world,_Aichi_prefecture_-_Main_exhibition_hall_-_Mithila_Painting,_India_-_Krishna_and_Radha.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:34167b0898d059cfcd1ffdb3d0ea1041",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fc7c6dd820dc27a24245b69a9d31f7b0079db776",
+      "image_id": "madhubani_0027",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6b14f19b2d229737397eeb8d653ce729",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "52ddfc6faaa030301be619fd3a45ee91b4f26578",
+      "image_id": "madhubani_0027",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Little_world,_Aichi_prefecture_-_Main_exhibition_hall_-_Mithila_Painting,_India_-_Krishna_and_Radha.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c9faffe729bcf13fa233436f44c9a63a",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "95e8c9b1554affeb7f273bc3cfd2b97c03c6a55f",
+      "image_id": "madhubani_0027",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:62b564f041d690dbbfcbd5f1ceb4e53f",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cd334c020e5d256d7bde2f3b66f6b54ebbfedac7",
+      "image_id": "madhubani_0027",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:07ac8d4a0f618825401b34ddce28096b",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ddf849110560d207267ba2df0b1c94a7e5a0945d",
+      "image_id": "madhubani_0027",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2013); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:16d749a2f7ab059b06bf9306d47875ea",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2f90b2090d75452bc480a376d73138689b0b9d22",
+      "image_id": "madhubani_0027",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Little_world,_Aichi_prefecture_-_Main_exhibition_hall_-_Mithila_Painting,_India_-_Krishna_and_Radha.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2da31b2608820e88f318f8def7ee5b1e",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2f90b2090d75452bc480a376d73138689b0b9d22"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2f90b2090d75452bc480a376d73138689b0b9d22"
+      ],
+      "weights_used": {
+        "2f90b2090d75452bc480a376d73138689b0b9d22": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8eaa69be8b2993c5fb89606efc3d9d25c6206070"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8eaa69be8b2993c5fb89606efc3d9d25c6206070"
+      ],
+      "weights_used": {
+        "8eaa69be8b2993c5fb89606efc3d9d25c6206070": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fc7c6dd820dc27a24245b69a9d31f7b0079db776"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fc7c6dd820dc27a24245b69a9d31f7b0079db776"
+      ],
+      "weights_used": {
+        "fc7c6dd820dc27a24245b69a9d31f7b0079db776": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ddf849110560d207267ba2df0b1c94a7e5a0945d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ddf849110560d207267ba2df0b1c94a7e5a0945d"
+      ],
+      "weights_used": {
+        "ddf849110560d207267ba2df0b1c94a7e5a0945d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cd334c020e5d256d7bde2f3b66f6b54ebbfedac7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cd334c020e5d256d7bde2f3b66f6b54ebbfedac7"
+      ],
+      "weights_used": {
+        "cd334c020e5d256d7bde2f3b66f6b54ebbfedac7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "52ddfc6faaa030301be619fd3a45ee91b4f26578"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "52ddfc6faaa030301be619fd3a45ee91b4f26578"
+      ],
+      "weights_used": {
+        "52ddfc6faaa030301be619fd3a45ee91b4f26578": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "95e8c9b1554affeb7f273bc3cfd2b97c03c6a55f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "95e8c9b1554affeb7f273bc3cfd2b97c03c6a55f"
+      ],
+      "weights_used": {
+        "95e8c9b1554affeb7f273bc3cfd2b97c03c6a55f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

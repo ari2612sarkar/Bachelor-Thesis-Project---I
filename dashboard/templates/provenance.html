@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}{{ label }} provenance -- {{ image_id }}{% endblock %}
+{% block content %}
+
+<div class="nav-links"><a href="/image/{{ image_id }}">&larr; Back to {{ image_id }}</a></div>
+
+<div class="card">
+  <h2>{{ label }} <span class="badge {{ resolved.status|status_css }}">{{ resolved.status|status_label }}</span></h2>
+  <div class="field-row">
+    <div class="label">Resolved value</div>
+    <div class="value-wrap"><span class="value">{{ resolved.value|fmt }}</span></div>
+  </div>
+  <div class="field-row">
+    <div class="label">Confidence</div>
+    <div class="value-wrap"><span class="value">
+      {{ '%.2f'|format(resolved.confidence) if resolved.confidence is not none else 'unstated' }}
+    </span></div>
+  </div>
+  <div class="field-row">
+    <div class="label">Resolution method</div>
+    <div class="value-wrap"><span class="value">{{ resolved.resolution_method }}</span></div>
+  </div>
+  <div class="field-row">
+    <div class="label">Resolver version</div>
+    <div class="value-wrap"><span class="value">{{ resolved.resolver_version }}</span></div>
+  </div>
+  <p style="font-size:.9rem; color:var(--ink-soft); margin-top:10px;">{{ resolved.resolution_reason }}</p>
+  {% if resolved.reason_code %}
+    <p style="font-size:.82rem;"><strong>Reason code:</strong> {{ resolved.reason_code }}</p>
+  {% endif %}
+</div>
+
+<div class="card">
+  <h2>Raw claims considered <small>({{ claims|length }})</small></h2>
+  <p style="font-size:.85rem; color:var(--ink-soft);">
+    Every claim below is stored exactly as it was asserted -- claims.jsonl is append-only,
+    so a dissenting reading is never removed, only outweighed. Weight shown is what the
+    resolver assigned this specific claim when it produced the value above.
+  </p>
+  <ul class="claim-list">
+    {% for c in claims %}
+    <li class="claim-item role-{{ c._role }}">
+      <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+        <strong>{{ c.value|fmt }}</strong>
+        <span class="badge {{ 'status-accepted' if c._role == 'supporting' else 'status-conflict' if c._role == 'dissenting' else 'status-unknown' }}">
+          {{ c._role }}
+        </span>
+      </div>
+      <div class="claim-meta" style="margin-top:6px;">
+        Annotator: <strong>{{ c.annotator_id }}</strong> ({{ c.annotator_type }})
+        {% if c.model %}&middot; Model: {{ c.model }}{% endif %}
+        &middot; Method: {{ c.method }}
+        &middot; Confidence: {{ '%.2f'|format(c.confidence) if c.confidence is not none else 'unstated' }}
+        {% if c._weight is not none %}&middot; Weight: {{ '%.3f'|format(c._weight) }}{% endif %}
+      </div>
+      <div class="claim-meta">
+        Run ID: {{ c.run_id }}
+        {% if c.prompt_version %}&middot; Prompt version: {{ c.prompt_version }}{% endif %}
+        &middot; {{ c.timestamp }}
+      </div>
+      {% if c.evidence %}
+        <div style="margin-top:6px; font-size:.85rem;"><strong>Evidence:</strong> {{ c.evidence }}</div>
+      {% endif %}
+      {% if c.notes %}
+        <div style="margin-top:4px; font-size:.78rem; color:var(--ink-soft);">{{ c.notes }}</div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
+{% endblock %}

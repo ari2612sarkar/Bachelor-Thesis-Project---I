@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.100290+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_f8e6e36d",
+    "filename": "mughal_f8e6e36d.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_f8e6e36d.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Babur,_in_The_Rulers_of_the_Mughal_Dynasty_from_Babur_to_Awrangzeb,_with_their_Ancestor_Timur_MSS_874,_India,_circa_1707%E2%80%9312._Khalili_Collection.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Babur, in The Rulers of the Mughal Dynasty from Babur to Awrangzeb, with their Ancestor Timur MSS 87",
+    "width": null,
+    "height": null,
+    "file_size": 653379,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "66dab3f840e69e91863bf23a26dbdf663a17db77",
+      "image_id": "mughal_f8e6e36d",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Babur,_in_The_Rulers_of_the_Mughal_Dynasty_from_Babur_to_Awrangzeb,_with_their_Ancestor_Timur_MSS_874,_India,_circa_1707%E2%80%9312._Khalili_Collection.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f7343888e2a3a1587bb6a38446334d2f",
+      "timestamp": "2026-09-12T12:33:21.095187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c9738c9f0d5c9f5d76ac40d2b9c38d1bde029f9c",
+      "image_id": "mughal_f8e6e36d",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:11abdae45d7f779ac92d76bbc16b9e80",
+      "timestamp": "2026-09-12T12:33:21.095187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d29eed18e09767a768117f4fe3f29f0725444f68",
+      "image_id": "mughal_f8e6e36d",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4324a905923d3d21baed74e4fe513843",
+      "timestamp": "2026-09-12T12:33:21.095187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7465067b7d91f6815ceeda2df50ee03cae8700bf",
+      "image_id": "mughal_f8e6e36d",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d5985220d5fef845c771df075f438af0",
+      "timestamp": "2026-09-12T12:33:21.095187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9434ae9eda744dc3332c7a86e1d0f19aedd377ec",
+      "image_id": "mughal_f8e6e36d",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Babur,_in_The_Rulers_of_the_Mughal_Dynasty_from_Babur_to_Awrangzeb,_with_their_Ancestor_Timur_MSS_874,_India,_circa_1707%E2%80%9312._Khalili_Collection.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:87a2988d732c15a0492b1503ea17b0bd",
+      "timestamp": "2026-09-12T12:33:21.095187Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9434ae9eda744dc3332c7a86e1d0f19aedd377ec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9434ae9eda744dc3332c7a86e1d0f19aedd377ec"
+      ],
+      "weights_used": {
+        "9434ae9eda744dc3332c7a86e1d0f19aedd377ec": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "66dab3f840e69e91863bf23a26dbdf663a17db77"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "66dab3f840e69e91863bf23a26dbdf663a17db77"
+      ],
+      "weights_used": {
+        "66dab3f840e69e91863bf23a26dbdf663a17db77": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c9738c9f0d5c9f5d76ac40d2b9c38d1bde029f9c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c9738c9f0d5c9f5d76ac40d2b9c38d1bde029f9c"
+      ],
+      "weights_used": {
+        "c9738c9f0d5c9f5d76ac40d2b9c38d1bde029f9c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7465067b7d91f6815ceeda2df50ee03cae8700bf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7465067b7d91f6815ceeda2df50ee03cae8700bf"
+      ],
+      "weights_used": {
+        "7465067b7d91f6815ceeda2df50ee03cae8700bf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d29eed18e09767a768117f4fe3f29f0725444f68"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d29eed18e09767a768117f4fe3f29f0725444f68"
+      ],
+      "weights_used": {
+        "d29eed18e09767a768117f4fe3f29f0725444f68": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

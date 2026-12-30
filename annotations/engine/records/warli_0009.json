@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.521882+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0009",
+    "filename": "warli_0009.jpg",
+    "local_path": "dataset/warli/modern/warli_0009.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:ITDA_BCM_inside_wallyball_court_with_Warli_painting_decoration.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "ITDA BCM inside wallyball court with Warli painting decoration",
+    "width": 4096,
+    "height": 1842,
+    "file_size": 2378134,
+    "format": "JPEG",
+    "sha256": "fbe396e0c7597cb110e97539e70897ae1efb495740487b9d15882c6a5d3b7e3d",
+    "phash": "d592cad36b0896e9",
+    "ahash": "fcfe7e00e0fef8f0",
+    "dhash": "d874e4de0adca2e2",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "dd1c0f571316c54ff0f4ef5b68eb2be88b4c0333",
+      "image_id": "warli_0009",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:ITDA_BCM_inside_wallyball_court_with_Warli_painting_decoration.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:29504bd1d4b7c14264121db5aa55d472",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a62fbb396231d71a258b501862f88be91fc4af72",
+      "image_id": "warli_0009",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:94d760a7b358d792fe1bc1f811c63e39",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "58b5114e565792b277129f42efeb92a13c9c17d8",
+      "image_id": "warli_0009",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:ITDA_BCM_inside_wallyball_court_with_Warli_painting_decoration.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2804274f37872908ca8c7d4e5eaaafc6",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e49b6dea4b3d2ff45a5e2ec04489353b1cf49717",
+      "image_id": "warli_0009",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e56db556d0c727d7968682b426e48e2c",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "72329183ac6d827d1a06ac6016b2c77cfcb7e795",
+      "image_id": "warli_0009",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1516cc64357b2814fcc23a51a86f376b",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4da128c61c5009f15c0e698d690e8f9c5640737d",
+      "image_id": "warli_0009",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2025); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bf27ddafdab09fbca1f7e8912fb1ed41",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1659dd83de9570456b66c041a2cb5f10b551be18",
+      "image_id": "warli_0009",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:ITDA_BCM_inside_wallyball_court_with_Warli_painting_decoration.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9c928c11a34ea6baf0e32efa6f2a1217",
+      "timestamp": "2026-09-12T12:33:20.044918Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1659dd83de9570456b66c041a2cb5f10b551be18"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1659dd83de9570456b66c041a2cb5f10b551be18"
+      ],
+      "weights_used": {
+        "1659dd83de9570456b66c041a2cb5f10b551be18": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dd1c0f571316c54ff0f4ef5b68eb2be88b4c0333"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dd1c0f571316c54ff0f4ef5b68eb2be88b4c0333"
+      ],
+      "weights_used": {
+        "dd1c0f571316c54ff0f4ef5b68eb2be88b4c0333": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a62fbb396231d71a258b501862f88be91fc4af72"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a62fbb396231d71a258b501862f88be91fc4af72"
+      ],
+      "weights_used": {
+        "a62fbb396231d71a258b501862f88be91fc4af72": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4da128c61c5009f15c0e698d690e8f9c5640737d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4da128c61c5009f15c0e698d690e8f9c5640737d"
+      ],
+      "weights_used": {
+        "4da128c61c5009f15c0e698d690e8f9c5640737d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "72329183ac6d827d1a06ac6016b2c77cfcb7e795"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "72329183ac6d827d1a06ac6016b2c77cfcb7e795"
+      ],
+      "weights_used": {
+        "72329183ac6d827d1a06ac6016b2c77cfcb7e795": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "58b5114e565792b277129f42efeb92a13c9c17d8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "58b5114e565792b277129f42efeb92a13c9c17d8"
+      ],
+      "weights_used": {
+        "58b5114e565792b277129f42efeb92a13c9c17d8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e49b6dea4b3d2ff45a5e2ec04489353b1cf49717"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e49b6dea4b3d2ff45a5e2ec04489353b1cf49717"
+      ],
+      "weights_used": {
+        "e49b6dea4b3d2ff45a5e2ec04489353b1cf49717": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214924Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

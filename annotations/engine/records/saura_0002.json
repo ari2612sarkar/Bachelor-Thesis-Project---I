@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.781023+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "saura_0002",
+    "filename": "saura_0002.jpg",
+    "local_path": "dataset/saura/saura_0002.jpg",
+    "tradition_id": "saura",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saura_Pattachitra_showing_Tribal_life.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Saura Pattachitra showing Tribal life",
+    "width": 1920,
+    "height": 1083,
+    "file_size": 350776,
+    "format": "JPEG",
+    "sha256": "c3d517ba392acab8fd256b6fe1d605652ca7e7c1bf22aabbbdcb7a17964e8e34",
+    "phash": "c7f0784d388f071d",
+    "ahash": "f8f4e6fc38303860",
+    "dhash": "90084ccc506868c8",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "0cf4e4395649aa2292b43137f5e4d7972290ae08",
+      "image_id": "saura_0002",
+      "field": "claimed_tradition",
+      "value": "saura",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Saura_Pattachitra_showing_Tribal_life.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f3418e904da5f87666a6a2df371fc124",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8efec03c9a9ecabaaac002be5116020f0deb051e",
+      "image_id": "saura_0002",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cabc04ce05f6b0f89af8a85f585c1900",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7d94daa50bb1ac4138f4137b5f0bcf595319c594",
+      "image_id": "saura_0002",
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Saura_Pattachitra_showing_Tribal_life.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c4fa0765f61bb90ce6db484eca933e1f",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "38dbb1ed0630f8529f58e1f9ac2ce4b2959276de",
+      "image_id": "saura_0002",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d52ae0683d21af04ae5a9e87d7cb398d",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5cdeb8256684ce0a89156f22d63eda898249f2cb",
+      "image_id": "saura_0002",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e664649d8219936c5bb263c09fee990e",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "588dda8742be450fed6b67b6f6d978226ef53b92",
+      "image_id": "saura_0002",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2022); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9e5ffd97496f2f9485933a3d7f3c8d34",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    },
+    {
+      "claim_id": "42e98bf3492cf59d8af289d20c0f85326f2c63fe",
+      "image_id": "saura_0002",
+      "field": "tradition_id",
+      "value": "saura",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Saura_Pattachitra_showing_Tribal_life.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:44b824fb0e2d60d4e0174ecfd5d9519d",
+      "timestamp": "2026-09-12T12:33:20.089693Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "saura",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "42e98bf3492cf59d8af289d20c0f85326f2c63fe"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "42e98bf3492cf59d8af289d20c0f85326f2c63fe"
+      ],
+      "weights_used": {
+        "42e98bf3492cf59d8af289d20c0f85326f2c63fe": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "saura",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0cf4e4395649aa2292b43137f5e4d7972290ae08"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0cf4e4395649aa2292b43137f5e4d7972290ae08"
+      ],
+      "weights_used": {
+        "0cf4e4395649aa2292b43137f5e4d7972290ae08": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8efec03c9a9ecabaaac002be5116020f0deb051e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8efec03c9a9ecabaaac002be5116020f0deb051e"
+      ],
+      "weights_used": {
+        "8efec03c9a9ecabaaac002be5116020f0deb051e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "588dda8742be450fed6b67b6f6d978226ef53b92"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "588dda8742be450fed6b67b6f6d978226ef53b92"
+      ],
+      "weights_used": {
+        "588dda8742be450fed6b67b6f6d978226ef53b92": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5cdeb8256684ce0a89156f22d63eda898249f2cb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5cdeb8256684ce0a89156f22d63eda898249f2cb"
+      ],
+      "weights_used": {
+        "5cdeb8256684ce0a89156f22d63eda898249f2cb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7d94daa50bb1ac4138f4137b5f0bcf595319c594"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7d94daa50bb1ac4138f4137b5f0bcf595319c594"
+      ],
+      "weights_used": {
+        "7d94daa50bb1ac4138f4137b5f0bcf595319c594": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "38dbb1ed0630f8529f58e1f9ac2ce4b2959276de"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "38dbb1ed0630f8529f58e1f9ac2ce4b2959276de"
+      ],
+      "weights_used": {
+        "38dbb1ed0630f8529f58e1f9ac2ce4b2959276de": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.295954Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

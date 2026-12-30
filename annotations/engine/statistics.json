@@ -1,0 +1,2051 @@
+{
+  "_generated_at": "2026-09-12T12:36:20.241860+00:00",
+  "_schema_version": "sp1.0",
+  "_resolver_version": "r1.0",
+  "_note": "Derived from claims.jsonl. 'not_available', 'available_but_unresolved' and 'unsupported_capability_gate' are three different facts and are never merged.",
+  "totals": {
+    "images": 734,
+    "images_excluded": 0,
+    "claims": 5482,
+    "duplicate_claim_ids": 0,
+    "catalogue_fields": 108,
+    "fields_with_claims": 49,
+    "images_with_claims": 734,
+    "resolved_fields": 5234
+  },
+  "field_availability": {
+    "summary": {
+      "resolved": 21,
+      "unsupported_capability_gate": 4,
+      "not_available": 55,
+      "available_but_unresolved": 28
+    },
+    "by_field": {
+      "tradition_id": {
+        "block": "IDENTITY",
+        "state": "resolved",
+        "claims": 734,
+        "images_with_claims": 734,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "artist_id": {
+        "block": "IDENTITY",
+        "state": "resolved",
+        "claims": 9,
+        "images_with_claims": 9,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "membership_category": {
+        "block": "IDENTITY",
+        "state": "unsupported_capability_gate",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED"
+      },
+      "estimated_year": {
+        "block": "TEMPORAL",
+        "state": "resolved",
+        "claims": 121,
+        "images_with_claims": 121,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "year_min": {
+        "block": "TEMPORAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "year_max": {
+        "block": "TEMPORAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "year_confidence": {
+        "block": "TEMPORAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "date_source": {
+        "block": "TEMPORAL",
+        "state": "resolved",
+        "claims": 734,
+        "images_with_claims": 734,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "historical_period": {
+        "block": "TEMPORAL",
+        "state": "resolved",
+        "claims": 121,
+        "images_with_claims": 121,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "temporal_bucket": {
+        "block": "TEMPORAL",
+        "state": "resolved",
+        "claims": 121,
+        "images_with_claims": 121,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "temporal_confidence": {
+        "block": "TEMPORAL",
+        "state": "resolved",
+        "claims": 401,
+        "images_with_claims": 401,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "semantic_objects": {
+        "block": "SEMANTIC",
+        "state": "available_but_unresolved",
+        "claims": 16,
+        "images_with_claims": 9,
+        "unresolved": 7,
+        "reason_code": null
+      },
+      "semantic_people": {
+        "block": "SEMANTIC",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "semantic_animals": {
+        "block": "SEMANTIC",
+        "state": "available_but_unresolved",
+        "claims": 14,
+        "images_with_claims": 8,
+        "unresolved": 6,
+        "reason_code": null
+      },
+      "semantic_plants": {
+        "block": "SEMANTIC",
+        "state": "available_but_unresolved",
+        "claims": 17,
+        "images_with_claims": 10,
+        "unresolved": 7,
+        "reason_code": null
+      },
+      "semantic_architecture": {
+        "block": "SEMANTIC",
+        "state": "resolved",
+        "claims": 13,
+        "images_with_claims": 8,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "semantic_activities": {
+        "block": "SEMANTIC",
+        "state": "available_but_unresolved",
+        "claims": 17,
+        "images_with_claims": 10,
+        "unresolved": 7,
+        "reason_code": null
+      },
+      "symbolic_elements": {
+        "block": "SEMANTIC",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "narrative_theme": {
+        "block": "SEMANTIC",
+        "state": "available_but_unresolved",
+        "claims": 14,
+        "images_with_claims": 9,
+        "unresolved": 5,
+        "reason_code": null
+      },
+      "composition_type": {
+        "block": "COMPOSITION",
+        "state": "available_but_unresolved",
+        "claims": 17,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "composition_axis": {
+        "block": "COMPOSITION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "symmetry": {
+        "block": "COMPOSITION",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "repetition": {
+        "block": "COMPOSITION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "density": {
+        "block": "COMPOSITION",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 5,
+        "reason_code": null
+      },
+      "figure_distribution": {
+        "block": "COMPOSITION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "border_usage": {
+        "block": "COMPOSITION",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 5,
+        "reason_code": null
+      },
+      "foreground_background_structure": {
+        "block": "COMPOSITION",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 4,
+        "reason_code": null
+      },
+      "geometric_representation": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "human_figure_structure": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "body_geometry": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "line_based_representation": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "motif_repetition": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "symbolic_abstraction": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "pattern_density": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "motif_tags": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "available_but_unresolved",
+        "claims": 15,
+        "images_with_claims": 9,
+        "unresolved": 6,
+        "reason_code": null
+      },
+      "contour_characteristics": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "shape_language": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "spatial_convention": {
+        "block": "VISUAL_GRAMMAR",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 1,
+        "reason_code": null
+      },
+      "dominant_colors": {
+        "block": "COLOR",
+        "state": "resolved",
+        "claims": 49,
+        "images_with_claims": 41,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "secondary_colors": {
+        "block": "COLOR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "palette_size": {
+        "block": "COLOR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "saturation": {
+        "block": "COLOR",
+        "state": "resolved",
+        "claims": 49,
+        "images_with_claims": 41,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "contrast": {
+        "block": "COLOR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "palette_family": {
+        "block": "COLOR",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "traditional_palette_alignment": {
+        "block": "COLOR",
+        "state": "resolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "modern_palette_deviation": {
+        "block": "COLOR",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "line_quality": {
+        "block": "TECHNIQUE",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 3,
+        "reason_code": null
+      },
+      "brush_characteristics": {
+        "block": "TECHNIQUE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "stroke_characteristics": {
+        "block": "TECHNIQUE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "texture": {
+        "block": "TECHNIQUE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "layering": {
+        "block": "TECHNIQUE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "detailing": {
+        "block": "TECHNIQUE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "mark_making": {
+        "block": "TECHNIQUE",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 4,
+        "reason_code": null
+      },
+      "support_medium": {
+        "block": "MATERIAL",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "pigment_type": {
+        "block": "MATERIAL",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 4,
+        "reason_code": null
+      },
+      "material_confidence": {
+        "block": "MATERIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "ritual_context": {
+        "block": "CULTURAL",
+        "state": "available_but_unresolved",
+        "claims": 17,
+        "images_with_claims": 10,
+        "unresolved": 1,
+        "reason_code": null
+      },
+      "social_context": {
+        "block": "CULTURAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "geographic_context": {
+        "block": "CULTURAL",
+        "state": "resolved",
+        "claims": 372,
+        "images_with_claims": 372,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "cultural_theme": {
+        "block": "CULTURAL",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 4,
+        "reason_code": null
+      },
+      "source_context": {
+        "block": "CULTURAL",
+        "state": "resolved",
+        "claims": 734,
+        "images_with_claims": 734,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "festival_or_ceremony": {
+        "block": "CULTURAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "religious_tradition": {
+        "block": "CULTURAL",
+        "state": "resolved",
+        "claims": 15,
+        "images_with_claims": 9,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "epic_source": {
+        "block": "CULTURAL",
+        "state": "resolved",
+        "claims": 15,
+        "images_with_claims": 9,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "deities": {
+        "block": "CULTURAL",
+        "state": "available_but_unresolved",
+        "claims": 5,
+        "images_with_claims": 3,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "traditional_practices_notes": {
+        "block": "CULTURAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "cultural_notes": {
+        "block": "CULTURAL",
+        "state": "resolved",
+        "claims": 9,
+        "images_with_claims": 9,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "visual_notes": {
+        "block": "TECHNIQUE",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 8,
+        "reason_code": null
+      },
+      "scene_description": {
+        "block": "SCENE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "setting_environment": {
+        "block": "SCENE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "depicted_activities": {
+        "block": "SCENE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "event_occasion": {
+        "block": "SCENE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "person_count_bucket": {
+        "block": "PEOPLE",
+        "state": "available_but_unresolved",
+        "claims": 17,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "figure_details": {
+        "block": "PEOPLE",
+        "state": "available_but_unresolved",
+        "claims": 16,
+        "images_with_claims": 9,
+        "unresolved": 9,
+        "reason_code": null
+      },
+      "landscape_type": {
+        "block": "ENVIRONMENT",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "vegetation_density": {
+        "block": "ENVIRONMENT",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "architecture_present": {
+        "block": "ENVIRONMENT",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "group_activity": {
+        "block": "SOCIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "interpersonal_interaction": {
+        "block": "SOCIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "occupations_functions": {
+        "block": "SOCIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "domestic_or_public_context": {
+        "block": "SOCIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "collective_activity_present": {
+        "block": "SOCIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "gender_role_interpretation": {
+        "block": "SOCIAL",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "traditional_feature_retention": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "modern_feature_introduction": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "subject_innovation": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "material_innovation": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "palette_innovation": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "composition_innovation": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "technique_innovation": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "overall_innovation_score": {
+        "block": "EVOLUTION",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "visual_grammar_alignment": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 3,
+        "reason_code": null
+      },
+      "composition_alignment": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "resolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "technique_alignment": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 2,
+        "reason_code": null
+      },
+      "semantic_compatibility": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "historical_compatibility": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "tradition_alignment_score": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "available_but_unresolved",
+        "claims": 18,
+        "images_with_claims": 10,
+        "unresolved": 1,
+        "reason_code": null
+      },
+      "canon_deviation_notes": {
+        "block": "TRADITION_ALIGNMENT",
+        "state": "available_but_unresolved",
+        "claims": 11,
+        "images_with_claims": 8,
+        "unresolved": 3,
+        "reason_code": null
+      },
+      "artist_similarity_scores": {
+        "block": "ARTIST_SIMILARITY",
+        "state": "unsupported_capability_gate",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL"
+      },
+      "artist_similarity_confidence": {
+        "block": "ARTIST_SIMILARITY",
+        "state": "unsupported_capability_gate",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL"
+      },
+      "claimed_tradition": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "resolved",
+        "claims": 734,
+        "images_with_claims": 734,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "visual_lineage_consistency": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "historical_consistency": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "artist_consistency": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "unsupported_capability_gate",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL"
+      },
+      "provenance_strength": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "resolved",
+        "claims": 734,
+        "images_with_claims": 734,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "authenticity_assessment": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "not_available",
+        "claims": 0,
+        "images_with_claims": 0,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "authenticity_confidence": {
+        "block": "AUTHENTICITY_LINEAGE",
+        "state": "resolved",
+        "claims": 10,
+        "images_with_claims": 10,
+        "unresolved": 0,
+        "reason_code": null
+      },
+      "condition_flags": {
+        "block": "CONDITION",
+        "state": "resolved",
+        "claims": 7,
+        "images_with_claims": 7,
+        "unresolved": 0,
+        "reason_code": null
+      }
+    }
+  },
+  "claims": {
+    "per_annotator": {
+      "phase1-metadata@v1": 4815,
+      "groq-qwen3.6-27b@v1": 305,
+      "human-gold@v1": 236,
+      "phase2-derived-gold@v1": 86,
+      "phase2-derived@v1": 40
+    },
+    "per_method": {
+      "METADATA": 4815,
+      "DERIVED": 126,
+      "MODEL": 305,
+      "HUMAN": 236
+    },
+    "per_model": {
+      "qwen/qwen3.6-27b": 305
+    },
+    "per_field": {
+      "tradition_id": 734,
+      "claimed_tradition": 734,
+      "date_source": 734,
+      "source_context": 734,
+      "provenance_strength": 734,
+      "temporal_confidence": 401,
+      "geographic_context": 372,
+      "estimated_year": 121,
+      "historical_period": 121,
+      "temporal_bucket": 121,
+      "dominant_colors": 49,
+      "saturation": 49,
+      "support_medium": 18,
+      "pigment_type": 18,
+      "line_quality": 18,
+      "mark_making": 18,
+      "palette_family": 18,
+      "foreground_background_structure": 18,
+      "symmetry": 18,
+      "border_usage": 18,
+      "human_figure_structure": 18,
+      "spatial_convention": 18,
+      "density": 18,
+      "visual_notes": 18,
+      "technique_alignment": 18,
+      "traditional_palette_alignment": 18,
+      "visual_grammar_alignment": 18,
+      "composition_alignment": 18,
+      "cultural_theme": 18,
+      "tradition_alignment_score": 18,
+      "composition_type": 17,
+      "person_count_bucket": 17,
+      "semantic_activities": 17,
+      "semantic_plants": 17,
+      "ritual_context": 17,
+      "semantic_objects": 16,
+      "figure_details": 16,
+      "religious_tradition": 15,
+      "epic_source": 15,
+      "motif_tags": 15,
+      "narrative_theme": 14,
+      "semantic_animals": 14,
+      "semantic_architecture": 13,
+      "canon_deviation_notes": 11,
+      "authenticity_confidence": 10,
+      "artist_id": 9,
+      "cultural_notes": 9,
+      "condition_flags": 7,
+      "deities": 5
+    },
+    "confidence_distribution": {
+      "unstated": 4466,
+      "0.60-0.85": 363,
+      "0.85-1.00": 650,
+      "0.00-0.40": 3
+    },
+    "missing_required_evidence": 0
+  },
+  "resolution": {
+    "status_counts": {
+      "ACCEPTED": 5125,
+      "HUMAN_REQUIRED": 6,
+      "EXPERT_REVIEW_REQUIRED": 99,
+      "ADJUDICATION_REQUIRED": 4
+    },
+    "method_counts": {
+      "SINGLE_HIGH_CONFIDENCE": 4965,
+      "WEIGHTED_CONSENSUS": 29,
+      "EXPERT_RESOLUTION": 137,
+      "EXPERT_CONFLICT": 99,
+      "MODEL_CONFLICT": 4
+    },
+    "fields_with_dissent": 132,
+    "unresolved_fields": 109,
+    "conflicts": 103,
+    "expert_disagreements": [
+      {
+        "image_id": "warli_0003",
+        "field": "mark_making",
+        "value": "unfilled-outline",
+        "reason": "verified expert human-gold@v1 asserts 'unfilled-outline' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-fill' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "foreground_background_structure",
+        "value": "narrative-dense",
+        "reason": "verified expert human-gold@v1 asserts 'narrative-dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-plain' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "border_usage",
+        "value": "floral",
+        "reason": "verified expert human-gold@v1 asserts 'floral' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'geometric' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "density",
+        "value": "moderate",
+        "reason": "verified expert human-gold@v1 asserts 'moderate' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "visual_notes",
+        "value": "White poster paint over a flat red wash on paper, with a leaf-and-vine border top and bottom; hand-lettered 'HAPPY PONGAL' and an artist's signature dated 13-01-26.",
+        "reason": "verified expert human-gold@v1 asserts \"White poster paint over a flat red wash on paper, with a leaf-and-vine border top and bottom; hand-lettered 'HAPPY PONGAL' and an artist's signature dated 13-01-26.\" (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The figures utilize the canonical Warli geometric construction (triangles and circles) but are applied to a festive Pongal theme with English text.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "visual_grammar_alignment",
+        "value": 0.52,
+        "reason": "verified expert human-gold@v1 asserts 0.52 (weight 0.934) while groq-qwen3.6-27b@v1 asserts 0.96 (weight 0.399, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "canon_deviation_notes",
+        "value": "Warli visual idiom applied to a Telugu Pongal greeting: English lettering, a signature and date, and harvest motifs (kite, sugarcane, cooking pot) that sit outside the Warli repertoire. No tarpa dance and no chauk square.",
+        "reason": "verified expert human-gold@v1 asserts 'Warli visual idiom applied to a Telugu Pongal greeting: English lettering, a signature and date, and harvest motifs (kite, sugarcane, cooking pot) that sit outside the Warli repertoire. No tarpa dance and no chauk square.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts \"The work is a modern adaptation on paper rather than a ritual wall painting. It features a solid red background (likely synthetic paint) rather than the traditional mud/ochre ground, and includes English text ('HAPPY PONGAL') and a date, which are non-traditional elements.\" (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "person_count_bucket",
+        "value": "2-5",
+        "reason": "verified expert human-gold@v1 asserts '2-5' (weight 0.731) while groq-qwen3.6-27b@v1 asserts '6-15' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "farming"
+          },
+          {
+            "identity": "domestic"
+          },
+          {
+            "identity": "riding"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'farming'}, {'identity': 'domestic'}, {'identity': 'riding'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'dancing'}, {'identity': 'music'}, {'identity': 'domestic'}, {'identity': 'procession'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "narrative_theme",
+        "value": "Pongal / Makar Sankranti harvest festival rendered in the Warli idiom",
+        "reason": "verified expert human-gold@v1 asserts 'Pongal / Makar Sankranti harvest festival rendered in the Warli idiom' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A festive scene depicting the Pongal harvest festival with a bullock cart, musicians, and cooking.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "semantic_animals",
+        "value": [
+          {
+            "identity": "bullock"
+          },
+          {
+            "identity": "birds"
+          },
+          {
+            "identity": "chicken"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'bullock'}, {'identity': 'birds'}, {'identity': 'chicken'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bullock'}, {'identity': 'rooster'}, {'identity': 'bird'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "sugarcane"
+          },
+          {
+            "identity": "tree"
+          },
+          {
+            "identity": "crops"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'sugarcane'}, {'identity': 'tree'}, {'identity': 'crops'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree'}, {'identity': 'paddy-stalk'}, {'identity': 'bush'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "bullock-cart"
+          },
+          {
+            "identity": "kite"
+          },
+          {
+            "identity": "cooking-pot"
+          },
+          {
+            "identity": "rangoli"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'bullock-cart'}, {'identity': 'kite'}, {'identity': 'cooking-pot'}, {'identity': 'rangoli'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bullock-cart'}, {'identity': 'pot'}, {'identity': 'musical-instrument'}, {'identity': 'kite'}, {'identity': 'sun'}, {'identity': 'fire'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0003",
+        "field": "motif_tags",
+        "value": [
+          "triangle-figure",
+          "hut-dwelling",
+          "cattle",
+          "farming-scene",
+          "birds",
+          "sun-moon",
+          "bullock-cart",
+          "tree-of-life"
+        ],
+        "reason": "verified expert human-gold@v1 asserts ['triangle-figure', 'hut-dwelling', 'cattle', 'farming-scene', 'birds', 'sun-moon', 'bullock-cart', 'tree-of-life'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['triangle-figure', 'hut-dwelling', 'cattle', 'birds', 'sun-moon', 'bullock-cart'] (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "support_medium",
+        "value": "wood",
+        "reason": "verified expert human-gold@v1 asserts 'wood' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'wall-mud' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "pigment_type",
+        "value": "unknown",
+        "reason": "verified expert human-gold@v1 asserts 'unknown' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'natural-earth' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "composition_type",
+        "value": "dense-narrative",
+        "reason": "verified expert human-gold@v1 asserts 'dense-narrative' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'radial-mandala' (weight 0.357, 33% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "symmetry",
+        "value": "none",
+        "reason": "verified expert human-gold@v1 asserts 'none' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'radial' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "density",
+        "value": "hyper-dense",
+        "reason": "verified expert human-gold@v1 asserts 'hyper-dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "visual_notes",
+        "value": "Cream figures raised in relief against a textured brown panel, with a Marathi poem set in modern type occupying the centre of the tarpa circle.",
+        "reason": "verified expert human-gold@v1 asserts 'Cream figures raised in relief against a textured brown panel, with a Marathi poem set in modern type occupying the centre of the tarpa circle.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A large-scale mural featuring a central circular motif of linked dancers (Tarpa) enclosing text, surrounded by a dense field of daily life scenes.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "cultural_theme",
+        "value": "daily-life",
+        "reason": "verified expert human-gold@v1 asserts 'daily-life' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'ritual-ceremony' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "dancing"
+          },
+          {
+            "identity": "farming"
+          },
+          {
+            "identity": "music"
+          },
+          {
+            "identity": "domestic"
+          },
+          {
+            "identity": "riding"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'dancing'}, {'identity': 'farming'}, {'identity': 'music'}, {'identity': 'domestic'}, {'identity': 'riding'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'dancing'}, {'identity': 'music'}, {'identity': 'farming'}, {'identity': 'domestic'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "narrative_theme",
+        "value": "Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity",
+        "reason": "verified expert human-gold@v1 asserts \"Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity\" (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A comprehensive depiction of Warli tribal life featuring the central Tarpa dance surrounded by scenes of agriculture, animal husbandry, and village architecture.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "semantic_animals",
+        "value": [
+          {
+            "identity": "cattle"
+          },
+          {
+            "identity": "birds"
+          },
+          {
+            "identity": "peacock"
+          },
+          {
+            "identity": "horse"
+          },
+          {
+            "identity": "deer"
+          },
+          {
+            "identity": "dog"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'cattle'}, {'identity': 'birds'}, {'identity': 'peacock'}, {'identity': 'horse'}, {'identity': 'deer'}, {'identity': 'dog'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bull'}, {'identity': 'cow'}, {'identity': 'dog'}, {'identity': 'bird'}, {'identity': 'fish'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "tree"
+          },
+          {
+            "identity": "palm"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}, {'identity': 'palm'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree-of-life'}, {'identity': 'paddy-stalks'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "pot"
+          },
+          {
+            "identity": "bullock-cart"
+          },
+          {
+            "identity": "ladder"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'pot'}, {'identity': 'bullock-cart'}, {'identity': 'ladder'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'drum'}, {'identity': 'bullock-cart'}, {'identity': 'ladder'}, {'identity': 'water-pot'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0015",
+        "field": "motif_tags",
+        "value": [
+          "tarpa-dance-spiral",
+          "triangle-figure",
+          "hut-dwelling",
+          "cattle",
+          "farming-scene",
+          "birds",
+          "tree-of-life",
+          "ladder",
+          "bullock-cart"
+        ],
+        "reason": "verified expert human-gold@v1 asserts ['tarpa-dance-spiral', 'triangle-figure', 'hut-dwelling', 'cattle', 'farming-scene', 'birds', 'tree-of-life', 'ladder', 'bullock-cart'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['tarpa-dance-spiral', 'triangle-figure', 'hut-dwelling', 'tree-of-life', 'cattle', 'farming-scene', 'birds', 'fish', 'ladder', 'bullock-cart'] (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "symmetry",
+        "value": "none",
+        "reason": "verified expert human-gold@v1 asserts 'none' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'radial' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "visual_notes",
+        "value": "Painted directly on a red-ochre mud wall in white pigment; a double-spiral tarpa dance with a central musician occupies the right half.",
+        "reason": "verified expert human-gold@v1 asserts 'Painted directly on a red-ochre mud wall in white pigment; a double-spiral tarpa dance with a central musician occupies the right half.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A large-scale mural featuring the signature spiral tarpa dance alongside scenes of village life and agriculture.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "dancing"
+          },
+          {
+            "identity": "farming"
+          },
+          {
+            "identity": "music"
+          },
+          {
+            "identity": "domestic"
+          },
+          {
+            "identity": "hunting"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'dancing'}, {'identity': 'farming'}, {'identity': 'music'}, {'identity': 'domestic'}, {'identity': 'hunting'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'dancing'}, {'identity': 'music'}, {'identity': 'farming'}, {'identity': 'domestic'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "narrative_theme",
+        "value": "Tarpa dance encircling a musician, surrounded by scenes of sowing, threshing and village life",
+        "reason": "verified expert human-gold@v1 asserts 'Tarpa dance encircling a musician, surrounded by scenes of sowing, threshing and village life' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A composite scene depicting the Tarpa dance alongside daily village life, including farming and domestic activities.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "semantic_animals",
+        "value": [
+          {
+            "identity": "cattle"
+          },
+          {
+            "identity": "dog"
+          },
+          {
+            "identity": "horse"
+          },
+          {
+            "identity": "snake"
+          },
+          {
+            "identity": "birds"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'cattle'}, {'identity': 'dog'}, {'identity': 'horse'}, {'identity': 'snake'}, {'identity': 'birds'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bull'}, {'identity': 'dog'}, {'identity': 'bird'}, {'identity': 'fish'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "tree"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree'}, {'identity': 'grass'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "bullock-cart"
+          },
+          {
+            "identity": "winnowing-basket"
+          },
+          {
+            "identity": "pot"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'bullock-cart'}, {'identity': 'winnowing-basket'}, {'identity': 'pot'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bullock-cart'}, {'identity': 'drum'}, {'identity': 'musical-instrument'}, {'identity': 'plough'}, {'identity': 'basket'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "warli_0027",
+        "field": "motif_tags",
+        "value": [
+          "tarpa-dance-spiral",
+          "triangle-figure",
+          "hut-dwelling",
+          "cattle",
+          "farming-scene",
+          "hunting-scene",
+          "tree-of-life",
+          "bullock-cart",
+          "birds"
+        ],
+        "reason": "verified expert human-gold@v1 asserts ['tarpa-dance-spiral', 'triangle-figure', 'hut-dwelling', 'cattle', 'farming-scene', 'hunting-scene', 'tree-of-life', 'bullock-cart', 'birds'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['tarpa-dance-spiral', 'triangle-figure', 'hut-dwelling', 'tree-of-life', 'cattle', 'farming-scene', 'birds', 'fish', 'bullock-cart'] (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "line_quality",
+        "value": "fine-detail-fill",
+        "reason": "verified expert human-gold@v1 asserts 'fine-detail-fill' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'thin-uniform' (weight 0.312, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "mark_making",
+        "value": "wash-gradient",
+        "reason": "verified expert human-gold@v1 asserts 'wash-gradient' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-fill' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "palette_family",
+        "value": "gold-jewel",
+        "reason": "verified expert human-gold@v1 asserts 'gold-jewel' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'red-yellow-ochre' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "border_usage",
+        "value": "multi-band",
+        "reason": "verified expert human-gold@v1 asserts 'multi-band' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'plain' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "human_figure_structure",
+        "value": "naturalistic-modelled",
+        "reason": "verified expert human-gold@v1 asserts 'naturalistic-modelled' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'stylised-flat' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "spatial_convention",
+        "value": "atmospheric",
+        "reason": "verified expert human-gold@v1 asserts 'atmospheric' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-2d' (weight 0.437, 37% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "visual_notes",
+        "value": "Opaque watercolour and gold on paper: modelled flesh, a graded night sky, gold lantern-rays raking across a dark green hillside, a Devanagari inscription along the top and a ruled blue border.",
+        "reason": "verified expert human-gold@v1 asserts 'Opaque watercolour and gold on paper: modelled flesh, a graded night sky, gold lantern-rays raking across a dark green hillside, a Devanagari inscription along the top and a ruled blue border.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The image depicts a night scene with a dark background, illuminated by a torch, featuring figures in a landscape setting.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "cultural_theme",
+        "value": "court-portrait",
+        "reason": "verified expert human-gold@v1 asserts 'court-portrait' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'narrative-epic' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "hunting"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'hunting'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'hunting'}, {'identity': 'domestic'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "narrative_theme",
+        "value": "Maharana Jagat Singh II of Mewar, dressed as a Bhil, hunting deer by lantern-light",
+        "reason": "verified expert human-gold@v1 asserts 'Maharana Jagat Singh II of Mewar, dressed as a Bhil, hunting deer by lantern-light' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A royal figure dressed as a tribal hunter aims a bow at deer while an attendant illuminates the scene with a torch.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "semantic_animals",
+        "value": [
+          {
+            "identity": "deer"
+          },
+          {
+            "identity": "antelope"
+          },
+          {
+            "identity": "boar"
+          },
+          {
+            "identity": "hare"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'deer'}, {'identity': 'antelope'}, {'identity': 'boar'}, {'identity': 'hare'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'deer'}, {'identity': 'rabbit'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "tree"
+          },
+          {
+            "identity": "shrubs"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}, {'identity': 'shrubs'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree'}, {'identity': 'bush'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0002",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "bow"
+          },
+          {
+            "identity": "arrow"
+          },
+          {
+            "identity": "lantern"
+          },
+          {
+            "identity": "quiver"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'bow'}, {'identity': 'arrow'}, {'identity': 'lantern'}, {'identity': 'quiver'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bow'}, {'identity': 'torch'}, {'identity': 'torch-stand'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "mark_making",
+        "value": "dotted-stippled",
+        "reason": "verified expert human-gold@v1 asserts 'dotted-stippled' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-fill' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "composition_type",
+        "value": "processional",
+        "reason": "verified expert human-gold@v1 asserts 'processional' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense-narrative' (weight 0.357, 33% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "border_usage",
+        "value": "none",
+        "reason": "verified expert human-gold@v1 asserts 'none' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'plain' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "density",
+        "value": "dense",
+        "reason": "verified expert human-gold@v1 asserts 'dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'moderate' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "visual_notes",
+        "value": "Ranks of horses in red, green, blue, pink and black, each body filled with rows of uniform white dots, floating on a plain buff ground; a dotted cart, a flowering branch and a sun-and-moon cluster complete the field. The photograph is rotated roughly 90 degrees from the panel's intended orientation.",
+        "reason": "verified expert human-gold@v1 asserts \"Ranks of horses in red, green, blue, pink and black, each body filled with rows of uniform white dots, floating on a plain buff ground; a dotted cart, a flowering branch and a sun-and-moon cluster complete the field. The photograph is rotated roughly 90 degrees from the panel's intended orientation.\" (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The painting features rows of stylized horses and a chariot on a beige wall surface, utilizing bright synthetic colors and striped patterns within the figures.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "canon_deviation_notes",
+        "value": "Strongly canonical Pithora. Executed as a museum wall panel rather than in a village house, and the photograph is rotated about 90 degrees, but the dot-fill technique, votive horse ranks and plain ground are all textbook.",
+        "reason": "verified expert human-gold@v1 asserts 'Strongly canonical Pithora. Executed as a museum wall panel rather than in a village house, and the photograph is rotated about 90 degrees, but the dot-fill technique, votive horse ranks and plain ground are all textbook.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The work is executed on a wall surface (consistent with Pithora tradition) but uses bright synthetic poster colors rather than traditional earth pigments. The fill technique is flat color with internal stripes rather than the dense stippling often associated with Bhil folk art, though the bold outlines and horse motifs are canonical.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "person_count_bucket",
+        "value": "6-15",
+        "reason": "verified expert human-gold@v1 asserts '6-15' (weight 0.731) while groq-qwen3.6-27b@v1 asserts '16+' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "riding"
+          },
+          {
+            "identity": "procession"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'riding'}, {'identity': 'procession'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'riding'}, {'identity': 'procession'}, {'identity': 'worship'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "deities",
+        "value": [
+          {
+            "name": "pithora-baba",
+            "confidence": 0.9,
+            "attributes_observed": [
+              "rows-of-ritual-horses",
+              "riders-on-horses",
+              "votive-wall-context"
+            ],
+            "vahana": "",
+            "iconographic_evidence": "Ranks of dot-filled votive horses with small riders on a plain wall panel — the defining form of a Pithora votive painting."
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'name': 'pithora-baba', 'confidence': 0.9, 'attributes_observed': ['rows-of-ritual-horses', 'riders-on-horses', 'votive-wall-context'], 'vahana': '', 'iconographic_evidence': 'Ranks of dot-filled votive horses with small riders on a plain wall panel — the defining form of a Pithora votive painting.'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'name': 'pithora-baba', 'confidence': 0.95, 'attributes_observed': ['rows-of-ritual-horses', 'votive-wall-context', 'riders-on-horses'], 'vahana': 'horse', 'iconographic_evidence': 'The presence of numerous rows of horses and riders on a wall surface is the defining characteristic of a Pithora painting dedicated to Pithora Baba.'}] (weight 0.407, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "narrative_theme",
+        "value": "Pithora votive horse painting",
+        "reason": "verified expert human-gold@v1 asserts 'Pithora votive horse painting' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A votive procession featuring rows of horses, riders, and a chariot moving past a sacred tree.' (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "semantic_animals",
+        "value": [
+          {
+            "identity": "horse"
+          },
+          {
+            "identity": "bird"
+          },
+          {
+            "identity": "dog"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'horse'}, {'identity': 'bird'}, {'identity': 'dog'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'horse'}, {'identity': 'bird'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "tree"
+          },
+          {
+            "identity": "flowering-branch"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}, {'identity': 'flowering-branch'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree'}, {'identity': 'leaves'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "cart"
+          },
+          {
+            "identity": "wheel"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'cart'}, {'identity': 'wheel'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'chariot'}, {'identity': 'wheel'}, {'identity': 'spear'}, {'identity': 'sun'}, {'identity': 'moon'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "bhil_0003",
+        "field": "motif_tags",
+        "value": [
+          "multicolour-dot-field",
+          "pithora-horse",
+          "rider",
+          "tree-of-life",
+          "sun-moon",
+          "human-figure-row",
+          "bird"
+        ],
+        "reason": "verified expert human-gold@v1 asserts ['multicolour-dot-field', 'pithora-horse', 'rider', 'tree-of-life', 'sun-moon', 'human-figure-row', 'bird'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['multicolour-dot-field', 'pithora-horse', 'rider', 'tree-of-life', 'human-figure-row', 'bird', 'sun-moon'] (weight 0.318, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "pigment_type",
+        "value": "natural-earth",
+        "reason": "verified expert human-gold@v1 asserts 'natural-earth' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'synthetic-poster' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "line_quality",
+        "value": "fine-detail-fill",
+        "reason": "verified expert human-gold@v1 asserts 'fine-detail-fill' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'thin-uniform' (weight 0.312, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "foreground_background_structure",
+        "value": "narrative-dense",
+        "reason": "verified expert human-gold@v1 asserts 'narrative-dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-plain' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "border_usage",
+        "value": "multi-band",
+        "reason": "verified expert human-gold@v1 asserts 'multi-band' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'geometric' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "density",
+        "value": "hyper-dense",
+        "reason": "verified expert human-gold@v1 asserts 'hyper-dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "visual_notes",
+        "value": "Cream cloth with a very wide multi-band border and sawtooth edging; the interior is packed with rows of tiny stick figures, animals and trees in stacked registers.",
+        "reason": "verified expert human-gold@v1 asserts 'Cream cloth with a very wide multi-band border and sawtooth edging; the interior is packed with rows of tiny stick figures, animals and trees in stacked registers.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A dense, multi-layered composition on cloth featuring geometric figures, trees, and animals arranged within a strong rectangular border.' (weight 0.255, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "cultural_theme",
+        "value": "ritual-ceremony",
+        "reason": "verified expert human-gold@v1 asserts 'ritual-ceremony' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'mythological-religious' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "technique_alignment",
+        "value": 0.6,
+        "reason": "verified expert human-gold@v1 asserts 0.6 (weight 0.934) while groq-qwen3.6-27b@v1 asserts 0.88 (weight 0.479, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "canon_deviation_notes",
+        "value": "Saura structure — bordered icon, inward fill, ranked stick figures — executed as a commercial polychrome cloth in the Odisha pattachitra manner rather than white pigment on a red-ochre wall. Structurally canonical, chromatically not.",
+        "reason": "verified expert human-gold@v1 asserts 'Saura structure — bordered icon, inward fill, ranked stick figures — executed as a commercial polychrome cloth in the Odisha pattachitra manner rather than white pigment on a red-ochre wall. Structurally canonical, chromatically not.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The work is executed on cloth rather than the traditional wall-mud, and the palette is polychrome (using bright greens, reds, and blues) rather than the canonical white-on-red-ochre earth tones. However, the structural composition, border dominance, and geometric stylization of figures are textbook Saura.' (weight 0.255, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "procession"
+          },
+          {
+            "identity": "domestic"
+          },
+          {
+            "identity": "farming"
+          },
+          {
+            "identity": "riding"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'procession'}, {'identity': 'domestic'}, {'identity': 'farming'}, {'identity': 'riding'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'procession'}, {'identity': 'worship'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "deities",
+        "value": [
+          {
+            "name": "idital",
+            "confidence": 0.7,
+            "attributes_observed": [
+              "bordered-rectangular-icon",
+              "rows-of-stick-figures"
+            ],
+            "vahana": "",
+            "iconographic_evidence": "The whole composition is a bordered rectangular icon filled inward with ranked rows of stick figures, the standard idital structure, though no single propitiatory figure is singled out."
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'name': 'idital', 'confidence': 0.7, 'attributes_observed': ['bordered-rectangular-icon', 'rows-of-stick-figures'], 'vahana': '', 'iconographic_evidence': 'The whole composition is a bordered rectangular icon filled inward with ranked rows of stick figures, the standard idital structure, though no single propitiatory figure is singled out.'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'name': 'idital', 'confidence': 0.95, 'attributes_observed': ['bordered-rectangular-icon', 'rows-of-stick-figures', 'propitiation-context'], 'vahana': '', 'iconographic_evidence': 'The image is a structured, bordered scroll containing rows of figures and ritual symbols typical of Saura propitiation art.'}] (weight 0.325, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "semantic_animals",
+        "value": [
+          {
+            "identity": "bird"
+          },
+          {
+            "identity": "peacock"
+          },
+          {
+            "identity": "elephant"
+          },
+          {
+            "identity": "horse"
+          },
+          {
+            "identity": "tiger"
+          },
+          {
+            "identity": "fish"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'bird'}, {'identity': 'peacock'}, {'identity': 'elephant'}, {'identity': 'horse'}, {'identity': 'tiger'}, {'identity': 'fish'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'elephant'}, {'identity': 'horse'}, {'identity': 'bird'}, {'identity': 'fish'}, {'identity': 'deer'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "tree"
+          },
+          {
+            "identity": "palm"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}, {'identity': 'palm'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree-of-life'}, {'identity': 'palm-tree'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "boat"
+          },
+          {
+            "identity": "pot"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'boat'}, {'identity': 'pot'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'boat'}, {'identity': 'ladder'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "motif_tags",
+        "value": [
+          "idital-icon",
+          "stick-figure-row",
+          "enclosing-border",
+          "horse",
+          "elephant",
+          "tree-of-life",
+          "human-procession",
+          "bird"
+        ],
+        "reason": "verified expert human-gold@v1 asserts ['idital-icon', 'stick-figure-row', 'enclosing-border', 'horse', 'elephant', 'tree-of-life', 'human-procession', 'bird'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['idital-icon', 'stick-figure-row', 'enclosing-border', 'horse', 'elephant', 'tree-of-life', 'ladder', 'sun-moon', 'human-procession', 'bird'] (weight 0.255, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0001",
+        "field": "ritual_context",
+        "value": "commercial-decorative",
+        "reason": "verified expert human-gold@v1 asserts 'commercial-decorative' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'ritual-wall' (weight 0.428, 37% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "pigment_type",
+        "value": "ink",
+        "reason": "verified expert human-gold@v1 asserts 'ink' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'synthetic-poster' (weight 0.182, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "line_quality",
+        "value": "fine-detail-fill",
+        "reason": "verified expert human-gold@v1 asserts 'fine-detail-fill' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'thin-uniform' (weight 0.312, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "palette_family",
+        "value": "monochrome-ink",
+        "reason": "verified expert human-gold@v1 asserts 'monochrome-ink' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'polychrome-bright' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "foreground_background_structure",
+        "value": "negative-space",
+        "reason": "verified expert human-gold@v1 asserts 'negative-space' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-plain' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "border_usage",
+        "value": "multi-band",
+        "reason": "verified expert human-gold@v1 asserts 'multi-band' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'geometric' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "human_figure_structure",
+        "value": "stylised-flat",
+        "reason": "verified expert human-gold@v1 asserts 'stylised-flat' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'geometric-abstract' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "density",
+        "value": "hyper-dense",
+        "reason": "verified expert human-gold@v1 asserts 'hyper-dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "visual_notes",
+        "value": "A single symmetrical tree of densely stippled black leaves with green infill, isolated on a large empty cream field inside a sawtooth-and-roundel border.",
+        "reason": "verified expert human-gold@v1 asserts 'A single symmetrical tree of densely stippled black leaves with green infill, isolated on a large empty cream field inside a sawtooth-and-roundel border.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A large, stylized tree with green leaves and pink accents dominates the center, enclosed by a complex geometric border with triangular spikes.' (weight 0.255, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "technique_alignment",
+        "value": 0.24,
+        "reason": "verified expert human-gold@v1 asserts 0.24 (weight 0.934) while groq-qwen3.6-27b@v1 asserts 0.8 (weight 0.479, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0003",
+        "field": "visual_grammar_alignment",
+        "value": 0.2,
+        "reason": "verified expert human-gold@v1 asserts 0.2 (weight 0.934) while groq-qwen3.6-27b@v1 asserts 0.72 (weight 0.399, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "support_medium",
+        "value": "cloth",
+        "reason": "verified expert human-gold@v1 asserts 'cloth' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'paper' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "pigment_type",
+        "value": "natural-earth",
+        "reason": "verified expert human-gold@v1 asserts 'natural-earth' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'synthetic-poster' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "mark_making",
+        "value": "unfilled-outline",
+        "reason": "verified expert human-gold@v1 asserts 'unfilled-outline' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-fill' (weight 0.182, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "foreground_background_structure",
+        "value": "negative-space",
+        "reason": "verified expert human-gold@v1 asserts 'negative-space' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'flat-plain' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "visual_notes",
+        "value": "White line on a deep red-brown ground; only the outer sawtooth border and two interior frames have been laid in so far.",
+        "reason": "verified expert human-gold@v1 asserts 'White line on a deep red-brown ground; only the outer sawtooth border and two interior frames have been laid in so far.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'The image captures the artist in the process of painting, showing only the initial geometric border and background wash rather than a completed narrative.' (weight 0.255, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "cultural_theme",
+        "value": "daily-life",
+        "reason": "verified expert human-gold@v1 asserts 'daily-life' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'ritual-ceremony' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "visual_grammar_alignment",
+        "value": 0.24,
+        "reason": "verified expert human-gold@v1 asserts 0.24 (weight 0.934) while groq-qwen3.6-27b@v1 asserts 0.6 (weight 0.399, 30% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "semantic_activities",
+        "value": [
+          {
+            "identity": "none"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'none'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'domestic'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "semantic_plants",
+        "value": [
+          {
+            "identity": "tree"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'trees'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "semantic_objects",
+        "value": [
+          {
+            "identity": "brush"
+          },
+          {
+            "identity": "pigment-bottle"
+          }
+        ],
+        "reason": "verified expert human-gold@v1 asserts [{'identity': 'brush'}, {'identity': 'pigment-bottle'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'paint-bottle'}, {'identity': 'painting-tool'}, {'identity': 'cloth'}, {'identity': 'painting-board'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      },
+      {
+        "image_id": "saura_0004",
+        "field": "motif_tags",
+        "value": [
+          "enclosing-border",
+          "idital-icon"
+        ],
+        "reason": "verified expert human-gold@v1 asserts ['enclosing-border', 'idital-icon'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['enclosing-border'] (weight 0.255, 26% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide."
+      }
+    ],
+    "expert_disagreement_count": 99
+  },
+  "capability_gates": {
+    "unsupported_objectives": {
+      "membership_category": {
+        "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+        "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+      },
+      "artist_similarity_scores": {
+        "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+        "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+      },
+      "artist_similarity_confidence": {
+        "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+        "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+      },
+      "artist_consistency": {
+        "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+        "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+      }
+    },
+    "met": []
+  },
+  "coverage": {
+    "traditions": {
+      "mughal": 365,
+      "kalighat": 100,
+      "pattachitra": 61,
+      "madhubani": 58,
+      "kalamkari": 55,
+      "warli": 36,
+      "gond": 21,
+      "pichwai": 17,
+      "phad": 12,
+      "saura": 4,
+      "bhil": 3,
+      "cheriyal": 2
+    },
+    "named_artists": 3,
+    "artists": {
+      "shri-gobinda-chandra-roy": 7,
+      "chokha": 1,
+      "bhawani-das": 1
+    },
+    "temporal_buckets": {
+      "no-claim": 613,
+      "fifty-plus-years": 115,
+      "pre-1800": 6
+    },
+    "date_sources": {
+      "UNKNOWN": 333,
+      "FILE_UPLOAD_DATE": 280,
+      "CATALOGUE_DATE": 121
+    },
+    "images_with_artwork_year": 121,
+    "images_without_artwork_year": 613
+  },
+  "agreement": {
+    "_note": "Pairwise agreement over fields two annotators both claimed. Free-text fields are excluded: two correct descriptions of one painting share no exact string.",
+    "pairs": {
+      "groq-qwen3.6-27b@v1 vs human-gold@v1": {
+        "compared": 201,
+        "agreement": 0.6247,
+        "disagreement": 0.3753
+      },
+      "phase2-derived-gold@v1 vs phase2-derived@v1": {
+        "compared": 16,
+        "agreement": 0.9375,
+        "disagreement": 0.0625
+      }
+    }
+  },
+  "annotators": {
+    "groq-qwen3.6-27b@v1": {
+      "type": "AI_ASSISTANT",
+      "prior_weight": 0.6,
+      "calibrated": true,
+      "calibration_n": 176,
+      "claims": 305
+    },
+    "human-gold@v1": {
+      "type": "DOMAIN_RESEARCHER",
+      "prior_weight": 1.0,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 236
+    },
+    "phase1-metadata@v1": {
+      "type": "CATALOGUE",
+      "prior_weight": 1.0,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 4815
+    },
+    "phase2-derived-gold@v1": {
+      "type": "DETERMINISTIC",
+      "prior_weight": 1.0,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 86
+    },
+    "phase2-derived@v1": {
+      "type": "DETERMINISTIC",
+      "prior_weight": 1.0,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 40
+    },
+    "template-art-historian": {
+      "type": "ART_HISTORIAN",
+      "prior_weight": 1.0,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 0
+    },
+    "template-traditional-artist": {
+      "type": "TRADITIONAL_ARTIST",
+      "prior_weight": 1.0,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 0
+    },
+    "template-trained-annotator": {
+      "type": "TRAINED_ANNOTATOR",
+      "prior_weight": 0.8,
+      "calibrated": false,
+      "calibration_n": 0,
+      "claims": 0
+    }
+  }
+}

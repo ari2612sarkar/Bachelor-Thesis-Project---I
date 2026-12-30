@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.575397+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0016",
+    "filename": "madhubani_0016.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0016.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Artist_with_students.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Asha Jha Madhubani Painting Artist with students",
+    "width": 1080,
+    "height": 839,
+    "file_size": 160340,
+    "format": "JPEG",
+    "sha256": "809eb8a634d3a5289862cfd9e2c60a4e764c2daad7a5184d4d472d63289bbb5d",
+    "phash": "f09fbe40d12f8561",
+    "ahash": "ffde8a004040c0df",
+    "dhash": "0834323a95959514",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "1e79e94d1033f2a1cd35107c8c3b8da54fe437f0",
+      "image_id": "madhubani_0016",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Artist_with_students.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cb19734e8f518864557062da89eb91e4",
+      "timestamp": "2026-09-12T12:33:20.053483Z",
+      "notes": null
+    },
+    {
+      "claim_id": "aab224e29172d583847496706cb711c66bd5fa78",
+      "image_id": "madhubani_0016",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:864bea5a314f3087a825f43fd84af4ab",
+      "timestamp": "2026-09-12T12:33:20.053483Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6d1f89637bd16eb3b9a85e63549c6077f0fa588c",
+      "image_id": "madhubani_0016",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Artist_with_students.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c83e64288464c687fd2cf4b1a8fd621e",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "27e8317edfc410dc333a4f2b5310fc000872cea8",
+      "image_id": "madhubani_0016",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:221316e09b4f581b371be68e3d363e45",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9e7e3eb9a761c4b8f690a79634178f2b78ba86c2",
+      "image_id": "madhubani_0016",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:94bd8415bc3c2cad839d4126a85c6388",
+      "timestamp": "2026-09-12T12:33:20.053483Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0001b3610023582f694a58d65d9cabbd1fd79cb4",
+      "image_id": "madhubani_0016",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2024); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:75b53fa45d5c4b491e7d7f5c5257b5c7",
+      "timestamp": "2026-09-12T12:33:20.053483Z",
+      "notes": null
+    },
+    {
+      "claim_id": "49c55d615b3d004be23a0f464198c8d2859649b3",
+      "image_id": "madhubani_0016",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Artist_with_students.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ff43c130d92a301ccea947aa8bb91bb3",
+      "timestamp": "2026-09-12T12:33:20.053483Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "49c55d615b3d004be23a0f464198c8d2859649b3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "49c55d615b3d004be23a0f464198c8d2859649b3"
+      ],
+      "weights_used": {
+        "49c55d615b3d004be23a0f464198c8d2859649b3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1e79e94d1033f2a1cd35107c8c3b8da54fe437f0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e79e94d1033f2a1cd35107c8c3b8da54fe437f0"
+      ],
+      "weights_used": {
+        "1e79e94d1033f2a1cd35107c8c3b8da54fe437f0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "aab224e29172d583847496706cb711c66bd5fa78"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "aab224e29172d583847496706cb711c66bd5fa78"
+      ],
+      "weights_used": {
+        "aab224e29172d583847496706cb711c66bd5fa78": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0001b3610023582f694a58d65d9cabbd1fd79cb4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0001b3610023582f694a58d65d9cabbd1fd79cb4"
+      ],
+      "weights_used": {
+        "0001b3610023582f694a58d65d9cabbd1fd79cb4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9e7e3eb9a761c4b8f690a79634178f2b78ba86c2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9e7e3eb9a761c4b8f690a79634178f2b78ba86c2"
+      ],
+      "weights_used": {
+        "9e7e3eb9a761c4b8f690a79634178f2b78ba86c2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6d1f89637bd16eb3b9a85e63549c6077f0fa588c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6d1f89637bd16eb3b9a85e63549c6077f0fa588c"
+      ],
+      "weights_used": {
+        "6d1f89637bd16eb3b9a85e63549c6077f0fa588c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "27e8317edfc410dc333a4f2b5310fc000872cea8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "27e8317edfc410dc333a4f2b5310fc000872cea8"
+      ],
+      "weights_used": {
+        "27e8317edfc410dc333a4f2b5310fc000872cea8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

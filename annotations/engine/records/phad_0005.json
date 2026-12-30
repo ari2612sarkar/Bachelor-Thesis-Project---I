@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.760782+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "phad_0005",
+    "filename": "phad_0005.jpg",
+    "local_path": "dataset/phad/phad_0005.jpg",
+    "tradition_id": "phad",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pabuji_ki_phad.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Pabuji ki phad",
+    "width": 3156,
+    "height": 1928,
+    "file_size": 2665297,
+    "format": "JPEG",
+    "sha256": "c1f47df8f47bd79fd26b62bb98f5c860a647b14178818e36ce8815e806654964",
+    "phash": "ff55205a383f2962",
+    "ahash": "80f8e8d8f8f8f4e3",
+    "dhash": "0020123240404c16",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "ed4ccccb2cdf39bbeac789bd7e7e6ffdc51668e0",
+      "image_id": "phad_0005",
+      "field": "claimed_tradition",
+      "value": "phad",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Pabuji_ki_phad.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:69dde2340860aba445561b0e50e53df0",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ddab632f425905116e89e9272183e28faf45ca28",
+      "image_id": "phad_0005",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0bc3a6cf367ae3be24102ffeed01baa0",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    },
+    {
+      "claim_id": "61743c05e638cc913d4ca92d8b64d5ef0641122f",
+      "image_id": "phad_0005",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Pabuji_ki_phad.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1e036e6191fc106f6d38f7870ac6c31e",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    },
+    {
+      "claim_id": "89d5939f4280bd25268eb64b71b42b9782e37d14",
+      "image_id": "phad_0005",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:15c1d25d4ce24d92f2fe6183cb47cb8f",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e887db3a7e7483adc94c3de23cfe3a403f218a1f",
+      "image_id": "phad_0005",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5c939809cdceec9da05be427e65a06a4",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    },
+    {
+      "claim_id": "58306bc3cac910e924f4f389a6dfc88553f7e1ad",
+      "image_id": "phad_0005",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2023); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:edb095beece0c416df9c3d27cedf2a1a",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a0d9cf43a50eceaf8a44695b477981493528ec90",
+      "image_id": "phad_0005",
+      "field": "tradition_id",
+      "value": "phad",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Pabuji_ki_phad.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fe54608caacdce0230843f125726548c",
+      "timestamp": "2026-09-12T12:33:20.087457Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "phad",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a0d9cf43a50eceaf8a44695b477981493528ec90"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a0d9cf43a50eceaf8a44695b477981493528ec90"
+      ],
+      "weights_used": {
+        "a0d9cf43a50eceaf8a44695b477981493528ec90": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.282342Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "phad",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ed4ccccb2cdf39bbeac789bd7e7e6ffdc51668e0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ed4ccccb2cdf39bbeac789bd7e7e6ffdc51668e0"
+      ],
+      "weights_used": {
+        "ed4ccccb2cdf39bbeac789bd7e7e6ffdc51668e0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283348Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ddab632f425905116e89e9272183e28faf45ca28"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ddab632f425905116e89e9272183e28faf45ca28"
+      ],
+      "weights_used": {
+        "ddab632f425905116e89e9272183e28faf45ca28": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283348Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "58306bc3cac910e924f4f389a6dfc88553f7e1ad"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "58306bc3cac910e924f4f389a6dfc88553f7e1ad"
+      ],
+      "weights_used": {
+        "58306bc3cac910e924f4f389a6dfc88553f7e1ad": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283348Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e887db3a7e7483adc94c3de23cfe3a403f218a1f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e887db3a7e7483adc94c3de23cfe3a403f218a1f"
+      ],
+      "weights_used": {
+        "e887db3a7e7483adc94c3de23cfe3a403f218a1f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283348Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "61743c05e638cc913d4ca92d8b64d5ef0641122f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "61743c05e638cc913d4ca92d8b64d5ef0641122f"
+      ],
+      "weights_used": {
+        "61743c05e638cc913d4ca92d8b64d5ef0641122f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283348Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "89d5939f4280bd25268eb64b71b42b9782e37d14"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "89d5939f4280bd25268eb64b71b42b9782e37d14"
+      ],
+      "weights_used": {
+        "89d5939f4280bd25268eb64b71b42b9782e37d14": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.283348Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

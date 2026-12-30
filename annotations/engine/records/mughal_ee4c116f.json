@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.947628+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_ee4c116f",
+    "filename": "mughal_ee4c116f.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_ee4c116f.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Muslim_pilgrim_learns_a_lesson_in_piety_from_a_brahman,_Khamsa,_1597-98_CE,_The_MET.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "A Muslim pilgrim learns a lesson in piety from a brahman, Khamsa, 1597-98 CE, The MET",
+    "width": null,
+    "height": null,
+    "file_size": 201817,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "72f83ad400e76d4ddef49d789369e521b00f646f",
+      "image_id": "mughal_ee4c116f",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Muslim_pilgrim_learns_a_lesson_in_piety_from_a_brahman,_Khamsa,_1597-98_CE,_The_MET.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9c55f467ea25bea487231657071defe0",
+      "timestamp": "2026-09-12T12:33:21.008809Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bbba1e0cbfe73da568f3d35f96ed837f6ede41d8",
+      "image_id": "mughal_ee4c116f",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8a53220b514f1e7960db5ffbc6529af9",
+      "timestamp": "2026-09-12T12:33:21.008809Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fcbb15a1279aed4c7ca1ad7f4bc13550ce892ae8",
+      "image_id": "mughal_ee4c116f",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b4fca450d99e8b95434b814a62b803f7",
+      "timestamp": "2026-09-12T12:33:21.008809Z",
+      "notes": null
+    },
+    {
+      "claim_id": "455adba4d8424bddbd75713bf588df119c94efa5",
+      "image_id": "mughal_ee4c116f",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:60ca4de03946c46e9f939eb2097847c9",
+      "timestamp": "2026-09-12T12:33:21.008809Z",
+      "notes": null
+    },
+    {
+      "claim_id": "661274bb60e6948f1dc023dbd58a1eaf02e65cbb",
+      "image_id": "mughal_ee4c116f",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Muslim_pilgrim_learns_a_lesson_in_piety_from_a_brahman,_Khamsa,_1597-98_CE,_The_MET.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6bf0dbe7120a03ce994fff345c6ad257",
+      "timestamp": "2026-09-12T12:33:21.008809Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "661274bb60e6948f1dc023dbd58a1eaf02e65cbb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "661274bb60e6948f1dc023dbd58a1eaf02e65cbb"
+      ],
+      "weights_used": {
+        "661274bb60e6948f1dc023dbd58a1eaf02e65cbb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "72f83ad400e76d4ddef49d789369e521b00f646f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "72f83ad400e76d4ddef49d789369e521b00f646f"
+      ],
+      "weights_used": {
+        "72f83ad400e76d4ddef49d789369e521b00f646f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.353180Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bbba1e0cbfe73da568f3d35f96ed837f6ede41d8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bbba1e0cbfe73da568f3d35f96ed837f6ede41d8"
+      ],
+      "weights_used": {
+        "bbba1e0cbfe73da568f3d35f96ed837f6ede41d8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "455adba4d8424bddbd75713bf588df119c94efa5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "455adba4d8424bddbd75713bf588df119c94efa5"
+      ],
+      "weights_used": {
+        "455adba4d8424bddbd75713bf588df119c94efa5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fcbb15a1279aed4c7ca1ad7f4bc13550ce892ae8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fcbb15a1279aed4c7ca1ad7f4bc13550ce892ae8"
+      ],
+      "weights_used": {
+        "fcbb15a1279aed4c7ca1ad7f4bc13550ce892ae8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

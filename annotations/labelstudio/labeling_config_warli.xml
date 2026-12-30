@@ -1,0 +1,250 @@
+<View>
+  <Style>.lsf-main-content { max-width: 100%; }</Style>
+  <View style="display:flex">
+    <View style="flex:55%">
+      <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
+      <Header value="$context"/>
+    </View>
+    <View style="flex:45%; padding-left:1em; overflow-y:auto; max-height:90vh">
+      <Header value="support_medium"/>
+      <Choices name="support_medium" toName="image" choice="single" showInLine="false">
+        <Choice value="paper"/>
+        <Choice value="cloth"/>
+        <Choice value="wall-mud"/>
+        <Choice value="palm-leaf"/>
+        <Choice value="silk"/>
+        <Choice value="canvas"/>
+        <Choice value="wood"/>
+        <Choice value="unknown"/>
+      </Choices>
+      <Header value="pigment_type"/>
+      <Choices name="pigment_type" toName="image" choice="single" showInLine="false">
+        <Choice value="natural-earth"/>
+        <Choice value="vegetable-dye"/>
+        <Choice value="synthetic-poster"/>
+        <Choice value="ink"/>
+        <Choice value="gouache-opaque"/>
+        <Choice value="unknown"/>
+      </Choices>
+      <Header value="line_style"/>
+      <Choices name="line_style" toName="image" choice="single" showInLine="false">
+        <Choice value="thin-uniform"/>
+        <Choice value="bold-outline"/>
+        <Choice value="fine-detail-fill"/>
+        <Choice value="brush-calligraphic"/>
+        <Choice value="double-outline"/>
+      </Choices>
+      <Header value="line_weight_uniformity (0.0-1.0)"/>
+      <Number name="line_weight_uniformity" toName="image" min="0.0" max="1.0" step="0.05"/>
+      <Header value="fill_technique"/>
+      <Choices name="fill_technique" toName="image" choice="single" showInLine="false">
+        <Choice value="flat-fill"/>
+        <Choice value="hatching"/>
+        <Choice value="dotted-stippled"/>
+        <Choice value="line-infill"/>
+        <Choice value="cross-hatch"/>
+        <Choice value="wash-gradient"/>
+        <Choice value="unfilled-outline"/>
+      </Choices>
+      <Header value="palette_family"/>
+      <Choices name="palette_family" toName="image" choice="single" showInLine="false">
+        <Choice value="white-on-earth"/>
+        <Choice value="red-yellow-ochre"/>
+        <Choice value="polychrome-bright"/>
+        <Choice value="monochrome-ink"/>
+        <Choice value="pastel"/>
+        <Choice value="gold-jewel"/>
+      </Choices>
+      <Header value="background_treatment"/>
+      <Choices name="background_treatment" toName="image" choice="single" showInLine="false">
+        <Choice value="flat-plain"/>
+        <Choice value="patterned"/>
+        <Choice value="narrative-dense"/>
+        <Choice value="negative-space"/>
+        <Choice value="landscape"/>
+      </Choices>
+      <Header value="composition"/>
+      <Choices name="composition" toName="image" choice="single" showInLine="false">
+        <Choice value="single-figure"/>
+        <Choice value="dense-narrative"/>
+        <Choice value="register-bands"/>
+        <Choice value="radial-mandala"/>
+        <Choice value="border-dominant"/>
+        <Choice value="processional"/>
+        <Choice value="central-icon"/>
+      </Choices>
+      <Header value="symmetry"/>
+      <Choices name="symmetry" toName="image" choice="single" showInLine="false">
+        <Choice value="none"/>
+        <Choice value="bilateral"/>
+        <Choice value="radial"/>
+      </Choices>
+      <Header value="border_present"/>
+      <Choices name="border_present" toName="image" choice="single">
+        <Choice value="true"/><Choice value="false"/>
+      </Choices>
+      <Header value="border_style"/>
+      <Choices name="border_style" toName="image" choice="single" showInLine="false">
+        <Choice value="none"/>
+        <Choice value="plain"/>
+        <Choice value="floral"/>
+        <Choice value="geometric"/>
+        <Choice value="vine-scroll"/>
+        <Choice value="multi-band"/>
+      </Choices>
+      <Header value="figure_stylisation"/>
+      <Choices name="figure_stylisation" toName="image" choice="single" showInLine="false">
+        <Choice value="geometric-abstract"/>
+        <Choice value="stylised-flat"/>
+        <Choice value="naturalistic-modelled"/>
+        <Choice value="caricature"/>
+      </Choices>
+      <Header value="perspective"/>
+      <Choices name="perspective" toName="image" choice="single" showInLine="false">
+        <Choice value="flat-2d"/>
+        <Choice value="hierarchical-scale"/>
+        <Choice value="layered-registers"/>
+        <Choice value="atmospheric"/>
+      </Choices>
+      <Header value="detail_density"/>
+      <Choices name="detail_density" toName="image" choice="single" showInLine="false">
+        <Choice value="sparse"/>
+        <Choice value="moderate"/>
+        <Choice value="dense"/>
+        <Choice value="hyper-dense"/>
+      </Choices>
+      <Header value="form_notes"/>
+      <TextArea name="form_notes" toName="image" rows="2" maxSubmissions="1" editable="true"/>
+      <Header value="subject_category"/>
+      <Choices name="subject_category" toName="image" choice="single" showInLine="false">
+        <Choice value="mythological-religious"/>
+        <Choice value="ritual-ceremony"/>
+        <Choice value="daily-life"/>
+        <Choice value="nature-flora-fauna"/>
+        <Choice value="court-portrait"/>
+        <Choice value="narrative-epic"/>
+        <Choice value="abstract-decorative"/>
+      </Choices>
+      <Header value="human_figure_count_bucket"/>
+      <Choices name="human_figure_count_bucket" toName="image" choice="single" showInLine="false">
+        <Choice value="0"/>
+        <Choice value="1"/>
+        <Choice value="2-5"/>
+        <Choice value="6-15"/>
+        <Choice value="16+"/>
+      </Choices>
+      <Header value="gender_cues"/>
+      <Choices name="gender_cues" toName="image" choice="multiple" showInLine="false">
+        <Choice value="attire-sari"/>
+        <Choice value="attire-dhoti"/>
+        <Choice value="attire-lehenga"/>
+        <Choice value="attire-jama"/>
+        <Choice value="jewellery"/>
+        <Choice value="hairstyle-braid"/>
+        <Choice value="hairstyle-bun"/>
+        <Choice value="headgear-turban"/>
+        <Choice value="headgear-crown"/>
+        <Choice value="body-form"/>
+        <Choice value="breast-indication"/>
+        <Choice value="facial-hair"/>
+        <Choice value="none-visible"/>
+      </Choices>
+      <Header value="gender_determinable"/>
+      <Choices name="gender_determinable" toName="image" choice="single">
+        <Choice value="true"/><Choice value="false"/>
+      </Choices>
+      <Header value="figure_activity"/>
+      <Choices name="figure_activity" toName="image" choice="multiple" showInLine="false">
+        <Choice value="dancing"/>
+        <Choice value="hunting"/>
+        <Choice value="farming"/>
+        <Choice value="procession"/>
+        <Choice value="worship"/>
+        <Choice value="music"/>
+        <Choice value="combat"/>
+        <Choice value="seated-court"/>
+        <Choice value="domestic"/>
+        <Choice value="riding"/>
+        <Choice value="none"/>
+      </Choices>
+      <Header value="religious_tradition"/>
+      <Choices name="religious_tradition" toName="image" choice="single" showInLine="false">
+        <Choice value="hindu"/>
+        <Choice value="jain"/>
+        <Choice value="buddhist"/>
+        <Choice value="islamic"/>
+        <Choice value="folk-animist"/>
+        <Choice value="sikh"/>
+        <Choice value="secular"/>
+        <Choice value="unclear"/>
+      </Choices>
+      <Header value="epic_source"/>
+      <Choices name="epic_source" toName="image" choice="single" showInLine="false">
+        <Choice value="Ramayana"/>
+        <Choice value="Mahabharata"/>
+        <Choice value="Bhagavata-Purana"/>
+        <Choice value="Devi-Mahatmya"/>
+        <Choice value="Puranic-other"/>
+        <Choice value="folk-oral"/>
+        <Choice value="none"/>
+      </Choices>
+      <Header value="narrative_episode"/>
+      <TextArea name="narrative_episode" toName="image" rows="2" maxSubmissions="1" editable="true"/>
+      <Header value="motif_tags"/>
+      <Choices name="motif_tags" toName="image" choice="multiple" showInLine="false">
+        <Choice value="tarpa-dance-spiral"/>
+        <Choice value="triangle-figure"/>
+        <Choice value="chauk-square"/>
+        <Choice value="palaghata-goddess"/>
+        <Choice value="hut-dwelling"/>
+        <Choice value="tree-of-life"/>
+        <Choice value="cattle"/>
+        <Choice value="hunting-scene"/>
+        <Choice value="farming-scene"/>
+        <Choice value="wedding-procession"/>
+        <Choice value="birds"/>
+        <Choice value="fish"/>
+        <Choice value="sun-moon"/>
+        <Choice value="ladder"/>
+        <Choice value="bullock-cart"/>
+      </Choices>
+      <Header value="ritual_function"/>
+      <Choices name="ritual_function" toName="image" choice="single" showInLine="false">
+        <Choice value="ritual-wall"/>
+        <Choice value="scroll-performance"/>
+        <Choice value="temple-hanging"/>
+        <Choice value="manuscript-folio"/>
+        <Choice value="commercial-decorative"/>
+        <Choice value="unknown"/>
+      </Choices>
+      <Header value="content_notes"/>
+      <TextArea name="content_notes" toName="image" rows="2" maxSubmissions="1" editable="true"/>
+      <Header value="line_conformity (0-25)"/>
+      <Number name="line_conformity" toName="image" min="0" max="25" step="1"/>
+      <Header value="palette_conformity (0-25)"/>
+      <Number name="palette_conformity" toName="image" min="0" max="25" step="1"/>
+      <Header value="motif_conformity (0-25)"/>
+      <Number name="motif_conformity" toName="image" min="0" max="25" step="1"/>
+      <Header value="composition_conformity (0-25)"/>
+      <Number name="composition_conformity" toName="image" min="0" max="25" step="1"/>
+      <Header value="canonical_deviation_notes"/>
+      <TextArea name="canonical_deviation_notes" toName="image" rows="2" maxSubmissions="1" editable="true"/>
+      <Header value="authenticity_confidence (0.0-1.0)"/>
+      <Number name="authenticity_confidence" toName="image" min="0.0" max="1.0" step="0.05"/>
+      <Header value="condition_flags"/>
+      <Choices name="condition_flags" toName="image" choice="multiple" showInLine="false">
+        <Choice value="damage-wear"/>
+        <Choice value="cropped"/>
+        <Choice value="framed-matted"/>
+        <Choice value="photographed-in-situ"/>
+        <Choice value="colour-cast"/>
+        <Choice value="low-contrast-scan"/>
+        <Choice value="watermark-visible"/>
+      </Choices>
+      <Header value="deities (name | evidence) — verify or clear"/>
+      <TextArea name="deities_reviewed" toName="image" rows="4" maxSubmissions="1" editable="true"/>
+      <Header value="figure_genders (male/female/ambiguous/child)"/>
+      <TextArea name="figure_genders_reviewed" toName="image" rows="1" maxSubmissions="1" editable="true"/>
+    </View>
+  </View>
+</View>

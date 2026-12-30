@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.018584+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_ee16d073",
+    "filename": "mughal_ee16d073.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_ee16d073.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27An_Enthroned_Prince_Receives_a_Turban%27,_depicting_the_coronation_ceremony_of_Mughal_emperor_Akbar,_Mughal,_ca.1590.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "'An Enthroned Prince Receives a Turban', depicting the coronation ceremony of Mughal emperor Akbar, ",
+    "width": null,
+    "height": null,
+    "file_size": 1506151,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "586cbb035866ec83df6ac45eda610cb257b81e3d",
+      "image_id": "mughal_ee16d073",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:%27An_Enthroned_Prince_Receives_a_Turban%27,_depicting_the_coronation_ceremony_of_Mughal_emperor_Akbar,_Mughal,_ca.1590.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a990e7e52ce62b73d15ba7a902232c57",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8405f55f01c9ab415f285aa673037c6fe788829d",
+      "image_id": "mughal_ee16d073",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d791fd11aadb2ce891996f5b30c4f859",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ac42cacd80adc6413efdb538c77fe5439fe2ec6b",
+      "image_id": "mughal_ee16d073",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a16ef243b469ee724db93bee4983768e",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "41d560d83bbb240e81874bdcd8f600aec8b46f5a",
+      "image_id": "mughal_ee16d073",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a401f67db99f1ce69ffd3e55326114a9",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bf9bc7e0abec306ec96a7327457aa37233ded511",
+      "image_id": "mughal_ee16d073",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:%27An_Enthroned_Prince_Receives_a_Turban%27,_depicting_the_coronation_ceremony_of_Mughal_emperor_Akbar,_Mughal,_ca.1590.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2a9599108e7cabee7570cc45b13562e4",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bf9bc7e0abec306ec96a7327457aa37233ded511"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bf9bc7e0abec306ec96a7327457aa37233ded511"
+      ],
+      "weights_used": {
+        "bf9bc7e0abec306ec96a7327457aa37233ded511": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "586cbb035866ec83df6ac45eda610cb257b81e3d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "586cbb035866ec83df6ac45eda610cb257b81e3d"
+      ],
+      "weights_used": {
+        "586cbb035866ec83df6ac45eda610cb257b81e3d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8405f55f01c9ab415f285aa673037c6fe788829d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8405f55f01c9ab415f285aa673037c6fe788829d"
+      ],
+      "weights_used": {
+        "8405f55f01c9ab415f285aa673037c6fe788829d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "41d560d83bbb240e81874bdcd8f600aec8b46f5a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "41d560d83bbb240e81874bdcd8f600aec8b46f5a"
+      ],
+      "weights_used": {
+        "41d560d83bbb240e81874bdcd8f600aec8b46f5a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ac42cacd80adc6413efdb538c77fe5439fe2ec6b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ac42cacd80adc6413efdb538c77fe5439fe2ec6b"
+      ],
+      "weights_used": {
+        "ac42cacd80adc6413efdb538c77fe5439fe2ec6b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

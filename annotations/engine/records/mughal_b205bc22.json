@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.061293+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_b205bc22",
+    "filename": "mughal_b205bc22.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_b205bc22.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_learned_man_with_his_pupil_(6125071566).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A learned man with his pupil (6125071566)",
+    "width": null,
+    "height": null,
+    "file_size": 639278,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "46812589ada50e4d593694618b3dcdae3c0c1bd0",
+      "image_id": "mughal_b205bc22",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_learned_man_with_his_pupil_(6125071566).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:869fc5499968a8fba6bba6026931c866",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a9a75bcdeb899ad18e8b34b51dabbe006814b635",
+      "image_id": "mughal_b205bc22",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:94fe371d043a536a2f0153bb742a470e",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4453904d5a12a3a680c75d4f537dc8994803dce6",
+      "image_id": "mughal_b205bc22",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:387c7417d87a986323426817e43005f8",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "650e8b22d9da072fe5e40c9aaac65b2fb6a051c2",
+      "image_id": "mughal_b205bc22",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:de734ce487f36b14e96088dd5b78e175",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6f914ca8c82576cb4d70119971c7952bdf1821f7",
+      "image_id": "mughal_b205bc22",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_learned_man_with_his_pupil_(6125071566).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b7bb1904da94d73341b817a95cdc69aa",
+      "timestamp": "2026-09-12T12:33:21.069939Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6f914ca8c82576cb4d70119971c7952bdf1821f7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6f914ca8c82576cb4d70119971c7952bdf1821f7"
+      ],
+      "weights_used": {
+        "6f914ca8c82576cb4d70119971c7952bdf1821f7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "46812589ada50e4d593694618b3dcdae3c0c1bd0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "46812589ada50e4d593694618b3dcdae3c0c1bd0"
+      ],
+      "weights_used": {
+        "46812589ada50e4d593694618b3dcdae3c0c1bd0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a9a75bcdeb899ad18e8b34b51dabbe006814b635"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a9a75bcdeb899ad18e8b34b51dabbe006814b635"
+      ],
+      "weights_used": {
+        "a9a75bcdeb899ad18e8b34b51dabbe006814b635": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "650e8b22d9da072fe5e40c9aaac65b2fb6a051c2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "650e8b22d9da072fe5e40c9aaac65b2fb6a051c2"
+      ],
+      "weights_used": {
+        "650e8b22d9da072fe5e40c9aaac65b2fb6a051c2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4453904d5a12a3a680c75d4f537dc8994803dce6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4453904d5a12a3a680c75d4f537dc8994803dce6"
+      ],
+      "weights_used": {
+        "4453904d5a12a3a680c75d4f537dc8994803dce6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

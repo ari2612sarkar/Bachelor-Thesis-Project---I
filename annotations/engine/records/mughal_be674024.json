@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.966766+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_be674024",
+    "filename": "mughal_be674024.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_be674024.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ibrahim_Ibn_Adham_of_Balkh_visited_by_angels,_Mughal_style,_18th_century,_Museo_delle_Civilt%C3%A0.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Ibrahim Ibn Adham of Balkh visited by angels, Mughal style, 18th century, Museo delle Civiltà",
+    "width": null,
+    "height": null,
+    "file_size": 73310,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "b7c20c7e1bc5b7efbdb3453fcbb99c934c387855",
+      "image_id": "mughal_be674024",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Ibrahim_Ibn_Adham_of_Balkh_visited_by_angels,_Mughal_style,_18th_century,_Museo_delle_Civilt%C3%A0.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c3fa47e8899f65b5ed86122ecd3ca006",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4aa384607bec174cb0f420642fbc302d4e90b5f7",
+      "image_id": "mughal_be674024",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ab9e701da10e579f50917e1902fb6829",
+      "timestamp": "2026-09-12T12:33:21.019478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fe368559447fc8a57b5ce23d3223eb9b907164ed",
+      "image_id": "mughal_be674024",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7205212d8b4cb863de2626d441291869",
+      "timestamp": "2026-09-12T12:33:21.019478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e2d30e22d73fa1c71126fff855a3d95f163ae892",
+      "image_id": "mughal_be674024",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2d04d0ad2b931cb014033e6cbd347351",
+      "timestamp": "2026-09-12T12:33:21.019478Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c30717466db96cbfee1f9b275a475747818dea2e",
+      "image_id": "mughal_be674024",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Ibrahim_Ibn_Adham_of_Balkh_visited_by_angels,_Mughal_style,_18th_century,_Museo_delle_Civilt%C3%A0.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4946938ac2b3f30eda37be53eaed1335",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c30717466db96cbfee1f9b275a475747818dea2e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c30717466db96cbfee1f9b275a475747818dea2e"
+      ],
+      "weights_used": {
+        "c30717466db96cbfee1f9b275a475747818dea2e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b7c20c7e1bc5b7efbdb3453fcbb99c934c387855"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b7c20c7e1bc5b7efbdb3453fcbb99c934c387855"
+      ],
+      "weights_used": {
+        "b7c20c7e1bc5b7efbdb3453fcbb99c934c387855": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4aa384607bec174cb0f420642fbc302d4e90b5f7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4aa384607bec174cb0f420642fbc302d4e90b5f7"
+      ],
+      "weights_used": {
+        "4aa384607bec174cb0f420642fbc302d4e90b5f7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e2d30e22d73fa1c71126fff855a3d95f163ae892"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e2d30e22d73fa1c71126fff855a3d95f163ae892"
+      ],
+      "weights_used": {
+        "e2d30e22d73fa1c71126fff855a3d95f163ae892": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fe368559447fc8a57b5ce23d3223eb9b907164ed"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fe368559447fc8a57b5ce23d3223eb9b907164ed"
+      ],
+      "weights_used": {
+        "fe368559447fc8a57b5ce23d3223eb9b907164ed": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

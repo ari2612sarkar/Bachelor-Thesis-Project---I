@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.209279+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_804d0d82",
+    "filename": "mughal_804d0d82.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_804d0d82.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1577-The_Battle_Preceding_the_Capture_of_the_Fort_at_Bundi_Rajasthan-Akbarnama.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<p>The Battle Preceding the Capture of the Fort at Bundi, Rajasthan, 1577\n</p>\nfrom",
+    "width": null,
+    "height": null,
+    "file_size": 1218314,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "f1ede60d9fca525a0f60a4e915b2df49aa2b58fa",
+      "image_id": "mughal_804d0d82",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:1577-The_Battle_Preceding_the_Capture_of_the_Fort_at_Bundi_Rajasthan-Akbarnama.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:656c0f00f24c1b08a246359acc15b6fa",
+      "timestamp": "2026-09-12T12:33:21.161650Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3f333927680e6bdf39f9181ee05439040465b504",
+      "image_id": "mughal_804d0d82",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:72b947af9ef199a0d2112c95fd59a51a",
+      "timestamp": "2026-09-12T12:33:21.161650Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5dcf7da4ed001072aef45c3ca06cf3cf120ab3de",
+      "image_id": "mughal_804d0d82",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dcc388befbc526167d03b271e3bba47d",
+      "timestamp": "2026-09-12T12:33:21.161650Z",
+      "notes": null
+    },
+    {
+      "claim_id": "98dba79a116e07a1a016bddf9f80d40533fb05ec",
+      "image_id": "mughal_804d0d82",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:87cd07ee6e73d8fd1da150f60d7bd7a2",
+      "timestamp": "2026-09-12T12:33:21.161650Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9f7929ff50f7a75f37d7806fcb8006bbcaba0134",
+      "image_id": "mughal_804d0d82",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:1577-The_Battle_Preceding_the_Capture_of_the_Fort_at_Bundi_Rajasthan-Akbarnama.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:324295d639ad1973c00b4dce035a90a9",
+      "timestamp": "2026-09-12T12:33:21.161650Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9f7929ff50f7a75f37d7806fcb8006bbcaba0134"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9f7929ff50f7a75f37d7806fcb8006bbcaba0134"
+      ],
+      "weights_used": {
+        "9f7929ff50f7a75f37d7806fcb8006bbcaba0134": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f1ede60d9fca525a0f60a4e915b2df49aa2b58fa"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f1ede60d9fca525a0f60a4e915b2df49aa2b58fa"
+      ],
+      "weights_used": {
+        "f1ede60d9fca525a0f60a4e915b2df49aa2b58fa": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3f333927680e6bdf39f9181ee05439040465b504"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3f333927680e6bdf39f9181ee05439040465b504"
+      ],
+      "weights_used": {
+        "3f333927680e6bdf39f9181ee05439040465b504": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "98dba79a116e07a1a016bddf9f80d40533fb05ec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "98dba79a116e07a1a016bddf9f80d40533fb05ec"
+      ],
+      "weights_used": {
+        "98dba79a116e07a1a016bddf9f80d40533fb05ec": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5dcf7da4ed001072aef45c3ca06cf3cf120ab3de"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5dcf7da4ed001072aef45c3ca06cf3cf120ab3de"
+      ],
+      "weights_used": {
+        "5dcf7da4ed001072aef45c3ca06cf3cf120ab3de": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.458853Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

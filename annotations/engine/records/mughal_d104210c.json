@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.062301+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_d104210c",
+    "filename": "mughal_d104210c.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_d104210c.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_nayika_longing_for_her_beloved_(6124595585).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A nayika longing for her beloved (6124595585)",
+    "width": null,
+    "height": null,
+    "file_size": 263886,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8bea2a9403d5b3a25734a0e45916aea5915dab3e",
+      "image_id": "mughal_d104210c",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_nayika_longing_for_her_beloved_(6124595585).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4663f381048e8fed492c1255cdaf55b1",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fa7e676f7e121fb64f3508c3c2af8ac085932b31",
+      "image_id": "mughal_d104210c",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3f68784be9ee6a817524693289cabe32",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8a9039be19bb00c7a40feead2f84e1c188b92420",
+      "image_id": "mughal_d104210c",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:806b3e2cfde639f387aa849a5932f02e",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4b31e0fea32c6da9d9a7025064dec8ed9e1db088",
+      "image_id": "mughal_d104210c",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2be6391a94b92f52f2a4748a766f6ea0",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    },
+    {
+      "claim_id": "28d816e82158f18344ff57caa4e5b8c04ca20db9",
+      "image_id": "mughal_d104210c",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_nayika_longing_for_her_beloved_(6124595585).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c8127f7c7b5edce1198de840f0264c6d",
+      "timestamp": "2026-09-12T12:33:21.070955Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "28d816e82158f18344ff57caa4e5b8c04ca20db9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "28d816e82158f18344ff57caa4e5b8c04ca20db9"
+      ],
+      "weights_used": {
+        "28d816e82158f18344ff57caa4e5b8c04ca20db9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8bea2a9403d5b3a25734a0e45916aea5915dab3e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8bea2a9403d5b3a25734a0e45916aea5915dab3e"
+      ],
+      "weights_used": {
+        "8bea2a9403d5b3a25734a0e45916aea5915dab3e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fa7e676f7e121fb64f3508c3c2af8ac085932b31"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fa7e676f7e121fb64f3508c3c2af8ac085932b31"
+      ],
+      "weights_used": {
+        "fa7e676f7e121fb64f3508c3c2af8ac085932b31": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4b31e0fea32c6da9d9a7025064dec8ed9e1db088"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4b31e0fea32c6da9d9a7025064dec8ed9e1db088"
+      ],
+      "weights_used": {
+        "4b31e0fea32c6da9d9a7025064dec8ed9e1db088": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8a9039be19bb00c7a40feead2f84e1c188b92420"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8a9039be19bb00c7a40feead2f84e1c188b92420"
+      ],
+      "weights_used": {
+        "8a9039be19bb00c7a40feead2f84e1c188b92420": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.385180Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

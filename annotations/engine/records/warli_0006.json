@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.518881+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0006",
+    "filename": "warli_0006.jpg",
+    "local_path": "dataset/warli/modern/warli_0006.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Crafts_Museum_New_Delhi_3_Sep_2010-29.JPG",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "Public domain",
+    "title": "Crafts Museum New Delhi 3 Sep 2010-29",
+    "width": 3068,
+    "height": 2237,
+    "file_size": 2375467,
+    "format": "JPEG",
+    "sha256": "e5461b584001c9a08fbd231d29ffc8753b7e840ac334170460df2564c2f8ab42",
+    "phash": "96125b0be972e936",
+    "ahash": "0404377f3f3f0e08",
+    "dhash": "e9ecece4e4ec7c38",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "d8ee09e91eb9b63c892e2a9ece214d8be4a95ae8",
+      "image_id": "warli_0006",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Crafts_Museum_New_Delhi_3_Sep_2010-29.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0257c31bd02d1bd2ec41fa40628b499b",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c074a73b720d1f106a9ae041be35c8d84eb9ab9e",
+      "image_id": "warli_0006",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a73cf189295b244ca6074e258e13a6b4",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "93d777dd582911e73b2db11b1c5f8d070c6161c3",
+      "image_id": "warli_0006",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Crafts_Museum_New_Delhi_3_Sep_2010-29.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ba3a29ddf24c7fb90b3d435ff10c8033",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e6a97353148674335c4a69c1660a49efd3041424",
+      "image_id": "warli_0006",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c24184f5cd8a8cfa22bb31232f1da1a4",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2951dc0eece844ffc2eafda52e7c9a4ae5d73242",
+      "image_id": "warli_0006",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5830fe86aab1425b4647f1ea0d3c2319",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "57184d1825fc1ca4efbac79939168a1a20d413b0",
+      "image_id": "warli_0006",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2010); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9fdc4950e662575ebec19b7dd010c1fc",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f706f792e665b996dfc3634a28a981762f9ac417",
+      "image_id": "warli_0006",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Crafts_Museum_New_Delhi_3_Sep_2010-29.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ab957d84856635a5464c1d2cdfde319b",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f706f792e665b996dfc3634a28a981762f9ac417"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f706f792e665b996dfc3634a28a981762f9ac417"
+      ],
+      "weights_used": {
+        "f706f792e665b996dfc3634a28a981762f9ac417": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.213723Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d8ee09e91eb9b63c892e2a9ece214d8be4a95ae8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d8ee09e91eb9b63c892e2a9ece214d8be4a95ae8"
+      ],
+      "weights_used": {
+        "d8ee09e91eb9b63c892e2a9ece214d8be4a95ae8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214251Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c074a73b720d1f106a9ae041be35c8d84eb9ab9e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c074a73b720d1f106a9ae041be35c8d84eb9ab9e"
+      ],
+      "weights_used": {
+        "c074a73b720d1f106a9ae041be35c8d84eb9ab9e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214251Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "57184d1825fc1ca4efbac79939168a1a20d413b0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "57184d1825fc1ca4efbac79939168a1a20d413b0"
+      ],
+      "weights_used": {
+        "57184d1825fc1ca4efbac79939168a1a20d413b0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214251Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2951dc0eece844ffc2eafda52e7c9a4ae5d73242"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2951dc0eece844ffc2eafda52e7c9a4ae5d73242"
+      ],
+      "weights_used": {
+        "2951dc0eece844ffc2eafda52e7c9a4ae5d73242": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214251Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "93d777dd582911e73b2db11b1c5f8d070c6161c3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "93d777dd582911e73b2db11b1c5f8d070c6161c3"
+      ],
+      "weights_used": {
+        "93d777dd582911e73b2db11b1c5f8d070c6161c3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214251Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e6a97353148674335c4a69c1660a49efd3041424"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e6a97353148674335c4a69c1660a49efd3041424"
+      ],
+      "weights_used": {
+        "e6a97353148674335c4a69c1660a49efd3041424": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.214251Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

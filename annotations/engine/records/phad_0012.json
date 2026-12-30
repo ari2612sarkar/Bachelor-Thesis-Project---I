@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.766911+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "phad_0012",
+    "filename": "phad_0012.jpg",
+    "local_path": "dataset/phad/phad_0012.jpg",
+    "tradition_id": "phad",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WLANL_-_Pachango_-_Tropenmuseum_-_Pabuji-verteldoek_(panorama).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "title": "WLANL - Pachango - Tropenmuseum - Pabuji-verteldoek (panorama)",
+    "width": 7832,
+    "height": 2423,
+    "file_size": 17950267,
+    "format": "JPEG",
+    "sha256": "ba9fde915e2e2ab041caf9cccf5499857623c0cde860b37906dcf12d9b93c341",
+    "phash": "ad894b97e3a4a4b1",
+    "ahash": "3b393bf3cf060000",
+    "dhash": "63f3a7af8a64262b",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "0214166abaf230cfafc6a779948764a1633b2c51",
+      "image_id": "phad_0012",
+      "field": "claimed_tradition",
+      "value": "phad",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:WLANL_-_Pachango_-_Tropenmuseum_-_Pabuji-verteldoek_(panorama).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7a49bf7bd6f792daa98e915609e7b5f0",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "324e40ab45d6db3e92c43454f216977e996ec4c6",
+      "image_id": "phad_0012",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7f5e3099f66f6810baca6d7579c58197",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dc752dcf436a8f0a303294dffa36bcafab20b83c",
+      "image_id": "phad_0012",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#602f0e",
+          "name": "dark-brown",
+          "coverage_pct": 26.72
+        },
+        {
+          "hex": "#332512",
+          "name": "dark-brown",
+          "coverage_pct": 24.28
+        },
+        {
+          "hex": "#694e26",
+          "name": "brown-earth",
+          "coverage_pct": 21.26
+        },
+        {
+          "hex": "#7e6c43",
+          "name": "brown-earth",
+          "coverage_pct": 16.76
+        },
+        {
+          "hex": "#a3986a",
+          "name": "grey",
+          "coverage_pct": 10.98
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8a4aa35e4c57c881452b94987d3cbef4",
+      "timestamp": "2026-09-12T12:33:21.940243Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "c69fc5b76fea04e61795fbbff19bbdeea8a521da",
+      "image_id": "phad_0012",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:WLANL_-_Pachango_-_Tropenmuseum_-_Pabuji-verteldoek_(panorama).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e5f48b8eb0f2a7bc9d1cb8a077134205",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "873234aa4d71b6d740ec72bb85435185d7e4c9e1",
+      "image_id": "phad_0012",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e365272aaeb130d36892b577321140ba",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4cf9a827de81abda83f90c1781f3c26963ca3f10",
+      "image_id": "phad_0012",
+      "field": "saturation",
+      "value": 0.6267,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6554a8d18f90a8efff5622c673e1bbfc",
+      "timestamp": "2026-09-12T12:33:21.940243Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "d677a9c5a202f32a9becb83506c6782bb3f6fa5b",
+      "image_id": "phad_0012",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0f53512b667a6dd20444cce9ae395b8a",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "477ea5d50df4f168a3c2662f61d3f57f54e34c3a",
+      "image_id": "phad_0012",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2009); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0f88f2966a0b5a584d4c4774c038399a",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    },
+    {
+      "claim_id": "87d01e5b22452db2090d001695720a3af00d5d25",
+      "image_id": "phad_0012",
+      "field": "tradition_id",
+      "value": "phad",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:WLANL_-_Pachango_-_Tropenmuseum_-_Pabuji-verteldoek_(panorama).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4fcd66936ce6f6239cae43f7a17ee3fb",
+      "timestamp": "2026-09-12T12:33:20.088690Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "phad",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "87d01e5b22452db2090d001695720a3af00d5d25"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "87d01e5b22452db2090d001695720a3af00d5d25"
+      ],
+      "weights_used": {
+        "87d01e5b22452db2090d001695720a3af00d5d25": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "phad",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0214166abaf230cfafc6a779948764a1633b2c51"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0214166abaf230cfafc6a779948764a1633b2c51"
+      ],
+      "weights_used": {
+        "0214166abaf230cfafc6a779948764a1633b2c51": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "324e40ab45d6db3e92c43454f216977e996ec4c6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "324e40ab45d6db3e92c43454f216977e996ec4c6"
+      ],
+      "weights_used": {
+        "324e40ab45d6db3e92c43454f216977e996ec4c6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "477ea5d50df4f168a3c2662f61d3f57f54e34c3a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "477ea5d50df4f168a3c2662f61d3f57f54e34c3a"
+      ],
+      "weights_used": {
+        "477ea5d50df4f168a3c2662f61d3f57f54e34c3a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d677a9c5a202f32a9becb83506c6782bb3f6fa5b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d677a9c5a202f32a9becb83506c6782bb3f6fa5b"
+      ],
+      "weights_used": {
+        "d677a9c5a202f32a9becb83506c6782bb3f6fa5b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c69fc5b76fea04e61795fbbff19bbdeea8a521da"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c69fc5b76fea04e61795fbbff19bbdeea8a521da"
+      ],
+      "weights_used": {
+        "c69fc5b76fea04e61795fbbff19bbdeea8a521da": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "873234aa4d71b6d740ec72bb85435185d7e4c9e1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "873234aa4d71b6d740ec72bb85435185d7e4c9e1"
+      ],
+      "weights_used": {
+        "873234aa4d71b6d740ec72bb85435185d7e4c9e1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#602f0e",
+          "name": "dark-brown",
+          "coverage_pct": 26.72
+        },
+        {
+          "hex": "#332512",
+          "name": "dark-brown",
+          "coverage_pct": 24.28
+        },
+        {
+          "hex": "#694e26",
+          "name": "brown-earth",
+          "coverage_pct": 21.26
+        },
+        {
+          "hex": "#7e6c43",
+          "name": "brown-earth",
+          "coverage_pct": 16.76
+        },
+        {
+          "hex": "#a3986a",
+          "name": "grey",
+          "coverage_pct": 10.98
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "dc752dcf436a8f0a303294dffa36bcafab20b83c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dc752dcf436a8f0a303294dffa36bcafab20b83c"
+      ],
+      "weights_used": {
+        "dc752dcf436a8f0a303294dffa36bcafab20b83c": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.6267,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "4cf9a827de81abda83f90c1781f3c26963ca3f10"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4cf9a827de81abda83f90c1781f3c26963ca3f10"
+      ],
+      "weights_used": {
+        "4cf9a827de81abda83f90c1781f3c26963ca3f10": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.284874Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

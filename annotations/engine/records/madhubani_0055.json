@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.611821+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0055",
+    "filename": "madhubani_0055.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0055.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Craft-5-from-Sunaina-Thakur.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Craft-5-from-Sunaina-Thakur",
+    "width": 1551,
+    "height": 2432,
+    "file_size": 838405,
+    "format": "JPEG",
+    "sha256": "d9813af5af91657d0cc5db0d9a691ed4d68f15df39372f802942dec569c31d11",
+    "phash": "ee84529f0d6a931b",
+    "ahash": "ffffff9383800000",
+    "dhash": "a4b70f1756294959",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "fc3c4550f5c135cebabc02964a11b7ed3b620a04",
+      "image_id": "madhubani_0055",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Craft-5-from-Sunaina-Thakur.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ac638f540a9b18b5e0c8f8c39f96b621",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "59ee3f262ce1fa2508ddfb967d94c08489cf3d30",
+      "image_id": "madhubani_0055",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2ca2aa33f5ae39b6a0123b33847df5e7",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2645ca4bf35e0830619bd8e89331d4c087d7f700",
+      "image_id": "madhubani_0055",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Craft-5-from-Sunaina-Thakur.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:459ee014326ac1808b87f5c73c8e94b7",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fe16452bf14ce6e154b5163b5561eadb8791204d",
+      "image_id": "madhubani_0055",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:599ac80d81ffca8deda288b047efbe32",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cd15bc05dfeabcde05e2f00ae34ae73f211ac668",
+      "image_id": "madhubani_0055",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2fb8255bfe4afe67d40bfcdb39c323e4",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "72e70c83cdfc68d63913d3bd67aeb80f558cdc5e",
+      "image_id": "madhubani_0055",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2021); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8640578cd8c15f7a0d25654592cfebf6",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "241191586bb5372025d7bfe95890a41244df4a9a",
+      "image_id": "madhubani_0055",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Craft-5-from-Sunaina-Thakur.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6d317b2dd5a63384353b181173d99452",
+      "timestamp": "2026-09-12T12:33:20.060531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "241191586bb5372025d7bfe95890a41244df4a9a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "241191586bb5372025d7bfe95890a41244df4a9a"
+      ],
+      "weights_used": {
+        "241191586bb5372025d7bfe95890a41244df4a9a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fc3c4550f5c135cebabc02964a11b7ed3b620a04"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fc3c4550f5c135cebabc02964a11b7ed3b620a04"
+      ],
+      "weights_used": {
+        "fc3c4550f5c135cebabc02964a11b7ed3b620a04": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.244482Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "59ee3f262ce1fa2508ddfb967d94c08489cf3d30"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "59ee3f262ce1fa2508ddfb967d94c08489cf3d30"
+      ],
+      "weights_used": {
+        "59ee3f262ce1fa2508ddfb967d94c08489cf3d30": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.244482Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "72e70c83cdfc68d63913d3bd67aeb80f558cdc5e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "72e70c83cdfc68d63913d3bd67aeb80f558cdc5e"
+      ],
+      "weights_used": {
+        "72e70c83cdfc68d63913d3bd67aeb80f558cdc5e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.244482Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cd15bc05dfeabcde05e2f00ae34ae73f211ac668"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cd15bc05dfeabcde05e2f00ae34ae73f211ac668"
+      ],
+      "weights_used": {
+        "cd15bc05dfeabcde05e2f00ae34ae73f211ac668": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.244482Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2645ca4bf35e0830619bd8e89331d4c087d7f700"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2645ca4bf35e0830619bd8e89331d4c087d7f700"
+      ],
+      "weights_used": {
+        "2645ca4bf35e0830619bd8e89331d4c087d7f700": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.244482Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fe16452bf14ce6e154b5163b5561eadb8791204d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fe16452bf14ce6e154b5163b5561eadb8791204d"
+      ],
+      "weights_used": {
+        "fe16452bf14ce6e154b5163b5561eadb8791204d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.244482Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

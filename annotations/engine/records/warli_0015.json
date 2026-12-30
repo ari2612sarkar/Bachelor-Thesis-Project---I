@@ -1,0 +1,2706 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.528291+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0015",
+    "filename": "warli_0015.jpg",
+    "local_path": "dataset/warli/modern/warli_0015.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Exhibit_exhibit_at_Sanyukta_Maharashtra_Smruti_Dalan.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Exhibit exhibit at Sanyukta Maharashtra Smruti Dalan",
+    "width": 5184,
+    "height": 3456,
+    "file_size": 6747088,
+    "format": "JPEG",
+    "sha256": "c54dcfa4dc98e7f91a70a141ab4c041da3cb9a1aa6eee67f149d25133fe1e51d",
+    "phash": "9fb8e045c945aa8f",
+    "ahash": "ff8f0700000000ff",
+    "dhash": "fc1d7d7e7c5cdcff",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "4fc325cef412619d1a47ad46469bdf82e9f01f57",
+      "image_id": "warli_0015",
+      "field": "authenticity_confidence",
+      "value": 0.752,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:fb05d7c43f9f712ef6d90e9fe2063e6f",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'authenticity_confidence'"
+    },
+    {
+      "claim_id": "bece4bff8ad589759de51eff7a1d2d8c137c49e9",
+      "image_id": "warli_0015",
+      "field": "border_usage",
+      "value": "plain",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:09b144bf62aea73cfecc102534bc617a",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'border_style'"
+    },
+    {
+      "claim_id": "7e1d3ca0da01dbfdab63c3d9237fbe140a118cba",
+      "image_id": "warli_0015",
+      "field": "border_usage",
+      "value": "plain",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:22d1e173401b4236517eed0879a6ea52",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'border_style'"
+    },
+    {
+      "claim_id": "c873b01566987f8412b59c85ade7e8eda62c32fd",
+      "image_id": "warli_0015",
+      "field": "canon_deviation_notes",
+      "value": "A modern museum installation panel, not a painting: Warli figures rendered as cream relief cut-outs on board, with typeset Marathi verse at the centre. Photographed in the gallery, so ceiling lights, floor and plinth are in frame.",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:38bc519eeadb75098992aaad0ade7259",
+      "timestamp": "2026-09-12T12:33:21.947298Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'canonical_deviation_notes'"
+    },
+    {
+      "claim_id": "831b912e0f48e08bdd150cb741e40b73fc2a3cfd",
+      "image_id": "warli_0015",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Exhibit_exhibit_at_Sanyukta_Maharashtra_Smruti_Dalan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1237243c80fdb0cf04edf110d800e69b",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8b4a68c3c566a569b26843f0e597c40c402a477d",
+      "image_id": "warli_0015",
+      "field": "composition_alignment",
+      "value": 0.96,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:27aa6eacb3c850978a6d9af6075d9128",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'composition_conformity'"
+    },
+    {
+      "claim_id": "1bb8ca14094558c28fe1068780f1cab20fa47259",
+      "image_id": "warli_0015",
+      "field": "composition_alignment",
+      "value": 0.84,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:a8204edb8248af23efa2fb17923d1cf7",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'composition_conformity'"
+    },
+    {
+      "claim_id": "e438b227fa698fc49df0a9a12126dffdc4703c6a",
+      "image_id": "warli_0015",
+      "field": "composition_type",
+      "value": "radial-mandala",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:1a6bbc56a544246f06bac96f487fd231",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'composition'"
+    },
+    {
+      "claim_id": "a27bd26f104d375d33695aea6307f0058a283515",
+      "image_id": "warli_0015",
+      "field": "composition_type",
+      "value": "dense-narrative",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:912fb760023a081b8976627c11c6e7d3",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'composition'"
+    },
+    {
+      "claim_id": "07c078fee6441e995bd7fe03fb0aa2c319ee3c99",
+      "image_id": "warli_0015",
+      "field": "condition_flags",
+      "value": [
+        "photographed-in-situ"
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:b2e6de9604189c08773b281fdc9102ba",
+      "timestamp": "2026-09-12T12:33:21.947298Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'condition_flags'"
+    },
+    {
+      "claim_id": "9b8cf4c189b1a6b026bb33b93f6f69363c15f7ce",
+      "image_id": "warli_0015",
+      "field": "cultural_notes",
+      "value": "The artwork is a modern museum display panel featuring the text 'Pukicha Goda' (The God of the Village) in the center.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:42595e6d50a3cac4e97cabfe36d274b9",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'content_notes'"
+    },
+    {
+      "claim_id": "f14b76560c700bbc33acd557940a2b52ea60da4e",
+      "image_id": "warli_0015",
+      "field": "cultural_theme",
+      "value": "ritual-ceremony",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:59301987ecca963510ed0aabcf298cb1",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'subject_category'"
+    },
+    {
+      "claim_id": "ef1a1d29fe1dfb3b89823de1b7016bcdf5f226dd",
+      "image_id": "warli_0015",
+      "field": "cultural_theme",
+      "value": "daily-life",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:927efd4bbbca67d62c6a8318cab5d0e9",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'subject_category'"
+    },
+    {
+      "claim_id": "6d86ac4c830b5ad251a57b72eca2db6681227708",
+      "image_id": "warli_0015",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:27ca9694c8cab97ce40cd7155970fc89",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e495b6c0989f30b2e5a1ec07b2e2f23881855f8a",
+      "image_id": "warli_0015",
+      "field": "density",
+      "value": "dense",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:31572d151723a5f3475fa1431e6ccead",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'detail_density'"
+    },
+    {
+      "claim_id": "717d6e1613ecc7b5db55a7a0cb9a90821eae9fc5",
+      "image_id": "warli_0015",
+      "field": "density",
+      "value": "hyper-dense",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:7173e8f7d07c59dc7b71eeff30b88206",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'detail_density'"
+    },
+    {
+      "claim_id": "2d04ebeb73502aeb50c37a05b05a380cd99ac6ca",
+      "image_id": "warli_0015",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#b7976e",
+          "name": "skin-tan",
+          "coverage_pct": 24.74
+        },
+        {
+          "hex": "#ddbf9b",
+          "name": "skin-tan",
+          "coverage_pct": 23.88
+        },
+        {
+          "hex": "#40270f",
+          "name": "dark-brown",
+          "coverage_pct": 22.78
+        },
+        {
+          "hex": "#6b461d",
+          "name": "brown-earth",
+          "coverage_pct": 14.99
+        },
+        {
+          "hex": "#895e2a",
+          "name": "brown-earth",
+          "coverage_pct": 13.61
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:bb7cf5acf446e80d5cdc7537148ec145",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "250a0c1074a858dd8c440ffd9440303d5e5e93fb",
+      "image_id": "warli_0015",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#b7976e",
+          "name": "skin-tan",
+          "coverage_pct": 24.74
+        },
+        {
+          "hex": "#ddbf9b",
+          "name": "skin-tan",
+          "coverage_pct": 23.88
+        },
+        {
+          "hex": "#40270f",
+          "name": "dark-brown",
+          "coverage_pct": 22.78
+        },
+        {
+          "hex": "#6b461d",
+          "name": "brown-earth",
+          "coverage_pct": 14.99
+        },
+        {
+          "hex": "#895e2a",
+          "name": "brown-earth",
+          "coverage_pct": 13.61
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:90e5a807765907a28c4f067b4864524b",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "6022df452fbcacf7bea564d2adcc9e1994d0848e",
+      "image_id": "warli_0015",
+      "field": "epic_source",
+      "value": "none",
+      "confidence": 0.85,
+      "evidence": "A comprehensive depiction of Warli tribal life featuring the central Tarpa dance surrounded by scenes of agriculture, animal husbandry, and village architecture.",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:357db255c48b5089bb8e96114e2842d5",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'epic_source'"
+    },
+    {
+      "claim_id": "0f39259c4f81b47ba689f83957aa5ae7ab2faca7",
+      "image_id": "warli_0015",
+      "field": "epic_source",
+      "value": "none",
+      "confidence": 1.0,
+      "evidence": "Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:188780d69989e251c7677047b35843b6",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'epic_source'"
+    },
+    {
+      "claim_id": "e4d78d30925ffc428b0d8800cdb51a7686e2b884",
+      "image_id": "warli_0015",
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "dancing"
+        }
+      ],
+      "confidence": null,
+      "evidence": "best-effort aggregate synthesised from legacy Phase 2 whole-image gender_cues/gender_determinable/figure_genders/figure_activity fields -- not a genuine per-figure observation",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b616f025f0ec39a328e84f04a1380c5c",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "synthesised from annotations/folk.jsonl's legacy gender/activity fields"
+    },
+    {
+      "claim_id": "8ee436cb94f912f6377c4acbb9155477cb5f92c0",
+      "image_id": "warli_0015",
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "dancing"
+        }
+      ],
+      "confidence": null,
+      "evidence": "best-effort aggregate synthesised from legacy Phase 2 whole-image gender_cues/gender_determinable/figure_genders/figure_activity fields -- not a genuine per-figure observation",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:91e8008214f70c494538dc62565e51c0",
+      "timestamp": "2026-09-12T12:33:21.947298Z",
+      "notes": "synthesised from annotations/gold/folk_gold.jsonl's legacy gender/activity fields"
+    },
+    {
+      "claim_id": "9c252cdc52a4c45a4c15107a2f36619d5df7461e",
+      "image_id": "warli_0015",
+      "field": "foreground_background_structure",
+      "value": "narrative-dense",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:a1ec955f84de8abcd5f360d69a81cb4a",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'background_treatment'"
+    },
+    {
+      "claim_id": "2116e24998322f8463c804b2443b781967fb63e7",
+      "image_id": "warli_0015",
+      "field": "foreground_background_structure",
+      "value": "narrative-dense",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:cebf0ec1f09a5bd346a8751205457e8a",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'background_treatment'"
+    },
+    {
+      "claim_id": "50e4bf05cab1b2a434b3a07c2b6aa50b15796d14",
+      "image_id": "warli_0015",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Exhibit_exhibit_at_Sanyukta_Maharashtra_Smruti_Dalan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:650089db33445ffe0c017db3f8341596",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4686637be3b37936e9829f0e0bfe539e9ec1321e",
+      "image_id": "warli_0015",
+      "field": "human_figure_structure",
+      "value": "geometric-abstract",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:14df598dfad21c935034af7e4f9ace30",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'figure_stylisation'"
+    },
+    {
+      "claim_id": "7378cf977f6752f251e91b0dffbdd94521351ba7",
+      "image_id": "warli_0015",
+      "field": "human_figure_structure",
+      "value": "geometric-abstract",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:b0cd5822c2a05f08bdb9c8ca11262925",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'figure_stylisation'"
+    },
+    {
+      "claim_id": "d8f9479b58555bd99d65b762f594d14ae3f92cb7",
+      "image_id": "warli_0015",
+      "field": "line_quality",
+      "value": "thin-uniform",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:5e2b5796af3ff5cb50b6538f1037bfbc",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'line_style'"
+    },
+    {
+      "claim_id": "0c86754f15d3ac2a067847d12b7681b2538299d7",
+      "image_id": "warli_0015",
+      "field": "line_quality",
+      "value": "thin-uniform",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:11883376fb28311297dbbadbeb3cbb92",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'line_style'"
+    },
+    {
+      "claim_id": "d3aeb8fc5807327daa916bc7b212110f1d99f06b",
+      "image_id": "warli_0015",
+      "field": "mark_making",
+      "value": "flat-fill",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:3ef986bc037728d6c3982d8a4f994aee",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'fill_technique'"
+    },
+    {
+      "claim_id": "64d31bac94ae65d948cbc0aba91111bb37ea381b",
+      "image_id": "warli_0015",
+      "field": "mark_making",
+      "value": "flat-fill",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:5aed116de047a3b93ae8f5c3f80cc500",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'fill_technique'"
+    },
+    {
+      "claim_id": "6d217ed8c440edda1157c0aa6c90ebd3d44b0132",
+      "image_id": "warli_0015",
+      "field": "motif_tags",
+      "value": [
+        "tarpa-dance-spiral",
+        "triangle-figure",
+        "hut-dwelling",
+        "tree-of-life",
+        "cattle",
+        "farming-scene",
+        "birds",
+        "fish",
+        "ladder",
+        "bullock-cart"
+      ],
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:dddd1423303da1e0f3602bf24243560b",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'motif_tags'"
+    },
+    {
+      "claim_id": "d2c3d03e6392c7146c23fc60d964eee91a471c69",
+      "image_id": "warli_0015",
+      "field": "motif_tags",
+      "value": [
+        "tarpa-dance-spiral",
+        "triangle-figure",
+        "hut-dwelling",
+        "cattle",
+        "farming-scene",
+        "birds",
+        "tree-of-life",
+        "ladder",
+        "bullock-cart"
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:5c5a02c1b7f43a9678d5279c94f19df4",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'motif_tags'"
+    },
+    {
+      "claim_id": "092b7d4d28ab5fdfc7541946b127f03d792e80e5",
+      "image_id": "warli_0015",
+      "field": "narrative_theme",
+      "value": "A comprehensive depiction of Warli tribal life featuring the central Tarpa dance surrounded by scenes of agriculture, animal husbandry, and village architecture.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:9c7d0f9945e0c54949496946d186323f",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'narrative_episode'"
+    },
+    {
+      "claim_id": "0ab52a9414b266a41361700a1efb4b9ab4749a63",
+      "image_id": "warli_0015",
+      "field": "narrative_theme",
+      "value": "Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:596ac47715155c5d1991c33777febb54",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'narrative_episode'"
+    },
+    {
+      "claim_id": "0fd6b88505663c7f205e4cbb3bd3e74942c16a06",
+      "image_id": "warli_0015",
+      "field": "palette_family",
+      "value": "white-on-earth",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:f6ac6ccb07a7fdcd999574f9ad159e44",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'palette_family'"
+    },
+    {
+      "claim_id": "2ecf1a5496251165f87db932cc37ebeffc0819b5",
+      "image_id": "warli_0015",
+      "field": "palette_family",
+      "value": "white-on-earth",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:f48a98c0ddedba84445409e751fb37a2",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'palette_family'"
+    },
+    {
+      "claim_id": "22b41c9acf1afcb4e219b19f83bbd27b266921ae",
+      "image_id": "warli_0015",
+      "field": "person_count_bucket",
+      "value": "16+",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:cafdf062f88d21a2dd41cb6026508ab3",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'human_figure_count_bucket'"
+    },
+    {
+      "claim_id": "74fa6f94df0cada2844fcf8d18572ff0aa82bd86",
+      "image_id": "warli_0015",
+      "field": "person_count_bucket",
+      "value": "16+",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:57bd08af7df37e81c5441ee700c239a8",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'human_figure_count_bucket'"
+    },
+    {
+      "claim_id": "e5815ecf4a3e3ed00dbf2c1ceff9eb35992bba34",
+      "image_id": "warli_0015",
+      "field": "pigment_type",
+      "value": "natural-earth",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:8d7a0de45a58dbf9fb8c575980fdbddc",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'pigment_type'"
+    },
+    {
+      "claim_id": "a048a0e62666c1de1ea62c0662692e5e272ca64d",
+      "image_id": "warli_0015",
+      "field": "pigment_type",
+      "value": "unknown",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:3ce2c40e1367276504d603677717ab6e",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'pigment_type'"
+    },
+    {
+      "claim_id": "39388a0681cc3b821c6227315e3b67f3d8d825b2",
+      "image_id": "warli_0015",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d11d817e8d264e7eb5592b763ebd0eed",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "43ea001200759e12e2b0bfd1d7048d6dfbec97cc",
+      "image_id": "warli_0015",
+      "field": "religious_tradition",
+      "value": "folk-animist",
+      "confidence": 0.85,
+      "evidence": "A comprehensive depiction of Warli tribal life featuring the central Tarpa dance surrounded by scenes of agriculture, animal husbandry, and village architecture.",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b51f98fe133de25dab108f0b01b8fff1",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'religious_tradition'"
+    },
+    {
+      "claim_id": "298a934a21b250c6a3b3165be309d6a19895e031",
+      "image_id": "warli_0015",
+      "field": "religious_tradition",
+      "value": "folk-animist",
+      "confidence": 1.0,
+      "evidence": "Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:8242114f191033f65fa29c4525abe7c3",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'religious_tradition'"
+    },
+    {
+      "claim_id": "2e0c6f96cefaef8f2ad023789d526cd97ec68624",
+      "image_id": "warli_0015",
+      "field": "ritual_context",
+      "value": "commercial-decorative",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:f13f15497803c4b02465da1c4243605c",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'ritual_function'"
+    },
+    {
+      "claim_id": "e993647ed12058b61f785b071d41a57b8c5da24f",
+      "image_id": "warli_0015",
+      "field": "ritual_context",
+      "value": "commercial-decorative",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:b0467d934278eb7db95d20fa1f9c8990",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'ritual_function'"
+    },
+    {
+      "claim_id": "ad1f903bddc04e2ef83bebcec2a41dfa1848e3ab",
+      "image_id": "warli_0015",
+      "field": "saturation",
+      "value": 0.5323,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:a4594e2baaae369e615ac2606f77889e",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "e57bde8f1e865120693b19ff11b6febc1f3b386d",
+      "image_id": "warli_0015",
+      "field": "saturation",
+      "value": 0.5323,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:01b80a5259536dacf0a5e3187f253489",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "cabce76c40358597ba708b34d13854832c22b3d1",
+      "image_id": "warli_0015",
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "dancing"
+        },
+        {
+          "identity": "music"
+        },
+        {
+          "identity": "farming"
+        },
+        {
+          "identity": "domestic"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'figure_activity'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:7d1ae5937dd21e003023aaad4c76d789",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'figure_activity'"
+    },
+    {
+      "claim_id": "9cb4461aec290a4fd36d72e820a0c7204952ad79",
+      "image_id": "warli_0015",
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "dancing"
+        },
+        {
+          "identity": "farming"
+        },
+        {
+          "identity": "music"
+        },
+        {
+          "identity": "domestic"
+        },
+        {
+          "identity": "riding"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'figure_activity'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:dbcaa032c402038041464704eec5b544",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'figure_activity'"
+    },
+    {
+      "claim_id": "85903174a34fc28c37f33fe554fb22bd05bff28c",
+      "image_id": "warli_0015",
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "bull"
+        },
+        {
+          "identity": "cow"
+        },
+        {
+          "identity": "dog"
+        },
+        {
+          "identity": "bird"
+        },
+        {
+          "identity": "fish"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "identity recorded; representation_mode left unassessed",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:1c073a226a709b3c51dd761a652a7a37",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'animals'"
+    },
+    {
+      "claim_id": "9ba6c8da39be2f90fa7f43537ad497f873ce0775",
+      "image_id": "warli_0015",
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "cattle"
+        },
+        {
+          "identity": "birds"
+        },
+        {
+          "identity": "peacock"
+        },
+        {
+          "identity": "horse"
+        },
+        {
+          "identity": "deer"
+        },
+        {
+          "identity": "dog"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "identity recorded; representation_mode left unassessed",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:72c431d12c95041e232238a6d6e3f214",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'animals'"
+    },
+    {
+      "claim_id": "d636c7a83a0c58479872e18c74d83ba70d45dbc7",
+      "image_id": "warli_0015",
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "hut-dwelling"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'architecture'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:6bfe81fa3be284bdbd2ebc2875c6db5e",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'architecture'"
+    },
+    {
+      "claim_id": "cb9c604b2adc01cb4918c6a5cc95061bf967b550",
+      "image_id": "warli_0015",
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "hut"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'architecture'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:039e4901a4107a9073f1ade794d18ce3",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'architecture'"
+    },
+    {
+      "claim_id": "af9638a7d29be4df99366fdf7ba2b6d4a89cec96",
+      "image_id": "warli_0015",
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "drum"
+        },
+        {
+          "identity": "bullock-cart"
+        },
+        {
+          "identity": "ladder"
+        },
+        {
+          "identity": "water-pot"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'objects'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:8e60ed304e48f584fda13430702297b6",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'objects'"
+    },
+    {
+      "claim_id": "f319d6304f8942e6bb7894030e2dc8c7ce03ff30",
+      "image_id": "warli_0015",
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "pot"
+        },
+        {
+          "identity": "bullock-cart"
+        },
+        {
+          "identity": "ladder"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'objects'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:95a2a97d3ac2377ceb17d11b183d2b65",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'objects'"
+    },
+    {
+      "claim_id": "8fca562f98b2a694e8e4042a43028fc95266d228",
+      "image_id": "warli_0015",
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree-of-life"
+        },
+        {
+          "identity": "paddy-stalks"
+        }
+      ],
+      "confidence": 0.85,
+      "evidence": "transformed from Phase 2 field 'flora'",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:d7a2c3851f03205f0baacedda5a6e701",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'flora'"
+    },
+    {
+      "claim_id": "7e7244cc2515aec5b733324c68c5e67772fbd189",
+      "image_id": "warli_0015",
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "palm"
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": "transformed from Phase 2 field 'flora'",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:ab9540506c673143a741555354e0857f",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'flora'"
+    },
+    {
+      "claim_id": "1351f4d9ad28a9d5c90529a2c2616dfe4e0c4da3",
+      "image_id": "warli_0015",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c62adbbc4cb62cb6fc4c4c6af0326fe0",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d98e4876cddf5f2b881a943103abb45d0b04436b",
+      "image_id": "warli_0015",
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:b83616f3d071cab06214731c2268af4d",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'perspective'"
+    },
+    {
+      "claim_id": "c552c584eeb8eddebc14dceeb8c8c37c367b4d93",
+      "image_id": "warli_0015",
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:54f904350e5bfa97d23a3a648c68e0de",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'perspective'"
+    },
+    {
+      "claim_id": "4c46884090d07d8576522b7befc16b8b487231c9",
+      "image_id": "warli_0015",
+      "field": "support_medium",
+      "value": "wall-mud",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:de65206a87e35373ea81f858c0ebc0b9",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'support_medium'"
+    },
+    {
+      "claim_id": "7b331e67955c77384d3fef793131395a3996fecc",
+      "image_id": "warli_0015",
+      "field": "support_medium",
+      "value": "wood",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:c412c2949919c7a54984a915aeec94f1",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'support_medium'"
+    },
+    {
+      "claim_id": "5bb906996f85c0339bf017696335a13ee5e4b1ed",
+      "image_id": "warli_0015",
+      "field": "symmetry",
+      "value": "radial",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:c050574a0ae6dee3dd96a65a327824ae",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'symmetry'"
+    },
+    {
+      "claim_id": "9b4bc5363e8ad522034de4c73a396503e432477e",
+      "image_id": "warli_0015",
+      "field": "symmetry",
+      "value": "none",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:f4289f0e45d4a7d6dc25faf85eebdf2c",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'symmetry'"
+    },
+    {
+      "claim_id": "f0852c22bf2dff22b246215813bca155cdd262fb",
+      "image_id": "warli_0015",
+      "field": "technique_alignment",
+      "value": 0.96,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:3034745e94cfcbc8a4b3c00252222558",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'line_conformity'"
+    },
+    {
+      "claim_id": "e9da5dd232a990c39f9df921886bf7ab2c317b0a",
+      "image_id": "warli_0015",
+      "field": "technique_alignment",
+      "value": 0.8,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:93f499e681991f247b3c9b57e61fffcb",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'line_conformity'"
+    },
+    {
+      "claim_id": "9048c435eb6eaabf291701b3bb4bbe62d6aad45b",
+      "image_id": "warli_0015",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2022); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3619a2dd026fdd46b0b53747339132a4",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "86f9fff2b03b6ccf8cba7552b430f11298e5e5c7",
+      "image_id": "warli_0015",
+      "field": "tradition_alignment_score",
+      "value": 85,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:49a6b5c36f628056afa19f71410e986b",
+      "timestamp": "2026-09-12T12:33:21.947298Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'style_alignment_score'"
+    },
+    {
+      "claim_id": "b404c0c3a96546e441fcfdd55c4a03b06e204767",
+      "image_id": "warli_0015",
+      "field": "tradition_alignment_score",
+      "value": 98,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:7576c6fb5e7f48db09b9fb933414b9f3",
+      "timestamp": "2026-09-12T12:33:21.785877Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'style_alignment_score'"
+    },
+    {
+      "claim_id": "4e203353b28f56f5f9e5f8a22dc18df6980240c3",
+      "image_id": "warli_0015",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Exhibit_exhibit_at_Sanyukta_Maharashtra_Smruti_Dalan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:53aa643fb61182b32e6337560701a124",
+      "timestamp": "2026-09-12T12:33:20.045936Z",
+      "notes": null
+    },
+    {
+      "claim_id": "afb07b3783d685af8efae9cc603add424c9cd978",
+      "image_id": "warli_0015",
+      "field": "traditional_palette_alignment",
+      "value": 1.0,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:5cfd954350edd2775802a483579b1176",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'palette_conformity'"
+    },
+    {
+      "claim_id": "dde593742d558dd0717a6ac61ef72558aa53ad8a",
+      "image_id": "warli_0015",
+      "field": "traditional_palette_alignment",
+      "value": 0.84,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:354640cc75a53b42a4837fef2c5130d9",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'palette_conformity'"
+    },
+    {
+      "claim_id": "8a86351608d62bb9242dc77937b80b9f2a4cf749",
+      "image_id": "warli_0015",
+      "field": "visual_grammar_alignment",
+      "value": 1.0,
+      "confidence": 0.85,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:fda71cdbf9337dcec55636ba95af9073",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'motif_conformity'"
+    },
+    {
+      "claim_id": "a3020a4a280a5322ad2c72e895437d07b6ebf04f",
+      "image_id": "warli_0015",
+      "field": "visual_grammar_alignment",
+      "value": 0.92,
+      "confidence": 1.0,
+      "evidence": "0-25 rubric axis rescaled to 0-1",
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:9cf313a16a7ba9e690335c963bc08292",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'motif_conformity'"
+    },
+    {
+      "claim_id": "daf1c0c633281a798ad6ef586d17d2e33753a460",
+      "image_id": "warli_0015",
+      "field": "visual_notes",
+      "value": "A large-scale mural featuring a central circular motif of linked dancers (Tarpa) enclosing text, surrounded by a dense field of daily life scenes.",
+      "confidence": 0.85,
+      "evidence": null,
+      "method": "MODEL",
+      "annotator_id": "groq-qwen3.6-27b@v1",
+      "annotator_type": "AI_ASSISTANT",
+      "model": "qwen/qwen3.6-27b",
+      "prompt_version": "v1",
+      "schema_version": "sp1.0",
+      "run_id": "det:e1ce9c9f21dbd99835ffdb6cbea413bd",
+      "timestamp": "2026-09-12T12:33:21.784855Z",
+      "notes": "ingested from annotations/folk.jsonl, Phase 2 field 'form_notes'"
+    },
+    {
+      "claim_id": "4aa01ffe1b1633dca7f1c755ddc53e1d28ae6f5c",
+      "image_id": "warli_0015",
+      "field": "visual_notes",
+      "value": "Cream figures raised in relief against a textured brown panel, with a Marathi poem set in modern type occupying the centre of the tarpa circle.",
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "HUMAN",
+      "annotator_id": "human-gold@v1",
+      "annotator_type": "DOMAIN_RESEARCHER",
+      "model": null,
+      "prompt_version": "gold",
+      "schema_version": "sp1.0",
+      "run_id": "det:f991917419cf4ea4866a188d223e5a2d",
+      "timestamp": "2026-09-12T12:33:21.945778Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'form_notes'"
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4e203353b28f56f5f9e5f8a22dc18df6980240c3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4e203353b28f56f5f9e5f8a22dc18df6980240c3"
+      ],
+      "weights_used": {
+        "4e203353b28f56f5f9e5f8a22dc18df6980240c3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "831b912e0f48e08bdd150cb741e40b73fc2a3cfd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "831b912e0f48e08bdd150cb741e40b73fc2a3cfd"
+      ],
+      "weights_used": {
+        "831b912e0f48e08bdd150cb741e40b73fc2a3cfd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6d86ac4c830b5ad251a57b72eca2db6681227708"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6d86ac4c830b5ad251a57b72eca2db6681227708"
+      ],
+      "weights_used": {
+        "6d86ac4c830b5ad251a57b72eca2db6681227708": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9048c435eb6eaabf291701b3bb4bbe62d6aad45b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9048c435eb6eaabf291701b3bb4bbe62d6aad45b"
+      ],
+      "weights_used": {
+        "9048c435eb6eaabf291701b3bb4bbe62d6aad45b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1351f4d9ad28a9d5c90529a2c2616dfe4e0c4da3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1351f4d9ad28a9d5c90529a2c2616dfe4e0c4da3"
+      ],
+      "weights_used": {
+        "1351f4d9ad28a9d5c90529a2c2616dfe4e0c4da3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "50e4bf05cab1b2a434b3a07c2b6aa50b15796d14"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "50e4bf05cab1b2a434b3a07c2b6aa50b15796d14"
+      ],
+      "weights_used": {
+        "50e4bf05cab1b2a434b3a07c2b6aa50b15796d14": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "39388a0681cc3b821c6227315e3b67f3d8d825b2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "39388a0681cc3b821c6227315e3b67f3d8d825b2"
+      ],
+      "weights_used": {
+        "39388a0681cc3b821c6227315e3b67f3d8d825b2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.215973Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#b7976e",
+          "name": "skin-tan",
+          "coverage_pct": 24.74
+        },
+        {
+          "hex": "#ddbf9b",
+          "name": "skin-tan",
+          "coverage_pct": 23.88
+        },
+        {
+          "hex": "#40270f",
+          "name": "dark-brown",
+          "coverage_pct": 22.78
+        },
+        {
+          "hex": "#6b461d",
+          "name": "brown-earth",
+          "coverage_pct": 14.99
+        },
+        {
+          "hex": "#895e2a",
+          "name": "brown-earth",
+          "coverage_pct": 13.61
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "250a0c1074a858dd8c440ffd9440303d5e5e93fb",
+        "2d04ebeb73502aeb50c37a05b05a380cd99ac6ca"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "250a0c1074a858dd8c440ffd9440303d5e5e93fb",
+        "2d04ebeb73502aeb50c37a05b05a380cd99ac6ca"
+      ],
+      "weights_used": {
+        "250a0c1074a858dd8c440ffd9440303d5e5e93fb": 0.63,
+        "2d04ebeb73502aeb50c37a05b05a380cd99ac6ca": 0.63
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "weighted consensus of 2 agreeing claim(s) at confidence 1.00 (accept >= 0.85, review >= 0.6).",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.5323,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "e57bde8f1e865120693b19ff11b6febc1f3b386d",
+        "ad1f903bddc04e2ef83bebcec2a41dfa1848e3ab"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e57bde8f1e865120693b19ff11b6febc1f3b386d",
+        "ad1f903bddc04e2ef83bebcec2a41dfa1848e3ab"
+      ],
+      "weights_used": {
+        "e57bde8f1e865120693b19ff11b6febc1f3b386d": 0.63,
+        "ad1f903bddc04e2ef83bebcec2a41dfa1848e3ab": 0.63
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "weighted consensus of 2 agreeing claim(s) at confidence 1.00 (accept >= 0.85, review >= 0.6).",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "support_medium": {
+      "field": "support_medium",
+      "value": "wood",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "7b331e67955c77384d3fef793131395a3996fecc"
+      ],
+      "dissenting": [
+        "4c46884090d07d8576522b7befc16b8b487231c9"
+      ],
+      "source_claim_ids": [
+        "4c46884090d07d8576522b7befc16b8b487231c9",
+        "7b331e67955c77384d3fef793131395a3996fecc"
+      ],
+      "weights_used": {
+        "4c46884090d07d8576522b7befc16b8b487231c9": 0.374625,
+        "7b331e67955c77384d3fef793131395a3996fecc": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'wood' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'wall-mud' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "pigment_type": {
+      "field": "pigment_type",
+      "value": "unknown",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "a048a0e62666c1de1ea62c0662692e5e272ca64d"
+      ],
+      "dissenting": [
+        "e5815ecf4a3e3ed00dbf2c1ceff9eb35992bba34"
+      ],
+      "source_claim_ids": [
+        "e5815ecf4a3e3ed00dbf2c1ceff9eb35992bba34",
+        "a048a0e62666c1de1ea62c0662692e5e272ca64d"
+      ],
+      "weights_used": {
+        "e5815ecf4a3e3ed00dbf2c1ceff9eb35992bba34": 0.24975,
+        "a048a0e62666c1de1ea62c0662692e5e272ca64d": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'unknown' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'natural-earth' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "line_quality": {
+      "field": "line_quality",
+      "value": "thin-uniform",
+      "status": "ACCEPTED",
+      "confidence": 0.9551,
+      "supporting": [
+        "d8f9479b58555bd99d65b762f594d14ae3f92cb7",
+        "0c86754f15d3ac2a067847d12b7681b2538299d7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d8f9479b58555bd99d65b762f594d14ae3f92cb7",
+        "0c86754f15d3ac2a067847d12b7681b2538299d7"
+      ],
+      "weights_used": {
+        "d8f9479b58555bd99d65b762f594d14ae3f92cb7": 0.312188,
+        "0c86754f15d3ac2a067847d12b7681b2538299d7": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "mark_making": {
+      "field": "mark_making",
+      "value": "flat-fill",
+      "status": "ACCEPTED",
+      "confidence": 0.9618,
+      "supporting": [
+        "d3aeb8fc5807327daa916bc7b212110f1d99f06b",
+        "64d31bac94ae65d948cbc0aba91111bb37ea381b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d3aeb8fc5807327daa916bc7b212110f1d99f06b",
+        "64d31bac94ae65d948cbc0aba91111bb37ea381b"
+      ],
+      "weights_used": {
+        "d3aeb8fc5807327daa916bc7b212110f1d99f06b": 0.24975,
+        "64d31bac94ae65d948cbc0aba91111bb37ea381b": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "palette_family": {
+      "field": "palette_family",
+      "value": "white-on-earth",
+      "status": "ACCEPTED",
+      "confidence": 0.9492,
+      "supporting": [
+        "0fd6b88505663c7f205e4cbb3bd3e74942c16a06",
+        "2ecf1a5496251165f87db932cc37ebeffc0819b5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0fd6b88505663c7f205e4cbb3bd3e74942c16a06",
+        "2ecf1a5496251165f87db932cc37ebeffc0819b5"
+      ],
+      "weights_used": {
+        "0fd6b88505663c7f205e4cbb3bd3e74942c16a06": 0.374625,
+        "2ecf1a5496251165f87db932cc37ebeffc0819b5": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "foreground_background_structure": {
+      "field": "foreground_background_structure",
+      "value": "narrative-dense",
+      "status": "ACCEPTED",
+      "confidence": 0.9618,
+      "supporting": [
+        "9c252cdc52a4c45a4c15107a2f36619d5df7461e",
+        "2116e24998322f8463c804b2443b781967fb63e7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9c252cdc52a4c45a4c15107a2f36619d5df7461e",
+        "2116e24998322f8463c804b2443b781967fb63e7"
+      ],
+      "weights_used": {
+        "9c252cdc52a4c45a4c15107a2f36619d5df7461e": 0.24975,
+        "2116e24998322f8463c804b2443b781967fb63e7": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "composition_type": {
+      "field": "composition_type",
+      "value": "dense-narrative",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "a27bd26f104d375d33695aea6307f0058a283515"
+      ],
+      "dissenting": [
+        "e438b227fa698fc49df0a9a12126dffdc4703c6a"
+      ],
+      "source_claim_ids": [
+        "e438b227fa698fc49df0a9a12126dffdc4703c6a",
+        "a27bd26f104d375d33695aea6307f0058a283515"
+      ],
+      "weights_used": {
+        "e438b227fa698fc49df0a9a12126dffdc4703c6a": 0.356786,
+        "a27bd26f104d375d33695aea6307f0058a283515": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'dense-narrative' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'radial-mandala' (weight 0.357, 33% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "symmetry": {
+      "field": "symmetry",
+      "value": "none",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "9b4bc5363e8ad522034de4c73a396503e432477e"
+      ],
+      "dissenting": [
+        "5bb906996f85c0339bf017696335a13ee5e4b1ed"
+      ],
+      "source_claim_ids": [
+        "5bb906996f85c0339bf017696335a13ee5e4b1ed",
+        "9b4bc5363e8ad522034de4c73a396503e432477e"
+      ],
+      "weights_used": {
+        "5bb906996f85c0339bf017696335a13ee5e4b1ed": 0.374625,
+        "9b4bc5363e8ad522034de4c73a396503e432477e": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'none' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'radial' (weight 0.375, 34% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "border_usage": {
+      "field": "border_usage",
+      "value": "plain",
+      "status": "ACCEPTED",
+      "confidence": 0.9694,
+      "supporting": [
+        "bece4bff8ad589759de51eff7a1d2d8c137c49e9",
+        "7e1d3ca0da01dbfdab63c3d9237fbe140a118cba"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bece4bff8ad589759de51eff7a1d2d8c137c49e9",
+        "7e1d3ca0da01dbfdab63c3d9237fbe140a118cba"
+      ],
+      "weights_used": {
+        "bece4bff8ad589759de51eff7a1d2d8c137c49e9": 0.187312,
+        "7e1d3ca0da01dbfdab63c3d9237fbe140a118cba": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "human_figure_structure": {
+      "field": "human_figure_structure",
+      "value": "geometric-abstract",
+      "status": "ACCEPTED",
+      "confidence": 0.9492,
+      "supporting": [
+        "4686637be3b37936e9829f0e0bfe539e9ec1321e",
+        "7378cf977f6752f251e91b0dffbdd94521351ba7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4686637be3b37936e9829f0e0bfe539e9ec1321e",
+        "7378cf977f6752f251e91b0dffbdd94521351ba7"
+      ],
+      "weights_used": {
+        "4686637be3b37936e9829f0e0bfe539e9ec1321e": 0.374625,
+        "7378cf977f6752f251e91b0dffbdd94521351ba7": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "spatial_convention": {
+      "field": "spatial_convention",
+      "value": "flat-2d",
+      "status": "ACCEPTED",
+      "confidence": 0.9439,
+      "supporting": [
+        "d98e4876cddf5f2b881a943103abb45d0b04436b",
+        "c552c584eeb8eddebc14dceeb8c8c37c367b4d93"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d98e4876cddf5f2b881a943103abb45d0b04436b",
+        "c552c584eeb8eddebc14dceeb8c8c37c367b4d93"
+      ],
+      "weights_used": {
+        "d98e4876cddf5f2b881a943103abb45d0b04436b": 0.437063,
+        "c552c584eeb8eddebc14dceeb8c8c37c367b4d93": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "density": {
+      "field": "density",
+      "value": "hyper-dense",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "717d6e1613ecc7b5db55a7a0cb9a90821eae9fc5"
+      ],
+      "dissenting": [
+        "e495b6c0989f30b2e5a1ec07b2e2f23881855f8a"
+      ],
+      "source_claim_ids": [
+        "e495b6c0989f30b2e5a1ec07b2e2f23881855f8a",
+        "717d6e1613ecc7b5db55a7a0cb9a90821eae9fc5"
+      ],
+      "weights_used": {
+        "e495b6c0989f30b2e5a1ec07b2e2f23881855f8a": 0.187312,
+        "717d6e1613ecc7b5db55a7a0cb9a90821eae9fc5": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'hyper-dense' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'dense' (weight 0.187, 20% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.216979Z"
+    },
+    "visual_notes": {
+      "field": "visual_notes",
+      "value": "Cream figures raised in relief against a textured brown panel, with a Marathi poem set in modern type occupying the centre of the tarpa circle.",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "4aa01ffe1b1633dca7f1c755ddc53e1d28ae6f5c"
+      ],
+      "dissenting": [
+        "daf1c0c633281a798ad6ef586d17d2e33753a460"
+      ],
+      "source_claim_ids": [
+        "daf1c0c633281a798ad6ef586d17d2e33753a460",
+        "4aa01ffe1b1633dca7f1c755ddc53e1d28ae6f5c"
+      ],
+      "weights_used": {
+        "daf1c0c633281a798ad6ef586d17d2e33753a460": 0.330716,
+        "4aa01ffe1b1633dca7f1c755ddc53e1d28ae6f5c": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'Cream figures raised in relief against a textured brown panel, with a Marathi poem set in modern type occupying the centre of the tarpa circle.' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A large-scale mural featuring a central circular motif of linked dancers (Tarpa) enclosing text, surrounded by a dense field of daily life scenes.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "cultural_theme": {
+      "field": "cultural_theme",
+      "value": "daily-life",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "ef1a1d29fe1dfb3b89823de1b7016bcdf5f226dd"
+      ],
+      "dissenting": [
+        "f14b76560c700bbc33acd557940a2b52ea60da4e"
+      ],
+      "source_claim_ids": [
+        "f14b76560c700bbc33acd557940a2b52ea60da4e",
+        "ef1a1d29fe1dfb3b89823de1b7016bcdf5f226dd"
+      ],
+      "weights_used": {
+        "f14b76560c700bbc33acd557940a2b52ea60da4e": 0.24975,
+        "ef1a1d29fe1dfb3b89823de1b7016bcdf5f226dd": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts 'daily-life' (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'ritual-ceremony' (weight 0.250, 25% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "technique_alignment": {
+      "field": "technique_alignment",
+      "value": 0.8,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "e9da5dd232a990c39f9df921886bf7ab2c317b0a"
+      ],
+      "dissenting": [
+        "f0852c22bf2dff22b246215813bca155cdd262fb"
+      ],
+      "source_claim_ids": [
+        "f0852c22bf2dff22b246215813bca155cdd262fb",
+        "e9da5dd232a990c39f9df921886bf7ab2c317b0a"
+      ],
+      "weights_used": {
+        "f0852c22bf2dff22b246215813bca155cdd262fb": 0.478687,
+        "e9da5dd232a990c39f9df921886bf7ab2c317b0a": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "traditional_palette_alignment": {
+      "field": "traditional_palette_alignment",
+      "value": 0.84,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "dde593742d558dd0717a6ac61ef72558aa53ad8a"
+      ],
+      "dissenting": [
+        "afb07b3783d685af8efae9cc603add424c9cd978"
+      ],
+      "source_claim_ids": [
+        "afb07b3783d685af8efae9cc603add424c9cd978",
+        "dde593742d558dd0717a6ac61ef72558aa53ad8a"
+      ],
+      "weights_used": {
+        "afb07b3783d685af8efae9cc603add424c9cd978": 0.63825,
+        "dde593742d558dd0717a6ac61ef72558aa53ad8a": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "visual_grammar_alignment": {
+      "field": "visual_grammar_alignment",
+      "value": 0.92,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "a3020a4a280a5322ad2c72e895437d07b6ebf04f"
+      ],
+      "dissenting": [
+        "8a86351608d62bb9242dc77937b80b9f2a4cf749"
+      ],
+      "source_claim_ids": [
+        "8a86351608d62bb9242dc77937b80b9f2a4cf749",
+        "a3020a4a280a5322ad2c72e895437d07b6ebf04f"
+      ],
+      "weights_used": {
+        "8a86351608d62bb9242dc77937b80b9f2a4cf749": 0.398906,
+        "a3020a4a280a5322ad2c72e895437d07b6ebf04f": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "composition_alignment": {
+      "field": "composition_alignment",
+      "value": 0.84,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "1bb8ca14094558c28fe1068780f1cab20fa47259"
+      ],
+      "dissenting": [
+        "8b4a68c3c566a569b26843f0e597c40c402a477d"
+      ],
+      "source_claim_ids": [
+        "8b4a68c3c566a569b26843f0e597c40c402a477d",
+        "1bb8ca14094558c28fe1068780f1cab20fa47259"
+      ],
+      "weights_used": {
+        "8b4a68c3c566a569b26843f0e597c40c402a477d": 0.63825,
+        "1bb8ca14094558c28fe1068780f1cab20fa47259": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "person_count_bucket": {
+      "field": "person_count_bucket",
+      "value": "16+",
+      "status": "ACCEPTED",
+      "confidence": 0.9533,
+      "supporting": [
+        "22b41c9acf1afcb4e219b19f83bbd27b266921ae",
+        "74fa6f94df0cada2844fcf8d18572ff0aa82bd86"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "22b41c9acf1afcb4e219b19f83bbd27b266921ae",
+        "74fa6f94df0cada2844fcf8d18572ff0aa82bd86"
+      ],
+      "weights_used": {
+        "22b41c9acf1afcb4e219b19f83bbd27b266921ae": 0.330716,
+        "74fa6f94df0cada2844fcf8d18572ff0aa82bd86": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "semantic_activities": {
+      "field": "semantic_activities",
+      "value": [
+        {
+          "identity": "dancing"
+        },
+        {
+          "identity": "farming"
+        },
+        {
+          "identity": "music"
+        },
+        {
+          "identity": "domestic"
+        },
+        {
+          "identity": "riding"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "9cb4461aec290a4fd36d72e820a0c7204952ad79"
+      ],
+      "dissenting": [
+        "cabce76c40358597ba708b34d13854832c22b3d1"
+      ],
+      "source_claim_ids": [
+        "cabce76c40358597ba708b34d13854832c22b3d1",
+        "9cb4461aec290a4fd36d72e820a0c7204952ad79"
+      ],
+      "weights_used": {
+        "cabce76c40358597ba708b34d13854832c22b3d1": 0.285693,
+        "9cb4461aec290a4fd36d72e820a0c7204952ad79": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'dancing'}, {'identity': 'farming'}, {'identity': 'music'}, {'identity': 'domestic'}, {'identity': 'riding'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'dancing'}, {'identity': 'music'}, {'identity': 'farming'}, {'identity': 'domestic'}] (weight 0.286, 23% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "religious_tradition": {
+      "field": "religious_tradition",
+      "value": "folk-animist",
+      "status": "ACCEPTED",
+      "confidence": 0.9533,
+      "supporting": [
+        "43ea001200759e12e2b0bfd1d7048d6dfbec97cc",
+        "298a934a21b250c6a3b3165be309d6a19895e031"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "43ea001200759e12e2b0bfd1d7048d6dfbec97cc",
+        "298a934a21b250c6a3b3165be309d6a19895e031"
+      ],
+      "weights_used": {
+        "43ea001200759e12e2b0bfd1d7048d6dfbec97cc": 0.422582,
+        "298a934a21b250c6a3b3165be309d6a19895e031": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "epic_source": {
+      "field": "epic_source",
+      "value": "none",
+      "status": "ACCEPTED",
+      "confidence": 0.9533,
+      "supporting": [
+        "6022df452fbcacf7bea564d2adcc9e1994d0848e",
+        "0f39259c4f81b47ba689f83957aa5ae7ab2faca7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6022df452fbcacf7bea564d2adcc9e1994d0848e",
+        "0f39259c4f81b47ba689f83957aa5ae7ab2faca7"
+      ],
+      "weights_used": {
+        "6022df452fbcacf7bea564d2adcc9e1994d0848e": 0.422582,
+        "0f39259c4f81b47ba689f83957aa5ae7ab2faca7": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "narrative_theme": {
+      "field": "narrative_theme",
+      "value": "Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity",
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "0ab52a9414b266a41361700a1efb4b9ab4749a63"
+      ],
+      "dissenting": [
+        "092b7d4d28ab5fdfc7541946b127f03d792e80e5"
+      ],
+      "source_claim_ids": [
+        "092b7d4d28ab5fdfc7541946b127f03d792e80e5",
+        "0ab52a9414b266a41361700a1efb4b9ab4749a63"
+      ],
+      "weights_used": {
+        "092b7d4d28ab5fdfc7541946b127f03d792e80e5": 0.330716,
+        "0ab52a9414b266a41361700a1efb4b9ab4749a63": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts \"Village life panel titled 'Ekicha Ghoda', a Marathi verse on unity\" (weight 0.731) while groq-qwen3.6-27b@v1 asserts 'A comprehensive depiction of Warli tribal life featuring the central Tarpa dance surrounded by scenes of agriculture, animal husbandry, and village architecture.' (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "semantic_animals": {
+      "field": "semantic_animals",
+      "value": [
+        {
+          "identity": "cattle"
+        },
+        {
+          "identity": "birds"
+        },
+        {
+          "identity": "peacock"
+        },
+        {
+          "identity": "horse"
+        },
+        {
+          "identity": "deer"
+        },
+        {
+          "identity": "dog"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "9ba6c8da39be2f90fa7f43537ad497f873ce0775"
+      ],
+      "dissenting": [
+        "85903174a34fc28c37f33fe554fb22bd05bff28c"
+      ],
+      "source_claim_ids": [
+        "85903174a34fc28c37f33fe554fb22bd05bff28c",
+        "9ba6c8da39be2f90fa7f43537ad497f873ce0775"
+      ],
+      "weights_used": {
+        "85903174a34fc28c37f33fe554fb22bd05bff28c": 0.198187,
+        "9ba6c8da39be2f90fa7f43537ad497f873ce0775": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'cattle'}, {'identity': 'birds'}, {'identity': 'peacock'}, {'identity': 'horse'}, {'identity': 'deer'}, {'identity': 'dog'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'bull'}, {'identity': 'cow'}, {'identity': 'dog'}, {'identity': 'bird'}, {'identity': 'fish'}] (weight 0.198, 17% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.217978Z"
+    },
+    "semantic_plants": {
+      "field": "semantic_plants",
+      "value": [
+        {
+          "identity": "tree"
+        },
+        {
+          "identity": "palm"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "7e7244cc2515aec5b733324c68c5e67772fbd189"
+      ],
+      "dissenting": [
+        "8fca562f98b2a694e8e4042a43028fc95266d228"
+      ],
+      "source_claim_ids": [
+        "8fca562f98b2a694e8e4042a43028fc95266d228",
+        "7e7244cc2515aec5b733324c68c5e67772fbd189"
+      ],
+      "weights_used": {
+        "8fca562f98b2a694e8e4042a43028fc95266d228": 0.124611,
+        "7e7244cc2515aec5b733324c68c5e67772fbd189": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'tree'}, {'identity': 'palm'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'tree-of-life'}, {'identity': 'paddy-stalks'}] (weight 0.125, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "semantic_objects": {
+      "field": "semantic_objects",
+      "value": [
+        {
+          "identity": "pot"
+        },
+        {
+          "identity": "bullock-cart"
+        },
+        {
+          "identity": "ladder"
+        }
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "f319d6304f8942e6bb7894030e2dc8c7ce03ff30"
+      ],
+      "dissenting": [
+        "af9638a7d29be4df99366fdf7ba2b6d4a89cec96"
+      ],
+      "source_claim_ids": [
+        "af9638a7d29be4df99366fdf7ba2b6d4a89cec96",
+        "f319d6304f8942e6bb7894030e2dc8c7ce03ff30"
+      ],
+      "weights_used": {
+        "af9638a7d29be4df99366fdf7ba2b6d4a89cec96": 0.133077,
+        "f319d6304f8942e6bb7894030e2dc8c7ce03ff30": 0.934375
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts [{'identity': 'pot'}, {'identity': 'bullock-cart'}, {'identity': 'ladder'}] (weight 0.934) while groq-qwen3.6-27b@v1 asserts [{'identity': 'drum'}, {'identity': 'bullock-cart'}, {'identity': 'ladder'}, {'identity': 'water-pot'}] (weight 0.133, 12% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "semantic_architecture": {
+      "field": "semantic_architecture",
+      "value": [
+        {
+          "identity": "hut"
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "cb9c604b2adc01cb4918c6a5cc95061bf967b550"
+      ],
+      "dissenting": [
+        "d636c7a83a0c58479872e18c74d83ba70d45dbc7"
+      ],
+      "source_claim_ids": [
+        "d636c7a83a0c58479872e18c74d83ba70d45dbc7",
+        "cb9c604b2adc01cb4918c6a5cc95061bf967b550"
+      ],
+      "weights_used": {
+        "d636c7a83a0c58479872e18c74d83ba70d45dbc7": 0.01,
+        "cb9c604b2adc01cb4918c6a5cc95061bf967b550": 0.934375
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.934), who is among 1 claim(s) supporting this value. A minority reading from groq-qwen3.6-27b@v1 did not carry enough weight to affect the status; it is preserved in `dissenting`.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "motif_tags": {
+      "field": "motif_tags",
+      "value": [
+        "tarpa-dance-spiral",
+        "triangle-figure",
+        "hut-dwelling",
+        "cattle",
+        "farming-scene",
+        "birds",
+        "tree-of-life",
+        "ladder",
+        "bullock-cart"
+      ],
+      "status": "EXPERT_REVIEW_REQUIRED",
+      "confidence": 1.0,
+      "supporting": [
+        "d2c3d03e6392c7146c23fc60d964eee91a471c69"
+      ],
+      "dissenting": [
+        "6d217ed8c440edda1157c0aa6c90ebd3d44b0132"
+      ],
+      "source_claim_ids": [
+        "6d217ed8c440edda1157c0aa6c90ebd3d44b0132",
+        "d2c3d03e6392c7146c23fc60d964eee91a471c69"
+      ],
+      "weights_used": {
+        "6d217ed8c440edda1157c0aa6c90ebd3d44b0132": 0.330716,
+        "d2c3d03e6392c7146c23fc60d964eee91a471c69": 0.73125
+      },
+      "resolution_method": "EXPERT_CONFLICT",
+      "resolution_reason": "verified expert human-gold@v1 asserts ['tarpa-dance-spiral', 'triangle-figure', 'hut-dwelling', 'cattle', 'farming-scene', 'birds', 'tree-of-life', 'ladder', 'bullock-cart'] (weight 0.731) while groq-qwen3.6-27b@v1 asserts ['tarpa-dance-spiral', 'triangle-figure', 'hut-dwelling', 'tree-of-life', 'cattle', 'farming-scene', 'birds', 'fish', 'ladder', 'bullock-cart'] (weight 0.331, 31% of total). These differ materially, not merely in certainty. The expert's reading is reported because it carries more weight, but the field is NOT settled: both claims are preserved and a human must decide.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "ritual_context": {
+      "field": "ritual_context",
+      "value": "commercial-decorative",
+      "status": "ACCEPTED",
+      "confidence": 0.9446,
+      "supporting": [
+        "2e0c6f96cefaef8f2ad023789d526cd97ec68624",
+        "e993647ed12058b61f785b071d41a57b8c5da24f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2e0c6f96cefaef8f2ad023789d526cd97ec68624",
+        "e993647ed12058b61f785b071d41a57b8c5da24f"
+      ],
+      "weights_used": {
+        "2e0c6f96cefaef8f2ad023789d526cd97ec68624": 0.428143,
+        "e993647ed12058b61f785b071d41a57b8c5da24f": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 2 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "cultural_notes": {
+      "field": "cultural_notes",
+      "value": "The artwork is a modern museum display panel featuring the text 'Pukicha Goda' (The God of the Village) in the center.",
+      "status": "ACCEPTED",
+      "confidence": 0.85,
+      "supporting": [
+        "9b8cf4c189b1a6b026bb33b93f6f69363c15f7ce"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9b8cf4c189b1a6b026bb33b93f6f69363c15f7ce"
+      ],
+      "weights_used": {
+        "9b8cf4c189b1a6b026bb33b93f6f69363c15f7ce": 0.330716
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single claim from groq-qwen3.6-27b@v1 at confidence 0.85, above the single-claim threshold. No corroboration exists.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "tradition_alignment_score": {
+      "field": "tradition_alignment_score",
+      "value": 98,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "b404c0c3a96546e441fcfdd55c4a03b06e204767"
+      ],
+      "dissenting": [
+        "86f9fff2b03b6ccf8cba7552b430f11298e5e5c7"
+      ],
+      "source_claim_ids": [
+        "b404c0c3a96546e441fcfdd55c4a03b06e204767",
+        "86f9fff2b03b6ccf8cba7552b430f11298e5e5c7"
+      ],
+      "weights_used": {
+        "b404c0c3a96546e441fcfdd55c4a03b06e204767": 0.63,
+        "86f9fff2b03b6ccf8cba7552b430f11298e5e5c7": 0.63
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "weighted consensus of 1 agreeing claim(s) at confidence 1.00 (accept >= 0.85, review >= 0.6).",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "authenticity_confidence": {
+      "field": "authenticity_confidence",
+      "value": 0.752,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "4fc325cef412619d1a47ad46469bdf82e9f01f57"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4fc325cef412619d1a47ad46469bdf82e9f01f57"
+      ],
+      "weights_used": {
+        "4fc325cef412619d1a47ad46469bdf82e9f01f57": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "figure_details": {
+      "field": "figure_details",
+      "value": [
+        {
+          "pose_action": "dancing"
+        }
+      ],
+      "status": "HUMAN_REQUIRED",
+      "confidence": null,
+      "supporting": [
+        "e4d78d30925ffc428b0d8800cdb51a7686e2b884",
+        "8ee436cb94f912f6377c4acbb9155477cb5f92c0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e4d78d30925ffc428b0d8800cdb51a7686e2b884",
+        "8ee436cb94f912f6377c4acbb9155477cb5f92c0"
+      ],
+      "weights_used": {
+        "e4d78d30925ffc428b0d8800cdb51a7686e2b884": 0.342634,
+        "8ee436cb94f912f6377c4acbb9155477cb5f92c0": 0.342634
+      },
+      "resolution_method": "WEIGHTED_CONSENSUS",
+      "resolution_reason": "2 claim(s) agree but none states a confidence, so the result cannot be routed automatically.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "canon_deviation_notes": {
+      "field": "canon_deviation_notes",
+      "value": "A modern museum installation panel, not a painting: Warli figures rendered as cream relief cut-outs on board, with typeset Marathi verse at the centre. Photographed in the gallery, so ceiling lights, floor and plinth are in frame.",
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "c873b01566987f8412b59c85ade7e8eda62c32fd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c873b01566987f8412b59c85ade7e8eda62c32fd"
+      ],
+      "weights_used": {
+        "c873b01566987f8412b59c85ade7e8eda62c32fd": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 1 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    },
+    "condition_flags": {
+      "field": "condition_flags",
+      "value": [
+        "photographed-in-situ"
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "07c078fee6441e995bd7fe03fb0aa2c319ee3c99"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "07c078fee6441e995bd7fe03fb0aa2c319ee3c99"
+      ],
+      "weights_used": {
+        "07c078fee6441e995bd7fe03fb0aa2c319ee3c99": 0.73125
+      },
+      "resolution_method": "EXPERT_RESOLUTION",
+      "resolution_reason": "resolved on the authority of human-gold@v1 (verified expert, weight 0.731), who is among 1 claim(s) supporting this value.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.218985Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 77,
+    "annotators": 5,
+    "fields_with_claims": 44,
+    "fields_resolved": 44,
+    "fields_with_dissent": 19
+  }
+}

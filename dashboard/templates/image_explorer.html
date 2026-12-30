@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Explorer{% endblock %}
+{% block content %}
+
+<h1 style="font-size:1.3rem;">Corpus explorer</h1>
+<p style="color:var(--ink-soft); font-size:.9rem;">{{ total }} image{{ 's' if total != 1 }} matching current filters.</p>
+
+<form class="filters" method="get" action="/images">
+  <label>Search
+    <input type="text" name="q" value="{{ search }}" placeholder="image ID or title">
+  </label>
+  <label>Tradition
+    <select name="tradition">
+      <option value="">All</option>
+      {% for t in traditions %}
+        <option value="{{ t }}" {{ 'selected' if t == tradition }}>{{ t }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Artist
+    <select name="artist">
+      <option value="">All</option>
+      {% for a in artists %}
+        <option value="{{ a }}" {{ 'selected' if a == artist }}>{{ a }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Status
+    <select name="status">
+      <option value="">All</option>
+      <option value="clean" {{ 'selected' if status == 'clean' }}>Clean</option>
+      <option value="review" {{ 'selected' if status == 'review' }}>Needs review</option>
+      <option value="conflict" {{ 'selected' if status == 'conflict' }}>Has conflict</option>
+    </select>
+  </label>
+  <button type="submit">Filter</button>
+</form>
+
+<div class="image-grid">
+  {% for img in images %}
+  <a class="image-card" href="/image/{{ img.image_id }}" style="color:inherit;">
+    <div class="thumb">
+      {% if img.media_url %}<img src="{{ img.media_url }}" alt="{{ img.title }}" loading="lazy">{% endif %}
+    </div>
+    <div class="body">
+      <div class="id">{{ img.image_id }}</div>
+      <div class="title">{{ img.title }}</div>
+      <div style="font-size:.8rem; color:var(--ink-soft);">
+        {{ img.tradition_id or 'unknown tradition' }}
+        {% if img.artist_id and img.artist_id != 'unknown' %} &middot; {{ img.artist_id }}{% endif %}
+      </div>
+      <div class="badges">
+        {% if img.has_conflict %}
+          <span class="badge status-conflict">{{ img.conflict_count }} conflict{{ 's' if img.conflict_count != 1 }}</span>
+        {% elif img.needs_review %}
+          <span class="badge status-review">{{ img.unresolved_count }} awaiting review</span>
+        {% else %}
+          <span class="badge status-accepted">Resolved</span>
+        {% endif %}
+      </div>
+    </div>
+  </a>
+  {% endfor %}
+</div>
+
+{% if total_pages > 1 %}
+<div class="pagination">
+  {% if page > 1 %}
+    <a href="?q={{ search }}&tradition={{ tradition }}&artist={{ artist }}&status={{ status }}&page={{ page - 1 }}">&larr; Prev</a>
+  {% endif %}
+  <span>Page {{ page }} of {{ total_pages }}</span>
+  {% if page < total_pages %}
+    <a href="?q={{ search }}&tradition={{ tradition }}&artist={{ artist }}&status={{ status }}&page={{ page + 1 }}">Next &rarr;</a>
+  {% endif %}
+</div>
+{% endif %}
+
+{% endblock %}

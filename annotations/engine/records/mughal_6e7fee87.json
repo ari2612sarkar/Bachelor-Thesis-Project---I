@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.056775+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_6e7fee87",
+    "filename": "mughal_6e7fee87.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_6e7fee87.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Rathore_Chief_with_His_Kinsmen_(6124567895).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Rathore Chief with His Kinsmen (6124567895)",
+    "width": null,
+    "height": null,
+    "file_size": 329492,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "b0a938d4981671d434b8064b9596f8aadfd8ddce",
+      "image_id": "mughal_6e7fee87",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Rathore_Chief_with_His_Kinsmen_(6124567895).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fcf75ad7211d819bb485ec7882aa38f7",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a9e21dd650f86290be8029352e9320eb699a50d1",
+      "image_id": "mughal_6e7fee87",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5986b4aaab230125abead2cfbdf58660",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "12479e10d55361b660f6dacd949f8b0d84f5740f",
+      "image_id": "mughal_6e7fee87",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:86fc8e7eb9d5f163c0049dceab198bfa",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "52dea93b58ea57052daf340f692b7e8dc0be02f3",
+      "image_id": "mughal_6e7fee87",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0506ff2792e877a2191739656c899456",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c5714a907f93916e1e45e8dc11cb31e31701f470",
+      "image_id": "mughal_6e7fee87",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Rathore_Chief_with_His_Kinsmen_(6124567895).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fd91972e95a1b197a0564df8c1ffec24",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c5714a907f93916e1e45e8dc11cb31e31701f470"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c5714a907f93916e1e45e8dc11cb31e31701f470"
+      ],
+      "weights_used": {
+        "c5714a907f93916e1e45e8dc11cb31e31701f470": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b0a938d4981671d434b8064b9596f8aadfd8ddce"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b0a938d4981671d434b8064b9596f8aadfd8ddce"
+      ],
+      "weights_used": {
+        "b0a938d4981671d434b8064b9596f8aadfd8ddce": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a9e21dd650f86290be8029352e9320eb699a50d1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a9e21dd650f86290be8029352e9320eb699a50d1"
+      ],
+      "weights_used": {
+        "a9e21dd650f86290be8029352e9320eb699a50d1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "52dea93b58ea57052daf340f692b7e8dc0be02f3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "52dea93b58ea57052daf340f692b7e8dc0be02f3"
+      ],
+      "weights_used": {
+        "52dea93b58ea57052daf340f692b7e8dc0be02f3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "12479e10d55361b660f6dacd949f8b0d84f5740f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "12479e10d55361b660f6dacd949f8b0d84f5740f"
+      ],
+      "weights_used": {
+        "12479e10d55361b660f6dacd949f8b0d84f5740f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

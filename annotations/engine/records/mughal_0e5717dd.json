@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.263624+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_0e5717dd",
+    "filename": "mughal_0e5717dd.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_0e5717dd.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bajubandh_or_Armlet_of_Dhaka_Nawab_family_Jewellery_Collection.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Bajubandh or Armlet of Dhaka Nawab family Jewellery Collection",
+    "width": null,
+    "height": null,
+    "file_size": 1447623,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "c9e787baee6b39c7e02dd22d5c639d25ed790ad0",
+      "image_id": "mughal_0e5717dd",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Bajubandh_or_Armlet_of_Dhaka_Nawab_family_Jewellery_Collection.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9a328eabac41f6a1ece0aac8deddb354",
+      "timestamp": "2026-09-12T12:33:21.190365Z",
+      "notes": null
+    },
+    {
+      "claim_id": "df6ff6c6ccbca9cc36cd627ce85b395374585e4c",
+      "image_id": "mughal_0e5717dd",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1718005a7907201eac109299bc7455ec",
+      "timestamp": "2026-09-12T12:33:21.190365Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dfb39762f10b526b45895b986b7e05daa19cf76c",
+      "image_id": "mughal_0e5717dd",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:398d73155e1e9b8b49a6d7e32e296a3a",
+      "timestamp": "2026-09-12T12:33:21.190365Z",
+      "notes": null
+    },
+    {
+      "claim_id": "edfbbc1430d1bb06103e2039b1f7b3b8dba829f7",
+      "image_id": "mughal_0e5717dd",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:760504638bf2cbdecb7895b23b4a8c9f",
+      "timestamp": "2026-09-12T12:33:21.190365Z",
+      "notes": null
+    },
+    {
+      "claim_id": "82b8a191ed4f0f2a4caa8a053ec0679170ff431e",
+      "image_id": "mughal_0e5717dd",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Bajubandh_or_Armlet_of_Dhaka_Nawab_family_Jewellery_Collection.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5134a337b425d2a30a8c97c9a4330bfc",
+      "timestamp": "2026-09-12T12:33:21.190365Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "82b8a191ed4f0f2a4caa8a053ec0679170ff431e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "82b8a191ed4f0f2a4caa8a053ec0679170ff431e"
+      ],
+      "weights_used": {
+        "82b8a191ed4f0f2a4caa8a053ec0679170ff431e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c9e787baee6b39c7e02dd22d5c639d25ed790ad0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c9e787baee6b39c7e02dd22d5c639d25ed790ad0"
+      ],
+      "weights_used": {
+        "c9e787baee6b39c7e02dd22d5c639d25ed790ad0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "df6ff6c6ccbca9cc36cd627ce85b395374585e4c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "df6ff6c6ccbca9cc36cd627ce85b395374585e4c"
+      ],
+      "weights_used": {
+        "df6ff6c6ccbca9cc36cd627ce85b395374585e4c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "edfbbc1430d1bb06103e2039b1f7b3b8dba829f7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "edfbbc1430d1bb06103e2039b1f7b3b8dba829f7"
+      ],
+      "weights_used": {
+        "edfbbc1430d1bb06103e2039b1f7b3b8dba829f7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dfb39762f10b526b45895b986b7e05daa19cf76c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dfb39762f10b526b45895b986b7e05daa19cf76c"
+      ],
+      "weights_used": {
+        "dfb39762f10b526b45895b986b7e05daa19cf76c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

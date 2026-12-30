@@ -1,0 +1,798 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=D:/BTP 1/dataset/pichwai/pichwai_0001.jpg",
+      "image_id": "pichwai_0001",
+      "style": "pichwai",
+      "tradition": "folk",
+      "context": "pichwai_0001 | pichwai | Wikimedia Commons | score=75 | flags: rare-style-full-review"
+    },
+    "predictions": [
+      {
+        "model_version": "qwen/qwen3.6-27b",
+        "result": [
+          {
+            "from_name": "support_medium",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cloth"
+              ]
+            }
+          },
+          {
+            "from_name": "pigment_type",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "gouache-opaque"
+              ]
+            }
+          },
+          {
+            "from_name": "line_style",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "fine-detail-fill"
+              ]
+            }
+          },
+          {
+            "from_name": "line_weight_uniformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 0.8
+            }
+          },
+          {
+            "from_name": "fill_technique",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "flat-fill"
+              ]
+            }
+          },
+          {
+            "from_name": "palette_family",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "polychrome-bright"
+              ]
+            }
+          },
+          {
+            "from_name": "background_treatment",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "narrative-dense"
+              ]
+            }
+          },
+          {
+            "from_name": "composition",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "dense-narrative"
+              ]
+            }
+          },
+          {
+            "from_name": "symmetry",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "none"
+              ]
+            }
+          },
+          {
+            "from_name": "border_present",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "true"
+              ]
+            }
+          },
+          {
+            "from_name": "border_style",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "plain"
+              ]
+            }
+          },
+          {
+            "from_name": "figure_stylisation",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "stylised-flat"
+              ]
+            }
+          },
+          {
+            "from_name": "perspective",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "flat-2d"
+              ]
+            }
+          },
+          {
+            "from_name": "detail_density",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "hyper-dense"
+              ]
+            }
+          },
+          {
+            "from_name": "form_notes",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A map-like depiction of the Vraj Parikrama pilgrimage route featuring a winding river and dense clusters of temples and trees."
+              ]
+            }
+          },
+          {
+            "from_name": "subject_category",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "mythological-religious"
+              ]
+            }
+          },
+          {
+            "from_name": "human_figure_count_bucket",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "16+"
+              ]
+            }
+          },
+          {
+            "from_name": "gender_cues",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "attire-sari",
+                "attire-dhoti",
+                "jewellery",
+                "headgear-crown",
+                "body-form"
+              ]
+            }
+          },
+          {
+            "from_name": "gender_determinable",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "true"
+              ]
+            }
+          },
+          {
+            "from_name": "figure_activity",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "worship",
+                "procession"
+              ]
+            }
+          },
+          {
+            "from_name": "religious_tradition",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "hindu"
+              ]
+            }
+          },
+          {
+            "from_name": "epic_source",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Bhagavata-Purana"
+              ]
+            }
+          },
+          {
+            "from_name": "narrative_episode",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The Vraj Parikrama pilgrimage route surrounding the central shrine of Srinathji."
+              ]
+            }
+          },
+          {
+            "from_name": "animals",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cow",
+                "elephant"
+              ]
+            }
+          },
+          {
+            "from_name": "flora",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "tree",
+                "lotus"
+              ]
+            }
+          },
+          {
+            "from_name": "objects",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "mountain",
+                "umbrella",
+                "jewellery"
+              ]
+            }
+          },
+          {
+            "from_name": "architecture",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "temple",
+                "palace",
+                "bridge",
+                "fort"
+              ]
+            }
+          },
+          {
+            "from_name": "motif_tags",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "srinathji-raised-arm",
+                "lotus-pond",
+                "cow-ranks",
+                "gopi-figures",
+                "gold-detailing",
+                "border-band"
+              ]
+            }
+          },
+          {
+            "from_name": "ritual_function",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "temple-hanging"
+              ]
+            }
+          },
+          {
+            "from_name": "content_notes",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A map-like depiction of the pilgrimage route with the deity Srinathji centrally located within a temple complex."
+              ]
+            }
+          },
+          {
+            "from_name": "line_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 20
+            }
+          },
+          {
+            "from_name": "palette_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 18
+            }
+          },
+          {
+            "from_name": "motif_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 22
+            }
+          },
+          {
+            "from_name": "composition_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 15
+            }
+          },
+          {
+            "from_name": "authenticity_confidence",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 0.66
+            }
+          },
+          {
+            "from_name": "deities_reviewed",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "srinathji | conf=1.0 | verified=['frontal-standing-figure', 'left-arm-raised-overhead', 'black-face', 'large-eyes', 'govardhan-hill', 'heavy-jewellery'] | The central figure is a dark-skinned deity standing frontally with the left arm raised holding a mountain, surrounded by a temple and devotees."
+              ]
+            }
+          },
+          {
+            "from_name": "figure_genders_reviewed",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "{}"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "needs_review": true,
+      "rare_style": true,
+      "review_reasons": [
+        "rare-style-full-review"
+      ]
+    }
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=D:/BTP 1/dataset/warli/modern/warli_0001.jpg",
+      "image_id": "warli_0001",
+      "style": "warli",
+      "tradition": "folk",
+      "context": "warli_0001 | warli | Wikimedia Commons | score=94 | flags: none"
+    },
+    "predictions": [
+      {
+        "model_version": "qwen/qwen3.6-27b",
+        "result": [
+          {
+            "from_name": "support_medium",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "paper"
+              ]
+            }
+          },
+          {
+            "from_name": "pigment_type",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "natural-earth"
+              ]
+            }
+          },
+          {
+            "from_name": "line_style",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "thin-uniform"
+              ]
+            }
+          },
+          {
+            "from_name": "line_weight_uniformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 0.85
+            }
+          },
+          {
+            "from_name": "fill_technique",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "flat-fill"
+              ]
+            }
+          },
+          {
+            "from_name": "palette_family",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "white-on-earth"
+              ]
+            }
+          },
+          {
+            "from_name": "background_treatment",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "narrative-dense"
+              ]
+            }
+          },
+          {
+            "from_name": "composition",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "dense-narrative"
+              ]
+            }
+          },
+          {
+            "from_name": "symmetry",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "none"
+              ]
+            }
+          },
+          {
+            "from_name": "border_present",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "false"
+              ]
+            }
+          },
+          {
+            "from_name": "border_style",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "none"
+              ]
+            }
+          },
+          {
+            "from_name": "figure_stylisation",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "geometric-abstract"
+              ]
+            }
+          },
+          {
+            "from_name": "perspective",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "flat-2d"
+              ]
+            }
+          },
+          {
+            "from_name": "detail_density",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "dense"
+              ]
+            }
+          },
+          {
+            "from_name": "form_notes",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A dense arrangement of geometric figures, including the signature double-triangle human forms, trees, and animals, painted in white on a red-ochre ground."
+              ]
+            }
+          },
+          {
+            "from_name": "subject_category",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "ritual-ceremony"
+              ]
+            }
+          },
+          {
+            "from_name": "human_figure_count_bucket",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "16+"
+              ]
+            }
+          },
+          {
+            "from_name": "gender_cues",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "none-visible"
+              ]
+            }
+          },
+          {
+            "from_name": "gender_determinable",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "false"
+              ]
+            }
+          },
+          {
+            "from_name": "figure_activity",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "dancing",
+                "music",
+                "hunting",
+                "farming"
+              ]
+            }
+          },
+          {
+            "from_name": "religious_tradition",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "folk-animist"
+              ]
+            }
+          },
+          {
+            "from_name": "epic_source",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "none"
+              ]
+            }
+          },
+          {
+            "from_name": "narrative_episode",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A dense narrative field depicting a community celebration featuring the tarpa dance, musicians, and the Chauk square."
+              ]
+            }
+          },
+          {
+            "from_name": "animals",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "fish",
+                "bird",
+                "frog",
+                "deer"
+              ]
+            }
+          },
+          {
+            "from_name": "flora",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "tree-of-life",
+                "palm-tree",
+                "grass"
+              ]
+            }
+          },
+          {
+            "from_name": "objects",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "drum",
+                "musical-instrument",
+                "spear",
+                "net"
+              ]
+            }
+          },
+          {
+            "from_name": "architecture",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "chauk-square",
+                "hut-dwelling"
+              ]
+            }
+          },
+          {
+            "from_name": "motif_tags",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "tarpa-dance-spiral",
+                "triangle-figure",
+                "chauk-square",
+                "tree-of-life",
+                "hunting-scene",
+                "farming-scene",
+                "birds",
+                "fish"
+              ]
+            }
+          },
+          {
+            "from_name": "ritual_function",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "commercial-decorative"
+              ]
+            }
+          },
+          {
+            "from_name": "content_notes",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The painting features the central Chauk square motif surrounded by dancers, musicians, and nature elements typical of Warli art."
+              ]
+            }
+          },
+          {
+            "from_name": "line_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 22
+            }
+          },
+          {
+            "from_name": "palette_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 24
+            }
+          },
+          {
+            "from_name": "motif_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 25
+            }
+          },
+          {
+            "from_name": "composition_conformity",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 23
+            }
+          },
+          {
+            "from_name": "authenticity_confidence",
+            "to_name": "image",
+            "type": "number",
+            "value": {
+              "number": 0.736
+            }
+          },
+          {
+            "from_name": "deities_reviewed",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "(none)"
+              ]
+            }
+          },
+          {
+            "from_name": "figure_genders_reviewed",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "{}"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "needs_review": false,
+      "rare_style": false,
+      "review_reasons": []
+    }
+  }
+]

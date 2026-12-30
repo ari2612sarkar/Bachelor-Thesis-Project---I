@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.617341+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0003",
+    "filename": "gond_0003.jpg",
+    "local_path": "dataset/gond/modern/gond_0003.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_Raja_BakhtBuland_Shah.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "title": "Gond Raja BakhtBuland Shah",
+    "width": 720,
+    "height": 960,
+    "file_size": 132484,
+    "format": "JPEG",
+    "sha256": "13d3e9930466e15c02a230aa6db33aae96d49f7b10ffef0649686b7136c92261",
+    "phash": "e39f0c85dd58f124",
+    "ahash": "3f37e7ec776100c0",
+    "dhash": "e66e4c59cbcbcd0b",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "7a000af0895b2f0e7590692918881514ad75f29b",
+      "image_id": "gond_0003",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Raja_BakhtBuland_Shah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2f6b2e762c41062e251a0038a38f4e06",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "75386bb757de131078cc715efed4077f06bd43f2",
+      "image_id": "gond_0003",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:56d8b3060126d03e19c3464b4a29aa31",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7f2b4db95f9741730630724b444aca79a6bd9dae",
+      "image_id": "gond_0003",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Raja_BakhtBuland_Shah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:34caa320b2829f20b843d16988f947ed",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "16a03cb92db1e47e006afe38c8047e96be0b149b",
+      "image_id": "gond_0003",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:37111ca05f1d6f102e6775298ec6e3df",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cdfb07a4fb508cb5a5e2817fe031ee4dbef14a46",
+      "image_id": "gond_0003",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a14a164a68358ea80b2ee10a54875313",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a9658a8175b85fe93b535742370def37edb94f36",
+      "image_id": "gond_0003",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2026); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f9134bb16f9755d145e9336a0fb20aef",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b05232cff00aa455dce36ff8f41e0275c48a56e9",
+      "image_id": "gond_0003",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Raja_BakhtBuland_Shah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:eb1f4bf6e5232baebae21edbf4aa2f07",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b05232cff00aa455dce36ff8f41e0275c48a56e9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b05232cff00aa455dce36ff8f41e0275c48a56e9"
+      ],
+      "weights_used": {
+        "b05232cff00aa455dce36ff8f41e0275c48a56e9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7a000af0895b2f0e7590692918881514ad75f29b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7a000af0895b2f0e7590692918881514ad75f29b"
+      ],
+      "weights_used": {
+        "7a000af0895b2f0e7590692918881514ad75f29b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "75386bb757de131078cc715efed4077f06bd43f2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "75386bb757de131078cc715efed4077f06bd43f2"
+      ],
+      "weights_used": {
+        "75386bb757de131078cc715efed4077f06bd43f2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a9658a8175b85fe93b535742370def37edb94f36"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a9658a8175b85fe93b535742370def37edb94f36"
+      ],
+      "weights_used": {
+        "a9658a8175b85fe93b535742370def37edb94f36": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cdfb07a4fb508cb5a5e2817fe031ee4dbef14a46"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cdfb07a4fb508cb5a5e2817fe031ee4dbef14a46"
+      ],
+      "weights_used": {
+        "cdfb07a4fb508cb5a5e2817fe031ee4dbef14a46": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7f2b4db95f9741730630724b444aca79a6bd9dae"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7f2b4db95f9741730630724b444aca79a6bd9dae"
+      ],
+      "weights_used": {
+        "7f2b4db95f9741730630724b444aca79a6bd9dae": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "16a03cb92db1e47e006afe38c8047e96be0b149b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "16a03cb92db1e47e006afe38c8047e96be0b149b"
+      ],
+      "weights_used": {
+        "16a03cb92db1e47e006afe38c8047e96be0b149b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

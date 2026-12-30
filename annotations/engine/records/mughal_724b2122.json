@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.055270+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_724b2122",
+    "filename": "mughal_724b2122.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_724b2122.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Raja_with_three_musicians_and_three_noblemen_seated_on_a_terrace_(6124581655).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Raja with three musicians and three noblemen seated on a terrace (6124581655)",
+    "width": null,
+    "height": null,
+    "file_size": 325066,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "16bd78297a52d071cedb25679156256b6dd29256",
+      "image_id": "mughal_724b2122",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Raja_with_three_musicians_and_three_noblemen_seated_on_a_terrace_(6124581655).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b03368e6d8678cccaf8b73f3bf9b0189",
+      "timestamp": "2026-09-12T12:33:21.066278Z",
+      "notes": null
+    },
+    {
+      "claim_id": "02715ccbf5857e6cc24430384926fc34f84f3063",
+      "image_id": "mughal_724b2122",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5c9e762abc3b2f415583d3d780578643",
+      "timestamp": "2026-09-12T12:33:21.066278Z",
+      "notes": null
+    },
+    {
+      "claim_id": "857afef2a758d6e0588eb5f0cdc7d02257c9bafd",
+      "image_id": "mughal_724b2122",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cec9a62fca7c812a3edbae8249413aba",
+      "timestamp": "2026-09-12T12:33:21.066278Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0968e957b0cde46342aaa5f522045e6933361c96",
+      "image_id": "mughal_724b2122",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d36f078fa986e71dd91a67d5d4a3ac23",
+      "timestamp": "2026-09-12T12:33:21.066278Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0727f604bd8e0c1b8a2511c09db22e5aa6a76f2d",
+      "image_id": "mughal_724b2122",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Raja_with_three_musicians_and_three_noblemen_seated_on_a_terrace_(6124581655).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:584ed7a1942eb5645e514039e96a1fd4",
+      "timestamp": "2026-09-12T12:33:21.066278Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0727f604bd8e0c1b8a2511c09db22e5aa6a76f2d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0727f604bd8e0c1b8a2511c09db22e5aa6a76f2d"
+      ],
+      "weights_used": {
+        "0727f604bd8e0c1b8a2511c09db22e5aa6a76f2d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "16bd78297a52d071cedb25679156256b6dd29256"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "16bd78297a52d071cedb25679156256b6dd29256"
+      ],
+      "weights_used": {
+        "16bd78297a52d071cedb25679156256b6dd29256": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "02715ccbf5857e6cc24430384926fc34f84f3063"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "02715ccbf5857e6cc24430384926fc34f84f3063"
+      ],
+      "weights_used": {
+        "02715ccbf5857e6cc24430384926fc34f84f3063": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0968e957b0cde46342aaa5f522045e6933361c96"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0968e957b0cde46342aaa5f522045e6933361c96"
+      ],
+      "weights_used": {
+        "0968e957b0cde46342aaa5f522045e6933361c96": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "857afef2a758d6e0588eb5f0cdc7d02257c9bafd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "857afef2a758d6e0588eb5f0cdc7d02257c9bafd"
+      ],
+      "weights_used": {
+        "857afef2a758d6e0588eb5f0cdc7d02257c9bafd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

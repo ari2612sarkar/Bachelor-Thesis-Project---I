@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.542724+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0025",
+    "filename": "warli_0025.jpg",
+    "local_path": "dataset/warli/modern/warli_0025.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warli_Paintings_SGNP_by_Raju_Kasambe_DSCF0200_(1)_04.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Warli Paintings SGNP by Raju Kasambe DSCF0200 (1) 04",
+    "width": 2801,
+    "height": 2099,
+    "file_size": 1123785,
+    "format": "JPEG",
+    "sha256": "d72cf205d61f467b6d35889f468bbd786733117b789e4e591d77bbb1455a504e",
+    "phash": "c0557b5b6a487c72",
+    "ahash": "e07efe7a77fff9c0",
+    "dhash": "00d4a6a2ad12c983",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "a0ab71831aaa54a2e002258f4d396e77975a09c9",
+      "image_id": "warli_0025",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Warli_Paintings_SGNP_by_Raju_Kasambe_DSCF0200_(1)_04.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5c2117afd580270b555c30e645194d3e",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "29488fe499b98d3e82e3ff6697bd9aa427df08c7",
+      "image_id": "warli_0025",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a363a4f2c3a3ded45bc013dc522acb6f",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e16580ef9a8ccb1bff9f2ceafd116988551d5dc8",
+      "image_id": "warli_0025",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Warli_Paintings_SGNP_by_Raju_Kasambe_DSCF0200_(1)_04.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1e7667e83c8007a58a32ef6eef1ba491",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a2ebcfad1b92dcdf47cfac634cee89efaec13882",
+      "image_id": "warli_0025",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1704b79a9dfe6ce35a25f634a38729fd",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a2b848205f88cea9627a4a3254e5baf62c240447",
+      "image_id": "warli_0025",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3f5c8ccd509734da26a312c691a5ccc6",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "29a914d49128aca2a44a6af57eb4452f623f64e1",
+      "image_id": "warli_0025",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2012); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5cad360fd756d34f1ad0c43fc4c7b5c7",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "df8ff71f7f3e10143efef4262f2a56409d307e17",
+      "image_id": "warli_0025",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Warli_Paintings_SGNP_by_Raju_Kasambe_DSCF0200_(1)_04.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0647062dbaaef4df7111f28e31062113",
+      "timestamp": "2026-09-12T12:33:20.047935Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "df8ff71f7f3e10143efef4262f2a56409d307e17"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "df8ff71f7f3e10143efef4262f2a56409d307e17"
+      ],
+      "weights_used": {
+        "df8ff71f7f3e10143efef4262f2a56409d307e17": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a0ab71831aaa54a2e002258f4d396e77975a09c9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a0ab71831aaa54a2e002258f4d396e77975a09c9"
+      ],
+      "weights_used": {
+        "a0ab71831aaa54a2e002258f4d396e77975a09c9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "29488fe499b98d3e82e3ff6697bd9aa427df08c7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "29488fe499b98d3e82e3ff6697bd9aa427df08c7"
+      ],
+      "weights_used": {
+        "29488fe499b98d3e82e3ff6697bd9aa427df08c7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "29a914d49128aca2a44a6af57eb4452f623f64e1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "29a914d49128aca2a44a6af57eb4452f623f64e1"
+      ],
+      "weights_used": {
+        "29a914d49128aca2a44a6af57eb4452f623f64e1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a2b848205f88cea9627a4a3254e5baf62c240447"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a2b848205f88cea9627a4a3254e5baf62c240447"
+      ],
+      "weights_used": {
+        "a2b848205f88cea9627a4a3254e5baf62c240447": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e16580ef9a8ccb1bff9f2ceafd116988551d5dc8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e16580ef9a8ccb1bff9f2ceafd116988551d5dc8"
+      ],
+      "weights_used": {
+        "e16580ef9a8ccb1bff9f2ceafd116988551d5dc8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a2ebcfad1b92dcdf47cfac634cee89efaec13882"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a2ebcfad1b92dcdf47cfac634cee89efaec13882"
+      ],
+      "weights_used": {
+        "a2ebcfad1b92dcdf47cfac634cee89efaec13882": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.221979Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

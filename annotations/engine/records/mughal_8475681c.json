@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.057781+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_8475681c",
+    "filename": "mughal_8475681c.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_8475681c.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Woman_Visiting_a_Yogini_by_a_River.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Woman Visiting a Yogini by a River",
+    "width": null,
+    "height": null,
+    "file_size": 2025579,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "95fea06bbad6f6a571440c9cf79ecc1d33741d49",
+      "image_id": "mughal_8475681c",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Woman_Visiting_a_Yogini_by_a_River.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2e226dfbcb964af91888109011a7f648",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fd9253b721544e136f4789b78dc395c862d04734",
+      "image_id": "mughal_8475681c",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9387d5d7ba6abbd1524b31df04ab66d8",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e297fc622a3073b434931462a654d63f7d2fa840",
+      "image_id": "mughal_8475681c",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d4cab570cdc03aa5f8ae30571b50cac5",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dbe08ca10c324f50327a1c0472985fc23815dffb",
+      "image_id": "mughal_8475681c",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:147a61678ce951ff6796ffcb5549b54a",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    },
+    {
+      "claim_id": "37cb8d91fb1c4730a1cf599a73b8d22005e3897d",
+      "image_id": "mughal_8475681c",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Woman_Visiting_a_Yogini_by_a_River.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fbbca6a3bb06204a84264161e0d1c4f3",
+      "timestamp": "2026-09-12T12:33:21.066786Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "37cb8d91fb1c4730a1cf599a73b8d22005e3897d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "37cb8d91fb1c4730a1cf599a73b8d22005e3897d"
+      ],
+      "weights_used": {
+        "37cb8d91fb1c4730a1cf599a73b8d22005e3897d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "95fea06bbad6f6a571440c9cf79ecc1d33741d49"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "95fea06bbad6f6a571440c9cf79ecc1d33741d49"
+      ],
+      "weights_used": {
+        "95fea06bbad6f6a571440c9cf79ecc1d33741d49": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fd9253b721544e136f4789b78dc395c862d04734"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fd9253b721544e136f4789b78dc395c862d04734"
+      ],
+      "weights_used": {
+        "fd9253b721544e136f4789b78dc395c862d04734": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dbe08ca10c324f50327a1c0472985fc23815dffb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dbe08ca10c324f50327a1c0472985fc23815dffb"
+      ],
+      "weights_used": {
+        "dbe08ca10c324f50327a1c0472985fc23815dffb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e297fc622a3073b434931462a654d63f7d2fa840"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e297fc622a3073b434931462a654d63f7d2fa840"
+      ],
+      "weights_used": {
+        "e297fc622a3073b434931462a654d63f7d2fa840": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

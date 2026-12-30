@@ -1,0 +1,80 @@
+You are cataloguing a single artwork for an academic art-history dataset.
+
+ESTABLISHED FACTS (from the holding museum's catalogue — treat as given):
+  Style      : Warli
+  Era        : modern
+  Year       : 2013
+  Collection : Wikimedia Commons
+  Catalogue title: Anonymous Warli painting on paper, 64 x 86 cm
+
+Do NOT question or re-identify the style. It is already established.
+Your task is to OBSERVE this image and describe what is visibly present.
+
+WHAT WARLI IS:
+  Ritual wall painting of the Warli tribe of Maharashtra. Figures are built from two triangles meeting at their apexes (torso and hips) with a plain circle for the head and no facial features whatsoever. Painted in white rice-paste on a ground of cow-dung-and-mud ochre, red or brown. Composition is a dense, non-perspectival narrative field covering the whole surface. The tarpa dance — a long spiral or concentric chain of linked dancers around a musician — is the signature motif. The ritual chauk (square) enclosing the mother-goddess Palaghata appears in wedding paintings.
+
+DISTINGUISHING IT FROM SIMILAR STYLES:
+  Confusable with Saura. Warli figures are TWO TRIANGLES joined at a point with a detached circular head; Saura figures are elongated stick-and-rectangle bodies with a filled torso. Warli composition sprawls outward freely; Saura is drawn as a bordered rectangular "ikon" filled from the frame inward.
+
+MEASURED FROM THE PIXELS (already computed — use it, do not contradict it):
+  Dominant colours: red-ochre (73%), white (15%), skin-tan (12%)
+  Colour spread   : polychrome
+  Edge density    : 0.219 (0 = flat, 1 = very busy)
+  Aspect ratio    : 1.33
+
+TASK 1 — describe the visual form. Return exactly these keys:
+  "support_medium": one of [paper, cloth, wall-mud, palm-leaf, silk, canvas, wood, unknown]
+  "pigment_type": one of [natural-earth, vegetable-dye, synthetic-poster, ink, gouache-opaque, unknown]
+  "line_style": one of [thin-uniform, bold-outline, fine-detail-fill, brush-calligraphic, double-outline]
+  "line_weight_uniformity": number between 0.0 and 1.0
+  "fill_technique": one of [flat-fill, hatching, dotted-stippled, line-infill, cross-hatch, wash-gradient, unfilled-outline]
+  "palette_family": one of [white-on-earth, red-yellow-ochre, polychrome-bright, monochrome-ink, pastel, gold-jewel]
+  "background_treatment": one of [flat-plain, patterned, narrative-dense, negative-space, landscape]
+  "composition": one of [single-figure, dense-narrative, register-bands, radial-mandala, border-dominant, processional, central-icon]
+  "symmetry": one of [none, bilateral, radial]
+  "border_present": true or false
+  "border_style": one of [none, plain, floral, geometric, vine-scroll, multi-band]
+  "figure_stylisation": one of [geometric-abstract, stylised-flat, naturalistic-modelled, caricature]
+  "perspective": one of [flat-2d, hierarchical-scale, layered-registers, atmospheric]
+  "detail_density": one of [sparse, moderate, dense, hyper-dense]
+  "form_notes": short free text (one sentence max, "" if nothing to say)
+  "subject_category": one of [mythological-religious, ritual-ceremony, daily-life, nature-flora-fauna, court-portrait, narrative-epic, abstract-decorative]
+
+TASK 2 — score how closely THIS image conforms to the canon above.
+  Four independent axes, each an integer 0-25:
+    "line_conformity"        : linework and outline character
+    "palette_conformity"     : colour choices and their handling
+    "motif_conformity"       : presence of the style's characteristic motifs
+    "composition_conformity" : layout, density, use of the field
+  Anchors for each axis:
+    0-6: contradicts the canon; would not be identified as this style
+    7-12: weak / generic; a few cues present but diluted
+    13-18: recognisably in-style with minor departures
+    19-25: textbook canonical for this style
+  Do NOT return a total; it is summed downstream.
+
+  For reference, canonical works in this style typically show:
+    support_medium: wall-mud, paper, cloth
+    pigment_type: natural-earth, synthetic-poster
+    line_style: thin-uniform
+    fill_technique: unfilled-outline, flat-fill
+    palette_family: white-on-earth
+    composition: dense-narrative, radial-mandala
+    figure_stylisation: geometric-abstract
+    perspective: flat-2d
+    background_treatment: narrative-dense
+  An image departing from these is not necessarily inauthentic — modern
+  works on paper legitimately depart from ritual wall practice. Score what
+  you see and explain the departure in "canonical_deviation_notes".
+
+Finally, add `"_uncertain"`: a list naming ONLY the fields above you are
+genuinely unsure about — because the image is small, damaged, cropped, or
+the feature simply is not legible. Use the exact field names. Return an
+empty list if you are confident in all of them. Be honest: an admitted
+uncertainty routes the field to a human, while a confident wrong answer
+costs that human far more time to undo.
+Optionally you may instead give `"_confidence"`: an object mapping field
+names to 0.0-1.0 values, if you can calibrate them meaningfully.
+
+Return ONE JSON object with the keys above plus "_uncertain".
+No prose, no markdown fence, no commentary outside the JSON.

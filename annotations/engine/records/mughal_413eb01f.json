@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.198755+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_413eb01f",
+    "filename": "mughal_413eb01f.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_413eb01f.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1._Akbar-nama._Munim_Khan_wird_verhaftet.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "1. Akbar-nama. Munim Khan wird verhaftet",
+    "width": null,
+    "height": null,
+    "file_size": 639820,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "05e2b7bdd8896a9995ba3b4525abb2a488225a0b",
+      "image_id": "mughal_413eb01f",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:1._Akbar-nama._Munim_Khan_wird_verhaftet.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:313b5c08caed5ec6b7c8866b90610e18",
+      "timestamp": "2026-09-12T12:33:21.156123Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d98326ed363bb78357ea899d81acdb0bfef156d8",
+      "image_id": "mughal_413eb01f",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fd51202e1fc09a5d6b2ed2b69bcc6533",
+      "timestamp": "2026-09-12T12:33:21.156123Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d137fd28e76ad50a07c57c15278d7734332a3448",
+      "image_id": "mughal_413eb01f",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b77870db053e7116b047471eb368954d",
+      "timestamp": "2026-09-12T12:33:21.156123Z",
+      "notes": null
+    },
+    {
+      "claim_id": "465de4a9b4105331ebeda60664e6ba79735c95b7",
+      "image_id": "mughal_413eb01f",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:98adb00edbec21d8d088074327aff049",
+      "timestamp": "2026-09-12T12:33:21.156123Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0a5f58ba04bebf457176b737624942c1eeabcb5a",
+      "image_id": "mughal_413eb01f",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:1._Akbar-nama._Munim_Khan_wird_verhaftet.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1a925615732f5dbc682c31b7dee3d877",
+      "timestamp": "2026-09-12T12:33:21.156123Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0a5f58ba04bebf457176b737624942c1eeabcb5a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0a5f58ba04bebf457176b737624942c1eeabcb5a"
+      ],
+      "weights_used": {
+        "0a5f58ba04bebf457176b737624942c1eeabcb5a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "05e2b7bdd8896a9995ba3b4525abb2a488225a0b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "05e2b7bdd8896a9995ba3b4525abb2a488225a0b"
+      ],
+      "weights_used": {
+        "05e2b7bdd8896a9995ba3b4525abb2a488225a0b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d98326ed363bb78357ea899d81acdb0bfef156d8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d98326ed363bb78357ea899d81acdb0bfef156d8"
+      ],
+      "weights_used": {
+        "d98326ed363bb78357ea899d81acdb0bfef156d8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "465de4a9b4105331ebeda60664e6ba79735c95b7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "465de4a9b4105331ebeda60664e6ba79735c95b7"
+      ],
+      "weights_used": {
+        "465de4a9b4105331ebeda60664e6ba79735c95b7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d137fd28e76ad50a07c57c15278d7734332a3448"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d137fd28e76ad50a07c57c15278d7734332a3448"
+      ],
+      "weights_used": {
+        "d137fd28e76ad50a07c57c15278d7734332a3448": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

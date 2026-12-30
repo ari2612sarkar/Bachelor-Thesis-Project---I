@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.215280+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_a992e6be",
+    "filename": "mughal_a992e6be.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_a992e6be.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_%27sanad%27_(contract)_document_issued_by_Guru_Gobind_Singh%27s_court_to_a_local_Brahmin_of_what_is_today_Madhya_Pradesh,_circa_late-1706_or_1707_(part_4_of_4).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A 'sanad' (contract) document issued by Guru Gobind Singh's court to a local Brahmin of what is toda",
+    "width": null,
+    "height": null,
+    "file_size": 459229,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "4c0d360b9d6f009c64dedf5c150203aee939a6e8",
+      "image_id": "mughal_a992e6be",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_%27sanad%27_(contract)_document_issued_by_Guru_Gobind_Singh%27s_court_to_a_local_Brahmin_of_what_is_today_Madhya_Pradesh,_circa_late-1706_or_1707_(part_4_of_4).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ed8b92d175a7b0fdd42c9f881706b963",
+      "timestamp": "2026-09-12T12:33:21.164192Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b4adfa17eaa4bf209140949c891aff382dc6a74a",
+      "image_id": "mughal_a992e6be",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5b6d4a8b5a1b1a716bb7183bdcf02682",
+      "timestamp": "2026-09-12T12:33:21.164192Z",
+      "notes": null
+    },
+    {
+      "claim_id": "65fa2802e43b1f151bb0a20e8eefbad212d5cb53",
+      "image_id": "mughal_a992e6be",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ce82cedcce0a92484a7dba34ef8f203a",
+      "timestamp": "2026-09-12T12:33:21.164192Z",
+      "notes": null
+    },
+    {
+      "claim_id": "44495fb1dc48a70912bb737f1bab34a128934401",
+      "image_id": "mughal_a992e6be",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b21747ef030abe8c6ced4be482e4d810",
+      "timestamp": "2026-09-12T12:33:21.164192Z",
+      "notes": null
+    },
+    {
+      "claim_id": "eacb2fa9866249e7f97f1f23b987278c7205ba3d",
+      "image_id": "mughal_a992e6be",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_%27sanad%27_(contract)_document_issued_by_Guru_Gobind_Singh%27s_court_to_a_local_Brahmin_of_what_is_today_Madhya_Pradesh,_circa_late-1706_or_1707_(part_4_of_4).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c55e68de1caf199e251058e40ce9a4fe",
+      "timestamp": "2026-09-12T12:33:21.164192Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eacb2fa9866249e7f97f1f23b987278c7205ba3d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eacb2fa9866249e7f97f1f23b987278c7205ba3d"
+      ],
+      "weights_used": {
+        "eacb2fa9866249e7f97f1f23b987278c7205ba3d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.459857Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4c0d360b9d6f009c64dedf5c150203aee939a6e8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4c0d360b9d6f009c64dedf5c150203aee939a6e8"
+      ],
+      "weights_used": {
+        "4c0d360b9d6f009c64dedf5c150203aee939a6e8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.459857Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b4adfa17eaa4bf209140949c891aff382dc6a74a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b4adfa17eaa4bf209140949c891aff382dc6a74a"
+      ],
+      "weights_used": {
+        "b4adfa17eaa4bf209140949c891aff382dc6a74a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.459857Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "44495fb1dc48a70912bb737f1bab34a128934401"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "44495fb1dc48a70912bb737f1bab34a128934401"
+      ],
+      "weights_used": {
+        "44495fb1dc48a70912bb737f1bab34a128934401": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.459857Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "65fa2802e43b1f151bb0a20e8eefbad212d5cb53"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "65fa2802e43b1f151bb0a20e8eefbad212d5cb53"
+      ],
+      "weights_used": {
+        "65fa2802e43b1f151bb0a20e8eefbad212d5cb53": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.459857Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.046253+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_412b1283",
+    "filename": "mughal_412b1283.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_412b1283.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:4_The_Lord_Krishna_in_the_Golden_City._Page_from_the_Harivamsha_(Genealogy_of_Vishnu)_ca_1600_Freer_and_Sackler_Gallery_Washington.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-bloc",
+    "width": null,
+    "height": null,
+    "file_size": 6909921,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "13be51b3f2dabad68147628778a7cab587439265",
+      "image_id": "mughal_412b1283",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:4_The_Lord_Krishna_in_the_Golden_City._Page_from_the_Harivamsha_(Genealogy_of_Vishnu)_ca_1600_Freer_and_Sackler_Gallery_Washington.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:66faaeffc51dd373938e372318ce2684",
+      "timestamp": "2026-09-12T12:33:21.061298Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1d874ea90be3b7fe31aa381e6128e4a33a07f8b3",
+      "image_id": "mughal_412b1283",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0a4781e1e796b902585f343466110d2d",
+      "timestamp": "2026-09-12T12:33:21.061298Z",
+      "notes": null
+    },
+    {
+      "claim_id": "78623817e6a96645efbc5b0b6b05ab7dd1ba4f85",
+      "image_id": "mughal_412b1283",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8429aa3cff966c77b130ad5afe673e25",
+      "timestamp": "2026-09-12T12:33:21.061298Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7b59befb87a7d4a9097433853d6fa7b31e6d7685",
+      "image_id": "mughal_412b1283",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:71662ac89dde6fe00e90eec511ef35c5",
+      "timestamp": "2026-09-12T12:33:21.061298Z",
+      "notes": null
+    },
+    {
+      "claim_id": "530137cf8aeb5b93b48af2437c5a0240308201f1",
+      "image_id": "mughal_412b1283",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:4_The_Lord_Krishna_in_the_Golden_City._Page_from_the_Harivamsha_(Genealogy_of_Vishnu)_ca_1600_Freer_and_Sackler_Gallery_Washington.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:51cbad27797e50491f5736d607af7302",
+      "timestamp": "2026-09-12T12:33:21.061298Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "530137cf8aeb5b93b48af2437c5a0240308201f1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "530137cf8aeb5b93b48af2437c5a0240308201f1"
+      ],
+      "weights_used": {
+        "530137cf8aeb5b93b48af2437c5a0240308201f1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.379064Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "13be51b3f2dabad68147628778a7cab587439265"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "13be51b3f2dabad68147628778a7cab587439265"
+      ],
+      "weights_used": {
+        "13be51b3f2dabad68147628778a7cab587439265": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.379064Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1d874ea90be3b7fe31aa381e6128e4a33a07f8b3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1d874ea90be3b7fe31aa381e6128e4a33a07f8b3"
+      ],
+      "weights_used": {
+        "1d874ea90be3b7fe31aa381e6128e4a33a07f8b3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.379064Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7b59befb87a7d4a9097433853d6fa7b31e6d7685"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7b59befb87a7d4a9097433853d6fa7b31e6d7685"
+      ],
+      "weights_used": {
+        "7b59befb87a7d4a9097433853d6fa7b31e6d7685": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.379064Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78623817e6a96645efbc5b0b6b05ab7dd1ba4f85"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78623817e6a96645efbc5b0b6b05ab7dd1ba4f85"
+      ],
+      "weights_used": {
+        "78623817e6a96645efbc5b0b6b05ab7dd1ba4f85": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.379064Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

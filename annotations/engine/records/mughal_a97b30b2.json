@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.196754+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_a97b30b2",
+    "filename": "mughal_a97b30b2.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_a97b30b2.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27Abd_Allah_al-Husayni_-_Album_of_Persian_and_Indian_Miniatures,_Calligraphy,_and_European_Engravings_-_Walters_W771_-_Detail.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<i>Album of Persian and Indian Miniatures, Calligraphy, and European Engravings</i>",
+    "width": null,
+    "height": null,
+    "file_size": 245598,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "171e91bcf3db7cf0dc40da60b6a52a7d73ce92a3",
+      "image_id": "mughal_a97b30b2",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:%27Abd_Allah_al-Husayni_-_Album_of_Persian_and_Indian_Miniatures,_Calligraphy,_and_European_Engravings_-_Walters_W771_-_Detail.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ab46eda4f28312ae8335954254582309",
+      "timestamp": "2026-09-12T12:33:21.155125Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9d5457ba0ace9cfdb14a9ff3ff95e3cddb2d5e4f",
+      "image_id": "mughal_a97b30b2",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4e674f79febb87ce65cd0580756fff55",
+      "timestamp": "2026-09-12T12:33:21.155125Z",
+      "notes": null
+    },
+    {
+      "claim_id": "180a0b8e66b061cce63794f792480eafa45d5425",
+      "image_id": "mughal_a97b30b2",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4505bf60468fb135e521093e304ba8b7",
+      "timestamp": "2026-09-12T12:33:21.155125Z",
+      "notes": null
+    },
+    {
+      "claim_id": "514d650ba9fe62437e2599a581079bd221f4cb0c",
+      "image_id": "mughal_a97b30b2",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:79dc3949765f6ccff4d766134b93f8d0",
+      "timestamp": "2026-09-12T12:33:21.155125Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ca8dd1aef613bacac904272984584311b5c82d4a",
+      "image_id": "mughal_a97b30b2",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:%27Abd_Allah_al-Husayni_-_Album_of_Persian_and_Indian_Miniatures,_Calligraphy,_and_European_Engravings_-_Walters_W771_-_Detail.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bb6c65235839f5ce0842676aaa98609c",
+      "timestamp": "2026-09-12T12:33:21.155125Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ca8dd1aef613bacac904272984584311b5c82d4a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ca8dd1aef613bacac904272984584311b5c82d4a"
+      ],
+      "weights_used": {
+        "ca8dd1aef613bacac904272984584311b5c82d4a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "171e91bcf3db7cf0dc40da60b6a52a7d73ce92a3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "171e91bcf3db7cf0dc40da60b6a52a7d73ce92a3"
+      ],
+      "weights_used": {
+        "171e91bcf3db7cf0dc40da60b6a52a7d73ce92a3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9d5457ba0ace9cfdb14a9ff3ff95e3cddb2d5e4f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9d5457ba0ace9cfdb14a9ff3ff95e3cddb2d5e4f"
+      ],
+      "weights_used": {
+        "9d5457ba0ace9cfdb14a9ff3ff95e3cddb2d5e4f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "514d650ba9fe62437e2599a581079bd221f4cb0c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "514d650ba9fe62437e2599a581079bd221f4cb0c"
+      ],
+      "weights_used": {
+        "514d650ba9fe62437e2599a581079bd221f4cb0c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "180a0b8e66b061cce63794f792480eafa45d5425"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "180a0b8e66b061cce63794f792480eafa45d5425"
+      ],
+      "weights_used": {
+        "180a0b8e66b061cce63794f792480eafa45d5425": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.418277Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

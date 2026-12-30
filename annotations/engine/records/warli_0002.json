@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.512857+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0002",
+    "filename": "warli_0002.jpg",
+    "local_path": "dataset/warli/modern/warli_0002.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Warli_painting_by_Jivya_Soma_Mashe,_Thane_district.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY 2.0",
+    "title": "A Warli painting by Jivya Soma Mashe, Thane district",
+    "width": 1600,
+    "height": 1200,
+    "file_size": 992592,
+    "format": "JPEG",
+    "sha256": "ad1d83a70b581d1534831e4e745219a05f801961ee57fc06f19be4daf227393d",
+    "phash": "93ee686a22ad24bd",
+    "ahash": "c1bc3f2f2f0e0e0e",
+    "dhash": "15696eccccdc389c",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "7d4cf9fe119787968d2410344912cb176d01adbf",
+      "image_id": "warli_0002",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:A_Warli_painting_by_Jivya_Soma_Mashe,_Thane_district.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:23651745b99e693293b292fcd19635bd",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3cf6ea0672a367738b6daaa5d566759128448a43",
+      "image_id": "warli_0002",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1ec3d022bc5edaf85b7663ae214e8e78",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "51fc4a262143a2af76f02d19ec7c7431704492c0",
+      "image_id": "warli_0002",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:A_Warli_painting_by_Jivya_Soma_Mashe,_Thane_district.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ddbf1a97e1020ea908ec2cc6891d839f",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "efd69811c390b57111448a6460700b17b133b846",
+      "image_id": "warli_0002",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:75cd109e81cc314a296fdaf9ed545a6c",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6b16d6385ca9b63930b88dc89a9ab532035a09e2",
+      "image_id": "warli_0002",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:42815cfbf960f75e2b25f853859e5c6b",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d4b06847c6e6aa9c0c5d4612e622ac4b91ed395f",
+      "image_id": "warli_0002",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2010); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:520ef879eea55d4b174ca5c7435c86a0",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a07da50c83ff56a0ccc2c5cc8bf564fadcfe7efb",
+      "image_id": "warli_0002",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:A_Warli_painting_by_Jivya_Soma_Mashe,_Thane_district.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3e081a734408cde04336663623c4348a",
+      "timestamp": "2026-09-12T12:33:20.043397Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a07da50c83ff56a0ccc2c5cc8bf564fadcfe7efb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a07da50c83ff56a0ccc2c5cc8bf564fadcfe7efb"
+      ],
+      "weights_used": {
+        "a07da50c83ff56a0ccc2c5cc8bf564fadcfe7efb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7d4cf9fe119787968d2410344912cb176d01adbf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7d4cf9fe119787968d2410344912cb176d01adbf"
+      ],
+      "weights_used": {
+        "7d4cf9fe119787968d2410344912cb176d01adbf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3cf6ea0672a367738b6daaa5d566759128448a43"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3cf6ea0672a367738b6daaa5d566759128448a43"
+      ],
+      "weights_used": {
+        "3cf6ea0672a367738b6daaa5d566759128448a43": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d4b06847c6e6aa9c0c5d4612e622ac4b91ed395f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d4b06847c6e6aa9c0c5d4612e622ac4b91ed395f"
+      ],
+      "weights_used": {
+        "d4b06847c6e6aa9c0c5d4612e622ac4b91ed395f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6b16d6385ca9b63930b88dc89a9ab532035a09e2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6b16d6385ca9b63930b88dc89a9ab532035a09e2"
+      ],
+      "weights_used": {
+        "6b16d6385ca9b63930b88dc89a9ab532035a09e2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "51fc4a262143a2af76f02d19ec7c7431704492c0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "51fc4a262143a2af76f02d19ec7c7431704492c0"
+      ],
+      "weights_used": {
+        "51fc4a262143a2af76f02d19ec7c7431704492c0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "efd69811c390b57111448a6460700b17b133b846"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "efd69811c390b57111448a6460700b17b133b846"
+      ],
+      "weights_used": {
+        "efd69811c390b57111448a6460700b17b133b846": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.208812Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

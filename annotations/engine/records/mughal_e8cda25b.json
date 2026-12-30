@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.016787+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e8cda25b",
+    "filename": "mughal_e8cda25b.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e8cda25b.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%22A_Bird%22,_Mughal_miniature_painting_in_Salar_Jung_Museum.png",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY 4.0",
+    "title": "\"A Bird\", Mughal miniature painting in Salar Jung Museum",
+    "width": null,
+    "height": null,
+    "file_size": 1151806,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "e852bba7d395a973c5cac0adc7d9f88cf1325b50",
+      "image_id": "mughal_e8cda25b",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:%22A_Bird%22,_Mughal_miniature_painting_in_Salar_Jung_Museum.png",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4fc3bc4018cb1297cd9c88f3a6a6c7ac",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a35a142b8fa5f984cda14bf66ba881509c6c68f7",
+      "image_id": "mughal_e8cda25b",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:62a2b753d4c2f49469a24860da117c5d",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cd296d25496609724195fb5d8f2f42ab102ba42e",
+      "image_id": "mughal_e8cda25b",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:30fe335c3f51355e2c4a6bf0710c7b0e",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "eaf0447dbe16427a87474a2efd32d1c5bc92e42a",
+      "image_id": "mughal_e8cda25b",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:87fa8bd1f83b774a1cb86fcdb1238d56",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c392ee2ec7de1d9b8b87841f6dac92bf0005ff24",
+      "image_id": "mughal_e8cda25b",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:%22A_Bird%22,_Mughal_miniature_painting_in_Salar_Jung_Museum.png",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5f46a84556610efe53d576c510c7731e",
+      "timestamp": "2026-09-12T12:33:21.044081Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c392ee2ec7de1d9b8b87841f6dac92bf0005ff24"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c392ee2ec7de1d9b8b87841f6dac92bf0005ff24"
+      ],
+      "weights_used": {
+        "c392ee2ec7de1d9b8b87841f6dac92bf0005ff24": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e852bba7d395a973c5cac0adc7d9f88cf1325b50"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e852bba7d395a973c5cac0adc7d9f88cf1325b50"
+      ],
+      "weights_used": {
+        "e852bba7d395a973c5cac0adc7d9f88cf1325b50": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a35a142b8fa5f984cda14bf66ba881509c6c68f7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a35a142b8fa5f984cda14bf66ba881509c6c68f7"
+      ],
+      "weights_used": {
+        "a35a142b8fa5f984cda14bf66ba881509c6c68f7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eaf0447dbe16427a87474a2efd32d1c5bc92e42a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eaf0447dbe16427a87474a2efd32d1c5bc92e42a"
+      ],
+      "weights_used": {
+        "eaf0447dbe16427a87474a2efd32d1c5bc92e42a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cd296d25496609724195fb5d8f2f42ab102ba42e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cd296d25496609724195fb5d8f2f42ab102ba42e"
+      ],
+      "weights_used": {
+        "cd296d25496609724195fb5d8f2f42ab102ba42e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.369390Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

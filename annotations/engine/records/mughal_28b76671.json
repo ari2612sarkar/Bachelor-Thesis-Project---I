@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.193694+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_28b76671",
+    "filename": "mughal_28b76671.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_28b76671.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shah_Alam_II,_Mughal_Emperor_of_India,_reviewing_the_East_India_Company%27s_troops,_1781.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Shah Alam II, Mughal Emperor of India, reviewing the East India Company's troops, 1781",
+    "width": null,
+    "height": null,
+    "file_size": 657982,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "f78ce4520a4204c6d83451f7882dde3344a57020",
+      "image_id": "mughal_28b76671",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Shah_Alam_II,_Mughal_Emperor_of_India,_reviewing_the_East_India_Company%27s_troops,_1781.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:54ae73d9dfd96819692ef46985dc331b",
+      "timestamp": "2026-09-12T12:33:21.153128Z",
+      "notes": null
+    },
+    {
+      "claim_id": "752e5af0592d2b1d962a6319e12e695d8a807608",
+      "image_id": "mughal_28b76671",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3c60b960652f4e947e61b01747c5e1f9",
+      "timestamp": "2026-09-12T12:33:21.153128Z",
+      "notes": null
+    },
+    {
+      "claim_id": "75ac48a8bd3040bff3ce2a08f3e232d7dcebd60f",
+      "image_id": "mughal_28b76671",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c263c02ed39f8be917e6717df8f9b65a",
+      "timestamp": "2026-09-12T12:33:21.153128Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e853cc9a82d16d6fd37b39076ead6360f23f4f05",
+      "image_id": "mughal_28b76671",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c7ae3bb92fa08c48d3f21a77a177d2a0",
+      "timestamp": "2026-09-12T12:33:21.153128Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3e1221a11b94736e801050edeee7fd96520adf67",
+      "image_id": "mughal_28b76671",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Shah_Alam_II,_Mughal_Emperor_of_India,_reviewing_the_East_India_Company%27s_troops,_1781.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:70d91abf13073257fec00526c468fa6c",
+      "timestamp": "2026-09-12T12:33:21.153128Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3e1221a11b94736e801050edeee7fd96520adf67"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3e1221a11b94736e801050edeee7fd96520adf67"
+      ],
+      "weights_used": {
+        "3e1221a11b94736e801050edeee7fd96520adf67": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.417175Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f78ce4520a4204c6d83451f7882dde3344a57020"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f78ce4520a4204c6d83451f7882dde3344a57020"
+      ],
+      "weights_used": {
+        "f78ce4520a4204c6d83451f7882dde3344a57020": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.417175Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "752e5af0592d2b1d962a6319e12e695d8a807608"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "752e5af0592d2b1d962a6319e12e695d8a807608"
+      ],
+      "weights_used": {
+        "752e5af0592d2b1d962a6319e12e695d8a807608": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.417175Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e853cc9a82d16d6fd37b39076ead6360f23f4f05"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e853cc9a82d16d6fd37b39076ead6360f23f4f05"
+      ],
+      "weights_used": {
+        "e853cc9a82d16d6fd37b39076ead6360f23f4f05": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.417175Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "75ac48a8bd3040bff3ce2a08f3e232d7dcebd60f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "75ac48a8bd3040bff3ce2a08f3e232d7dcebd60f"
+      ],
+      "weights_used": {
+        "75ac48a8bd3040bff3ce2a08f3e232d7dcebd60f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.417175Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

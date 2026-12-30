@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.051268+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_43284b90",
+    "filename": "mughal_43284b90.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_43284b90.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Hindu_raja_seated_smoking_a_hookah_(6124550883).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Hindu raja seated smoking a hookah (6124550883)",
+    "width": null,
+    "height": null,
+    "file_size": 478973,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "80401693e0d2caa3ebda2e8edc543d714c4d7194",
+      "image_id": "mughal_43284b90",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Hindu_raja_seated_smoking_a_hookah_(6124550883).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6ed4f737045b74b141369a42185152cc",
+      "timestamp": "2026-09-12T12:33:21.064292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "afb4455ff9ec5e89100edb9b938f47ba27b95a9c",
+      "image_id": "mughal_43284b90",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8f3fee5aa6c79a09d8ad06b381a46442",
+      "timestamp": "2026-09-12T12:33:21.064292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3c4a85f27131a1807fe29ed4acb6014ccef51533",
+      "image_id": "mughal_43284b90",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:07072f2179abab159f47e01d84c23dda",
+      "timestamp": "2026-09-12T12:33:21.064292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6513f21226810ec35b6a92a3cb187f3ba73d94ef",
+      "image_id": "mughal_43284b90",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:999c07662fb6890488ab6a007c710a61",
+      "timestamp": "2026-09-12T12:33:21.064292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "258c97d936b628432b79a46001a48fc2b8fd3746",
+      "image_id": "mughal_43284b90",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Hindu_raja_seated_smoking_a_hookah_(6124550883).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:688b25dee5be251fcaad88635d6d5d81",
+      "timestamp": "2026-09-12T12:33:21.064292Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "258c97d936b628432b79a46001a48fc2b8fd3746"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "258c97d936b628432b79a46001a48fc2b8fd3746"
+      ],
+      "weights_used": {
+        "258c97d936b628432b79a46001a48fc2b8fd3746": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.381079Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "80401693e0d2caa3ebda2e8edc543d714c4d7194"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "80401693e0d2caa3ebda2e8edc543d714c4d7194"
+      ],
+      "weights_used": {
+        "80401693e0d2caa3ebda2e8edc543d714c4d7194": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.381079Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "afb4455ff9ec5e89100edb9b938f47ba27b95a9c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "afb4455ff9ec5e89100edb9b938f47ba27b95a9c"
+      ],
+      "weights_used": {
+        "afb4455ff9ec5e89100edb9b938f47ba27b95a9c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.381079Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6513f21226810ec35b6a92a3cb187f3ba73d94ef"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6513f21226810ec35b6a92a3cb187f3ba73d94ef"
+      ],
+      "weights_used": {
+        "6513f21226810ec35b6a92a3cb187f3ba73d94ef": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.381079Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3c4a85f27131a1807fe29ed4acb6014ccef51533"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3c4a85f27131a1807fe29ed4acb6014ccef51533"
+      ],
+      "weights_used": {
+        "3c4a85f27131a1807fe29ed4acb6014ccef51533": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.381079Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

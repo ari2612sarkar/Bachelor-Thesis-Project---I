@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.692552+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pattachitra_0050",
+    "filename": "pattachitra_0050.jpg",
+    "local_path": "dataset/pattachitra/pattachitra_0050.jpg",
+    "tradition_id": "pattachitra",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tala_pattachitra_from_Odisha,_ink_on_palm_leaf,_artist_unknown.JPG",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Tala pattachitra from Odisha, ink on palm leaf, artist unknown",
+    "width": 1064,
+    "height": 3704,
+    "file_size": 865844,
+    "format": "JPEG",
+    "sha256": "416df77d9400bd240e57d6cc1086aad1d836361f4bacd66560722905dfe9f52e",
+    "phash": "95c2752a7c6b6a29",
+    "ahash": "0e7f7f7f3f060002",
+    "dhash": "daf8caeaeaeacafa",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "e54bd3e5eea0b467de4341cd4c6241c8fe2b832e",
+      "image_id": "pattachitra_0050",
+      "field": "claimed_tradition",
+      "value": "pattachitra",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Tala_pattachitra_from_Odisha,_ink_on_palm_leaf,_artist_unknown.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7548d3395890e6acb95da51480e38985",
+      "timestamp": "2026-09-12T12:33:20.073338Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0485cb720763a339aec455df3e53f213be2267f3",
+      "image_id": "pattachitra_0050",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ca68a1988e9ce0fb67dee083daaeadcb",
+      "timestamp": "2026-09-12T12:33:20.073338Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8a99439f152ef72b6913fce5634f7c2c464c4cfe",
+      "image_id": "pattachitra_0050",
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Tala_pattachitra_from_Odisha,_ink_on_palm_leaf,_artist_unknown.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1dc120b7226db21a8f1d24ca6503c970",
+      "timestamp": "2026-09-12T12:33:20.074858Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9a8818dd8f25a6a702dd3f3d5b09847bcd96cefd",
+      "image_id": "pattachitra_0050",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5aa96d094ca770b004d74fe584370b1a",
+      "timestamp": "2026-09-12T12:33:20.074858Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0da7587afb72c39cabb44a2a8479f41fbd01a787",
+      "image_id": "pattachitra_0050",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:08955861eeb9f056eea9e41b981ba413",
+      "timestamp": "2026-09-12T12:33:20.074858Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1a20c28f7af341b09527e6c4fb67a9f4d4725aaf",
+      "image_id": "pattachitra_0050",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2014); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bbe5bcb78aa114403fe34836503fb245",
+      "timestamp": "2026-09-12T12:33:20.073338Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3620cbc795c75314838eb2675457a965083dc1bd",
+      "image_id": "pattachitra_0050",
+      "field": "tradition_id",
+      "value": "pattachitra",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Tala_pattachitra_from_Odisha,_ink_on_palm_leaf,_artist_unknown.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fa06a85d3d90bd24762d0fcd8497cc8a",
+      "timestamp": "2026-09-12T12:33:20.073338Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pattachitra",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3620cbc795c75314838eb2675457a965083dc1bd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3620cbc795c75314838eb2675457a965083dc1bd"
+      ],
+      "weights_used": {
+        "3620cbc795c75314838eb2675457a965083dc1bd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pattachitra",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e54bd3e5eea0b467de4341cd4c6241c8fe2b832e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e54bd3e5eea0b467de4341cd4c6241c8fe2b832e"
+      ],
+      "weights_used": {
+        "e54bd3e5eea0b467de4341cd4c6241c8fe2b832e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0485cb720763a339aec455df3e53f213be2267f3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0485cb720763a339aec455df3e53f213be2267f3"
+      ],
+      "weights_used": {
+        "0485cb720763a339aec455df3e53f213be2267f3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1a20c28f7af341b09527e6c4fb67a9f4d4725aaf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1a20c28f7af341b09527e6c4fb67a9f4d4725aaf"
+      ],
+      "weights_used": {
+        "1a20c28f7af341b09527e6c4fb67a9f4d4725aaf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0da7587afb72c39cabb44a2a8479f41fbd01a787"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0da7587afb72c39cabb44a2a8479f41fbd01a787"
+      ],
+      "weights_used": {
+        "0da7587afb72c39cabb44a2a8479f41fbd01a787": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8a99439f152ef72b6913fce5634f7c2c464c4cfe"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8a99439f152ef72b6913fce5634f7c2c464c4cfe"
+      ],
+      "weights_used": {
+        "8a99439f152ef72b6913fce5634f7c2c464c4cfe": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9a8818dd8f25a6a702dd3f3d5b09847bcd96cefd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9a8818dd8f25a6a702dd3f3d5b09847bcd96cefd"
+      ],
+      "weights_used": {
+        "9a8818dd8f25a6a702dd3f3d5b09847bcd96cefd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.264225Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

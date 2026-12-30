@@ -1,0 +1,445 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.938102+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pichwai_0017",
+    "filename": "pichwai_0017.jpg",
+    "local_path": "dataset/pichwai/pichwai_0017.jpg",
+    "tradition_id": "pichwai",
+    "artist_id": "unknown",
+    "source": "va_museum",
+    "source_type": "museum",
+    "source_url": "https://collections.vam.ac.uk/item/O455597/",
+    "museum": "Victoria and Albert Museum",
+    "collection": "Pichwai",
+    "license": "Public domain — out of copyright (produced pre-1900; V&A collection)",
+    "title": "Altar hanging (Pichwai) of painted cloth, Rajasthan, 19th century",
+    "width": 1382,
+    "height": 2200,
+    "file_size": 761227,
+    "format": "JPEG",
+    "sha256": "4c16a6fa48d7bb8dc583b3d785be8a3897b922b857f5e26d6b534a0b97528de4",
+    "phash": "b51d487987b61cd8",
+    "ahash": "1a0b4b270f83cf7f",
+    "dhash": "36b2b64e5ebabaf4",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "d9f3bf284684215ba0783d190d25841224af2d4a",
+      "image_id": "pichwai_0017",
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "asserted by va_museum record https://collections.vam.ac.uk/item/O455597/",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:540b998d3717815ac5971b47f228437a",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9bf0d7e0560679a980a3050f682dcba4b10903b9",
+      "image_id": "pichwai_0017",
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "confidence": null,
+      "evidence": "source is 'va_museum'; its date field describes the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:91b88d74953d9b3c613846f5ce1db6f2",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6d74a8f00d5fdb82c662fa6a598f09b7d0b388b7",
+      "image_id": "pichwai_0017",
+      "field": "estimated_year",
+      "value": 1850,
+      "confidence": 0.7,
+      "evidence": "catalogue date from va_museum record https://collections.vam.ac.uk/item/O455597/",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9418935fd25aef4dfbf940f065769091",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "25dd815966f0cfe255d4e91393fbb11e6c16f467",
+      "image_id": "pichwai_0017",
+      "field": "geographic_context",
+      "value": "Rajasthan",
+      "confidence": null,
+      "evidence": "region recorded by va_museum record https://collections.vam.ac.uk/item/O455597/",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9961badd2b3a0c7b0e982ab2026ed636",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "881b3d4e5de24c398dec9e524da0bbad8696bb1b",
+      "image_id": "pichwai_0017",
+      "field": "historical_period",
+      "value": "19th-century",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue century '19th century'",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0479b2b4ec9424fc87c4c802f2c1f7b7",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7c2a4b91611a04cdd3fc3c941e73fad98b5a795d",
+      "image_id": "pichwai_0017",
+      "field": "provenance_strength",
+      "value": "strong",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'high' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ddc1c6501e5cf73ec228f86c650ed8a1",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "70a4c30e48a7b28649118b6be464ed566fdbbe8b",
+      "image_id": "pichwai_0017",
+      "field": "source_context",
+      "value": "museum-collection",
+      "confidence": null,
+      "evidence": "collected from 'va_museum' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3df887b52d19c3f0f0dc80f0808224f4",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "39c9827627ad8903303f6ad280a9ca886c666400",
+      "image_id": "pichwai_0017",
+      "field": "temporal_bucket",
+      "value": "fifty-plus-years",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue year 1850",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5bb2eb69f26d977473381cde78fce24b",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "69b5313f9c0c0908725baee708fae97574bd28e2",
+      "image_id": "pichwai_0017",
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "confidence": null,
+      "evidence": "a curatorial date, but often a range or a century rather than a precise year",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2488a7d5155a06723ea9ddcc71b46548",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "04add87d0201e3c5c7811f40b82a7c21a3b87f12",
+      "image_id": "pichwai_0017",
+      "field": "tradition_id",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "filed under this tradition by va_museum record https://collections.vam.ac.uk/item/O455597/",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4965449a0b928cd48b556ffd1f1302f8",
+      "timestamp": "2026-09-12T12:33:20.122294Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "04add87d0201e3c5c7811f40b82a7c21a3b87f12"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "04add87d0201e3c5c7811f40b82a7c21a3b87f12"
+      ],
+      "weights_used": {
+        "04add87d0201e3c5c7811f40b82a7c21a3b87f12": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.351175Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d9f3bf284684215ba0783d190d25841224af2d4a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d9f3bf284684215ba0783d190d25841224af2d4a"
+      ],
+      "weights_used": {
+        "d9f3bf284684215ba0783d190d25841224af2d4a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.351175Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9bf0d7e0560679a980a3050f682dcba4b10903b9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9bf0d7e0560679a980a3050f682dcba4b10903b9"
+      ],
+      "weights_used": {
+        "9bf0d7e0560679a980a3050f682dcba4b10903b9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "estimated_year": {
+      "field": "estimated_year",
+      "value": 1850,
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "6d74a8f00d5fdb82c662fa6a598f09b7d0b388b7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6d74a8f00d5fdb82c662fa6a598f09b7d0b388b7"
+      ],
+      "weights_used": {
+        "6d74a8f00d5fdb82c662fa6a598f09b7d0b388b7": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "69b5313f9c0c0908725baee708fae97574bd28e2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "69b5313f9c0c0908725baee708fae97574bd28e2"
+      ],
+      "weights_used": {
+        "69b5313f9c0c0908725baee708fae97574bd28e2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "historical_period": {
+      "field": "historical_period",
+      "value": "19th-century",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "881b3d4e5de24c398dec9e524da0bbad8696bb1b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "881b3d4e5de24c398dec9e524da0bbad8696bb1b"
+      ],
+      "weights_used": {
+        "881b3d4e5de24c398dec9e524da0bbad8696bb1b": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "temporal_bucket": {
+      "field": "temporal_bucket",
+      "value": "fifty-plus-years",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "39c9827627ad8903303f6ad280a9ca886c666400"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "39c9827627ad8903303f6ad280a9ca886c666400"
+      ],
+      "weights_used": {
+        "39c9827627ad8903303f6ad280a9ca886c666400": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "museum-collection",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "70a4c30e48a7b28649118b6be464ed566fdbbe8b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "70a4c30e48a7b28649118b6be464ed566fdbbe8b"
+      ],
+      "weights_used": {
+        "70a4c30e48a7b28649118b6be464ed566fdbbe8b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Rajasthan",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "25dd815966f0cfe255d4e91393fbb11e6c16f467"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "25dd815966f0cfe255d4e91393fbb11e6c16f467"
+      ],
+      "weights_used": {
+        "25dd815966f0cfe255d4e91393fbb11e6c16f467": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "strong",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7c2a4b91611a04cdd3fc3c941e73fad98b5a795d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7c2a4b91611a04cdd3fc3c941e73fad98b5a795d"
+      ],
+      "weights_used": {
+        "7c2a4b91611a04cdd3fc3c941e73fad98b5a795d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.352185Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 10,
+    "annotators": 1,
+    "fields_with_claims": 10,
+    "fields_resolved": 10,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.154791+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_bd1b0c2e",
+    "filename": "mughal_bd1b0c2e.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_bd1b0c2e.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_standing_portrait_of_the_Mughal_Emperor_Farrukhsiyar.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A standing portrait of the Mughal Emperor Farrukhsiyar",
+    "width": null,
+    "height": null,
+    "file_size": 168075,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "93579734f31c77883e3b2634dc9c68b938fba5e0",
+      "image_id": "mughal_bd1b0c2e",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_standing_portrait_of_the_Mughal_Emperor_Farrukhsiyar.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:586ac251884919122b9f2ba9f6b23c2e",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "687731c974d90d8d378aba2dc41312ad59438498",
+      "image_id": "mughal_bd1b0c2e",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e49422eda9c54a7f1524e8d79611d27b",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1ad2244b1eb676ea65620062d176acb9752bee22",
+      "image_id": "mughal_bd1b0c2e",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:42a6935fac6bf2f0cd4ab985fcf0f25c",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "25536123f22cda78b49e65a0a99b31836c1fd797",
+      "image_id": "mughal_bd1b0c2e",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f2e1c4975f5fabb58a12a4835624c06e",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "149dfd41c8bec3c74576142970f3dba2ebd5e06b",
+      "image_id": "mughal_bd1b0c2e",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_standing_portrait_of_the_Mughal_Emperor_Farrukhsiyar.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:973f79cd2df0ccf8a0cbaec184c11225",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "149dfd41c8bec3c74576142970f3dba2ebd5e06b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "149dfd41c8bec3c74576142970f3dba2ebd5e06b"
+      ],
+      "weights_used": {
+        "149dfd41c8bec3c74576142970f3dba2ebd5e06b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "93579734f31c77883e3b2634dc9c68b938fba5e0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "93579734f31c77883e3b2634dc9c68b938fba5e0"
+      ],
+      "weights_used": {
+        "93579734f31c77883e3b2634dc9c68b938fba5e0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "687731c974d90d8d378aba2dc41312ad59438498"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "687731c974d90d8d378aba2dc41312ad59438498"
+      ],
+      "weights_used": {
+        "687731c974d90d8d378aba2dc41312ad59438498": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "25536123f22cda78b49e65a0a99b31836c1fd797"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "25536123f22cda78b49e65a0a99b31836c1fd797"
+      ],
+      "weights_used": {
+        "25536123f22cda78b49e65a0a99b31836c1fd797": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1ad2244b1eb676ea65620062d176acb9752bee22"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1ad2244b1eb676ea65620062d176acb9752bee22"
+      ],
+      "weights_used": {
+        "1ad2244b1eb676ea65620062d176acb9752bee22": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.609815+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0052",
+    "filename": "madhubani_0052.jpg",
+    "local_path": "dataset/madhubani/historical/madhubani_0052.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Birth_of_Sita_-_Raja_Janaka_of_Mithila_carrying_her_in_his_lap.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "Public domain",
+    "title": "The Birth of Sita - Raja Janaka of Mithila carrying her in his lap",
+    "width": 10745,
+    "height": 6870,
+    "file_size": 37314538,
+    "format": "JPEG",
+    "sha256": "7e6ebae2a8b1805a3dfbc3c85cfa2493b33b5563075b4bc277ccc8c81a9feb3a",
+    "phash": "96460db9615a73e3",
+    "ahash": "00362424ff9f1f6b",
+    "dhash": "b4e4cdcd923339da",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "6e00436b0f66f577876b695759129f074d941cd1",
+      "image_id": "madhubani_0052",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:The_Birth_of_Sita_-_Raja_Janaka_of_Mithila_carrying_her_in_his_lap.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d9414a28cb0f908322fb30b322cd7fd7",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7d26087db842fa68c25cf06e04ff12428ce14699",
+      "image_id": "madhubani_0052",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3c4a90caae87ca59f92b29c178705010",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "da1cc2758997ec28bf8072c60e7834c1c2a00324",
+      "image_id": "madhubani_0052",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:The_Birth_of_Sita_-_Raja_Janaka_of_Mithila_carrying_her_in_his_lap.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2cbd87f45ecea8d0b15a101011621701",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fc5d4b63ef6d8aa3f95b232c7904db6a57c450fc",
+      "image_id": "madhubani_0052",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fd460f4d3ecddfc519cfc2266082bf4c",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a688bfdbab9b2f93e2c8db906110c08d0a64a085",
+      "image_id": "madhubani_0052",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:170e556bfa392931e80ed50312e6ec1d",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "21187ac08009b560d67e29a62c871015fde7ccb0",
+      "image_id": "madhubani_0052",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:The_Birth_of_Sita_-_Raja_Janaka_of_Mithila_carrying_her_in_his_lap.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e2ab6233a2a7887b7101bc006690d862",
+      "timestamp": "2026-09-12T12:33:20.059531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "21187ac08009b560d67e29a62c871015fde7ccb0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "21187ac08009b560d67e29a62c871015fde7ccb0"
+      ],
+      "weights_used": {
+        "21187ac08009b560d67e29a62c871015fde7ccb0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6e00436b0f66f577876b695759129f074d941cd1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6e00436b0f66f577876b695759129f074d941cd1"
+      ],
+      "weights_used": {
+        "6e00436b0f66f577876b695759129f074d941cd1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7d26087db842fa68c25cf06e04ff12428ce14699"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7d26087db842fa68c25cf06e04ff12428ce14699"
+      ],
+      "weights_used": {
+        "7d26087db842fa68c25cf06e04ff12428ce14699": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a688bfdbab9b2f93e2c8db906110c08d0a64a085"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a688bfdbab9b2f93e2c8db906110c08d0a64a085"
+      ],
+      "weights_used": {
+        "a688bfdbab9b2f93e2c8db906110c08d0a64a085": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "da1cc2758997ec28bf8072c60e7834c1c2a00324"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "da1cc2758997ec28bf8072c60e7834c1c2a00324"
+      ],
+      "weights_used": {
+        "da1cc2758997ec28bf8072c60e7834c1c2a00324": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fc5d4b63ef6d8aa3f95b232c7904db6a57c450fc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fc5d4b63ef6d8aa3f95b232c7904db6a57c450fc"
+      ],
+      "weights_used": {
+        "fc5d4b63ef6d8aa3f95b232c7904db6a57c450fc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.243481Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

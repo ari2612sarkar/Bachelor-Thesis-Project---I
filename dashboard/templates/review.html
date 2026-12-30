@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}Review queue{% endblock %}
+{% block content %}
+
+<h1 style="font-size:1.3rem;">Review &amp; conflict queue</h1>
+<p style="color:var(--ink-soft); font-size:.9rem;">
+  {{ total }} field-level item{{ 's' if total != 1 }} the resolver did not settle
+  automatically -- read verbatim from conflicts.jsonl, human_required.jsonl and
+  review_queue.jsonl. This page is read-only: resolving these requires re-running the
+  engine's own reconciler, not an action taken here.
+</p>
+
+<form class="filters" method="get" action="/review">
+  <label>Status
+    <select name="status">
+      <option value="">All</option>
+      {% for s in statuses %}
+        <option value="{{ s }}" {{ 'selected' if s == status }}>{{ s|status_label }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Field
+    <input type="text" name="field" value="{{ field }}" placeholder="e.g. line_quality">
+  </label>
+  <label>Tradition
+    <select name="tradition">
+      <option value="">All</option>
+      {% for t in traditions %}
+        <option value="{{ t }}" {{ 'selected' if t == tradition }}>{{ t }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <button type="submit">Filter</button>
+</form>
+
+<div class="card" style="padding:0;">
+<table class="review-table">
+  <thead>
+    <tr>
+      <th>Image</th><th>Field</th><th>Value</th><th>Status</th>
+      <th>Supporting</th><th>Dissenting</th><th>Method</th><th>Reason</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for r in rows %}
+    <tr>
+      <td><a href="/image/{{ r.image_id }}">{{ r.image_id }}</a></td>
+      <td>{{ r.field|humanize }}</td>
+      <td>{{ r.value|fmt }}</td>
+      <td><span class="badge {{ r.status|status_css }}">{{ r.status|status_label }}</span></td>
+      <td>{{ r.supporting|length }}</td>
+      <td>{{ r.dissenting|length }}</td>
+      <td style="font-size:.78rem;">{{ r.resolution_method }}</td>
+      <td style="font-size:.78rem; max-width:280px;">
+        <details><summary>reason</summary>{{ r.resolution_reason }}</details>
+        <a href="/image/{{ r.image_id }}/provenance/{{ r.field }}">raw claims &rarr;</a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+
+{% if total_pages > 1 %}
+<div class="pagination">
+  {% if page > 1 %}
+    <a href="?status={{ status }}&field={{ field }}&tradition={{ tradition }}&page={{ page - 1 }}">&larr; Prev</a>
+  {% endif %}
+  <span>Page {{ page }} of {{ total_pages }}</span>
+  {% if page < total_pages %}
+    <a href="?status={{ status }}&field={{ field }}&tradition={{ tradition }}&page={{ page + 1 }}">Next &rarr;</a>
+  {% endif %}
+</div>
+{% endif %}
+
+{% endblock %}

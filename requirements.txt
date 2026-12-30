@@ -1,0 +1,38 @@
+# Indian Folk Art Dataset Collector — Python dependencies
+# Target: Python 3.12 (tested and working on 3.11+)
+
+# --- Core (required) ---
+requests>=2.31          # HTTP client with sessions / retries
+beautifulsoup4>=4.12     # HTML parsing for portal/catalogue scraping
+lxml>=5.0                # fast parser backend for BeautifulSoup
+pandas>=2.1              # metadata tables + CSV I/O
+Pillow>=10.0             # image decode, validation, resolution checks
+ImageHash>=4.3           # perceptual / average / difference hashing
+PyYAML>=6.0              # config.yaml loading
+tqdm>=4.66               # progress bars
+
+# --- Phase 2: annotation ---
+# No new runtime dependency: the annotation layer reuses requests, Pillow,
+# pandas and PyYAML from above. Colour statistics use Pillow's median-cut
+# rather than scikit-learn k-means, which keeps the pass deterministic AND
+# avoids adding a heavy dependency.
+pytest>=8.0              # test suite (tests/test_annotate.py)
+label-studio>=1.11       # human review UI; install only on the review machine
+
+# --- Optional (only needed for JS-rendered / gated portals) ---
+# Enable the relevant source in config.yaml before installing these.
+selenium>=4.15           # only when a source needs a real browser
+webdriver-manager>=4.0   # auto-manages the Selenium driver binary
+playwright>=1.40         # alternative headless browser (run: playwright install)
+
+# --- SP1: annotation engine (engine/) ---
+pydantic>=2.6             # Claim/ResolvedField/composite-value models, validation
+
+# --- Dashboard (dashboard/) ---
+# Read-only viewer over the engine's resolved output. Server-rendered
+# (Jinja2) rather than a JS framework: the project has no other frontend
+# toolchain, and this keeps the dashboard testable with the same pytest
+# setup as everything else (fastapi.testclient.TestClient).
+fastapi>=0.110            # HTTP routes + JSON API
+uvicorn>=0.29              # ASGI server: `uvicorn dashboard.app:app`
+jinja2>=3.1                # HTML templates

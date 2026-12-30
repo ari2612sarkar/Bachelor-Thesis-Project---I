@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.625888+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0010",
+    "filename": "gond_0010.jpg",
+    "local_path": "dataset/gond/modern/gond_0010.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_cow_feeding_her_calf.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Gond Art of a cow feeding her calf",
+    "width": 3000,
+    "height": 4000,
+    "file_size": 5557298,
+    "format": "JPEG",
+    "sha256": "fde509b136cc207c281ae742ecc956f59cb9acba1f99c5aaac8a22a99e3bdaf7",
+    "phash": "bbb7c4b1840b88f3",
+    "ahash": "c7818181c38181d1",
+    "dhash": "0f2f4b2b8b331b27",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "283d9d1c43fc3fec29ac2207fe344b5abc48fa3d",
+      "image_id": "gond_0010",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_cow_feeding_her_calf.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a567e91416089689c7a391c5707e8a29",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "29e38235ab060c62b71263d1ad29cb99e12a9ae3",
+      "image_id": "gond_0010",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4daa5d9131d26f310c334586c7eea8f3",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "999faff5a929578573adccc9a0a669e72f64e762",
+      "image_id": "gond_0010",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_cow_feeding_her_calf.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:78bf0e979f6333224d24d67e157ca511",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c808e649648f787fa2410b0bea6fceb90a4d5910",
+      "image_id": "gond_0010",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ce454d96131ede819da86b1a4e3b58ea",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "115e702d84f10ff17493ea0c6cd3d41742c65b3e",
+      "image_id": "gond_0010",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:aa1f12ed285cb2b0f82ea5ac40416e17",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3f225b5066638bdaa9f843f52a9f3fe11b565c62",
+      "image_id": "gond_0010",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2025); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2ff392657330d308697db128cf8990ce",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3d7ff9b85fb5172a3edb2e97f4790a77c4bbcac6",
+      "image_id": "gond_0010",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_cow_feeding_her_calf.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:edde21f2818a7749402a892c8b5054da",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3d7ff9b85fb5172a3edb2e97f4790a77c4bbcac6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3d7ff9b85fb5172a3edb2e97f4790a77c4bbcac6"
+      ],
+      "weights_used": {
+        "3d7ff9b85fb5172a3edb2e97f4790a77c4bbcac6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "283d9d1c43fc3fec29ac2207fe344b5abc48fa3d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "283d9d1c43fc3fec29ac2207fe344b5abc48fa3d"
+      ],
+      "weights_used": {
+        "283d9d1c43fc3fec29ac2207fe344b5abc48fa3d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "29e38235ab060c62b71263d1ad29cb99e12a9ae3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "29e38235ab060c62b71263d1ad29cb99e12a9ae3"
+      ],
+      "weights_used": {
+        "29e38235ab060c62b71263d1ad29cb99e12a9ae3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3f225b5066638bdaa9f843f52a9f3fe11b565c62"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3f225b5066638bdaa9f843f52a9f3fe11b565c62"
+      ],
+      "weights_used": {
+        "3f225b5066638bdaa9f843f52a9f3fe11b565c62": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "115e702d84f10ff17493ea0c6cd3d41742c65b3e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "115e702d84f10ff17493ea0c6cd3d41742c65b3e"
+      ],
+      "weights_used": {
+        "115e702d84f10ff17493ea0c6cd3d41742c65b3e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "999faff5a929578573adccc9a0a669e72f64e762"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "999faff5a929578573adccc9a0a669e72f64e762"
+      ],
+      "weights_used": {
+        "999faff5a929578573adccc9a0a669e72f64e762": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c808e649648f787fa2410b0bea6fceb90a4d5910"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c808e649648f787fa2410b0bea6fceb90a4d5910"
+      ],
+      "weights_used": {
+        "c808e649648f787fa2410b0bea6fceb90a4d5910": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

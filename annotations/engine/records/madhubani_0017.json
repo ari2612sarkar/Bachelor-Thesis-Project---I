@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.575397+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0017",
+    "filename": "madhubani_0017.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0017.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Bihar_Artist.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC0",
+    "title": "Asha Jha Madhubani Painting Bihar Artist",
+    "width": 960,
+    "height": 1280,
+    "file_size": 222368,
+    "format": "JPEG",
+    "sha256": "ba34c71d608225772e69e4068453da2fe4470b422cba57b03771e97a7516c597",
+    "phash": "d7872a04c91bd747",
+    "ahash": "7f3f2ebcf0060000",
+    "dhash": "486f485920e45153",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "ad6328f8e4e1a8298698d72cbd9d4d4eadb5d959",
+      "image_id": "madhubani_0017",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Bihar_Artist.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:47aacdc4017dc0506c6b449fcb69cd1f",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "561ce280c95e9af2d7c3df76e53c6fe6a1a1d1cf",
+      "image_id": "madhubani_0017",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:882e7898b562a2f6fb406b8d9a9a81f4",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2ade2ca817f14af92cac17f64c1a6a415f7c676a",
+      "image_id": "madhubani_0017",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Bihar_Artist.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cb67e7e6fd668ccb68b1f962405eb98e",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e5d8a3c1363d65c3880645929a9f5d2c75a7ee16",
+      "image_id": "madhubani_0017",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6ce02e8d93737f65e24ff44906bc9679",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a4f97fac2d20cf618d98afb0470b4ce33c126304",
+      "image_id": "madhubani_0017",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cc5cc9c7d78e58144178edac54d0cc1a",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b495d16394c4ee796b302ef04d4639a4eb03fe0b",
+      "image_id": "madhubani_0017",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2024); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:486ad3ef27925ab4329379c6550af9cf",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "04f1eb07f66251b7853550f7108ef00a278ee4d7",
+      "image_id": "madhubani_0017",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Asha_Jha_Madhubani_Painting_Bihar_Artist.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:729b1407e359246edc22c3aded0751c7",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "04f1eb07f66251b7853550f7108ef00a278ee4d7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "04f1eb07f66251b7853550f7108ef00a278ee4d7"
+      ],
+      "weights_used": {
+        "04f1eb07f66251b7853550f7108ef00a278ee4d7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ad6328f8e4e1a8298698d72cbd9d4d4eadb5d959"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ad6328f8e4e1a8298698d72cbd9d4d4eadb5d959"
+      ],
+      "weights_used": {
+        "ad6328f8e4e1a8298698d72cbd9d4d4eadb5d959": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "561ce280c95e9af2d7c3df76e53c6fe6a1a1d1cf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "561ce280c95e9af2d7c3df76e53c6fe6a1a1d1cf"
+      ],
+      "weights_used": {
+        "561ce280c95e9af2d7c3df76e53c6fe6a1a1d1cf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b495d16394c4ee796b302ef04d4639a4eb03fe0b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b495d16394c4ee796b302ef04d4639a4eb03fe0b"
+      ],
+      "weights_used": {
+        "b495d16394c4ee796b302ef04d4639a4eb03fe0b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a4f97fac2d20cf618d98afb0470b4ce33c126304"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a4f97fac2d20cf618d98afb0470b4ce33c126304"
+      ],
+      "weights_used": {
+        "a4f97fac2d20cf618d98afb0470b4ce33c126304": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2ade2ca817f14af92cac17f64c1a6a415f7c676a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2ade2ca817f14af92cac17f64c1a6a415f7c676a"
+      ],
+      "weights_used": {
+        "2ade2ca817f14af92cac17f64c1a6a415f7c676a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e5d8a3c1363d65c3880645929a9f5d2c75a7ee16"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e5d8a3c1363d65c3880645929a9f5d2c75a7ee16"
+      ],
+      "weights_used": {
+        "e5d8a3c1363d65c3880645929a9f5d2c75a7ee16": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.233970Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

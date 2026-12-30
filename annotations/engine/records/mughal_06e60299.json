@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.095779+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_06e60299",
+    "filename": "mughal_06e60299.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_06e60299.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Archer%27s_ring_from_India,_Mughal_period,_18th_century,_white_jade,_gold,_rubies,_emeralds_and_diamonds,_HAA.JPG",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC0",
+    "title": "Archer's ring from India, Mughal period, 18th century, white jade, gold, rubies, emeralds and diamon",
+    "width": null,
+    "height": null,
+    "file_size": 127733,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "a4ab5e830373473bd5d44339cfb8c037684fa978",
+      "image_id": "mughal_06e60299",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Archer%27s_ring_from_India,_Mughal_period,_18th_century,_white_jade,_gold,_rubies,_emeralds_and_diamonds,_HAA.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bdda6231c628c8b81863a6cc5f007477",
+      "timestamp": "2026-09-12T12:33:21.092196Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e8602dfb9cbcd212f824be8c4c0f3e64c978c982",
+      "image_id": "mughal_06e60299",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bb7e5cef22c775e3f7ce0ea9225eade0",
+      "timestamp": "2026-09-12T12:33:21.092196Z",
+      "notes": null
+    },
+    {
+      "claim_id": "78c503b67e7ceb2c2141b031cfc29e92033080e9",
+      "image_id": "mughal_06e60299",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:510f0a3cceeb82d7a4aa0b9eb31dfa45",
+      "timestamp": "2026-09-12T12:33:21.092196Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2e83dc22db64940a60788cad7c9ee7e4368c60ed",
+      "image_id": "mughal_06e60299",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d4d8d7415b18e26d9a589276d0807247",
+      "timestamp": "2026-09-12T12:33:21.092196Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6a9a52ae253ba0b73646fb3fe71f7209b2d507d3",
+      "image_id": "mughal_06e60299",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Archer%27s_ring_from_India,_Mughal_period,_18th_century,_white_jade,_gold,_rubies,_emeralds_and_diamonds,_HAA.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ef4eafd02f5e9bc7c19645950a029f12",
+      "timestamp": "2026-09-12T12:33:21.092196Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6a9a52ae253ba0b73646fb3fe71f7209b2d507d3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6a9a52ae253ba0b73646fb3fe71f7209b2d507d3"
+      ],
+      "weights_used": {
+        "6a9a52ae253ba0b73646fb3fe71f7209b2d507d3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a4ab5e830373473bd5d44339cfb8c037684fa978"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a4ab5e830373473bd5d44339cfb8c037684fa978"
+      ],
+      "weights_used": {
+        "a4ab5e830373473bd5d44339cfb8c037684fa978": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e8602dfb9cbcd212f824be8c4c0f3e64c978c982"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e8602dfb9cbcd212f824be8c4c0f3e64c978c982"
+      ],
+      "weights_used": {
+        "e8602dfb9cbcd212f824be8c4c0f3e64c978c982": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2e83dc22db64940a60788cad7c9ee7e4368c60ed"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2e83dc22db64940a60788cad7c9ee7e4368c60ed"
+      ],
+      "weights_used": {
+        "2e83dc22db64940a60788cad7c9ee7e4368c60ed": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78c503b67e7ceb2c2141b031cfc29e92033080e9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78c503b67e7ceb2c2141b031cfc29e92033080e9"
+      ],
+      "weights_used": {
+        "78c503b67e7ceb2c2141b031cfc29e92033080e9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.394255Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

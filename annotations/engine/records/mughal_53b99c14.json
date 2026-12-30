@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.999810+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_53b99c14",
+    "filename": "mughal_53b99c14.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_53b99c14.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_prince_seated_on_a_golden_throne,_facing_left,_wearing_a_purple_dress.Imperial_portrait._Mughal_style,_undated.png",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Portrait of a prince seated on a golden throne, facing left, wearing a purple dress.Imperial portrai",
+    "width": null,
+    "height": null,
+    "file_size": 9611376,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "353e9fde5a752235296085f627518e7391a59d6e",
+      "image_id": "mughal_53b99c14",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Portrait_of_a_prince_seated_on_a_golden_throne,_facing_left,_wearing_a_purple_dress.Imperial_portrait._Mughal_style,_undated.png",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e5519c8b7023b8c441da8d9a2231f85d",
+      "timestamp": "2026-09-12T12:33:21.034021Z",
+      "notes": null
+    },
+    {
+      "claim_id": "069e9206180ae6a4d5f440a6031175a2cbad0e5e",
+      "image_id": "mughal_53b99c14",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cc8df69257d3e41fdaee73be4536b75a",
+      "timestamp": "2026-09-12T12:33:21.034021Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cbcc3613e658d79e27011d6851fd98603a4b0ea2",
+      "image_id": "mughal_53b99c14",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:da260f75085a9081f697c6fd1e940428",
+      "timestamp": "2026-09-12T12:33:21.034021Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c60471af1a8745dd72470393f84e82a7253fef90",
+      "image_id": "mughal_53b99c14",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:65239897574da6aa5e273068cd22cd62",
+      "timestamp": "2026-09-12T12:33:21.034021Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b6594d6a56526146be9b3f2d9bbcacd1ee9856b6",
+      "image_id": "mughal_53b99c14",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Portrait_of_a_prince_seated_on_a_golden_throne,_facing_left,_wearing_a_purple_dress.Imperial_portrait._Mughal_style,_undated.png",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:21f35a3193982102cccd915dfdca7fbc",
+      "timestamp": "2026-09-12T12:33:21.034021Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b6594d6a56526146be9b3f2d9bbcacd1ee9856b6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b6594d6a56526146be9b3f2d9bbcacd1ee9856b6"
+      ],
+      "weights_used": {
+        "b6594d6a56526146be9b3f2d9bbcacd1ee9856b6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.363779Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "353e9fde5a752235296085f627518e7391a59d6e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "353e9fde5a752235296085f627518e7391a59d6e"
+      ],
+      "weights_used": {
+        "353e9fde5a752235296085f627518e7391a59d6e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.363779Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "069e9206180ae6a4d5f440a6031175a2cbad0e5e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "069e9206180ae6a4d5f440a6031175a2cbad0e5e"
+      ],
+      "weights_used": {
+        "069e9206180ae6a4d5f440a6031175a2cbad0e5e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.363779Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c60471af1a8745dd72470393f84e82a7253fef90"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c60471af1a8745dd72470393f84e82a7253fef90"
+      ],
+      "weights_used": {
+        "c60471af1a8745dd72470393f84e82a7253fef90": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.363779Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cbcc3613e658d79e27011d6851fd98603a4b0ea2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cbcc3613e658d79e27011d6851fd98603a4b0ea2"
+      ],
+      "weights_used": {
+        "cbcc3613e658d79e27011d6851fd98603a4b0ea2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.363779Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

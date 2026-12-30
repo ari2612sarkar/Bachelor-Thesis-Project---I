@@ -1,0 +1,54 @@
+project:
+  name: "Mughal Art Dataset"
+  target_images: 500
+
+directories:
+  base: "dataset/mughal"
+  historical: "dataset/mughal/historical"
+  modern: "dataset/mughal/modern"
+  metadata: "metadata"
+  logs: "logs"
+  reports: "reports"
+  scripts: "scripts"
+
+filters:
+  min_resolution_px: 512
+  allowed_extensions: [".jpg", ".jpeg", ".png"]
+  reject_keywords: ["poster", "cartoon", "meme", "ai-generated", "screenshot", "watermark"]
+
+sources:
+  met_museum:
+    enabled: true
+    priority: 5
+    reliability_score: "High"
+    api_url: "https://collectionapi.metmuseum.org/public/collection/v1"
+    search_queries: ["Mughal painting", "Mughal miniature", "Mughal empire", "Mughal India"]
+    limit_per_query: 150
+  
+  wikimedia_commons:
+    enabled: true
+    priority: 2
+    reliability_score: "Medium"
+    api_url: "https://en.wikipedia.org/w/api.php"
+    search_queries: [
+      "Mughal paintings", 
+      "Mughal miniature",
+      "Mughal art",
+      "Mughal emperor",
+      "Mughal court",
+      "Category:Mughal_paintings", 
+      "Category:Mughal_miniatures",
+      "Category:Paintings_of_the_Mughal_Empire",
+      "Category:16th-century_Mughal_paintings",
+      "Category:17th-century_Mughal_paintings",
+      "Category:18th-century_Mughal_paintings",
+      "Category:Baburnama",
+      "Category:Akbarnama",
+      "Category:Jahangirnama",
+      "Category:Padshahnama"
+    ]
+    limit_per_query: 500
+
+metadata:
+  output_file: "metadata_mughal.csv"
+  format: "csv"

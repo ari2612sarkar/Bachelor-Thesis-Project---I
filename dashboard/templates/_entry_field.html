@@ -1,0 +1,46 @@
+{# Renders a composite (list-of-entries) field: semantic_animals,
+   semantic_objects, semantic_plants, semantic_architecture, figure_details,
+   deities. Every entry's own keys are walked generically by render.py, so no
+   per-field-name logic lives here -- this template only lays it out. #}
+{% macro entry_field(ef, image_id) %}
+<div class="card" style="box-shadow:none; border-style:dashed;">
+  <h2 style="border-bottom:none; padding-bottom:0; font-size:.95rem;">
+    {{ ef.label }}
+    {% if ef.available %}<span class="badge {{ ef.status_css }}">{{ ef.status_label }}</span>{% endif %}
+  </h2>
+  {% if not ef.available %}
+    <p style="color:var(--ink-soft); font-style:italic;">Not available for this image.</p>
+  {% elif not ef.entries %}
+    <p style="color:var(--ink-soft); font-style:italic;">Resolved with no entries.</p>
+  {% else %}
+    <div class="entry-list">
+      {% for entry in ef.entries %}
+      <div class="entry-card">
+        {% for kv in entry %}
+        <div class="entry-field-row">
+          <span class="label">{{ kv.label }}</span>
+          <span class="value-with-status">
+            <span>{{ kv.value }}</span>
+            {% if kv.is_sensitive %}
+              <span class="badge {{ kv.status_css }}">{{ kv.status_label }}</span>
+            {% endif %}
+          </span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+    <details class="provenance">
+      <summary>Provenance &amp; confidence</summary>
+      <div class="claim-meta">
+        Confidence: {{ '%.2f'|format(ef.confidence) if ef.confidence is not none else 'unstated' }}
+        &middot; Method: {{ ef.resolution_method }}
+        &middot; Supporting: {{ ef.supporting|length }}
+        &middot; Dissenting: {{ ef.dissenting|length }}
+      </div>
+      <p style="font-size:.82rem; color:var(--ink-soft); margin:6px 0;">{{ ef.resolution_reason }}</p>
+      <a href="/image/{{ image_id }}/provenance/{{ ef.field }}">View raw claims &rarr;</a>
+    </details>
+  {% endif %}
+</div>
+{% endmacro %}

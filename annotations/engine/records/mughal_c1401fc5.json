@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.102809+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_c1401fc5",
+    "filename": "mughal_c1401fc5.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_c1401fc5.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bowl_from_India,_Mughal_period,_18th_century,_white_jade,_red_and_green_enamels,_gold_and_diamonds,_HAA.JPG",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC0",
+    "title": "Bowl from India, Mughal period, 18th century, white jade, red and green enamels, gold and diamonds, ",
+    "width": null,
+    "height": null,
+    "file_size": 362736,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "ab04ad31f03d6844978dc9fd933b097a3464e92c",
+      "image_id": "mughal_c1401fc5",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Bowl_from_India,_Mughal_period,_18th_century,_white_jade,_red_and_green_enamels,_gold_and_diamonds,_HAA.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a9a31241374d7f84b9c36d13b9d4a6e9",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a14b830ca1f4d94b56aeb45840a37bc1b23dad18",
+      "image_id": "mughal_c1401fc5",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2bfc15125d93974c75eda9c676966ee1",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ca25225775c163df15112e6174ffe42ed33814b2",
+      "image_id": "mughal_c1401fc5",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:acc9339c1e5bab0b3890602a84997657",
+      "timestamp": "2026-09-12T12:33:21.098194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2ff847741f170051300303a915abbdcaa76b8899",
+      "image_id": "mughal_c1401fc5",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a402e88dd02b13e4fb23adc0b9407e35",
+      "timestamp": "2026-09-12T12:33:21.098194Z",
+      "notes": null
+    },
+    {
+      "claim_id": "68034a1b54366889f7317c6fd404452da9710210",
+      "image_id": "mughal_c1401fc5",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Bowl_from_India,_Mughal_period,_18th_century,_white_jade,_red_and_green_enamels,_gold_and_diamonds,_HAA.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5b7bcf9077827c1665b6dc21f8ba2c52",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "68034a1b54366889f7317c6fd404452da9710210"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "68034a1b54366889f7317c6fd404452da9710210"
+      ],
+      "weights_used": {
+        "68034a1b54366889f7317c6fd404452da9710210": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ab04ad31f03d6844978dc9fd933b097a3464e92c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ab04ad31f03d6844978dc9fd933b097a3464e92c"
+      ],
+      "weights_used": {
+        "ab04ad31f03d6844978dc9fd933b097a3464e92c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a14b830ca1f4d94b56aeb45840a37bc1b23dad18"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a14b830ca1f4d94b56aeb45840a37bc1b23dad18"
+      ],
+      "weights_used": {
+        "a14b830ca1f4d94b56aeb45840a37bc1b23dad18": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2ff847741f170051300303a915abbdcaa76b8899"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2ff847741f170051300303a915abbdcaa76b8899"
+      ],
+      "weights_used": {
+        "2ff847741f170051300303a915abbdcaa76b8899": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ca25225775c163df15112e6174ffe42ed33814b2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ca25225775c163df15112e6174ffe42ed33814b2"
+      ],
+      "weights_used": {
+        "ca25225775c163df15112e6174ffe42ed33814b2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

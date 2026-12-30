@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.789555+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "cheriyal_0002",
+    "filename": "cheriyal_0002.jpg",
+    "local_path": "dataset/cheriyal/cheriyal_0002.jpg",
+    "tradition_id": "cheriyal",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cheriyal_mask_paintings.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "title": "Cheriyal mask paintings",
+    "width": 4752,
+    "height": 3168,
+    "file_size": 5931037,
+    "format": "JPEG",
+    "sha256": "3802556df196dcbc0cf5da95edd6de6c60c0f83239938b32003ee4583f199e07",
+    "phash": "9c6c33336b9c24d9",
+    "ahash": "001c3e3e3e3e3c1c",
+    "dhash": "f8f0f0f0f0d8f8f0",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "cb021b2a854c232ab9365e77552236fcd04fc5ea",
+      "image_id": "cheriyal_0002",
+      "field": "claimed_tradition",
+      "value": "cheriyal",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Cheriyal_mask_paintings.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:46e52115ebde133383ae25f2fc44c49f",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "914c6cf11f94bb7bab5f5196f11e5565c41bb719",
+      "image_id": "cheriyal_0002",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f43e117091093c0055bce051d99fc4ac",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ac6f70614e3c82a9a938c7f1d5ef216c43f7bfa8",
+      "image_id": "cheriyal_0002",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#724527",
+          "name": "brown-earth",
+          "coverage_pct": 26.03
+        },
+        {
+          "hex": "#805736",
+          "name": "brown-earth",
+          "coverage_pct": 24.5
+        },
+        {
+          "hex": "#4c311d",
+          "name": "dark-brown",
+          "coverage_pct": 23.27
+        },
+        {
+          "hex": "#916d4e",
+          "name": "terracotta",
+          "coverage_pct": 16.02
+        },
+        {
+          "hex": "#95a0a7",
+          "name": "grey",
+          "coverage_pct": 10.18
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e5dc89dd5202d139f73534880a336146",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "57d6a3abe1a1cfae1315848bfeaba86d04223c19",
+      "image_id": "cheriyal_0002",
+      "field": "geographic_context",
+      "value": "South India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Cheriyal_mask_paintings.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ecafd07aaaa9ed099e67a1d1ba642b5a",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5a704448d80cc844db23632f6ec1690b40f30312",
+      "image_id": "cheriyal_0002",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0ff94d88a8a72a6c2a4124ad83c9c67f",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "52e30e84768587e33bdf2d84aec8a139977de978",
+      "image_id": "cheriyal_0002",
+      "field": "saturation",
+      "value": 0.57,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5506180890a1a507dbb9482cb07657a7",
+      "timestamp": "2026-09-12T12:33:21.936730Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "54543bb31377970d83ff372bdcda5819234b3ebc",
+      "image_id": "cheriyal_0002",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:89db0913f8e90f61c86b01f30f220b81",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d3c0f01de2ee83f4bb3211e86ae24244136f2af1",
+      "image_id": "cheriyal_0002",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2019); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bbc61d79a6bd66b0e8fb16c744ff696f",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1c50a57af182b4df6764ee267e4098f84356ad1c",
+      "image_id": "cheriyal_0002",
+      "field": "tradition_id",
+      "value": "cheriyal",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Cheriyal_mask_paintings.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cfbe135546c92399d969a1690911a954",
+      "timestamp": "2026-09-12T12:33:20.090686Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "cheriyal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1c50a57af182b4df6764ee267e4098f84356ad1c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1c50a57af182b4df6764ee267e4098f84356ad1c"
+      ],
+      "weights_used": {
+        "1c50a57af182b4df6764ee267e4098f84356ad1c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "cheriyal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cb021b2a854c232ab9365e77552236fcd04fc5ea"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cb021b2a854c232ab9365e77552236fcd04fc5ea"
+      ],
+      "weights_used": {
+        "cb021b2a854c232ab9365e77552236fcd04fc5ea": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.301785Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "914c6cf11f94bb7bab5f5196f11e5565c41bb719"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "914c6cf11f94bb7bab5f5196f11e5565c41bb719"
+      ],
+      "weights_used": {
+        "914c6cf11f94bb7bab5f5196f11e5565c41bb719": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d3c0f01de2ee83f4bb3211e86ae24244136f2af1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d3c0f01de2ee83f4bb3211e86ae24244136f2af1"
+      ],
+      "weights_used": {
+        "d3c0f01de2ee83f4bb3211e86ae24244136f2af1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "54543bb31377970d83ff372bdcda5819234b3ebc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "54543bb31377970d83ff372bdcda5819234b3ebc"
+      ],
+      "weights_used": {
+        "54543bb31377970d83ff372bdcda5819234b3ebc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "South India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "57d6a3abe1a1cfae1315848bfeaba86d04223c19"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "57d6a3abe1a1cfae1315848bfeaba86d04223c19"
+      ],
+      "weights_used": {
+        "57d6a3abe1a1cfae1315848bfeaba86d04223c19": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5a704448d80cc844db23632f6ec1690b40f30312"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5a704448d80cc844db23632f6ec1690b40f30312"
+      ],
+      "weights_used": {
+        "5a704448d80cc844db23632f6ec1690b40f30312": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#724527",
+          "name": "brown-earth",
+          "coverage_pct": 26.03
+        },
+        {
+          "hex": "#805736",
+          "name": "brown-earth",
+          "coverage_pct": 24.5
+        },
+        {
+          "hex": "#4c311d",
+          "name": "dark-brown",
+          "coverage_pct": 23.27
+        },
+        {
+          "hex": "#916d4e",
+          "name": "terracotta",
+          "coverage_pct": 16.02
+        },
+        {
+          "hex": "#95a0a7",
+          "name": "grey",
+          "coverage_pct": 10.18
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "ac6f70614e3c82a9a938c7f1d5ef216c43f7bfa8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ac6f70614e3c82a9a938c7f1d5ef216c43f7bfa8"
+      ],
+      "weights_used": {
+        "ac6f70614e3c82a9a938c7f1d5ef216c43f7bfa8": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.57,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "52e30e84768587e33bdf2d84aec8a139977de978"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "52e30e84768587e33bdf2d84aec8a139977de978"
+      ],
+      "weights_used": {
+        "52e30e84768587e33bdf2d84aec8a139977de978": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.302775Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

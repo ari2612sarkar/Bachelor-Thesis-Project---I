@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.931103+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pichwai_0015",
+    "filename": "pichwai_0015.jpg",
+    "local_path": "dataset/pichwai/pichwai_0015.jpg",
+    "tradition_id": "pichwai",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pichwai_painting,_made_in_net,_National_Museum,_New_Delhi.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "title": "Pichwai painting, made in net, National Museum, New Delhi",
+    "width": 3157,
+    "height": 3743,
+    "file_size": 4189188,
+    "format": "JPEG",
+    "sha256": "e9f4f1d539a408a88b1ab943f055a39299f083b660adf51804deb1e3ef9ef848",
+    "phash": "87985a96ef80ce95",
+    "ahash": "3c007effffff0000",
+    "dhash": "70f8f0d44c44c462",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "9cc2e1108053a69b0935ecfb70a36642dcea6f4d",
+      "image_id": "pichwai_0015",
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Pichwai_painting,_made_in_net,_National_Museum,_New_Delhi.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b4efa7432ca540b9c4905807d1cb4abc",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "54bb9e266051fb90efdfe7a9397c6ae8ebb32f7b",
+      "image_id": "pichwai_0015",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:75ce38102e7bc722910822e2856012b9",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "99aefef6051102fb23d327de58be65d24c552fb7",
+      "image_id": "pichwai_0015",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Pichwai_painting,_made_in_net,_National_Museum,_New_Delhi.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3c273e4b1882373ae578977cf0efceaa",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "10047dd3b5f48cdbaa5393058c36908efb422aff",
+      "image_id": "pichwai_0015",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:faec07c28854061b6794cdf1da11a9a5",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8aed35c7caab0d63ee5609578ad5683b22b1677e",
+      "image_id": "pichwai_0015",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8e0a57a67f88eee06cf5d8364aa47f86",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "74b9d92d9e84bfb2492e4e9287e3c6527ca782eb",
+      "image_id": "pichwai_0015",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2014); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ebfa0bb99fb18f52b7a063db66b745ea",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a26b661ef4f40b91a138ba3e1b7693f3f379c3a4",
+      "image_id": "pichwai_0015",
+      "field": "tradition_id",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Pichwai_painting,_made_in_net,_National_Museum,_New_Delhi.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b99fea39b08c80091ee0e07fac34f3b",
+      "timestamp": "2026-09-12T12:33:20.120294Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a26b661ef4f40b91a138ba3e1b7693f3f379c3a4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a26b661ef4f40b91a138ba3e1b7693f3f379c3a4"
+      ],
+      "weights_used": {
+        "a26b661ef4f40b91a138ba3e1b7693f3f379c3a4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9cc2e1108053a69b0935ecfb70a36642dcea6f4d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9cc2e1108053a69b0935ecfb70a36642dcea6f4d"
+      ],
+      "weights_used": {
+        "9cc2e1108053a69b0935ecfb70a36642dcea6f4d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "54bb9e266051fb90efdfe7a9397c6ae8ebb32f7b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "54bb9e266051fb90efdfe7a9397c6ae8ebb32f7b"
+      ],
+      "weights_used": {
+        "54bb9e266051fb90efdfe7a9397c6ae8ebb32f7b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "74b9d92d9e84bfb2492e4e9287e3c6527ca782eb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "74b9d92d9e84bfb2492e4e9287e3c6527ca782eb"
+      ],
+      "weights_used": {
+        "74b9d92d9e84bfb2492e4e9287e3c6527ca782eb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8aed35c7caab0d63ee5609578ad5683b22b1677e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8aed35c7caab0d63ee5609578ad5683b22b1677e"
+      ],
+      "weights_used": {
+        "8aed35c7caab0d63ee5609578ad5683b22b1677e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "99aefef6051102fb23d327de58be65d24c552fb7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "99aefef6051102fb23d327de58be65d24c552fb7"
+      ],
+      "weights_used": {
+        "99aefef6051102fb23d327de58be65d24c552fb7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "10047dd3b5f48cdbaa5393058c36908efb422aff"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "10047dd3b5f48cdbaa5393058c36908efb422aff"
+      ],
+      "weights_used": {
+        "10047dd3b5f48cdbaa5393058c36908efb422aff": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.349180Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

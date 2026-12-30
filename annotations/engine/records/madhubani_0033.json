@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.592262+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0033",
+    "filename": "madhubani_0033.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0033.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Madhubani_Painting_of_Ram_-_Sita_Vivah.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Madhubani Painting of Ram - Sita Vivah",
+    "width": 2789,
+    "height": 3719,
+    "file_size": 8186533,
+    "format": "JPEG",
+    "sha256": "a95c41553c16f13a9ddde4fe68d77cae71d55d97a3d5957b11b91e39fa0a2f3b",
+    "phash": "d4e46a236b722e96",
+    "ahash": "407efe7e7e7e7e48",
+    "dhash": "8ab6a6b698b0b8ba",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "c9b44e8bfc6dc76a4082e6e5286b1bd5fa219f6e",
+      "image_id": "madhubani_0033",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Madhubani_Painting_of_Ram_-_Sita_Vivah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3968c8c9c876a7aa24fe162d912f103f",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "07d24d26f5a8401101f1ec8268e6967752829a4a",
+      "image_id": "madhubani_0033",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:117cc13208157fa7a2d20e7e9a23845a",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b51339f6774a16fb968e2838419caadcc6b32ed8",
+      "image_id": "madhubani_0033",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Madhubani_Painting_of_Ram_-_Sita_Vivah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:82a7f5a2ecbd708088f39dd7d8e8bb95",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "72058a151998b903dfec5b888469dae9897aa33c",
+      "image_id": "madhubani_0033",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d39158e10992677969bf7ac566e98eef",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d8996d34cc376373ca2b4f8b9ee8b5a0a53b358a",
+      "image_id": "madhubani_0033",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:43a975739119ddad1f68277b9ac476f8",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "38b2359932211f4968db9e5b005365fe23ac0403",
+      "image_id": "madhubani_0033",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2023); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:662ee93bb652cf20cdad2f1866529fc9",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ee5bf5bca0158e47dd7bd050ad1005ed5d28ed07",
+      "image_id": "madhubani_0033",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Madhubani_Painting_of_Ram_-_Sita_Vivah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fccab401a85903d57881c76befbca564",
+      "timestamp": "2026-09-12T12:33:20.056531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ee5bf5bca0158e47dd7bd050ad1005ed5d28ed07"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ee5bf5bca0158e47dd7bd050ad1005ed5d28ed07"
+      ],
+      "weights_used": {
+        "ee5bf5bca0158e47dd7bd050ad1005ed5d28ed07": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c9b44e8bfc6dc76a4082e6e5286b1bd5fa219f6e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c9b44e8bfc6dc76a4082e6e5286b1bd5fa219f6e"
+      ],
+      "weights_used": {
+        "c9b44e8bfc6dc76a4082e6e5286b1bd5fa219f6e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "07d24d26f5a8401101f1ec8268e6967752829a4a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "07d24d26f5a8401101f1ec8268e6967752829a4a"
+      ],
+      "weights_used": {
+        "07d24d26f5a8401101f1ec8268e6967752829a4a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "38b2359932211f4968db9e5b005365fe23ac0403"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "38b2359932211f4968db9e5b005365fe23ac0403"
+      ],
+      "weights_used": {
+        "38b2359932211f4968db9e5b005365fe23ac0403": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d8996d34cc376373ca2b4f8b9ee8b5a0a53b358a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d8996d34cc376373ca2b4f8b9ee8b5a0a53b358a"
+      ],
+      "weights_used": {
+        "d8996d34cc376373ca2b4f8b9ee8b5a0a53b358a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b51339f6774a16fb968e2838419caadcc6b32ed8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b51339f6774a16fb968e2838419caadcc6b32ed8"
+      ],
+      "weights_used": {
+        "b51339f6774a16fb968e2838419caadcc6b32ed8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "72058a151998b903dfec5b888469dae9897aa33c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "72058a151998b903dfec5b888469dae9897aa33c"
+      ],
+      "weights_used": {
+        "72058a151998b903dfec5b888469dae9897aa33c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.238496Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.658823+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pattachitra_0016",
+    "filename": "pattachitra_0016.jpg",
+    "local_path": "dataset/pattachitra/pattachitra_0016.jpg",
+    "tradition_id": "pattachitra",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pattachitra_06_2.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Pattachitra 06 2",
+    "width": 1000,
+    "height": 667,
+    "file_size": 433988,
+    "format": "JPEG",
+    "sha256": "755d4ae5d4efd579ca4864947011e8fd110b36b0fcd49755f5ee6754f0222103",
+    "phash": "89664f1fc61cc05f",
+    "ahash": "1000727f3f1f1f3f",
+    "dhash": "646bc2ecf8f2f2f2",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "1d6b2300657b597d63f88620bc3662711413a37e",
+      "image_id": "pattachitra_0016",
+      "field": "claimed_tradition",
+      "value": "pattachitra",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Pattachitra_06_2.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1b98e6cfaa7232630b6714c6c2a30ae6",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    },
+    {
+      "claim_id": "667d414a9187ef2465b2df998b3873f5db8b45e2",
+      "image_id": "pattachitra_0016",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:780d122bb5ad8ee2fd8c6305ae16669b",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4838dd378dea5ae196bb5d20e7d1b9383131a6c4",
+      "image_id": "pattachitra_0016",
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Pattachitra_06_2.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d4c2a14da5283fae3245004800c91822",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4efd6cb6f6a97eb564d2d8d694f0a9e1428d7038",
+      "image_id": "pattachitra_0016",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:246281c05ed21675c378752bbc8bc099",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3bb5dba3e1c2dd18e79f72123e1d263c5fdb8bef",
+      "image_id": "pattachitra_0016",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3ec6cdaa171cec9d4a84eca5d4169ad1",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f00a59d3a969169788d46fde408ae1e7368bec9d",
+      "image_id": "pattachitra_0016",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2018); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:54694c305810739227e25e65f5028f3f",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c524059d946e808a9051abfc7d47081f7a58d1d1",
+      "image_id": "pattachitra_0016",
+      "field": "tradition_id",
+      "value": "pattachitra",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Pattachitra_06_2.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:526d29e44eb22d223e966f8887f171d0",
+      "timestamp": "2026-09-12T12:33:20.068126Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pattachitra",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c524059d946e808a9051abfc7d47081f7a58d1d1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c524059d946e808a9051abfc7d47081f7a58d1d1"
+      ],
+      "weights_used": {
+        "c524059d946e808a9051abfc7d47081f7a58d1d1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pattachitra",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1d6b2300657b597d63f88620bc3662711413a37e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1d6b2300657b597d63f88620bc3662711413a37e"
+      ],
+      "weights_used": {
+        "1d6b2300657b597d63f88620bc3662711413a37e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "667d414a9187ef2465b2df998b3873f5db8b45e2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "667d414a9187ef2465b2df998b3873f5db8b45e2"
+      ],
+      "weights_used": {
+        "667d414a9187ef2465b2df998b3873f5db8b45e2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f00a59d3a969169788d46fde408ae1e7368bec9d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f00a59d3a969169788d46fde408ae1e7368bec9d"
+      ],
+      "weights_used": {
+        "f00a59d3a969169788d46fde408ae1e7368bec9d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3bb5dba3e1c2dd18e79f72123e1d263c5fdb8bef"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3bb5dba3e1c2dd18e79f72123e1d263c5fdb8bef"
+      ],
+      "weights_used": {
+        "3bb5dba3e1c2dd18e79f72123e1d263c5fdb8bef": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4838dd378dea5ae196bb5d20e7d1b9383131a6c4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4838dd378dea5ae196bb5d20e7d1b9383131a6c4"
+      ],
+      "weights_used": {
+        "4838dd378dea5ae196bb5d20e7d1b9383131a6c4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4efd6cb6f6a97eb564d2d8d694f0a9e1428d7038"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4efd6cb6f6a97eb564d2d8d694f0a9e1428d7038"
+      ],
+      "weights_used": {
+        "4efd6cb6f6a97eb564d2d8d694f0a9e1428d7038": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.254503Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

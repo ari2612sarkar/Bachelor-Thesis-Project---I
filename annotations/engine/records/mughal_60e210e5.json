@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.060288+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_60e210e5",
+    "filename": "mughal_60e210e5.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_60e210e5.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_devotee_doing_puja_at_a_shrine_of_Krishna_(6124576145).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A devotee doing puja at a shrine of Krishna (6124576145)",
+    "width": null,
+    "height": null,
+    "file_size": 430716,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "bb81d8e56de145203c4291fa6e123ee1e4af2970",
+      "image_id": "mughal_60e210e5",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_devotee_doing_puja_at_a_shrine_of_Krishna_(6124576145).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e205a7d05042f59ec6aea0c3c3ca7ab7",
+      "timestamp": "2026-09-12T12:33:21.069939Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d3c72d1351f505017d9088eb5416775274282deb",
+      "image_id": "mughal_60e210e5",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:aed649b92fdf61478e80a0e7d3e45880",
+      "timestamp": "2026-09-12T12:33:21.069939Z",
+      "notes": null
+    },
+    {
+      "claim_id": "01a3158199628dab7c1d7b544c9477c1bf197b9f",
+      "image_id": "mughal_60e210e5",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a1c4a601ed85151f402997358fecb1d9",
+      "timestamp": "2026-09-12T12:33:21.069939Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4143924dbc02b769738e1025f55c15604e98dfb9",
+      "image_id": "mughal_60e210e5",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dba0f45ec95c8337d7d48376df70258f",
+      "timestamp": "2026-09-12T12:33:21.069939Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4e011f9e1f90d072cc39105831fe4e55aa206db1",
+      "image_id": "mughal_60e210e5",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_devotee_doing_puja_at_a_shrine_of_Krishna_(6124576145).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4acb20a9d0c83b73c03a29c07748b58c",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4e011f9e1f90d072cc39105831fe4e55aa206db1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4e011f9e1f90d072cc39105831fe4e55aa206db1"
+      ],
+      "weights_used": {
+        "4e011f9e1f90d072cc39105831fe4e55aa206db1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bb81d8e56de145203c4291fa6e123ee1e4af2970"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bb81d8e56de145203c4291fa6e123ee1e4af2970"
+      ],
+      "weights_used": {
+        "bb81d8e56de145203c4291fa6e123ee1e4af2970": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d3c72d1351f505017d9088eb5416775274282deb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d3c72d1351f505017d9088eb5416775274282deb"
+      ],
+      "weights_used": {
+        "d3c72d1351f505017d9088eb5416775274282deb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4143924dbc02b769738e1025f55c15604e98dfb9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4143924dbc02b769738e1025f55c15604e98dfb9"
+      ],
+      "weights_used": {
+        "4143924dbc02b769738e1025f55c15604e98dfb9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "01a3158199628dab7c1d7b544c9477c1bf197b9f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "01a3158199628dab7c1d7b544c9477c1bf197b9f"
+      ],
+      "weights_used": {
+        "01a3158199628dab7c1d7b544c9477c1bf197b9f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

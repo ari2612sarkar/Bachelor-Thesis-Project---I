@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.584021+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0025",
+    "filename": "madhubani_0025.jpg",
+    "local_path": "dataset/madhubani/modern/madhubani_0025.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Krishan_Kumar_Kashyap.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Krishan Kumar Kashyap",
+    "width": 1500,
+    "height": 2100,
+    "file_size": 71723,
+    "format": "JPEG",
+    "sha256": "3c663d95b327675c85b323e627f45aeab31b639f4da1d278d3c26c811c63d2fd",
+    "phash": "b5618fbc06be98c2",
+    "ahash": "0000000046df9f3f",
+    "dhash": "c6db92468c343d79",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "90dd932fcafcb45a90f90e67661ef23450d6f69f",
+      "image_id": "madhubani_0025",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Krishan_Kumar_Kashyap.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8bbc40c6185004167d112d3969a3ec30",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ef761e3f14522a0c58d895b5cdd880bf700caa7c",
+      "image_id": "madhubani_0025",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a77dc0b3f620c9f8bfe519b3e1a33adc",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d2007fb9a60c7a972c5f41bc5686e7e9b0454074",
+      "image_id": "madhubani_0025",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Krishan_Kumar_Kashyap.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3d7cedbc19f37ee7483d42bbfb6d0b6a",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c731bde7dc3f357b709e3958da1f2415daf7011f",
+      "image_id": "madhubani_0025",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:47a1bbdb88aa7b0c45ab5baa3f94b8f7",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e79bbb717e33df29aa0bf8c0a515244333da7810",
+      "image_id": "madhubani_0025",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9f20bc013ee90cb1f752c959ed504622",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "84fe7222c3963f4d57a5d66f1bdb9305032dfb08",
+      "image_id": "madhubani_0025",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2013); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:223e0ba3a76f86202ec8343e3e8b8287",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "18bddcfc380ba0ae87acddf76d556dcb6c1a60b6",
+      "image_id": "madhubani_0025",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Krishan_Kumar_Kashyap.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a3e52a95fc206a9de2db89a99fb8e0e3",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "18bddcfc380ba0ae87acddf76d556dcb6c1a60b6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "18bddcfc380ba0ae87acddf76d556dcb6c1a60b6"
+      ],
+      "weights_used": {
+        "18bddcfc380ba0ae87acddf76d556dcb6c1a60b6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "90dd932fcafcb45a90f90e67661ef23450d6f69f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "90dd932fcafcb45a90f90e67661ef23450d6f69f"
+      ],
+      "weights_used": {
+        "90dd932fcafcb45a90f90e67661ef23450d6f69f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ef761e3f14522a0c58d895b5cdd880bf700caa7c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ef761e3f14522a0c58d895b5cdd880bf700caa7c"
+      ],
+      "weights_used": {
+        "ef761e3f14522a0c58d895b5cdd880bf700caa7c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "84fe7222c3963f4d57a5d66f1bdb9305032dfb08"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "84fe7222c3963f4d57a5d66f1bdb9305032dfb08"
+      ],
+      "weights_used": {
+        "84fe7222c3963f4d57a5d66f1bdb9305032dfb08": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e79bbb717e33df29aa0bf8c0a515244333da7810"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e79bbb717e33df29aa0bf8c0a515244333da7810"
+      ],
+      "weights_used": {
+        "e79bbb717e33df29aa0bf8c0a515244333da7810": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d2007fb9a60c7a972c5f41bc5686e7e9b0454074"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d2007fb9a60c7a972c5f41bc5686e7e9b0454074"
+      ],
+      "weights_used": {
+        "d2007fb9a60c7a972c5f41bc5686e7e9b0454074": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c731bde7dc3f357b709e3958da1f2415daf7011f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c731bde7dc3f357b709e3958da1f2415daf7011f"
+      ],
+      "weights_used": {
+        "c731bde7dc3f357b709e3958da1f2415daf7011f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

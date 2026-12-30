@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.965763+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_79e50262",
+    "filename": "mughal_79e50262.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_79e50262.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Humayun_advances_towards_Hamid_Khan_Lodhi,_c._1598_CE,_National_Museum_Delhi.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Humayun advances towards Hamid Khan Lodhi, c. 1598 CE, National Museum Delhi",
+    "width": null,
+    "height": null,
+    "file_size": 229434,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "fa99f6aff937dde873cfe85fe0a1a38a7bc4173f",
+      "image_id": "mughal_79e50262",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Humayun_advances_towards_Hamid_Khan_Lodhi,_c._1598_CE,_National_Museum_Delhi.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6ab0e2e8d1f6d2ab3537a9c254424393",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4c3e1088a7db120e730db30ffd39a7898163d279",
+      "image_id": "mughal_79e50262",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2568a96b295644a16729637e3d2c86ef",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d244f0dd5295a8aaebc2b50983e49511a604f3d7",
+      "image_id": "mughal_79e50262",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:caa35e7ebece56488db1f6fe4cb9ea6c",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b89a8be01fbd2136f1ec414cd4d0805735390bd2",
+      "image_id": "mughal_79e50262",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ac9e96773ac81376c0c23c3531f289d7",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3b949c20886bd0edd1948ba290b649bdbd6a8693",
+      "image_id": "mughal_79e50262",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Humayun_advances_towards_Hamid_Khan_Lodhi,_c._1598_CE,_National_Museum_Delhi.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5d919d2ae3fa0eae44376f954e35fc19",
+      "timestamp": "2026-09-12T12:33:21.018474Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3b949c20886bd0edd1948ba290b649bdbd6a8693"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3b949c20886bd0edd1948ba290b649bdbd6a8693"
+      ],
+      "weights_used": {
+        "3b949c20886bd0edd1948ba290b649bdbd6a8693": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fa99f6aff937dde873cfe85fe0a1a38a7bc4173f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fa99f6aff937dde873cfe85fe0a1a38a7bc4173f"
+      ],
+      "weights_used": {
+        "fa99f6aff937dde873cfe85fe0a1a38a7bc4173f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4c3e1088a7db120e730db30ffd39a7898163d279"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4c3e1088a7db120e730db30ffd39a7898163d279"
+      ],
+      "weights_used": {
+        "4c3e1088a7db120e730db30ffd39a7898163d279": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.357264Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b89a8be01fbd2136f1ec414cd4d0805735390bd2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b89a8be01fbd2136f1ec414cd4d0805735390bd2"
+      ],
+      "weights_used": {
+        "b89a8be01fbd2136f1ec414cd4d0805735390bd2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d244f0dd5295a8aaebc2b50983e49511a604f3d7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d244f0dd5295a8aaebc2b50983e49511a604f3d7"
+      ],
+      "weights_used": {
+        "d244f0dd5295a8aaebc2b50983e49511a604f3d7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.358265Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

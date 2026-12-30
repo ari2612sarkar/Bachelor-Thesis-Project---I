@@ -1,0 +1,606 @@
+[
+  {
+    "model": "inclusionai/ling-3.0-flash-vl:free",
+    "results": [
+      {
+        "image_id": "warli_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "no JSON object in response",
+        "latency": 7.96,
+        "prompt_tokens": 331,
+        "completion_tokens": 800,
+        "truncated": true,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "warli_0002",
+        "tradition": "folk",
+        "ok": true,
+        "error": "",
+        "latency": 6.15,
+        "prompt_tokens": 331,
+        "completion_tokens": 704,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"A traditional Warli tribal painting on a brown background depicting a large spiral of human figures in concentric circles surrounded by village scenes with houses, trees, and animals.\", \"depicted_activities\": [\"communal dancing\", \"ritual gathering\", \"village daily life\", \"farming\"], \"subject_category\": \"daily-life\", \"deity_name\": null, \"_uncertain\": [\"subject_category\", \"dep",
+        "data": {
+          "scene_description": "A traditional Warli tribal painting on a brown background depicting a large spiral of human figures in concentric circles surrounded by village scenes with houses, trees, and animals.",
+          "depicted_activities": [
+            "communal dancing",
+            "ritual gathering",
+            "village daily life",
+            "farming"
+          ],
+          "subject_category": "daily-life",
+          "deity_name": null,
+          "_uncertain": [
+            "subject_category",
+            "depicted_activities",
+            "deity_name"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "kalighat_0001",
+        "tradition": "folk",
+        "ok": true,
+        "error": "",
+        "latency": 3.61,
+        "prompt_tokens": 347,
+        "completion_tokens": 305,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"A Hindu mythological painting shows a green-skinned deity seated on a throne under a parasol while a figure prostrates before him and other attendants stand nearby.\", \"depicted_activities\": [\"prostration\", \"seated worship\", \"attending\", \"holding a trident\"], \"subject_category\": \"mythology\", \"deity_name\": \"Krishna\", \"_uncertain\": [\"deity_name\", \"specific mythological scene\"]}",
+        "data": {
+          "scene_description": "A Hindu mythological painting shows a green-skinned deity seated on a throne under a parasol while a figure prostrates before him and other attendants stand nearby.",
+          "depicted_activities": [
+            "prostration",
+            "seated worship",
+            "attending",
+            "holding a trident"
+          ],
+          "subject_category": "mythology",
+          "deity_name": "Krishna",
+          "_uncertain": [
+            "deity_name",
+            "specific mythological scene"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "gond_0001",
+        "tradition": "folk",
+        "ok": true,
+        "error": "",
+        "latency": 5.17,
+        "prompt_tokens": 331,
+        "completion_tokens": 536,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"A person is painting colorful stylized bird figures on a white canvas with a paintbrush.\",\"depicted_activities\": [\"painting\",\"art creation\"],\"subject_category\": \"daily-life\",\"deity_name\": null,\"_uncertain\": [\"subject_category\",\"depicted_activities\"]}",
+        "data": {
+          "scene_description": "A person is painting colorful stylized bird figures on a white canvas with a paintbrush.",
+          "depicted_activities": [
+            "painting",
+            "art creation"
+          ],
+          "subject_category": "daily-life",
+          "deity_name": null,
+          "_uncertain": [
+            "subject_category",
+            "depicted_activities"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "mughal_2a1de40b",
+        "tradition": "court",
+        "ok": true,
+        "error": "",
+        "latency": 2.76,
+        "prompt_tokens": 331,
+        "completion_tokens": 228,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"A natural history illustration of a fruit bat with its wings fully spread against a plain off-white background.\", \"depicted_activities\": [\"perching\", \"resting\"], \"subject_category\": \"nature\", \"deity_name\": null, \"_uncertain\": [\"depicted_activities\"]}",
+        "data": {
+          "scene_description": "A natural history illustration of a fruit bat with its wings fully spread against a plain off-white background.",
+          "depicted_activities": [
+            "perching",
+            "resting"
+          ],
+          "subject_category": "nature",
+          "deity_name": null,
+          "_uncertain": [
+            "depicted_activities"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "mughal_8e34f200",
+        "tradition": "court",
+        "ok": true,
+        "error": "",
+        "latency": 6.08,
+        "prompt_tokens": 315,
+        "completion_tokens": 403,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"An Indian miniature painting depicting a courtly scene with a seated nobleman listening to a woman playing a stringed instrument while two women converse nearby.\", \"depicted_activities\": [\"playing stringed instrument\", \"sitting\", \"listening\", \"conversing\", \"attending\"], \"subject_category\": \"daily-life\", \"deity_name\": null, \"_uncertain\": [\"subject_category\", \"depicted_activit",
+        "data": {
+          "scene_description": "An Indian miniature painting depicting a courtly scene with a seated nobleman listening to a woman playing a stringed instrument while two women converse nearby.",
+          "depicted_activities": [
+            "playing stringed instrument",
+            "sitting",
+            "listening",
+            "conversing",
+            "attending"
+          ],
+          "subject_category": "daily-life",
+          "deity_name": null,
+          "_uncertain": [
+            "subject_category",
+            "depicted_activities"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "mughal_cf63e0e2",
+        "tradition": "court",
+        "ok": true,
+        "error": "",
+        "latency": 8.5,
+        "prompt_tokens": 347,
+        "completion_tokens": 350,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"An Indian miniature painting of a woman in a blue patterned veil reclining on a couch with her finger to her lips in a gesture of silence or contemplation.\", \"depicted_activities\": [\"reclining\", \"gesturing for silence\", \"resting\"], \"subject_category\": \"portrait\", \"deity_name\": null, \"_uncertain\": [\"deity_name\", \"subject_category\"]}",
+        "data": {
+          "scene_description": "An Indian miniature painting of a woman in a blue patterned veil reclining on a couch with her finger to her lips in a gesture of silence or contemplation.",
+          "depicted_activities": [
+            "reclining",
+            "gesturing for silence",
+            "resting"
+          ],
+          "subject_category": "portrait",
+          "deity_name": null,
+          "_uncertain": [
+            "deity_name",
+            "subject_category"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "mughal_b79bbaff",
+        "tradition": "court",
+        "ok": true,
+        "error": "",
+        "latency": 3.73,
+        "prompt_tokens": 315,
+        "completion_tokens": 396,
+        "truncated": false,
+        "raw_text": "{\"scene_description\": \"A traditional Indian miniature painting sketch depicting a divine or royal figure seated in a spoked chariot drawn by horses, surrounded by attendants and followers in a procession scene.\", \"depicted_activities\": [\"chariot procession\", \"riding in a chariot\", \"walking alongside the chariot\", \"attending a royal or divine figure\"], \"subject_category\": \"mythology\", \"deity_name\":",
+        "data": {
+          "scene_description": "A traditional Indian miniature painting sketch depicting a divine or royal figure seated in a spoked chariot drawn by horses, surrounded by attendants and followers in a procession scene.",
+          "depicted_activities": [
+            "chariot procession",
+            "riding in a chariot",
+            "walking alongside the chariot",
+            "attending a royal or divine figure"
+          ],
+          "subject_category": "mythology",
+          "deity_name": null,
+          "_uncertain": [
+            "deity_name",
+            "subject_category"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      }
+    ]
+  },
+  {
+    "model": "qwen/qwen3.8-27b:free",
+    "results": [
+      {
+        "image_id": "warli_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.82,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "warli_0002",
+        "tradition": "folk",
+        "ok": true,
+        "error": "",
+        "latency": 17.49,
+        "prompt_tokens": 362,
+        "completion_tokens": 748,
+        "truncated": false,
+        "raw_text": "{\n  \"scene_description\": \"A traditional white-powder Kolam/Rangoli floor painting on a brown surface featuring a large central spiral mandala surrounded by small figures, houses, trees, and animals.\",\n  \"depicted_activities\": [\"dancing\", \"walking\", \"tending animals\", \"household activities\"],\n  \"subject_category\": \"other\",\n  \"deity_name\": null,\n  \"_uncertain\": [\"subject_category\", \"deity_name\", \"de",
+        "data": {
+          "scene_description": "A traditional white-powder Kolam/Rangoli floor painting on a brown surface featuring a large central spiral mandala surrounded by small figures, houses, trees, and animals.",
+          "depicted_activities": [
+            "dancing",
+            "walking",
+            "tending animals",
+            "household activities"
+          ],
+          "subject_category": "other",
+          "deity_name": null,
+          "_uncertain": [
+            "subject_category",
+            "deity_name",
+            "depicted_activities"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "kalighat_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "no JSON object in response",
+        "latency": 32.08,
+        "prompt_tokens": 378,
+        "completion_tokens": 800,
+        "truncated": true,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "gond_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.41,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_2a1de40b",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.25,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_8e34f200",
+        "tradition": "court",
+        "ok": true,
+        "error": "",
+        "latency": 23.6,
+        "prompt_tokens": 346,
+        "completion_tokens": 610,
+        "truncated": false,
+        "raw_text": "{\n  \"scene_description\": \"A traditional Indian miniature painting depicting a man playing a stringed instrument while a standing woman and two seated women observe in a courtyard setting.\",\n  \"depicted_activities\": [\"playing a musical instrument\", \"sitting\", \"listening\", \"conversing\", \"standing\"],\n  \"subject_category\": \"daily-life\",\n  \"deity_name\": null,\n  \"_uncertain\": [\"subject_category\"]\n}",
+        "data": {
+          "scene_description": "A traditional Indian miniature painting depicting a man playing a stringed instrument while a standing woman and two seated women observe in a courtyard setting.",
+          "depicted_activities": [
+            "playing a musical instrument",
+            "sitting",
+            "listening",
+            "conversing",
+            "standing"
+          ],
+          "subject_category": "daily-life",
+          "deity_name": null,
+          "_uncertain": [
+            "subject_category"
+          ]
+        },
+        "quality": {
+          "scene_description_ok": true,
+          "depicted_activities_ok": true,
+          "subject_category_valid": true,
+          "deity_name_present": true
+        }
+      },
+      {
+        "image_id": "mughal_cf63e0e2",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.48,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_b79bbaff",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.36,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      }
+    ]
+  },
+  {
+    "model": "google/gemma-4-31b-it:free",
+    "results": [
+      {
+        "image_id": "warli_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.13,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "warli_0002",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.44,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "kalighat_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.72,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "gond_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.96,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_2a1de40b",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.41,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_8e34f200",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.29,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_cf63e0e2",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.43,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_b79bbaff",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.95,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      }
+    ]
+  },
+  {
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "results": [
+      {
+        "image_id": "warli_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.54,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "warli_0002",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.63,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "kalighat_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 5.2,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "gond_0001",
+        "tradition": "folk",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.57,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_2a1de40b",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.2,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_8e34f200",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.36,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_cf63e0e2",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.57,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      },
+      {
+        "image_id": "mughal_b79bbaff",
+        "tradition": "court",
+        "ok": false,
+        "error": "HTTP 429",
+        "latency": 4.4,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "truncated": false,
+        "raw_text": "",
+        "data": {},
+        "quality": {}
+      }
+    ]
+  }
+]

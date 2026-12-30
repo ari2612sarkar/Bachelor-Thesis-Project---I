@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.616341+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0002",
+    "filename": "gond_0002.jpg",
+    "local_path": "dataset/gond/modern/gond_0002.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_Painting_of_MP1.JPG",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "title": "Gond Painting of MP1",
+    "width": 979,
+    "height": 734,
+    "file_size": 516143,
+    "format": "JPEG",
+    "sha256": "be514589ce61d9d43adf03d74262aac9c597de5ac0832f79fdd5fb8c4900fe3e",
+    "phash": "cfc29651b535a496",
+    "ahash": "bcbcb0b8b8b8bcbe",
+    "dhash": "6061655240506165",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "3e9b78ef3fd903a7e8eaf35dda788dfd0309d6b7",
+      "image_id": "gond_0002",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Painting_of_MP1.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:61ca9465700895750a87df1cb426227b",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7a42794836d17a4085965c37efb14ecf975c027f",
+      "image_id": "gond_0002",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8372554837f4461c1630f6be4d86bf7a",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1c449c64ad7b47dd7eed23bc62122695f9d565dc",
+      "image_id": "gond_0002",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Painting_of_MP1.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b83109cb64a25956d5a987b3fd2da49",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "42f80e54410299d0eb71d61399d2435a8d7d2ced",
+      "image_id": "gond_0002",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d0593b9f4fc3db8b902efd7d210e68f6",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a51ef03a906929db111bb6148e2cd41f748b2964",
+      "image_id": "gond_0002",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a50b622ce12d9658e87446f6cb18c505",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "da95f8febbcf9baaf1a01f803e86cdbdf270d626",
+      "image_id": "gond_0002",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2012); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a4918229059429c728e54efb9cd5b47b",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a8bd534d9b15ddbcd56018759e05d2c6de9cb473",
+      "image_id": "gond_0002",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Painting_of_MP1.JPG",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:be6bb2e7d459b94492efe1b364e30377",
+      "timestamp": "2026-09-12T12:33:20.061531Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a8bd534d9b15ddbcd56018759e05d2c6de9cb473"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a8bd534d9b15ddbcd56018759e05d2c6de9cb473"
+      ],
+      "weights_used": {
+        "a8bd534d9b15ddbcd56018759e05d2c6de9cb473": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3e9b78ef3fd903a7e8eaf35dda788dfd0309d6b7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3e9b78ef3fd903a7e8eaf35dda788dfd0309d6b7"
+      ],
+      "weights_used": {
+        "3e9b78ef3fd903a7e8eaf35dda788dfd0309d6b7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7a42794836d17a4085965c37efb14ecf975c027f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7a42794836d17a4085965c37efb14ecf975c027f"
+      ],
+      "weights_used": {
+        "7a42794836d17a4085965c37efb14ecf975c027f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "da95f8febbcf9baaf1a01f803e86cdbdf270d626"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "da95f8febbcf9baaf1a01f803e86cdbdf270d626"
+      ],
+      "weights_used": {
+        "da95f8febbcf9baaf1a01f803e86cdbdf270d626": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a51ef03a906929db111bb6148e2cd41f748b2964"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a51ef03a906929db111bb6148e2cd41f748b2964"
+      ],
+      "weights_used": {
+        "a51ef03a906929db111bb6148e2cd41f748b2964": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1c449c64ad7b47dd7eed23bc62122695f9d565dc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1c449c64ad7b47dd7eed23bc62122695f9d565dc"
+      ],
+      "weights_used": {
+        "1c449c64ad7b47dd7eed23bc62122695f9d565dc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "42f80e54410299d0eb71d61399d2435a8d7d2ced"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "42f80e54410299d0eb71d61399d2435a8d7d2ced"
+      ],
+      "weights_used": {
+        "42f80e54410299d0eb71d61399d2435a8d7d2ced": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.245480Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

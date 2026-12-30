@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.202754+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_c99a7bb4",
+    "filename": "mughal_c99a7bb4.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_c99a7bb4.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1565-Battle_Scene_with_Boats_on_the_Ganges-Akbarnama_(cropped).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<p>Battle Scene with Boats on the Ganges, 1565\n</p>\nfrom the Akbarnama</div>",
+    "width": null,
+    "height": null,
+    "file_size": 2648106,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "701e91defa9a59b1c41dc174dfe17b15a878ac86",
+      "image_id": "mughal_c99a7bb4",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:1565-Battle_Scene_with_Boats_on_the_Ganges-Akbarnama_(cropped).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:35ea5c61a9b537ad0a3f0f6b43ecced9",
+      "timestamp": "2026-09-12T12:33:21.158127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9d201645e59bbb73303ec165a2a08ed9ea4858c4",
+      "image_id": "mughal_c99a7bb4",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4ad780cae67eff10b98f6bda0a846c25",
+      "timestamp": "2026-09-12T12:33:21.158127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ed4a417774507fec95fb60e8f64a8d6e864ad108",
+      "image_id": "mughal_c99a7bb4",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:685ad685f9ec29051c8b419a684a27bc",
+      "timestamp": "2026-09-12T12:33:21.158127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "276fc49196b9e9beab43c66f3a09ab883c621e37",
+      "image_id": "mughal_c99a7bb4",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4b40179c0f9dba5018c02eb56c472b61",
+      "timestamp": "2026-09-12T12:33:21.158127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e522846c59026516aef70331db5d99531ec5e31c",
+      "image_id": "mughal_c99a7bb4",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:1565-Battle_Scene_with_Boats_on_the_Ganges-Akbarnama_(cropped).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4de42ecfe50f53d1f5e466067fd7fdd5",
+      "timestamp": "2026-09-12T12:33:21.158127Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e522846c59026516aef70331db5d99531ec5e31c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e522846c59026516aef70331db5d99531ec5e31c"
+      ],
+      "weights_used": {
+        "e522846c59026516aef70331db5d99531ec5e31c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.419270Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "701e91defa9a59b1c41dc174dfe17b15a878ac86"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "701e91defa9a59b1c41dc174dfe17b15a878ac86"
+      ],
+      "weights_used": {
+        "701e91defa9a59b1c41dc174dfe17b15a878ac86": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.419270Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9d201645e59bbb73303ec165a2a08ed9ea4858c4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9d201645e59bbb73303ec165a2a08ed9ea4858c4"
+      ],
+      "weights_used": {
+        "9d201645e59bbb73303ec165a2a08ed9ea4858c4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.419270Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "276fc49196b9e9beab43c66f3a09ab883c621e37"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "276fc49196b9e9beab43c66f3a09ab883c621e37"
+      ],
+      "weights_used": {
+        "276fc49196b9e9beab43c66f3a09ab883c621e37": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.419270Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ed4a417774507fec95fb60e8f64a8d6e864ad108"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ed4a417774507fec95fb60e8f64a8d6e864ad108"
+      ],
+      "weights_used": {
+        "ed4a417774507fec95fb60e8f64a8d6e864ad108": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.419270Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

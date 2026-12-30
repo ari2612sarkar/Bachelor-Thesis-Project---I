@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.266628+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_393bf2c9",
+    "filename": "mughal_393bf2c9.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_393bf2c9.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basawan._Battle_of_rival_ascetics._Akbarnama,_ca._1590,_V%26A_Museum.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Basawan. Battle of rival ascetics. Akbarnama, ca. 1590, V&A Museum",
+    "width": null,
+    "height": null,
+    "file_size": 1183501,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "301cefbcd16e5656fec42017a903a7aaeac710d1",
+      "image_id": "mughal_393bf2c9",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Basawan._Battle_of_rival_ascetics._Akbarnama,_ca._1590,_V%26A_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2fc481226335753e296ed2e00eb53b93",
+      "timestamp": "2026-09-12T12:33:21.191369Z",
+      "notes": null
+    },
+    {
+      "claim_id": "416d0b45cfa4e7507b30a2cd171ea23db56a81d6",
+      "image_id": "mughal_393bf2c9",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:33de858130b51cc21fc3a938ebfd02f4",
+      "timestamp": "2026-09-12T12:33:21.191369Z",
+      "notes": null
+    },
+    {
+      "claim_id": "33443612e2f5bff0ba728545b0e79f590527cbc9",
+      "image_id": "mughal_393bf2c9",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6cb62fd62e8947d676530bbc0742f749",
+      "timestamp": "2026-09-12T12:33:21.191369Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9b15d26955fc58eb11ceec12f957e22dd084fe0e",
+      "image_id": "mughal_393bf2c9",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0cb45b3812bb72bf82e299c342b1ee2c",
+      "timestamp": "2026-09-12T12:33:21.191369Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5562ec408967eaf003e5c281b2b263255df2ad3a",
+      "image_id": "mughal_393bf2c9",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Basawan._Battle_of_rival_ascetics._Akbarnama,_ca._1590,_V%26A_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:264e0f14cc6b2c6c1b7c46981f429241",
+      "timestamp": "2026-09-12T12:33:21.191369Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5562ec408967eaf003e5c281b2b263255df2ad3a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5562ec408967eaf003e5c281b2b263255df2ad3a"
+      ],
+      "weights_used": {
+        "5562ec408967eaf003e5c281b2b263255df2ad3a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "301cefbcd16e5656fec42017a903a7aaeac710d1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "301cefbcd16e5656fec42017a903a7aaeac710d1"
+      ],
+      "weights_used": {
+        "301cefbcd16e5656fec42017a903a7aaeac710d1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "416d0b45cfa4e7507b30a2cd171ea23db56a81d6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "416d0b45cfa4e7507b30a2cd171ea23db56a81d6"
+      ],
+      "weights_used": {
+        "416d0b45cfa4e7507b30a2cd171ea23db56a81d6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9b15d26955fc58eb11ceec12f957e22dd084fe0e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9b15d26955fc58eb11ceec12f957e22dd084fe0e"
+      ],
+      "weights_used": {
+        "9b15d26955fc58eb11ceec12f957e22dd084fe0e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.470139Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "33443612e2f5bff0ba728545b0e79f590527cbc9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "33443612e2f5bff0ba728545b0e79f590527cbc9"
+      ],
+      "weights_used": {
+        "33443612e2f5bff0ba728545b0e79f590527cbc9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.471152Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.010749+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e28324c2",
+    "filename": "mughal_e28324c2.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e28324c2.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Crucifixion_from_The_Engraved_Passion,_1511_CE,_Albrecht_D%C3%BCrer,_Nuremberg,_Germany,_V%26A_Museum.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "The Crucifixion from The Engraved Passion, 1511 CE, Albrecht Dürer, Nuremberg, Germany, V&A Museum",
+    "width": null,
+    "height": null,
+    "file_size": 159232,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "23cc54c42c416a4870737dc751f8d32dc1181a52",
+      "image_id": "mughal_e28324c2",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:The_Crucifixion_from_The_Engraved_Passion,_1511_CE,_Albrecht_D%C3%BCrer,_Nuremberg,_Germany,_V%26A_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:664f2572d810c1c6244827cdb779a43f",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5a702ffa57d75f1c1352871cb5349e257c1851db",
+      "image_id": "mughal_e28324c2",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:de38485ce27693564d15172da6c00298",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b7ba766821463bc47df61f7fad2f7cc12d5cdd3e",
+      "image_id": "mughal_e28324c2",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#635852",
+          "name": "brown-earth",
+          "coverage_pct": 27.08
+        },
+        {
+          "hex": "#332a29",
+          "name": "charcoal",
+          "coverage_pct": 23.09
+        },
+        {
+          "hex": "#91847a",
+          "name": "grey",
+          "coverage_pct": 21.63
+        },
+        {
+          "hex": "#bdada1",
+          "name": "skin-tan",
+          "coverage_pct": 15.59
+        },
+        {
+          "hex": "#d3c9c0",
+          "name": "off-white-cream",
+          "coverage_pct": 12.61
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:696d56905e32da9c5ba265b26296db6b",
+      "timestamp": "2026-09-12T12:33:22.073072Z",
+      "notes": "ingested from annotations/gold/mughal_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "7fe3a21bbad6bbf0143cbb2194a1b6d0a4cf464c",
+      "image_id": "mughal_e28324c2",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:da60556b2e60059ab4f56a10d290b3e4",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a4b03e35b94eb078ae2cc16a7b852913c0d8987a",
+      "image_id": "mughal_e28324c2",
+      "field": "saturation",
+      "value": 0.1683,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:60ad13ee86ad3ec37e2710091358caed",
+      "timestamp": "2026-09-12T12:33:22.073072Z",
+      "notes": "ingested from annotations/gold/mughal_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "391297b641ad42c3e70448b96cc2ca2b0a8a74d2",
+      "image_id": "mughal_e28324c2",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:df909113a264cd6c6b59cc10ab42959d",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "73eab5bbfc302443ace65d015eed7d0c9f6f9805",
+      "image_id": "mughal_e28324c2",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:The_Crucifixion_from_The_Engraved_Passion,_1511_CE,_Albrecht_D%C3%BCrer,_Nuremberg,_Germany,_V%26A_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:cb0dfce3705c9b5b47cba46d59ea2764",
+      "timestamp": "2026-09-12T12:33:21.040082Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "73eab5bbfc302443ace65d015eed7d0c9f6f9805"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "73eab5bbfc302443ace65d015eed7d0c9f6f9805"
+      ],
+      "weights_used": {
+        "73eab5bbfc302443ace65d015eed7d0c9f6f9805": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.366363Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "23cc54c42c416a4870737dc751f8d32dc1181a52"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "23cc54c42c416a4870737dc751f8d32dc1181a52"
+      ],
+      "weights_used": {
+        "23cc54c42c416a4870737dc751f8d32dc1181a52": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.366363Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5a702ffa57d75f1c1352871cb5349e257c1851db"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5a702ffa57d75f1c1352871cb5349e257c1851db"
+      ],
+      "weights_used": {
+        "5a702ffa57d75f1c1352871cb5349e257c1851db": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.366363Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "391297b641ad42c3e70448b96cc2ca2b0a8a74d2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "391297b641ad42c3e70448b96cc2ca2b0a8a74d2"
+      ],
+      "weights_used": {
+        "391297b641ad42c3e70448b96cc2ca2b0a8a74d2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.366363Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7fe3a21bbad6bbf0143cbb2194a1b6d0a4cf464c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7fe3a21bbad6bbf0143cbb2194a1b6d0a4cf464c"
+      ],
+      "weights_used": {
+        "7fe3a21bbad6bbf0143cbb2194a1b6d0a4cf464c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.366363Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#635852",
+          "name": "brown-earth",
+          "coverage_pct": 27.08
+        },
+        {
+          "hex": "#332a29",
+          "name": "charcoal",
+          "coverage_pct": 23.09
+        },
+        {
+          "hex": "#91847a",
+          "name": "grey",
+          "coverage_pct": 21.63
+        },
+        {
+          "hex": "#bdada1",
+          "name": "skin-tan",
+          "coverage_pct": 15.59
+        },
+        {
+          "hex": "#d3c9c0",
+          "name": "off-white-cream",
+          "coverage_pct": 12.61
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "b7ba766821463bc47df61f7fad2f7cc12d5cdd3e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b7ba766821463bc47df61f7fad2f7cc12d5cdd3e"
+      ],
+      "weights_used": {
+        "b7ba766821463bc47df61f7fad2f7cc12d5cdd3e": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.1683,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "a4b03e35b94eb078ae2cc16a7b852913c0d8987a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a4b03e35b94eb078ae2cc16a7b852913c0d8987a"
+      ],
+      "weights_used": {
+        "a4b03e35b94eb078ae2cc16a7b852913c0d8987a": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.367375Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 2,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

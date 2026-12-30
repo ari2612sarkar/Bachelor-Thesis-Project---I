@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.274156+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_432aa0a9",
+    "filename": "mughal_432aa0a9.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_432aa0a9.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_Jaipur_Feb2012_05.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 3.0",
+    "title": "Jantar Mantar Jaipur Feb2012 05",
+    "width": null,
+    "height": null,
+    "file_size": 71086,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "f5334688796575576c7c642bb6742500274c74d9",
+      "image_id": "mughal_432aa0a9",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Jantar_Mantar_Jaipur_Feb2012_05.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c5f65bfe8d20ff5cb0b2a6b4a80f50e1",
+      "timestamp": "2026-09-12T12:33:21.195911Z",
+      "notes": null
+    },
+    {
+      "claim_id": "78d7510a3cd0c247253ce5e6f29d3bc2c69b2213",
+      "image_id": "mughal_432aa0a9",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c821ace94d7fde39d6e91497f97a1c15",
+      "timestamp": "2026-09-12T12:33:21.195911Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4d08296be710b7cb94377faa2c574e9c9f6f5489",
+      "image_id": "mughal_432aa0a9",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1fa9245349366afd89f38837388b071f",
+      "timestamp": "2026-09-12T12:33:21.195911Z",
+      "notes": null
+    },
+    {
+      "claim_id": "73e400d9a5718e9e97a79156b0c62bab9a4ee18b",
+      "image_id": "mughal_432aa0a9",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4bf3babada5a694075f7ed9712f44677",
+      "timestamp": "2026-09-12T12:33:21.195911Z",
+      "notes": null
+    },
+    {
+      "claim_id": "648c0a74aa1cb1fa8c52f13b38d4530ca64f68fc",
+      "image_id": "mughal_432aa0a9",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Jantar_Mantar_Jaipur_Feb2012_05.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c3272ac450fe1c75299b5e5d0269d9e1",
+      "timestamp": "2026-09-12T12:33:21.195911Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "648c0a74aa1cb1fa8c52f13b38d4530ca64f68fc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "648c0a74aa1cb1fa8c52f13b38d4530ca64f68fc"
+      ],
+      "weights_used": {
+        "648c0a74aa1cb1fa8c52f13b38d4530ca64f68fc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.472146Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f5334688796575576c7c642bb6742500274c74d9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f5334688796575576c7c642bb6742500274c74d9"
+      ],
+      "weights_used": {
+        "f5334688796575576c7c642bb6742500274c74d9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.472146Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78d7510a3cd0c247253ce5e6f29d3bc2c69b2213"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78d7510a3cd0c247253ce5e6f29d3bc2c69b2213"
+      ],
+      "weights_used": {
+        "78d7510a3cd0c247253ce5e6f29d3bc2c69b2213": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.472146Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "73e400d9a5718e9e97a79156b0c62bab9a4ee18b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "73e400d9a5718e9e97a79156b0c62bab9a4ee18b"
+      ],
+      "weights_used": {
+        "73e400d9a5718e9e97a79156b0c62bab9a4ee18b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.472146Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4d08296be710b7cb94377faa2c574e9c9f6f5489"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4d08296be710b7cb94377faa2c574e9c9f6f5489"
+      ],
+      "weights_used": {
+        "4d08296be710b7cb94377faa2c574e9c9f6f5489": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.472146Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

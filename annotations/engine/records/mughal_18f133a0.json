@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.086799+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_18f133a0",
+    "filename": "mughal_18f133a0.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_18f133a0.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Village_Scene_In_The_Punjab_by_Gulam_Ali_Khan.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Village Scene In The Punjab by Gulam Ali Khan",
+    "width": null,
+    "height": null,
+    "file_size": 351664,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "6edd8ac3a407babbb052880684b143a3b4d4c375",
+      "image_id": "mughal_18f133a0",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Village_Scene_In_The_Punjab_by_Gulam_Ali_Khan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5103c34d6cae7b87bcf93bacd6dbbd3f",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "27a38f70d59133df88ad6599c6ca60175c3f29a6",
+      "image_id": "mughal_18f133a0",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c41c8fe3e4e3c4d3d1d8c5bd2f2bfe95",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1a81471034fcfe31173729ea90ac1f39e11cdf3e",
+      "image_id": "mughal_18f133a0",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:eb4ebb7c29d6b77962a7492dcc3e5321",
+      "timestamp": "2026-09-12T12:33:21.085124Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8bae56556518b077df1b669d8faa00eb569a21d4",
+      "image_id": "mughal_18f133a0",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b6609f2c5204ad337acc50b955b8f6fe",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    },
+    {
+      "claim_id": "aa5370c99729b9b6451d6a09aa96c89d8120a064",
+      "image_id": "mughal_18f133a0",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Village_Scene_In_The_Punjab_by_Gulam_Ali_Khan.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4a306c54dbed81f85c7427fcf5f7ac90",
+      "timestamp": "2026-09-12T12:33:21.084098Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "aa5370c99729b9b6451d6a09aa96c89d8120a064"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "aa5370c99729b9b6451d6a09aa96c89d8120a064"
+      ],
+      "weights_used": {
+        "aa5370c99729b9b6451d6a09aa96c89d8120a064": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6edd8ac3a407babbb052880684b143a3b4d4c375"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6edd8ac3a407babbb052880684b143a3b4d4c375"
+      ],
+      "weights_used": {
+        "6edd8ac3a407babbb052880684b143a3b4d4c375": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "27a38f70d59133df88ad6599c6ca60175c3f29a6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "27a38f70d59133df88ad6599c6ca60175c3f29a6"
+      ],
+      "weights_used": {
+        "27a38f70d59133df88ad6599c6ca60175c3f29a6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8bae56556518b077df1b669d8faa00eb569a21d4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8bae56556518b077df1b669d8faa00eb569a21d4"
+      ],
+      "weights_used": {
+        "8bae56556518b077df1b669d8faa00eb569a21d4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1a81471034fcfe31173729ea90ac1f39e11cdf3e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1a81471034fcfe31173729ea90ac1f39e11cdf3e"
+      ],
+      "weights_used": {
+        "1a81471034fcfe31173729ea90ac1f39e11cdf3e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.391192Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

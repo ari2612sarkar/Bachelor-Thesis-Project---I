@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.043749+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_6632dde2",
+    "filename": "mughal_6632dde2.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_6632dde2.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%22A_Night_Celebration_of_the_Prophet%E2%80%99s_Birthday%22_from_the_St._Petersburg_album_(FGA_F1942.17a).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "\"A Night Celebration of the Prophet’s Birthday\" from the St. Petersburg album (FGA F1942.17a)",
+    "width": null,
+    "height": null,
+    "file_size": 3246171,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "92dc8ff69ff3cdb48048a79b20dc19ed295b1c83",
+      "image_id": "mughal_6632dde2",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:%22A_Night_Celebration_of_the_Prophet%E2%80%99s_Birthday%22_from_the_St._Petersburg_album_(FGA_F1942.17a).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f84b43705cdd2a70cbeea15d0c202450",
+      "timestamp": "2026-09-12T12:33:21.058294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b26e3a8cba9fbae84c3f68d87d8d4d5cf0d16556",
+      "image_id": "mughal_6632dde2",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:13906e11796c4ba2f7b86da47cea0895",
+      "timestamp": "2026-09-12T12:33:21.058294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a3b3063ad97b616b45634c779f83e9709c4ae73a",
+      "image_id": "mughal_6632dde2",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:71c7cc5234c2fb055cb2824ff3d65c58",
+      "timestamp": "2026-09-12T12:33:21.058294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b4273213ec20cbf41b80b3e8dede42d11dce969d",
+      "image_id": "mughal_6632dde2",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b2637448dc4f3773c3884698a585895",
+      "timestamp": "2026-09-12T12:33:21.058294Z",
+      "notes": null
+    },
+    {
+      "claim_id": "26639d23a60c82ba8f5c78638d34a56c5d57e97b",
+      "image_id": "mughal_6632dde2",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:%22A_Night_Celebration_of_the_Prophet%E2%80%99s_Birthday%22_from_the_St._Petersburg_album_(FGA_F1942.17a).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0eec6b75dfb72651674174c500cc05a8",
+      "timestamp": "2026-09-12T12:33:21.058294Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "26639d23a60c82ba8f5c78638d34a56c5d57e97b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "26639d23a60c82ba8f5c78638d34a56c5d57e97b"
+      ],
+      "weights_used": {
+        "26639d23a60c82ba8f5c78638d34a56c5d57e97b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "92dc8ff69ff3cdb48048a79b20dc19ed295b1c83"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "92dc8ff69ff3cdb48048a79b20dc19ed295b1c83"
+      ],
+      "weights_used": {
+        "92dc8ff69ff3cdb48048a79b20dc19ed295b1c83": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b26e3a8cba9fbae84c3f68d87d8d4d5cf0d16556"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b26e3a8cba9fbae84c3f68d87d8d4d5cf0d16556"
+      ],
+      "weights_used": {
+        "b26e3a8cba9fbae84c3f68d87d8d4d5cf0d16556": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b4273213ec20cbf41b80b3e8dede42d11dce969d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b4273213ec20cbf41b80b3e8dede42d11dce969d"
+      ],
+      "weights_used": {
+        "b4273213ec20cbf41b80b3e8dede42d11dce969d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a3b3063ad97b616b45634c779f83e9709c4ae73a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a3b3063ad97b616b45634c779f83e9709c4ae73a"
+      ],
+      "weights_used": {
+        "a3b3063ad97b616b45634c779f83e9709c4ae73a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

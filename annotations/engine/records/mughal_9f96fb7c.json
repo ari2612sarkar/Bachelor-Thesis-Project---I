@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.955165+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_9f96fb7c",
+    "filename": "mughal_9f96fb7c.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_9f96fb7c.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dancing_Girls,_circa_1700-1750_CE,_Mughal_School_of_Art,_V%26A_Museum,_London.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Dancing Girls, circa 1700-1750 CE, Mughal School of Art, V&A Museum, London",
+    "width": null,
+    "height": null,
+    "file_size": 271762,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "92460b0b044cbba30416822e9ea5f59bc57c3cb4",
+      "image_id": "mughal_9f96fb7c",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Dancing_Girls,_circa_1700-1750_CE,_Mughal_School_of_Art,_V%26A_Museum,_London.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ea8233654dabe0ce720b0662b5da03c7",
+      "timestamp": "2026-09-12T12:33:21.013358Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3545b40943585103d2e0d15ce32245e763f5f9c0",
+      "image_id": "mughal_9f96fb7c",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1944c0a2a7a73d732c4b9bd799dd1c78",
+      "timestamp": "2026-09-12T12:33:21.013358Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7cab74fa2b18625e33eac8bd35e15185b9b8e11d",
+      "image_id": "mughal_9f96fb7c",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0db9ad3642c192c8d50b8928ebdd0748",
+      "timestamp": "2026-09-12T12:33:21.013358Z",
+      "notes": null
+    },
+    {
+      "claim_id": "901c39105a44023ce08924a8c8d07cccb1e872f1",
+      "image_id": "mughal_9f96fb7c",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:49e4850fc39c77596a785912032f5f0f",
+      "timestamp": "2026-09-12T12:33:21.013358Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6aafaccbe9835976d71f16bf21847376a67f9826",
+      "image_id": "mughal_9f96fb7c",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Dancing_Girls,_circa_1700-1750_CE,_Mughal_School_of_Art,_V%26A_Museum,_London.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5360a5ee2df82b38851665c1c0a81b6a",
+      "timestamp": "2026-09-12T12:33:21.013358Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6aafaccbe9835976d71f16bf21847376a67f9826"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6aafaccbe9835976d71f16bf21847376a67f9826"
+      ],
+      "weights_used": {
+        "6aafaccbe9835976d71f16bf21847376a67f9826": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "92460b0b044cbba30416822e9ea5f59bc57c3cb4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "92460b0b044cbba30416822e9ea5f59bc57c3cb4"
+      ],
+      "weights_used": {
+        "92460b0b044cbba30416822e9ea5f59bc57c3cb4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3545b40943585103d2e0d15ce32245e763f5f9c0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3545b40943585103d2e0d15ce32245e763f5f9c0"
+      ],
+      "weights_used": {
+        "3545b40943585103d2e0d15ce32245e763f5f9c0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "901c39105a44023ce08924a8c8d07cccb1e872f1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "901c39105a44023ce08924a8c8d07cccb1e872f1"
+      ],
+      "weights_used": {
+        "901c39105a44023ce08924a8c8d07cccb1e872f1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7cab74fa2b18625e33eac8bd35e15185b9b8e11d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7cab74fa2b18625e33eac8bd35e15185b9b8e11d"
+      ],
+      "weights_used": {
+        "7cab74fa2b18625e33eac8bd35e15185b9b8e11d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

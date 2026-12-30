@@ -1,0 +1,290 @@
+# ============================================================================
+#  Engine-local vocabularies
+# ============================================================================
+#  Vocabularies the engine needs that Phase 2 does not already define. Anything
+#  Phase 2 already has is referenced as `vocab://common.<key>` instead of being
+#  copied here -- two copies of a vocabulary drift, and the drift shows up as
+#  silent label noise months later.
+#
+#  Adding a value is cheap. Removing one invalidates existing claims, so prefer
+#  leaving a value in place and ceasing to use it.
+# ============================================================================
+
+# --- How a depicted thing is drawn ------------------------------------------
+#  The second half of every SemanticEntry. The same `identity` paired with
+#  different values here is the core comparison the project exists to make.
+representation_mode:
+  - naturalistic-modelled     # volume, foreshortening, cast shadow
+  - naturalistic-flat         # accurate proportion, no modelling
+  - stylised-flat
+  - geometric-symbolic        # reduced to primitives: triangles, circles
+  - schematic-linear          # stick or contour reduction
+  - ornamental-patterned      # the form is a vehicle for pattern
+  - iconographic-canonical    # fixed attributes govern the form
+  - caricatured
+  - unknown
+
+# --- Temporal placement ------------------------------------------------------
+#  Buckets, not a claim about authenticity. An archival work is older evidence,
+#  not a better artwork; a recent-innovation work is newer, not a lesser one.
+temporal_bucket:
+  - historical-archival       # documented archival/museum object
+  - pre-1800                  # ~200+ years, where evidence exists
+  - fifty-plus-years
+  - transitional
+  - contemporary-traditional
+  - recent-innovation
+  - unknown
+
+historical_period:
+  - pre-16th-century
+  - 16th-century
+  - 17th-century
+  - 18th-century
+  - 19th-century
+  - early-20th-century
+  - late-20th-century
+  - 21st-century
+  - unknown
+
+# --- Composition -------------------------------------------------------------
+composition_axis: [radial, horizontal, vertical, central, diagonal, none]
+
+repetition_level: [none, low, moderate, high]
+
+figure_distribution:
+  - even
+  - clustered
+  - centred
+  - peripheral
+  - register-bands
+  - scattered
+  - none
+
+# --- Visual grammar ----------------------------------------------------------
+body_geometry:
+  - triangular                # two triangles joined at the apex
+  - stick
+  - rounded
+  - blocky
+  - elongated
+  - naturalistic-proportioned
+  - not-applicable
+
+shape_language: [angular, curvilinear, mixed, organic, geometric]
+
+# --- Technique ---------------------------------------------------------------
+brush_characteristics:
+  - fine-brush
+  - broad-brush
+  - bamboo-pen                # kalam
+  - twig-or-stick
+  - finger
+  - block-printed
+  - unknown
+
+stroke_characteristics:
+  - uniform
+  - variable-pressure
+  - calligraphic
+  - hesitant
+  - confident-single-pass
+  - unknown
+
+surface_texture: [flat, granular, woven, cracked, smooth, unknown]
+
+layering: [none, single-layer, multiple-layers, glazed, unknown]
+
+# --- Cultural ----------------------------------------------------------------
+social_context:
+  - domestic
+  - communal
+  - temple
+  - court
+  - market
+  - gallery
+  - pedagogical
+  - unknown
+
+source_context:
+  - museum-collection
+  - in-situ-documentation
+  - gallery-or-exhibition
+  - auction-or-market
+  - community-archive
+  - online-repository
+  - unknown
+
+# --- Membership category (Category A-E) --------------------------------------
+#  Orthogonal to tradition_id. Named here so the catalogue, not Python, is the
+#  authority -- the enum in models/enums.py exists for type safety only.
+membership_category:
+  - CORE_TRADITIONAL
+  - CONTEMPORARY_TRADITIONAL
+  - CONTEMPORARY_INNOVATION
+  - TRADITION_INSPIRED_NON_MEMBER
+  - UNKNOWN_INSUFFICIENT_EVIDENCE
+
+# --- Provenance / lineage ----------------------------------------------------
+date_source:
+  - CATALOGUE_DATE
+  - INSCRIPTION
+  - SCHOLARLY_SOURCE
+  - STYLISTIC_INFERENCE
+  - FILE_UPLOAD_DATE
+  - UNKNOWN
+
+provenance_strength: [none, weak, medium, strong]
+
+#  Deliberately not a boolean and deliberately not called "authenticity".
+#  Visual evidence can establish consistency with a tradition; it cannot
+#  authenticate an object. The vocabulary is worded so that no value reads as
+#  proof.
+lineage_assessment:
+  - consistent-with-tradition
+  - partially-consistent
+  - inconsistent
+  - insufficient-evidence
+
+# ============================================================================
+#  Canonical annotation schema additions (Phase B)
+# ============================================================================
+
+# --- A: Scene / depiction ----------------------------------------------------
+setting_environment: [indoor, outdoor, mixed, unclear]
+
+event_occasion:
+  - festival
+  - ritual-ceremony
+  - daily-life
+  - court-event
+  - unclear
+
+# --- B: People / figure sub-attributes ---------------------------------------
+#  `local://` because these are engine-native additions; `pose_action` and
+#  `person_count_bucket` instead reuse Phase 2's vocab://common.figure_activity
+#  and vocab://common.human_figure_count_bucket -- no duplication where a
+#  vocabulary already exists.
+attire:
+  - attire-sari
+  - attire-dhoti
+  - attire-lehenga
+  - attire-jama
+  - headgear-turban
+  - headgear-crown
+  - unclear
+  - none
+
+accessory:
+  - jewellery
+  - tool
+  - weapon
+  - musical-instrument
+  - ritual-object
+  - none
+
+#  Deliberately short and non-specific. A long, precise-sounding vocabulary
+#  invites false confidence; this field is an interpretation of last resort
+#  and should read as one.
+apparent_role:
+  - performer-or-dancer
+  - musician
+  - warrior-or-hunter
+  - farmer-or-labourer
+  - ritual-specialist
+  - ruler-or-noble
+  - artisan
+  - domestic-figure
+  - worshipper
+  - deity-or-iconographic-figure
+  - unclear
+
+#  The most sensitive vocabulary in the schema. "not-determinable" is not a
+#  weaker cousin of the others -- for an abstracted figure (Warli, Saura, Bhil
+#  triangle forms) it is the single most common and most CORRECT answer, never
+#  a shortcoming to be filled in on a second pass.
+gender_presentation:
+  - masculine-presenting
+  - feminine-presenting
+  - ambiguous
+  - not-determinable
+
+age_group:
+  - child
+  - youth
+  - adult
+  - elder
+  - not-determinable
+
+# --- D: Object sub-categorisation ---------------------------------------------
+#  Checked contextually -- only against SemanticEntry.category on
+#  semantic_objects, never on semantic_plants/architecture/animals.
+object_category:
+  - musical-instrument
+  - tool
+  - household
+  - ritual
+  - weapon
+  - architectural-element
+  - other
+
+# --- E: Environment -----------------------------------------------------------
+landscape_type:
+  - hills
+  - forest
+  - riverine
+  - village
+  - agricultural
+  - urban
+  - unclear
+
+density_level: [none, sparse, moderate, dense]
+
+# --- G: Social annotation ------------------------------------------------------
+group_activity:
+  - dancing-collective
+  - procession
+  - farming-collective
+  - ritual-gathering
+  - domestic-scene
+  - market-scene
+  - combat
+  - individual-activity
+  - unclear
+
+interaction_type:
+  - cooperative
+  - festive
+  - ceremonial
+  - combative
+  - hierarchical
+  - none-depicted
+  - unclear
+
+occupation:
+  - farmer
+  - hunter
+  - musician
+  - dancer
+  - warrior
+  - ritual-specialist
+  - ruler-or-noble
+  - artisan
+  - domestic-worker
+  - unclear
+
+context_scope:
+  - domestic
+  - public-communal
+  - ritual-sacred
+  - court-formal
+  - unclear
+
+# --- H: Cultural ---------------------------------------------------------------
+festival_ceremony:
+  - none-depicted
+  - harvest-festival
+  - wedding-ceremony
+  - religious-festival
+  - seasonal-ritual
+  - unclear

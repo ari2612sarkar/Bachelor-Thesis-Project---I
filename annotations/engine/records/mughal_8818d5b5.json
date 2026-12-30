@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.956165+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_8818d5b5",
+    "filename": "mughal_8818d5b5.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_8818d5b5.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_a_possible_Mughal_depiction_of_Guru_Arjan_Dev,_fifth_Sikh_guru,_from_a_painting_of_a_prince_visiting_holy_men,_attributed_to_Manohar,_ca.1610.png",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Detail of a possible Mughal depiction of Guru Arjan Dev, fifth Sikh guru, from a painting of a princ",
+    "width": null,
+    "height": null,
+    "file_size": 3051589,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "56a38699890213517f7b8204a42190f16593798c",
+      "image_id": "mughal_8818d5b5",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Detail_of_a_possible_Mughal_depiction_of_Guru_Arjan_Dev,_fifth_Sikh_guru,_from_a_painting_of_a_prince_visiting_holy_men,_attributed_to_Manohar,_ca.1610.png",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e559232f109892d10c9088ab17d00c0d",
+      "timestamp": "2026-09-12T12:33:21.014471Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e7af0a6b4ee437b1e3369e36af0ccf25061e70db",
+      "image_id": "mughal_8818d5b5",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2e9e26357f2ed99cbd44c2c0dc83a732",
+      "timestamp": "2026-09-12T12:33:21.014471Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cc1e95b895d1a3bbf00e826ec3d57301afb5ebd6",
+      "image_id": "mughal_8818d5b5",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6e883504753783677f028c80dd65e444",
+      "timestamp": "2026-09-12T12:33:21.014471Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8c6e8151172ecd12aed92400dbbec81ab21f3c79",
+      "image_id": "mughal_8818d5b5",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ae4249bf3fbe9d705b9a4c1840f06bbc",
+      "timestamp": "2026-09-12T12:33:21.014471Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1c5db8a5986b70ef8c48c9b1f9f78d7379c64f30",
+      "image_id": "mughal_8818d5b5",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Detail_of_a_possible_Mughal_depiction_of_Guru_Arjan_Dev,_fifth_Sikh_guru,_from_a_painting_of_a_prince_visiting_holy_men,_attributed_to_Manohar,_ca.1610.png",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:63637f5237be793db036db8cb29b11c4",
+      "timestamp": "2026-09-12T12:33:21.014471Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1c5db8a5986b70ef8c48c9b1f9f78d7379c64f30"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1c5db8a5986b70ef8c48c9b1f9f78d7379c64f30"
+      ],
+      "weights_used": {
+        "1c5db8a5986b70ef8c48c9b1f9f78d7379c64f30": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "56a38699890213517f7b8204a42190f16593798c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "56a38699890213517f7b8204a42190f16593798c"
+      ],
+      "weights_used": {
+        "56a38699890213517f7b8204a42190f16593798c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e7af0a6b4ee437b1e3369e36af0ccf25061e70db"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e7af0a6b4ee437b1e3369e36af0ccf25061e70db"
+      ],
+      "weights_used": {
+        "e7af0a6b4ee437b1e3369e36af0ccf25061e70db": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8c6e8151172ecd12aed92400dbbec81ab21f3c79"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8c6e8151172ecd12aed92400dbbec81ab21f3c79"
+      ],
+      "weights_used": {
+        "8c6e8151172ecd12aed92400dbbec81ab21f3c79": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cc1e95b895d1a3bbf00e826ec3d57301afb5ebd6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cc1e95b895d1a3bbf00e826ec3d57301afb5ebd6"
+      ],
+      "weights_used": {
+        "cc1e95b895d1a3bbf00e826ec3d57301afb5ebd6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.356266Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

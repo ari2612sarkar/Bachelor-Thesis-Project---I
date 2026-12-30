@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.179461+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_8c374038",
+    "filename": "mughal_8c374038.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_8c374038.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_Babur%27s_dynastic_seal,_from_a_Mughal_land_grant_dating_from_August_1527.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Detail of Babur's dynastic seal, from a Mughal land grant dating from August 1527",
+    "width": null,
+    "height": null,
+    "file_size": 126261,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "0a1e8267c3963dff5a3ece520bf21b60b4171360",
+      "image_id": "mughal_8c374038",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Detail_of_Babur%27s_dynastic_seal,_from_a_Mughal_land_grant_dating_from_August_1527.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a410f2c09e7eb92b41aaa66a9c869bd6",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2ec8e18acd90b82f96784d4443b5c89a93673565",
+      "image_id": "mughal_8c374038",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e05dbded99d62983a397586952ee7b19",
+      "timestamp": "2026-09-12T12:33:21.144580Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a91a41effdac9f752d8e2520ce10ef9a6f9d4fff",
+      "image_id": "mughal_8c374038",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:492bf5e42d140bdb06561f39955c308b",
+      "timestamp": "2026-09-12T12:33:21.144580Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ff205088503bc58482e0ffc0294142f470ca6a9c",
+      "image_id": "mughal_8c374038",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b7870cfbef6ebe3babb706598438a8b",
+      "timestamp": "2026-09-12T12:33:21.144580Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8c6338b1c129a8fba05c5e46a840df371890d759",
+      "image_id": "mughal_8c374038",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Detail_of_Babur%27s_dynastic_seal,_from_a_Mughal_land_grant_dating_from_August_1527.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3cffd975daf43e20d64f09886e5fffae",
+      "timestamp": "2026-09-12T12:33:21.143563Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8c6338b1c129a8fba05c5e46a840df371890d759"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8c6338b1c129a8fba05c5e46a840df371890d759"
+      ],
+      "weights_used": {
+        "8c6338b1c129a8fba05c5e46a840df371890d759": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.412164Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0a1e8267c3963dff5a3ece520bf21b60b4171360"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0a1e8267c3963dff5a3ece520bf21b60b4171360"
+      ],
+      "weights_used": {
+        "0a1e8267c3963dff5a3ece520bf21b60b4171360": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.412164Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2ec8e18acd90b82f96784d4443b5c89a93673565"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2ec8e18acd90b82f96784d4443b5c89a93673565"
+      ],
+      "weights_used": {
+        "2ec8e18acd90b82f96784d4443b5c89a93673565": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.412164Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ff205088503bc58482e0ffc0294142f470ca6a9c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ff205088503bc58482e0ffc0294142f470ca6a9c"
+      ],
+      "weights_used": {
+        "ff205088503bc58482e0ffc0294142f470ca6a9c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.412164Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a91a41effdac9f752d8e2520ce10ef9a6f9d4fff"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a91a41effdac9f752d8e2520ce10ef9a6f9d4fff"
+      ],
+      "weights_used": {
+        "a91a41effdac9f752d8e2520ce10ef9a6f9d4fff": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.412164Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.535724+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "warli_0019",
+    "filename": "warli_0019.jpg",
+    "local_path": "dataset/warli/modern/warli_0019.jpg",
+    "tradition_id": "warli",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Warli_Art_form_-_Bull_Cart.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Warli Art form - Bull Cart",
+    "width": 4096,
+    "height": 3072,
+    "file_size": 2638489,
+    "format": "JPEG",
+    "sha256": "09ba4bf10238045017ca2ab2ef7aa0edd8e0a3762e164098278e23f840adbba0",
+    "phash": "8a6ad50433f93dc6",
+    "ahash": "fe7f00000018ffff",
+    "dhash": "b0e411594df0a0d0",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8acb13782d5bcbef426487672b17569072bba46a",
+      "image_id": "warli_0019",
+      "field": "claimed_tradition",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Warli_Art_form_-_Bull_Cart.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:79b1f87c4feefe718eddf1acbe9bffdd",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "eb6b2ec6ed92cc1abaea7fa86d01be51766c11cf",
+      "image_id": "warli_0019",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:266893d0c7696e3988eefb8514932db9",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a9f60932a6e56b2239f02ff6e046842b6d1ffd47",
+      "image_id": "warli_0019",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Warli_Art_form_-_Bull_Cart.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6583c8ed67d91d5ce95531ccad3c77ee",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f2e35cf4c6e9eaec1bfe68ee24de9adedcfca9b6",
+      "image_id": "warli_0019",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1d214d85f5da1cbe87cf755d1642f987",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "26328a170e4d7cdf56e98080c0736093ce04a099",
+      "image_id": "warli_0019",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ecb964d68839a2ea9b1ee2cbd3360ac8",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "69aa7bc8acfc5450e747570881b137db5346db13",
+      "image_id": "warli_0019",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2025); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:df408f71180b60b414de3e15e9f10c52",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    },
+    {
+      "claim_id": "21dea06736ad63bfa37ff591923624c3a4ce3eab",
+      "image_id": "warli_0019",
+      "field": "tradition_id",
+      "value": "warli",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Warli_Art_form_-_Bull_Cart.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:61a6aae68d1459c39b20b851495f2320",
+      "timestamp": "2026-09-12T12:33:20.046935Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "21dea06736ad63bfa37ff591923624c3a4ce3eab"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "21dea06736ad63bfa37ff591923624c3a4ce3eab"
+      ],
+      "weights_used": {
+        "21dea06736ad63bfa37ff591923624c3a4ce3eab": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "warli",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8acb13782d5bcbef426487672b17569072bba46a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8acb13782d5bcbef426487672b17569072bba46a"
+      ],
+      "weights_used": {
+        "8acb13782d5bcbef426487672b17569072bba46a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eb6b2ec6ed92cc1abaea7fa86d01be51766c11cf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eb6b2ec6ed92cc1abaea7fa86d01be51766c11cf"
+      ],
+      "weights_used": {
+        "eb6b2ec6ed92cc1abaea7fa86d01be51766c11cf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "69aa7bc8acfc5450e747570881b137db5346db13"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "69aa7bc8acfc5450e747570881b137db5346db13"
+      ],
+      "weights_used": {
+        "69aa7bc8acfc5450e747570881b137db5346db13": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "26328a170e4d7cdf56e98080c0736093ce04a099"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "26328a170e4d7cdf56e98080c0736093ce04a099"
+      ],
+      "weights_used": {
+        "26328a170e4d7cdf56e98080c0736093ce04a099": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a9f60932a6e56b2239f02ff6e046842b6d1ffd47"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a9f60932a6e56b2239f02ff6e046842b6d1ffd47"
+      ],
+      "weights_used": {
+        "a9f60932a6e56b2239f02ff6e046842b6d1ffd47": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f2e35cf4c6e9eaec1bfe68ee24de9adedcfca9b6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f2e35cf4c6e9eaec1bfe68ee24de9adedcfca9b6"
+      ],
+      "weights_used": {
+        "f2e35cf4c6e9eaec1bfe68ee24de9adedcfca9b6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.219979Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

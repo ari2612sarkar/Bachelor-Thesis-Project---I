@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.951145+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_91ab2146",
+    "filename": "mughal_91ab2146.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_91ab2146.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angel_on_a_Composite_Animal,_Mughal_Painting_circa_16th_century,_Chandigarh_Museum.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Angel on a Composite Animal, Mughal Painting circa 16th century, Chandigarh Museum",
+    "width": null,
+    "height": null,
+    "file_size": 84332,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "245a4f948bb73348bd34694c049d0960dd2df83c",
+      "image_id": "mughal_91ab2146",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Angel_on_a_Composite_Animal,_Mughal_Painting_circa_16th_century,_Chandigarh_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:04429f187ac04bb6059a9039ac713c8a",
+      "timestamp": "2026-09-12T12:33:21.010342Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0d49f1779440d3a146da07636b693cc3ac68ab40",
+      "image_id": "mughal_91ab2146",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5cb901c789e538d5c6ddff038fb81488",
+      "timestamp": "2026-09-12T12:33:21.010342Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f72a6f8b0810c2ba63e163d7f8f5ea200c5ebeb4",
+      "image_id": "mughal_91ab2146",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ae5164649eecd7decf1fd73a2c0ec674",
+      "timestamp": "2026-09-12T12:33:21.010342Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5eae7c83e9a619043eb62126d60722ff58354c2f",
+      "image_id": "mughal_91ab2146",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1c685287591d5b248c2412d902935f19",
+      "timestamp": "2026-09-12T12:33:21.010342Z",
+      "notes": null
+    },
+    {
+      "claim_id": "82310187414d8fc866e5f1608a29c82f1658b666",
+      "image_id": "mughal_91ab2146",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Angel_on_a_Composite_Animal,_Mughal_Painting_circa_16th_century,_Chandigarh_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:56f17d52d5517a711ffbdf85ce3b266d",
+      "timestamp": "2026-09-12T12:33:21.010342Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "82310187414d8fc866e5f1608a29c82f1658b666"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "82310187414d8fc866e5f1608a29c82f1658b666"
+      ],
+      "weights_used": {
+        "82310187414d8fc866e5f1608a29c82f1658b666": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "245a4f948bb73348bd34694c049d0960dd2df83c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "245a4f948bb73348bd34694c049d0960dd2df83c"
+      ],
+      "weights_used": {
+        "245a4f948bb73348bd34694c049d0960dd2df83c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0d49f1779440d3a146da07636b693cc3ac68ab40"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0d49f1779440d3a146da07636b693cc3ac68ab40"
+      ],
+      "weights_used": {
+        "0d49f1779440d3a146da07636b693cc3ac68ab40": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5eae7c83e9a619043eb62126d60722ff58354c2f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5eae7c83e9a619043eb62126d60722ff58354c2f"
+      ],
+      "weights_used": {
+        "5eae7c83e9a619043eb62126d60722ff58354c2f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.354264Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f72a6f8b0810c2ba63e163d7f8f5ea200c5ebeb4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f72a6f8b0810c2ba63e163d7f8f5ea200c5ebeb4"
+      ],
+      "weights_used": {
+        "f72a6f8b0810c2ba63e163d7f8f5ea200c5ebeb4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.355263Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

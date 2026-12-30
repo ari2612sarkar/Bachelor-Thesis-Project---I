@@ -1,0 +1,473 @@
+# ============================================================================
+#  Per-style canon, motif vocabulary and rubric anchors
+# ============================================================================
+#  Design rule R1: the model is NEVER asked which style an image is — Phase 1
+#  already established that. The style's block below is *injected* into the
+#  prompt so the model observes against a known canon instead of guessing.
+#
+#  This was not a theoretical concern. During planning, qwen/qwen3.6-27b was
+#  shown dataset/warli/modern/warli_0001.jpg with no style context. Its visual
+#  observations were accurate ("white figures on deep red", "triangular bodies",
+#  "figures holding hands, dancing") but it identified the style as an East
+#  African Kanga textile. Observation is reliable; identification is not.
+#
+#  Per style:
+#    canon        - prose shown to the model
+#    diagnostic   - what separates it from its most confusable neighbour;
+#                   this is what stops Warli/Saura and Gond/Bhil collapsing
+#    expected     - typical vocabulary values, used to anchor rubric scoring
+#                   and to drive the palette-contradiction review trigger
+#    motifs       - closed motif vocabulary for `motif_tags[]`
+#    deities      - shortlist keys into deities.yaml (R3: confirm/reject, not
+#                   open-ended recall)
+# ============================================================================
+
+warli:
+  display_name: Warli
+  tradition: folk
+  canon: >
+    Ritual wall painting of the Warli tribe of Maharashtra. Figures are built
+    from two triangles meeting at their apexes (torso and hips) with a plain
+    circle for the head and no facial features whatsoever. Painted in white
+    rice-paste on a ground of cow-dung-and-mud ochre, red or brown. Composition
+    is a dense, non-perspectival narrative field covering the whole surface.
+    The tarpa dance — a long spiral or concentric chain of linked dancers around
+    a musician — is the signature motif. The ritual chauk (square) enclosing the
+    mother-goddess Palaghata appears in wedding paintings.
+  diagnostic: >
+    Confusable with Saura. Warli figures are TWO TRIANGLES joined at a point
+    with a detached circular head; Saura figures are elongated stick-and-rectangle
+    bodies with a filled torso. Warli composition sprawls outward freely; Saura
+    is drawn as a bordered rectangular "ikon" filled from the frame inward.
+  expected:
+    support_medium: [wall-mud, paper, cloth]
+    pigment_type: [natural-earth, synthetic-poster]
+    line_style: [thin-uniform]
+    fill_technique: [unfilled-outline, flat-fill]
+    palette_family: [white-on-earth]
+    composition: [dense-narrative, radial-mandala]
+    figure_stylisation: [geometric-abstract]
+    perspective: [flat-2d]
+    background_treatment: [narrative-dense]
+  motifs:
+    - tarpa-dance-spiral
+    - triangle-figure
+    - chauk-square
+    - palaghata-goddess
+    - hut-dwelling
+    - tree-of-life
+    - cattle
+    - hunting-scene
+    - farming-scene
+    - wedding-procession
+    - birds
+    - fish
+    - sun-moon
+    - ladder
+    - bullock-cart
+  deities: [palaghata, waghoba]
+
+saura:
+  display_name: Saura
+  tradition: folk
+  canon: >
+    Ritual wall "ikons" (idital) of the Saura/Sora people of Odisha, painted for
+    propitiation. White on a red-ochre ground. The painting is enclosed by a
+    rectangular border and is composed from the border inward. Figures are
+    elongated, stick-like, often with arms akimbo and a filled or hatched torso,
+    packed in rows. Horses, elephants, the sun and moon, and a central tree or
+    ladder recur.
+  diagnostic: >
+    Confusable with Warli — see the Warli entry. The rectangular enclosing frame
+    and the inward fill order are the decisive Saura cues.
+  expected:
+    support_medium: [wall-mud, paper, cloth]
+    pigment_type: [natural-earth]
+    line_style: [thin-uniform]
+    fill_technique: [unfilled-outline, hatching]
+    palette_family: [white-on-earth]
+    composition: [dense-narrative, border-dominant]
+    figure_stylisation: [geometric-abstract]
+    perspective: [flat-2d]
+  motifs:
+    - idital-icon
+    - stick-figure-row
+    - enclosing-border
+    - horse
+    - elephant
+    - tree-of-life
+    - ladder
+    - sun-moon
+    - human-procession
+    - bird
+  deities: [idital]
+
+madhubani:
+  display_name: Madhubani (Mithila)
+  tradition: folk
+  canon: >
+    Mithila-region painting of Bihar, traditionally by women on the walls of the
+    kohbar (wedding chamber) and later on handmade paper. Its signature is the
+    double outline — two parallel contour lines with the gap between them filled
+    by hatching (katchni) or solid colour (bharni). Empty space is not tolerated:
+    every gap is packed with fish, birds, lotuses, bamboo, and geometric filler.
+    Bright natural pigments; sun and moon frequently flank the composition.
+  diagnostic: >
+    The double outline plus horror vacui infill are decisive. Sub-schools:
+    bharni (colour-filled), katchni (fine line hatching, near-monochrome),
+    tantrik, godna (tattoo-derived), gobar (dung-ground).
+  expected:
+    support_medium: [paper, cloth, wall-mud]
+    pigment_type: [natural-earth, synthetic-poster]
+    line_style: [double-outline, fine-detail-fill]
+    fill_technique: [hatching, flat-fill, cross-hatch]
+    palette_family: [polychrome-bright, monochrome-ink]
+    composition: [dense-narrative, border-dominant]
+    figure_stylisation: [stylised-flat]
+    background_treatment: [narrative-dense]
+    detail_density: [dense, hyper-dense]
+  motifs:
+    - double-outline-figure
+    - kohbar-lotus
+    - fish
+    - parrot
+    - peacock
+    - bamboo-grove
+    - lotus-pond
+    - sun-moon
+    - serpent-naga
+    - elephant
+    - tortoise
+    - geometric-filler
+    - border-band
+    - tree-of-life
+  deities: [rama, sita, krishna, radha, durga, kali, ganesha, shiva, parvati, vishnu, lakshmi, saraswati, hanuman]
+
+gond:
+  display_name: Gond
+  tradition: folk
+  canon: >
+    Painting of the Gond people of Madhya Pradesh, brought to paper and canvas
+    largely through Jangarh Singh Shyam. Forms are filled with a signature
+    rhythmic infill of dots, dashes, commas or fine parallel lines (digna
+    patterns) that give the surface a vibrating texture. Subjects are animals,
+    birds and the tree of life, rendered in vivid modern acrylic colour.
+  diagnostic: >
+    Confusable with Bhil. Gond infill is patterned STROKES — dashes, commas,
+    curved lines following the form. Bhil infill is uniform ROUND DOTS in
+    multiple colours, applied as an even field. Gond compositions centre on one
+    or two large creatures; Bhil fields are more scattered.
+  expected:
+    support_medium: [paper, canvas, cloth, wall-mud]
+    pigment_type: [synthetic-poster, natural-earth]
+    line_style: [bold-outline, fine-detail-fill]
+    fill_technique: [line-infill, dotted-stippled]
+    palette_family: [polychrome-bright]
+    composition: [single-figure, dense-narrative]
+    figure_stylisation: [stylised-flat]
+    detail_density: [dense, hyper-dense]
+  motifs:
+    - digna-pattern-infill
+    - tree-of-life
+    - deer
+    - tiger
+    - bird
+    - fish
+    - serpent-naga
+    - cattle
+    - horse
+    - village-scene
+    - sun-moon
+    - mahua-tree
+  deities: [bada-dev]
+
+bhil:
+  display_name: Bhil
+  tradition: folk
+  canon: >
+    Painting of the Bhil people of Madhya Pradesh and Rajasthan. Surfaces are
+    covered with dense fields of uniform multicoloured dots, applied over
+    simple flat forms. The ritual Pithora tradition — votive horse paintings
+    made on house walls to fulfil a vow — is its best-known form.
+  diagnostic: >
+    Confusable with Gond — see the Gond entry. Uniform round dots in many
+    colours, not directional strokes, mark Bhil work. Ritual horses in rows
+    indicate Pithora.
+  expected:
+    support_medium: [wall-mud, paper, canvas]
+    pigment_type: [natural-earth, synthetic-poster]
+    line_style: [bold-outline]
+    fill_technique: [dotted-stippled]
+    palette_family: [polychrome-bright]
+    composition: [dense-narrative]
+    figure_stylisation: [geometric-abstract, stylised-flat]
+  motifs:
+    - multicolour-dot-field
+    - pithora-horse
+    - rider
+    - tree-of-life
+    - cattle
+    - village-scene
+    - sun-moon
+    - human-figure-row
+    - bird
+  deities: [pithora-baba, bada-dev]
+
+pattachitra:
+  display_name: Pattachitra
+  tradition: folk
+  canon: >
+    Cloth-scroll (patta) painting of Odisha and Bengal, made by chitrakara
+    families with natural pigments on a tamarind-primed cloth. A decorated
+    floral border is structurally essential and frames every composition. Figures
+    have sharply elongated eyes and are drawn with a firm black contour over
+    flat colour, with red, white, yellow and black dominant. The Jagannath,
+    Balabhadra and Subhadra triad and Krishna narratives are the core subjects.
+  diagnostic: >
+    The mandatory ornamental border plus the elongated eye and black contour on
+    flat colour are decisive. Jagannath's stump arms, huge round eyes and black
+    face are unmistakable when present.
+  expected:
+    support_medium: [cloth, palm-leaf, paper]
+    pigment_type: [natural-earth, vegetable-dye]
+    line_style: [bold-outline, fine-detail-fill]
+    fill_technique: [flat-fill]
+    palette_family: [red-yellow-ochre, polychrome-bright]
+    composition: [central-icon, register-bands, border-dominant]
+    figure_stylisation: [stylised-flat]
+    border_style: [floral, multi-band]
+  motifs:
+    - floral-border
+    - jagannath-triad
+    - elongated-eye-figure
+    - krishna-leela
+    - dashavatara
+    - lotus
+    - elephant
+    - tree
+    - temple-structure
+    - gopi-figures
+    - conch-chakra
+  deities: [jagannath, balabhadra, subhadra, krishna, radha, vishnu, rama, sita, hanuman, durga, ganesha]
+
+kalamkari:
+  display_name: Kalamkari
+  tradition: folk
+  canon: >
+    Pen (kalam) work on cotton with vegetable dyes, from Andhra Pradesh and
+    Telangana. Two schools: Srikalahasti, freehand-drawn temple narrative cloths
+    with dense text-like registers; and Machilipatnam, block-printed with Persian
+    floral and arabesque motifs. Characteristic palette is indigo blue, madder
+    red, mustard yellow and black on an off-white ground. The tree of life is
+    the emblematic Machilipatnam design.
+  diagnostic: >
+    The vegetable-dye palette (indigo / madder / mustard on cream) and the fine
+    pen line on woven cloth are decisive. Repeating, perfectly regular motifs
+    indicate block printing (Machilipatnam); irregular hand-drawn narrative
+    registers indicate Srikalahasti.
+  expected:
+    support_medium: [cloth]
+    pigment_type: [vegetable-dye]
+    line_style: [fine-detail-fill, thin-uniform]
+    fill_technique: [flat-fill, hatching]
+    palette_family: [red-yellow-ochre, polychrome-bright]
+    composition: [register-bands, dense-narrative, border-dominant]
+    figure_stylisation: [stylised-flat]
+  motifs:
+    - tree-of-life
+    - floral-arabesque
+    - block-print-repeat
+    - narrative-register
+    - temple-scene
+    - peacock
+    - creeper-vine
+    - paisley
+    - deity-panel
+    - border-band
+  deities: [krishna, rama, sita, hanuman, vishnu, shiva, parvati, ganesha, durga]
+
+phad:
+  display_name: Phad
+  tradition: folk
+  canon: >
+    Long horizontal cloth scroll of Rajasthan, painted by the Joshi families of
+    Shahpura and used by bhopa bards as the backdrop for all-night sung
+    performances of a folk deity's epic. The surface is packed edge to edge with
+    figures in strict profile, with no background and no perspective; scale marks
+    importance. Palette is dominated by flat red, orange and yellow. Episodes are
+    arranged non-chronologically around a large central deity figure.
+  diagnostic: >
+    Extreme horizontal format, all-profile figures, saturated red-orange-yellow
+    and a total absence of background are decisive. The epic subject is Pabuji
+    or Devnarayan, not a pan-Hindu deity.
+  expected:
+    support_medium: [cloth]
+    pigment_type: [natural-earth, synthetic-poster]
+    line_style: [bold-outline]
+    fill_technique: [flat-fill]
+    palette_family: [red-yellow-ochre]
+    composition: [register-bands, processional, dense-narrative]
+    figure_stylisation: [stylised-flat]
+    perspective: [flat-2d, hierarchical-scale]
+    ritual_function: [scroll-performance]
+  motifs:
+    - profile-figure
+    - horse
+    - camel
+    - battle-scene
+    - court-scene
+    - narrative-register
+    - central-deity-figure
+    - cattle
+    - architecture-panel
+    - bhopa-performance
+  deities: [pabuji, devnarayan, krishna, rama]
+
+cheriyal:
+  display_name: Cheriyal
+  tradition: folk
+  canon: >
+    Narrative scroll painting of the Nakashi community of Telangana, painted on
+    khadi cloth primed with tamarind paste and chalk. Scrolls are vertical and
+    divided into stacked rectangular panels read top to bottom, each a scene from
+    a Puranic or caste-community epic. A saturated red background is near
+    universal. Figures are frontal, large-eyed and boldly outlined.
+  diagnostic: >
+    The dominant flat red field behind stacked panel registers is the single
+    strongest cue. Vertical panel stacking distinguishes it from the horizontal
+    Phad scroll.
+  expected:
+    support_medium: [cloth]
+    pigment_type: [natural-earth]
+    line_style: [bold-outline]
+    fill_technique: [flat-fill]
+    palette_family: [red-yellow-ochre]
+    composition: [register-bands, processional]
+    figure_stylisation: [stylised-flat]
+    ritual_function: [scroll-performance]
+  motifs:
+    - red-ground-panel
+    - stacked-register
+    - frontal-figure
+    - village-craft-scene
+    - procession
+    - deity-panel
+    - horse
+    - tree
+    - architecture-panel
+  deities: [shiva, parvati, vishnu, krishna, rama, hanuman, durga, ganesha]
+
+kalighat:
+  display_name: Kalighat
+  tradition: folk
+  canon: >
+    Nineteenth-century Kolkata bazaar painting sold to pilgrims at the Kalighat
+    temple. Watercolour on cheap mill paper, executed at speed with a few bold,
+    sweeping, calligraphic brush contours. Uniquely among these traditions it
+    models volume with a graded wash, giving limbs a rounded, sculptural look.
+    One or two large figures occupy a plain, empty background. Alongside deities
+    it produced sharp social satire of the Westernised Calcutta babu.
+  diagnostic: >
+    Sweeping bold contour, shaded/graded modelling of limbs, and an EMPTY plain
+    background around one or two figures. The empty background is decisive —
+    every other folk style here fills the field.
+  expected:
+    support_medium: [paper]
+    pigment_type: [ink, natural-earth]
+    line_style: [bold-outline, brush-calligraphic]
+    fill_technique: [wash-gradient, flat-fill]
+    palette_family: [polychrome-bright, pastel]
+    composition: [single-figure]
+    background_treatment: [flat-plain, negative-space]
+    figure_stylisation: [stylised-flat, caricature]
+    detail_density: [sparse, moderate]
+  motifs:
+    - sweeping-contour-figure
+    - shaded-limb-modelling
+    - plain-background
+    - babu-satire
+    - courtesan-figure
+    - cat-with-prawn
+    - deity-portrait
+    - musical-instrument
+    - fish
+  deities: [kali, durga, krishna, radha, shiva, parvati, ganesha, lakshmi, saraswati, hanuman, rama, sita, annapurna]
+
+pichwai:
+  display_name: Pichwai
+  tradition: folk
+  canon: >
+    Large devotional cloth hangings made at Nathdwara in Rajasthan to hang
+    behind the Srinathji idol, changed with the festival and the season.
+    Srinathji — Krishna as the lifter of Mount Govardhan, shown frontally with
+    the left arm raised — is the fixed centre. Around him are lotus ponds, ranks
+    of cows, gopis, and festival iconography (Annakut food mountains, the Sharad
+    Purnima moon). Rich, deep colour with extensive gold work.
+  diagnostic: >
+    The frontal central Srinathji with one raised arm, surrounded by symmetrical
+    ranks of cows and lotuses, with gold detailing, is decisive.
+  expected:
+    support_medium: [cloth]
+    pigment_type: [gouache-opaque, natural-earth]
+    line_style: [fine-detail-fill, bold-outline]
+    fill_technique: [flat-fill]
+    palette_family: [gold-jewel, polychrome-bright]
+    composition: [central-icon, border-dominant]
+    symmetry: [bilateral]
+    figure_stylisation: [stylised-flat]
+    ritual_function: [temple-hanging]
+  motifs:
+    - srinathji-raised-arm
+    - lotus-pond
+    - cow-ranks
+    - gopi-figures
+    - govardhan-hill
+    - annakut-festival
+    - sharad-purnima-moon
+    - peacock
+    - plantain-tree
+    - gold-detailing
+    - border-band
+  deities: [srinathji, krishna, radha, yashoda, balarama]
+
+mughal:
+  display_name: Mughal
+  tradition: court
+  canon: >
+    Imperial and sub-imperial atelier painting of the Mughal court, in opaque
+    watercolour and gold on paper, usually as an album (muraqqa) folio or a
+    manuscript illustration. Execution is minutely fine and comparatively
+    naturalistic — modelled faces, observed animals and plants, receding
+    landscape — while retaining hierarchical scale for the emperor. Rulers appear
+    in strict profile, often haloed. Folios carry decorated or illuminated
+    margins and frequently a panel of nastaliq calligraphy.
+  diagnostic: >
+    Naturalistic modelling, fine stippled brushwork, gold, a ruled multi-band
+    margin around the picture, and Persian-script calligraphy separate court
+    work from every folk style in this dataset.
+  expected:
+    support_medium: [paper]
+    pigment_type: [gouache-opaque]
+    line_style: [fine-detail-fill]
+    fill_technique: [flat-fill, wash-gradient, hatching]
+    palette_family: [gold-jewel, polychrome-bright]
+    composition: [single-figure, dense-narrative, border-dominant]
+    figure_stylisation: [naturalistic-modelled]
+    perspective: [hierarchical-scale, atmospheric, layered-registers]
+    ritual_function: [manuscript-folio]
+  motifs:
+    - illuminated-margin
+    - nastaliq-calligraphy
+    - durbar-scene
+    - profile-portrait
+    - nimbus-halo
+    - hunt-shikar
+    - equestrian-figure
+    - battle-scene
+    - garden-charbagh
+    - floral-arabesque
+    - gold-detailing
+    - elephant
+    - falcon
+    - architecture-pavilion
+  deities: [krishna, rama, vishnu, shiva, ganesha, durga]

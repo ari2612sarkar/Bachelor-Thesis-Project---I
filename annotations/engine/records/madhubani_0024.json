@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.582513+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "madhubani_0024",
+    "filename": "madhubani_0024.jpg",
+    "local_path": "dataset/madhubani/historical/madhubani_0024.jpg",
+    "tradition_id": "madhubani",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jharkhand_village_walls_depicting_tribal_life_by_madhubani_morals.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Jharkhand village walls depicting tribal life by madhubani morals",
+    "width": 1170,
+    "height": 640,
+    "file_size": 159185,
+    "format": "JPEG",
+    "sha256": "8249cd3f6964c0cae467016a3a96d00110adcb37cf9922925b67affb6a55ba3e",
+    "phash": "e4e39c7651ac62d8",
+    "ahash": "b6ffffe1c0c0131a",
+    "dhash": "644ccbcb8aadb7b6",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "059e30cbd479c88cd5527815a17cdb09cba4b27e",
+      "image_id": "madhubani_0024",
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Jharkhand_village_walls_depicting_tribal_life_by_madhubani_morals.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:77cf04349bb05803df0a0a7905e1ba81",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a6a2980ca61bf2d78a3c40365694805ef9710309",
+      "image_id": "madhubani_0024",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fe0b6ffef4f672140f6eb563b1c64714",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "41f8ebfe8cbac98cedc285bbc0ab337de820020e",
+      "image_id": "madhubani_0024",
+      "field": "geographic_context",
+      "value": "Mithila",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Jharkhand_village_walls_depicting_tribal_life_by_madhubani_morals.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:de0f65babe19f96c2c6e76aaa5c8820c",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8139ec6aba0d4e2b27e3e2571f6065bf308249e8",
+      "image_id": "madhubani_0024",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a3066578231974e96f6c5d726935f6f8",
+      "timestamp": "2026-09-12T12:33:20.055510Z",
+      "notes": null
+    },
+    {
+      "claim_id": "836d78f352e1f3e039ba1c22cb4aa31f074e3e9b",
+      "image_id": "madhubani_0024",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:20579bc208c5c8560429aa9d97bee562",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a76fa84eb43792f563a92796eac560d48f53c74d",
+      "image_id": "madhubani_0024",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1934); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3b7edd94259dc42c2677cbbc9fb61a3d",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    },
+    {
+      "claim_id": "adbc8959f53daaacfbee89db2b8ebe0cbf5633bb",
+      "image_id": "madhubani_0024",
+      "field": "tradition_id",
+      "value": "madhubani",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Jharkhand_village_walls_depicting_tribal_life_by_madhubani_morals.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1c9faf9ed128ad91d156dd458578324a",
+      "timestamp": "2026-09-12T12:33:20.053989Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "adbc8959f53daaacfbee89db2b8ebe0cbf5633bb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "adbc8959f53daaacfbee89db2b8ebe0cbf5633bb"
+      ],
+      "weights_used": {
+        "adbc8959f53daaacfbee89db2b8ebe0cbf5633bb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.235475Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "madhubani",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "059e30cbd479c88cd5527815a17cdb09cba4b27e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "059e30cbd479c88cd5527815a17cdb09cba4b27e"
+      ],
+      "weights_used": {
+        "059e30cbd479c88cd5527815a17cdb09cba4b27e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.235475Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a6a2980ca61bf2d78a3c40365694805ef9710309"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a6a2980ca61bf2d78a3c40365694805ef9710309"
+      ],
+      "weights_used": {
+        "a6a2980ca61bf2d78a3c40365694805ef9710309": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.235475Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a76fa84eb43792f563a92796eac560d48f53c74d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a76fa84eb43792f563a92796eac560d48f53c74d"
+      ],
+      "weights_used": {
+        "a76fa84eb43792f563a92796eac560d48f53c74d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.235475Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "836d78f352e1f3e039ba1c22cb4aa31f074e3e9b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "836d78f352e1f3e039ba1c22cb4aa31f074e3e9b"
+      ],
+      "weights_used": {
+        "836d78f352e1f3e039ba1c22cb4aa31f074e3e9b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Mithila",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "41f8ebfe8cbac98cedc285bbc0ab337de820020e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "41f8ebfe8cbac98cedc285bbc0ab337de820020e"
+      ],
+      "weights_used": {
+        "41f8ebfe8cbac98cedc285bbc0ab337de820020e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8139ec6aba0d4e2b27e3e2571f6065bf308249e8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8139ec6aba0d4e2b27e3e2571f6065bf308249e8"
+      ],
+      "weights_used": {
+        "8139ec6aba0d4e2b27e3e2571f6065bf308249e8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.236498Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

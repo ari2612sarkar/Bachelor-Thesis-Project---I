@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.995811+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_05c69845",
+    "filename": "mughal_05c69845.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_05c69845.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periodo_mogul,_folio_della_traduzione_persiana_del_de_materia_medica_di_dioscoride,_sulle_caratteristiche_degli_alberi,_india_xviii_secolo.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Periodo mogul, folio della traduzione persiana del de materia medica di dioscoride, sulle caratteris",
+    "width": null,
+    "height": null,
+    "file_size": 10577725,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "89916a4ea4d0af1a6bb093d6753481800de7bdf1",
+      "image_id": "mughal_05c69845",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Periodo_mogul,_folio_della_traduzione_persiana_del_de_materia_medica_di_dioscoride,_sulle_caratteristiche_degli_alberi,_india_xviii_secolo.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c068eddb974db43267d90f3a99943cb7",
+      "timestamp": "2026-09-12T12:33:21.032025Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9df8f86d5cfc14b64a79f0f634dbb7ac9651405c",
+      "image_id": "mughal_05c69845",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fc958e4c4f3d5fce95c7f5bab1e2cd5f",
+      "timestamp": "2026-09-12T12:33:21.032025Z",
+      "notes": null
+    },
+    {
+      "claim_id": "76365ef6d3b8409b79e2f5d6247918bc03038427",
+      "image_id": "mughal_05c69845",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:014bee279529be26989ab28891c0879d",
+      "timestamp": "2026-09-12T12:33:21.032025Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4e883e17db4fd20611f5ddb4d1ba22977807f4c5",
+      "image_id": "mughal_05c69845",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b151cfd74d89068d3e19ae49f57c6266",
+      "timestamp": "2026-09-12T12:33:21.032025Z",
+      "notes": null
+    },
+    {
+      "claim_id": "79db3a477071fc12ae87ba652c903cfd78737657",
+      "image_id": "mughal_05c69845",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Periodo_mogul,_folio_della_traduzione_persiana_del_de_materia_medica_di_dioscoride,_sulle_caratteristiche_degli_alberi,_india_xviii_secolo.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f5149e066694ab149d1ca4092ce52139",
+      "timestamp": "2026-09-12T12:33:21.032025Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "79db3a477071fc12ae87ba652c903cfd78737657"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "79db3a477071fc12ae87ba652c903cfd78737657"
+      ],
+      "weights_used": {
+        "79db3a477071fc12ae87ba652c903cfd78737657": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "89916a4ea4d0af1a6bb093d6753481800de7bdf1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "89916a4ea4d0af1a6bb093d6753481800de7bdf1"
+      ],
+      "weights_used": {
+        "89916a4ea4d0af1a6bb093d6753481800de7bdf1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9df8f86d5cfc14b64a79f0f634dbb7ac9651405c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9df8f86d5cfc14b64a79f0f634dbb7ac9651405c"
+      ],
+      "weights_used": {
+        "9df8f86d5cfc14b64a79f0f634dbb7ac9651405c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4e883e17db4fd20611f5ddb4d1ba22977807f4c5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4e883e17db4fd20611f5ddb4d1ba22977807f4c5"
+      ],
+      "weights_used": {
+        "4e883e17db4fd20611f5ddb4d1ba22977807f4c5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "76365ef6d3b8409b79e2f5d6247918bc03038427"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "76365ef6d3b8409b79e2f5d6247918bc03038427"
+      ],
+      "weights_used": {
+        "76365ef6d3b8409b79e2f5d6247918bc03038427": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

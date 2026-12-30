@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.054276+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_1f76f77f",
+    "filename": "mughal_1f76f77f.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_1f76f77f.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Nawab_and_his_sons_in_a_garden_pavilion_(6125081896).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A Nawab and his sons in a garden pavilion (6125081896)",
+    "width": null,
+    "height": null,
+    "file_size": 322827,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "1fb8738bb1607ed20aa7a990b6b2026b84b9a534",
+      "image_id": "mughal_1f76f77f",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Nawab_and_his_sons_in_a_garden_pavilion_(6125081896).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2d78575e2eef141a548b5f6f0c422f99",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "179712df10949e87cfd0b771e9e5848921f7cfd2",
+      "image_id": "mughal_1f76f77f",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fa7b48b6075cb3a6bc6c05d21e58ec7a",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "463758c31748bac4bb1337720716ce0bf6d1ba59",
+      "image_id": "mughal_1f76f77f",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:76183f12e8ed713f521793756bf8a99f",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8c703be73b2decc441e1cbba47ecc7c8e9b8d217",
+      "image_id": "mughal_1f76f77f",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:535291555fa6145961f97a68ffd57252",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    },
+    {
+      "claim_id": "fb66a43b58b37ecbeee42d2c7bef8cf6aa9bbd62",
+      "image_id": "mughal_1f76f77f",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Nawab_and_his_sons_in_a_garden_pavilion_(6125081896).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:48439cb98ea57864faf4b89492e6286b",
+      "timestamp": "2026-09-12T12:33:21.065292Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "fb66a43b58b37ecbeee42d2c7bef8cf6aa9bbd62"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "fb66a43b58b37ecbeee42d2c7bef8cf6aa9bbd62"
+      ],
+      "weights_used": {
+        "fb66a43b58b37ecbeee42d2c7bef8cf6aa9bbd62": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1fb8738bb1607ed20aa7a990b6b2026b84b9a534"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1fb8738bb1607ed20aa7a990b6b2026b84b9a534"
+      ],
+      "weights_used": {
+        "1fb8738bb1607ed20aa7a990b6b2026b84b9a534": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "179712df10949e87cfd0b771e9e5848921f7cfd2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "179712df10949e87cfd0b771e9e5848921f7cfd2"
+      ],
+      "weights_used": {
+        "179712df10949e87cfd0b771e9e5848921f7cfd2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8c703be73b2decc441e1cbba47ecc7c8e9b8d217"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8c703be73b2decc441e1cbba47ecc7c8e9b8d217"
+      ],
+      "weights_used": {
+        "8c703be73b2decc441e1cbba47ecc7c8e9b8d217": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "463758c31748bac4bb1337720716ce0bf6d1ba59"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "463758c31748bac4bb1337720716ce0bf6d1ba59"
+      ],
+      "weights_used": {
+        "463758c31748bac4bb1337720716ce0bf6d1ba59": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.382087Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

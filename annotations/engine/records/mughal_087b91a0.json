@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.228098+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_087b91a0",
+    "filename": "mughal_087b91a0.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_087b91a0.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_seated_portrait_of_Sayyid_Abdullah_Khan_holding_court_Early_18th_century_The_British_Museum.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A seated portrait of Sayyid Abdullah Khan holding court Early 18th century The British Museum",
+    "width": null,
+    "height": null,
+    "file_size": 438756,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "cc312af3623bb37571f337efbd763cb522ace3f6",
+      "image_id": "mughal_087b91a0",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_seated_portrait_of_Sayyid_Abdullah_Khan_holding_court_Early_18th_century_The_British_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:80e7c079fb4923766d96f47140299039",
+      "timestamp": "2026-09-12T12:33:21.171730Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ddef29edbc4930fa132856e3b581ec41db75e708",
+      "image_id": "mughal_087b91a0",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dcfd7e3729eab3b810acb5d1a70517d0",
+      "timestamp": "2026-09-12T12:33:21.171730Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3f3f2451d4a2f7983ccf40e193a56f604fae31a9",
+      "image_id": "mughal_087b91a0",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8af28a8534161f58e1c31c01f7f8422c",
+      "timestamp": "2026-09-12T12:33:21.171730Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6dc5cfa6d7d8d30c631f3c0c7bbdc7adabbe92ef",
+      "image_id": "mughal_087b91a0",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8e00e3f370845582630ac2de86837b9e",
+      "timestamp": "2026-09-12T12:33:21.171730Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ce2f9111a19bd550d6957899d82692f798c33393",
+      "image_id": "mughal_087b91a0",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_seated_portrait_of_Sayyid_Abdullah_Khan_holding_court_Early_18th_century_The_British_Museum.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7daae07494bd77f865b13b1ccae761df",
+      "timestamp": "2026-09-12T12:33:21.171730Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ce2f9111a19bd550d6957899d82692f798c33393"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ce2f9111a19bd550d6957899d82692f798c33393"
+      ],
+      "weights_used": {
+        "ce2f9111a19bd550d6957899d82692f798c33393": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cc312af3623bb37571f337efbd763cb522ace3f6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cc312af3623bb37571f337efbd763cb522ace3f6"
+      ],
+      "weights_used": {
+        "cc312af3623bb37571f337efbd763cb522ace3f6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ddef29edbc4930fa132856e3b581ec41db75e708"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ddef29edbc4930fa132856e3b581ec41db75e708"
+      ],
+      "weights_used": {
+        "ddef29edbc4930fa132856e3b581ec41db75e708": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6dc5cfa6d7d8d30c631f3c0c7bbdc7adabbe92ef"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6dc5cfa6d7d8d30c631f3c0c7bbdc7adabbe92ef"
+      ],
+      "weights_used": {
+        "6dc5cfa6d7d8d30c631f3c0c7bbdc7adabbe92ef": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3f3f2451d4a2f7983ccf40e193a56f604fae31a9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3f3f2451d4a2f7983ccf40e193a56f604fae31a9"
+      ],
+      "weights_used": {
+        "3f3f2451d4a2f7983ccf40e193a56f604fae31a9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

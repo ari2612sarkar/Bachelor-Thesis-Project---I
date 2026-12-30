@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.226591+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e6ce8886",
+    "filename": "mughal_e6ce8886.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e6ce8886.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_prince_and_his_court_watch_a_dance_(6124601087).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A prince and his court watch a dance (6124601087)",
+    "width": null,
+    "height": null,
+    "file_size": 690735,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "77ce753f1b41f5841a2b58e8ffed7576b650f0b1",
+      "image_id": "mughal_e6ce8886",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_prince_and_his_court_watch_a_dance_(6124601087).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5303540ddeaf3719535f806d7528010f",
+      "timestamp": "2026-09-12T12:33:21.170727Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f4c1af3251767d29beffcd0f9c0e887f3c1a996b",
+      "image_id": "mughal_e6ce8886",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:46f304b003e3c4e0a713725e79c74131",
+      "timestamp": "2026-09-12T12:33:21.170727Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8f1a023ff644c68adca096fe9e1b693999889e95",
+      "image_id": "mughal_e6ce8886",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:49228504b47e3c74e16ffcd7d0b448c8",
+      "timestamp": "2026-09-12T12:33:21.170727Z",
+      "notes": null
+    },
+    {
+      "claim_id": "eb4f96d9daca5479312bbff5eaa98e5ad10be550",
+      "image_id": "mughal_e6ce8886",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f211e9ee02223192b0061b54e5011e8a",
+      "timestamp": "2026-09-12T12:33:21.170727Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dd4abfe0664962b8a6a4deabb893ba5f38d8609d",
+      "image_id": "mughal_e6ce8886",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_prince_and_his_court_watch_a_dance_(6124601087).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c062816e9f1a45e96af336554b53aecb",
+      "timestamp": "2026-09-12T12:33:21.170727Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dd4abfe0664962b8a6a4deabb893ba5f38d8609d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dd4abfe0664962b8a6a4deabb893ba5f38d8609d"
+      ],
+      "weights_used": {
+        "dd4abfe0664962b8a6a4deabb893ba5f38d8609d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "77ce753f1b41f5841a2b58e8ffed7576b650f0b1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "77ce753f1b41f5841a2b58e8ffed7576b650f0b1"
+      ],
+      "weights_used": {
+        "77ce753f1b41f5841a2b58e8ffed7576b650f0b1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f4c1af3251767d29beffcd0f9c0e887f3c1a996b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f4c1af3251767d29beffcd0f9c0e887f3c1a996b"
+      ],
+      "weights_used": {
+        "f4c1af3251767d29beffcd0f9c0e887f3c1a996b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eb4f96d9daca5479312bbff5eaa98e5ad10be550"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eb4f96d9daca5479312bbff5eaa98e5ad10be550"
+      ],
+      "weights_used": {
+        "eb4f96d9daca5479312bbff5eaa98e5ad10be550": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8f1a023ff644c68adca096fe9e1b693999889e95"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8f1a023ff644c68adca096fe9e1b693999889e95"
+      ],
+      "weights_used": {
+        "8f1a023ff644c68adca096fe9e1b693999889e95": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.463109Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

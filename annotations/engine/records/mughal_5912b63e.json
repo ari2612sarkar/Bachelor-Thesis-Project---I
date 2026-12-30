@@ -1,0 +1,383 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.255504+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_5912b63e",
+    "filename": "mughal_5912b63e.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_5912b63e.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Babur_crossing_the_river_Son.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Babur crossing the river Son",
+    "width": null,
+    "height": null,
+    "file_size": 259355,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8883640c64cc9a43fff483ee926b036dc515a94d",
+      "image_id": "mughal_5912b63e",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Babur_crossing_the_river_Son.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5bd82bfa3b1ee75e8b0a8dab59d89ad0",
+      "timestamp": "2026-09-12T12:33:21.182596Z",
+      "notes": null
+    },
+    {
+      "claim_id": "f086315a5ead8d1add4bf8ba1031431481525f5f",
+      "image_id": "mughal_5912b63e",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0723b12b955d205bca8f2a0525c50ea0",
+      "timestamp": "2026-09-12T12:33:21.182596Z",
+      "notes": null
+    },
+    {
+      "claim_id": "67b35a11676679fbf4c0d88139a730cec726212f",
+      "image_id": "mughal_5912b63e",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#955e46",
+          "name": "terracotta",
+          "coverage_pct": 24.98
+        },
+        {
+          "hex": "#9c836c",
+          "name": "grey",
+          "coverage_pct": 24.47
+        },
+        {
+          "hex": "#665041",
+          "name": "brown-earth",
+          "coverage_pct": 21.41
+        },
+        {
+          "hex": "#a99983",
+          "name": "grey",
+          "coverage_pct": 18.06
+        },
+        {
+          "hex": "#c4b59e",
+          "name": "skin-tan",
+          "coverage_pct": 11.08
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:24d1f593546788175ba1d5b498a216f5",
+      "timestamp": "2026-09-12T12:33:22.073072Z",
+      "notes": "ingested from annotations/gold/mughal_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "0f678b497a961b9164f6273a6e25514d3a6a78cc",
+      "image_id": "mughal_5912b63e",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b9fd501807b8a38ad9aff3b4fb80d319",
+      "timestamp": "2026-09-12T12:33:21.182596Z",
+      "notes": null
+    },
+    {
+      "claim_id": "702017824722883fb186ecf0618aa25297b58f5e",
+      "image_id": "mughal_5912b63e",
+      "field": "saturation",
+      "value": 0.3562,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:ed7c987dfc07194a7330bbbd8f484dc2",
+      "timestamp": "2026-09-12T12:33:22.073072Z",
+      "notes": "ingested from annotations/gold/mughal_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "88169990c6d9b69687dd25e3b4af3e4b889f0381",
+      "image_id": "mughal_5912b63e",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:41254664dd3962fff93c309a8cf74e2e",
+      "timestamp": "2026-09-12T12:33:21.182596Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e87c8577161f3209b0f90faf0df39bbcc3ecf1e5",
+      "image_id": "mughal_5912b63e",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Babur_crossing_the_river_Son.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:af2d7877f3def8c68455e2e30bafc142",
+      "timestamp": "2026-09-12T12:33:21.182596Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e87c8577161f3209b0f90faf0df39bbcc3ecf1e5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e87c8577161f3209b0f90faf0df39bbcc3ecf1e5"
+      ],
+      "weights_used": {
+        "e87c8577161f3209b0f90faf0df39bbcc3ecf1e5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8883640c64cc9a43fff483ee926b036dc515a94d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8883640c64cc9a43fff483ee926b036dc515a94d"
+      ],
+      "weights_used": {
+        "8883640c64cc9a43fff483ee926b036dc515a94d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "f086315a5ead8d1add4bf8ba1031431481525f5f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "f086315a5ead8d1add4bf8ba1031431481525f5f"
+      ],
+      "weights_used": {
+        "f086315a5ead8d1add4bf8ba1031431481525f5f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "88169990c6d9b69687dd25e3b4af3e4b889f0381"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "88169990c6d9b69687dd25e3b4af3e4b889f0381"
+      ],
+      "weights_used": {
+        "88169990c6d9b69687dd25e3b4af3e4b889f0381": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0f678b497a961b9164f6273a6e25514d3a6a78cc"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0f678b497a961b9164f6273a6e25514d3a6a78cc"
+      ],
+      "weights_used": {
+        "0f678b497a961b9164f6273a6e25514d3a6a78cc": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#955e46",
+          "name": "terracotta",
+          "coverage_pct": 24.98
+        },
+        {
+          "hex": "#9c836c",
+          "name": "grey",
+          "coverage_pct": 24.47
+        },
+        {
+          "hex": "#665041",
+          "name": "brown-earth",
+          "coverage_pct": 21.41
+        },
+        {
+          "hex": "#a99983",
+          "name": "grey",
+          "coverage_pct": 18.06
+        },
+        {
+          "hex": "#c4b59e",
+          "name": "skin-tan",
+          "coverage_pct": 11.08
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "67b35a11676679fbf4c0d88139a730cec726212f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "67b35a11676679fbf4c0d88139a730cec726212f"
+      ],
+      "weights_used": {
+        "67b35a11676679fbf4c0d88139a730cec726212f": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.3562,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "702017824722883fb186ecf0618aa25297b58f5e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "702017824722883fb186ecf0618aa25297b58f5e"
+      ],
+      "weights_used": {
+        "702017824722883fb186ecf0618aa25297b58f5e": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.468633Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 2,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

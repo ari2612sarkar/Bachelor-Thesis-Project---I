@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.236936+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_ade75b6f",
+    "filename": "mughal_ade75b6f.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_ade75b6f.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Akbar_II_in_darbar_with_the_British_Resident_Charles_Metcalfe.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\nAkbar II in darbar with the British Resident Charles Metcalfe</div>",
+    "width": null,
+    "height": null,
+    "file_size": 714454,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "02b5747be36597ff2f8849f81d1e8ee8de560f9b",
+      "image_id": "mughal_ade75b6f",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Akbar_II_in_darbar_with_the_British_Resident_Charles_Metcalfe.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a2bfc611d8bfb187d7597847ea27bd49",
+      "timestamp": "2026-09-12T12:33:21.175082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0e4acf5daebf44a9f1a03c8d46e3a6514167073c",
+      "image_id": "mughal_ade75b6f",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7e5f4fb1701d10aff9cd8e8bcb018679",
+      "timestamp": "2026-09-12T12:33:21.175082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4647e79875e1cd71742791441e23897bb74b923f",
+      "image_id": "mughal_ade75b6f",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:94d70ba125de3969c690f3c00af78e51",
+      "timestamp": "2026-09-12T12:33:21.176086Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ee9e2864f56d3bfecfa9214ec31a9e1d276977f5",
+      "image_id": "mughal_ade75b6f",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4cc06346170b355c9029f6764d386c00",
+      "timestamp": "2026-09-12T12:33:21.175082Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4305d9da33204b8a76adf2ec68a55670999150d5",
+      "image_id": "mughal_ade75b6f",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Akbar_II_in_darbar_with_the_British_Resident_Charles_Metcalfe.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8a27690682e4f1f9638655edcb7b7467",
+      "timestamp": "2026-09-12T12:33:21.175082Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4305d9da33204b8a76adf2ec68a55670999150d5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4305d9da33204b8a76adf2ec68a55670999150d5"
+      ],
+      "weights_used": {
+        "4305d9da33204b8a76adf2ec68a55670999150d5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.465113Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "02b5747be36597ff2f8849f81d1e8ee8de560f9b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "02b5747be36597ff2f8849f81d1e8ee8de560f9b"
+      ],
+      "weights_used": {
+        "02b5747be36597ff2f8849f81d1e8ee8de560f9b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.465113Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0e4acf5daebf44a9f1a03c8d46e3a6514167073c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0e4acf5daebf44a9f1a03c8d46e3a6514167073c"
+      ],
+      "weights_used": {
+        "0e4acf5daebf44a9f1a03c8d46e3a6514167073c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.465113Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ee9e2864f56d3bfecfa9214ec31a9e1d276977f5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ee9e2864f56d3bfecfa9214ec31a9e1d276977f5"
+      ],
+      "weights_used": {
+        "ee9e2864f56d3bfecfa9214ec31a9e1d276977f5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.465113Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4647e79875e1cd71742791441e23897bb74b923f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4647e79875e1cd71742791441e23897bb74b923f"
+      ],
+      "weights_used": {
+        "4647e79875e1cd71742791441e23897bb74b923f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.465619Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.153790+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_83d01be7",
+    "filename": "mughal_83d01be7.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_83d01be7.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_muslim_prayer_cement_rug_used_by_Mughal_Emperor_Shah_Jehan_in_Shah_Jehan_Mosque.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 3.0",
+    "title": "A muslim prayer cement rug used by Mughal Emperor Shah Jehan in Shah Jehan Mosque",
+    "width": null,
+    "height": null,
+    "file_size": 7966590,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "95e9e281c2c5ff9a4e515e28683daa36153460e1",
+      "image_id": "mughal_83d01be7",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_muslim_prayer_cement_rug_used_by_Mughal_Emperor_Shah_Jehan_in_Shah_Jehan_Mosque.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4794def80c442cd70c484b80ce13177d",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "7795e7ba2d6c0882efbe423eafe7694da08242fb",
+      "image_id": "mughal_83d01be7",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:606ea173d3c1fef63e8cb229defe178a",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a3ee94bb641f9ee191467d1a4b4869d5dda84d0f",
+      "image_id": "mughal_83d01be7",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:350eb16208c2761a7ec3c0982012f745",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "49d8178bc6b498f55ebff5d5569e50b666656e78",
+      "image_id": "mughal_83d01be7",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:665cd70297dd0522f35035d77d9a6a63",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1d42c4b2f60235d965457288db44e01b244c0e34",
+      "image_id": "mughal_83d01be7",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_muslim_prayer_cement_rug_used_by_Mughal_Emperor_Shah_Jehan_in_Shah_Jehan_Mosque.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6004a4b4ae8724a48993806f660958fe",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1d42c4b2f60235d965457288db44e01b244c0e34"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1d42c4b2f60235d965457288db44e01b244c0e34"
+      ],
+      "weights_used": {
+        "1d42c4b2f60235d965457288db44e01b244c0e34": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "95e9e281c2c5ff9a4e515e28683daa36153460e1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "95e9e281c2c5ff9a4e515e28683daa36153460e1"
+      ],
+      "weights_used": {
+        "95e9e281c2c5ff9a4e515e28683daa36153460e1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7795e7ba2d6c0882efbe423eafe7694da08242fb"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7795e7ba2d6c0882efbe423eafe7694da08242fb"
+      ],
+      "weights_used": {
+        "7795e7ba2d6c0882efbe423eafe7694da08242fb": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "49d8178bc6b498f55ebff5d5569e50b666656e78"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "49d8178bc6b498f55ebff5d5569e50b666656e78"
+      ],
+      "weights_used": {
+        "49d8178bc6b498f55ebff5d5569e50b666656e78": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a3ee94bb641f9ee191467d1a4b4869d5dda84d0f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a3ee94bb641f9ee191467d1a4b4869d5dda84d0f"
+      ],
+      "weights_used": {
+        "a3ee94bb641f9ee191467d1a4b4869d5dda84d0f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

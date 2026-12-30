@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.927947+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pichwai_0013",
+    "filename": "pichwai_0013.jpg",
+    "local_path": "dataset/pichwai/pichwai_0013.jpg",
+    "tradition_id": "pichwai",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Playful_Gifts_and_other_Gopi_Scenes,_'pichwai'_from_Golconda,_India,_late_17th_century,_dyed_cotton_with_polychrome_and_gold,_Honolulu_Academy_of_Arts.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "Public domain",
+    "title": "Playful Gifts and other Gopi Scenes, 'pichwai' from Golconda, India, late 17th century, dyed cotton with polychrome and gold, Honolulu Academy of Arts",
+    "width": 2930,
+    "height": 2345,
+    "file_size": 949780,
+    "format": "JPEG",
+    "sha256": "bb6a8b27ad8a26a0dc287484f8e1769fab331aaa173b4e777625d0510d178bd8",
+    "phash": "cf621c2689e13ed9",
+    "ahash": "00006efff700ff18",
+    "dhash": "4d49ccccc5555470",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "157a0b2b61f5ea5ee2470c970dacfa24816f0612",
+      "image_id": "pichwai_0013",
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Playful_Gifts_and_other_Gopi_Scenes,_'pichwai'_from_Golconda,_India,_late_17th_century,_dyed_cotton_with_polychrome_and_gold,_Honolulu_Academy_of_Arts.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:756128fdb5ccbb99e04f9c066346d86a",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "eec30315ba33c5ea5929b68b8c1f295e5839c70d",
+      "image_id": "pichwai_0013",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:650824ce84af74af6a667aee3070835f",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2bc8589ad42d1099be12367c9b60691cce004f5e",
+      "image_id": "pichwai_0013",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#3b3833",
+          "name": "charcoal",
+          "coverage_pct": 27.53
+        },
+        {
+          "hex": "#282826",
+          "name": "charcoal",
+          "coverage_pct": 24.64
+        },
+        {
+          "hex": "#594f44",
+          "name": "brown-earth",
+          "coverage_pct": 21.15
+        },
+        {
+          "hex": "#89755a",
+          "name": "grey",
+          "coverage_pct": 17.03
+        },
+        {
+          "hex": "#cabaa7",
+          "name": "skin-tan",
+          "coverage_pct": 9.65
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9bae6e98ecdc438308de13a57af86f1c",
+      "timestamp": "2026-09-12T12:33:21.940243Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "a3c6c9721352bbc83e1b780ff2f0f982f7e1d0f0",
+      "image_id": "pichwai_0013",
+      "field": "geographic_context",
+      "value": "Western India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Playful_Gifts_and_other_Gopi_Scenes,_'pichwai'_from_Golconda,_India,_late_17th_century,_dyed_cotton_with_polychrome_and_gold,_Honolulu_Academy_of_Arts.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e7d700523bc80da18ef2007b6594345d",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "4640b0786cd0f94fbd103832e2e6d91802ecc1ff",
+      "image_id": "pichwai_0013",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1d47bbbbeaf8459acbca089bdc04c83e",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e815b0d0c437db024e775ebb36ae1f79b3b4cb28",
+      "image_id": "pichwai_0013",
+      "field": "saturation",
+      "value": 0.1788,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c199349ec31c46d7ebc06669cbbbb3eb",
+      "timestamp": "2026-09-12T12:33:21.940243Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "ee65c82513ebbda255329a73157733ffc3f394e9",
+      "image_id": "pichwai_0013",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a2a965c8b22d0085acfeb4859817f3a3",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "78cce36b9c701dfabe613ec59e86816673a6225f",
+      "image_id": "pichwai_0013",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1650); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:660154fc1b3c03a312b8a9bcd3df4fa6",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2038c1eb4d4305aaedcc15368c47ff7aee8ed264",
+      "image_id": "pichwai_0013",
+      "field": "tradition_id",
+      "value": "pichwai",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Playful_Gifts_and_other_Gopi_Scenes,_'pichwai'_from_Golconda,_India,_late_17th_century,_dyed_cotton_with_polychrome_and_gold,_Honolulu_Academy_of_Arts.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:304a61237f9631af28513f1eebd1c008",
+      "timestamp": "2026-09-12T12:33:20.119288Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2038c1eb4d4305aaedcc15368c47ff7aee8ed264"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2038c1eb4d4305aaedcc15368c47ff7aee8ed264"
+      ],
+      "weights_used": {
+        "2038c1eb4d4305aaedcc15368c47ff7aee8ed264": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pichwai",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "157a0b2b61f5ea5ee2470c970dacfa24816f0612"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "157a0b2b61f5ea5ee2470c970dacfa24816f0612"
+      ],
+      "weights_used": {
+        "157a0b2b61f5ea5ee2470c970dacfa24816f0612": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eec30315ba33c5ea5929b68b8c1f295e5839c70d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eec30315ba33c5ea5929b68b8c1f295e5839c70d"
+      ],
+      "weights_used": {
+        "eec30315ba33c5ea5929b68b8c1f295e5839c70d": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "78cce36b9c701dfabe613ec59e86816673a6225f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "78cce36b9c701dfabe613ec59e86816673a6225f"
+      ],
+      "weights_used": {
+        "78cce36b9c701dfabe613ec59e86816673a6225f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ee65c82513ebbda255329a73157733ffc3f394e9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ee65c82513ebbda255329a73157733ffc3f394e9"
+      ],
+      "weights_used": {
+        "ee65c82513ebbda255329a73157733ffc3f394e9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Western India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a3c6c9721352bbc83e1b780ff2f0f982f7e1d0f0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a3c6c9721352bbc83e1b780ff2f0f982f7e1d0f0"
+      ],
+      "weights_used": {
+        "a3c6c9721352bbc83e1b780ff2f0f982f7e1d0f0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "4640b0786cd0f94fbd103832e2e6d91802ecc1ff"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "4640b0786cd0f94fbd103832e2e6d91802ecc1ff"
+      ],
+      "weights_used": {
+        "4640b0786cd0f94fbd103832e2e6d91802ecc1ff": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#3b3833",
+          "name": "charcoal",
+          "coverage_pct": 27.53
+        },
+        {
+          "hex": "#282826",
+          "name": "charcoal",
+          "coverage_pct": 24.64
+        },
+        {
+          "hex": "#594f44",
+          "name": "brown-earth",
+          "coverage_pct": 21.15
+        },
+        {
+          "hex": "#89755a",
+          "name": "grey",
+          "coverage_pct": 17.03
+        },
+        {
+          "hex": "#cabaa7",
+          "name": "skin-tan",
+          "coverage_pct": 9.65
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "2bc8589ad42d1099be12367c9b60691cce004f5e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2bc8589ad42d1099be12367c9b60691cce004f5e"
+      ],
+      "weights_used": {
+        "2bc8589ad42d1099be12367c9b60691cce004f5e": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.1788,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "e815b0d0c437db024e775ebb36ae1f79b3b4cb28"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e815b0d0c437db024e775ebb36ae1f79b3b4cb28"
+      ],
+      "weights_used": {
+        "e815b0d0c437db024e775ebb36ae1f79b3b4cb28": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.348175Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

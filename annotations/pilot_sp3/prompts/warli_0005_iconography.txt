@@ -1,0 +1,75 @@
+You are cataloguing a single artwork for an academic art-history dataset.
+
+ESTABLISHED FACTS (from the holding museum's catalogue — treat as given):
+  Style      : Warli
+  Era        : modern
+  Year       : 2025
+  Collection : Wikimedia Commons
+  Catalogue title: Adivasi art form cooking - Warli Art
+
+Do NOT question or re-identify the style. It is already established.
+Your task is to OBSERVE this image and describe what is visibly present.
+
+WHAT WARLI IS:
+  Ritual wall painting of the Warli tribe of Maharashtra. Figures are built from two triangles meeting at their apexes (torso and hips) with a plain circle for the head and no facial features whatsoever. Painted in white rice-paste on a ground of cow-dung-and-mud ochre, red or brown. Composition is a dense, non-perspectival narrative field covering the whole surface. The tarpa dance — a long spiral or concentric chain of linked dancers around a musician — is the signature motif. The ritual chauk (square) enclosing the mother-goddess Palaghata appears in wedding paintings.
+
+DISTINGUISHING IT FROM SIMILAR STYLES:
+  Confusable with Saura. Warli figures are TWO TRIANGLES joined at a point with a detached circular head; Saura figures are elongated stick-and-rectangle bodies with a filled torso. Warli composition sprawls outward freely; Saura is drawn as a bordered rectangular "ikon" filled from the frame inward.
+
+Pass 1 already recorded: composition=?, figure_stylisation=?
+
+TASK 1 — describe the content. Return exactly these keys:
+  "subject_category": one of [mythological-religious, ritual-ceremony, daily-life, nature-flora-fauna, court-portrait, narrative-epic, abstract-decorative]
+  "human_figure_count_bucket": one of [0, 1, 2-5, 6-15, 16+]
+  "gender_cues": list, values from [attire-sari, attire-dhoti, attire-lehenga, attire-jama, jewellery, hairstyle-braid, hairstyle-bun, headgear-turban, headgear-crown, body-form, breast-indication, facial-hair, none-visible]
+  "gender_determinable": true or false
+  "figure_activity": list, values from [dancing, hunting, farming, procession, worship, music, combat, seated-court, domestic, riding, none]
+  "religious_tradition": one of [hindu, jain, buddhist, islamic, folk-animist, sikh, secular, unclear]
+  "epic_source": one of [Ramayana, Mahabharata, Bhagavata-Purana, Devi-Mahatmya, Puranic-other, folk-oral, none]
+  "narrative_episode": short free text (one sentence max, "" if nothing to say)
+  "animals": list of short lowercase-hyphenated terms
+  "flora": list of short lowercase-hyphenated terms
+  "objects": list of short lowercase-hyphenated terms
+  "architecture": list of short lowercase-hyphenated terms
+  "motif_tags": list, values from [tarpa-dance-spiral, triangle-figure, chauk-square, palaghata-goddess, hut-dwelling, tree-of-life, cattle, hunting-scene, farming-scene, wedding-procession, birds, fish, sun-moon, ladder, bullock-cart]
+  "ritual_function": one of [ritual-wall, scroll-performance, temple-hanging, manuscript-folio, commercial-decorative, unknown]
+  "content_notes": short free text (one sentence max, "" if nothing to say)
+
+TASK 2 — gender of the human figures.
+  Set "gender_determinable" to false when the figures are too abstract to
+  read — in Warli, Saura and Bhil work the human form is reduced to
+  triangles or sticks and gender genuinely CANNOT be determined. Saying so
+  is the correct answer there, not a failure. Only fill "figure_genders"
+  counts when you can point to a concrete cue, and list those cues in
+  "gender_cues".
+
+TASK 3 — identify deities, by evidence only.
+  These are the deities plausible for this style. For each one you claim,
+  you must cite at least TWO attributes you can actually SEE in the image.
+  If you cannot cite two, do not name the deity. An empty list is a
+  perfectly good answer — most images in this dataset show no deity at all.
+    "palaghata" (Palaghata): figure-enclosed-in-chauk-square, mother-goddess, wedding-context, geometric-square-frame  [do not confuse with: generic-triangle-figure]
+       NOTE: Warli mother-goddess of fertility, shown inside the ritual chauk square.
+    "waghoba" (Waghoba): tiger-figure, shrine-context, venerated-animal-form  [do not confuse with: tiger-generic]
+
+  Emit "deities" as a list of objects:
+    {"name": <key from the list above>, "confidence": 0.0-1.0,
+     "attributes_observed": [<attributes from that deity's list>],
+     "vahana": <mount if visible, else "">,
+     "iconographic_evidence": "<one sentence: what in the image shows this>"}
+
+  Never invent a deity key that is not listed above. If a figure is clearly
+  divine but matches nothing listed, leave "deities" empty and describe the
+  figure in "content_notes" instead.
+
+Finally, add `"_uncertain"`: a list naming ONLY the fields above you are
+genuinely unsure about — because the image is small, damaged, cropped, or
+the feature simply is not legible. Use the exact field names. Return an
+empty list if you are confident in all of them. Be honest: an admitted
+uncertainty routes the field to a human, while a confident wrong answer
+costs that human far more time to undo.
+Optionally you may instead give `"_confidence"`: an object mapping field
+names to 0.0-1.0 values, if you can calibrate them meaningfully.
+
+Return ONE JSON object with the keys above plus "_uncertain".
+No prose, no markdown fence, no commentary outside the JSON.

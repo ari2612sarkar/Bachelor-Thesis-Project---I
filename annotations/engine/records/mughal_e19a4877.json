@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.997822+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e19a4877",
+    "filename": "mughal_e19a4877.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e19a4877.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Periodo_mogul,_manoscritto_del_ramayana,_lahore_1594,_02.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Periodo mogul, manoscritto del ramayana, lahore 1594, 02",
+    "width": null,
+    "height": null,
+    "file_size": 13233419,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "db0dda159a1c71bf1380a3f866814b9d2d8469fe",
+      "image_id": "mughal_e19a4877",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Periodo_mogul,_manoscritto_del_ramayana,_lahore_1594,_02.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:761f07853215de901655c17c9d59039f",
+      "timestamp": "2026-09-12T12:33:21.033023Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2e789b92e8a7da9e29b63af35dbeb20445bc5571",
+      "image_id": "mughal_e19a4877",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6cfe1857ba558d15b74841dc7f911478",
+      "timestamp": "2026-09-12T12:33:21.033023Z",
+      "notes": null
+    },
+    {
+      "claim_id": "368c91bab0633042d2f5009f31603cd90f8897d5",
+      "image_id": "mughal_e19a4877",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:774fc6519f4064af5058f8e9fc7f4b8d",
+      "timestamp": "2026-09-12T12:33:21.033023Z",
+      "notes": null
+    },
+    {
+      "claim_id": "85b5d0fd80a40f360b2cdd67c8327ec9f98d4279",
+      "image_id": "mughal_e19a4877",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:522e64452a36af871c7ef57dfb592005",
+      "timestamp": "2026-09-12T12:33:21.033023Z",
+      "notes": null
+    },
+    {
+      "claim_id": "cd73e9b3dc4a8d0e7f796f81d83cd5e199dac672",
+      "image_id": "mughal_e19a4877",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Periodo_mogul,_manoscritto_del_ramayana,_lahore_1594,_02.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f4eef7ffdd54d1ac78d22bec35ca2285",
+      "timestamp": "2026-09-12T12:33:21.033023Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "cd73e9b3dc4a8d0e7f796f81d83cd5e199dac672"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "cd73e9b3dc4a8d0e7f796f81d83cd5e199dac672"
+      ],
+      "weights_used": {
+        "cd73e9b3dc4a8d0e7f796f81d83cd5e199dac672": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "db0dda159a1c71bf1380a3f866814b9d2d8469fe"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "db0dda159a1c71bf1380a3f866814b9d2d8469fe"
+      ],
+      "weights_used": {
+        "db0dda159a1c71bf1380a3f866814b9d2d8469fe": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2e789b92e8a7da9e29b63af35dbeb20445bc5571"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2e789b92e8a7da9e29b63af35dbeb20445bc5571"
+      ],
+      "weights_used": {
+        "2e789b92e8a7da9e29b63af35dbeb20445bc5571": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "85b5d0fd80a40f360b2cdd67c8327ec9f98d4279"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "85b5d0fd80a40f360b2cdd67c8327ec9f98d4279"
+      ],
+      "weights_used": {
+        "85b5d0fd80a40f360b2cdd67c8327ec9f98d4279": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "368c91bab0633042d2f5009f31603cd90f8897d5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "368c91bab0633042d2f5009f31603cd90f8897d5"
+      ],
+      "weights_used": {
+        "368c91bab0633042d2f5009f31603cd90f8897d5": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.362781Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.070356+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e18620ef",
+    "filename": "mughal_e18620ef.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e18620ef.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mohd._Hamid_Ansari_releasing_a_book_on_paintings_displayed_in_the_%E2%80%9CExhibition_of_Mughal_Miniature_Paintings%E2%80%9D,_in_New_Delhi._The_Union_Minister_for_External_Affairs,_Shri_Salman_Khurshid_and_other_dignitaries_are_also_seen.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "GODL-India",
+    "title": "Mohd. Hamid Ansari releasing a book on paintings displayed in the “Exhibition of Mughal Miniature Pa",
+    "width": null,
+    "height": null,
+    "file_size": 798294,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8bea89379f7d48cfaeb25bc7068d90952ba7ceb3",
+      "image_id": "mughal_e18620ef",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Mohd._Hamid_Ansari_releasing_a_book_on_paintings_displayed_in_the_%E2%80%9CExhibition_of_Mughal_Miniature_Paintings%E2%80%9D,_in_New_Delhi._The_Union_Minister_for_External_Affairs,_Shri_Salman_Khurshid_and_other_dignitaries_are_also_seen.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dfb7df8da9166866845df549608dbdcf",
+      "timestamp": "2026-09-12T12:33:21.076543Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1014c119a32cba4d91f97ddc3bc7a2c62ee0f6f8",
+      "image_id": "mughal_e18620ef",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a713384acb6baec08fe0cde526fcc333",
+      "timestamp": "2026-09-12T12:33:21.076543Z",
+      "notes": null
+    },
+    {
+      "claim_id": "639f732d4b2464b013847a0bfc178996721ee16f",
+      "image_id": "mughal_e18620ef",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4e7f8b9af1e9b4fc319f1776f9b0c3fa",
+      "timestamp": "2026-09-12T12:33:21.076543Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8dcc28f2edb306fb60dfc02edb505ece274c77e9",
+      "image_id": "mughal_e18620ef",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:747fa35e7776c7d547c32a9cee63fd9a",
+      "timestamp": "2026-09-12T12:33:21.076543Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8aeb11a69bb3c68c5ddc41ae32bed29a0a265cce",
+      "image_id": "mughal_e18620ef",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Mohd._Hamid_Ansari_releasing_a_book_on_paintings_displayed_in_the_%E2%80%9CExhibition_of_Mughal_Miniature_Paintings%E2%80%9D,_in_New_Delhi._The_Union_Minister_for_External_Affairs,_Shri_Salman_Khurshid_and_other_dignitaries_are_also_seen.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d39ddb5ad192110199b29bf97b95dd69",
+      "timestamp": "2026-09-12T12:33:21.076543Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8aeb11a69bb3c68c5ddc41ae32bed29a0a265cce"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8aeb11a69bb3c68c5ddc41ae32bed29a0a265cce"
+      ],
+      "weights_used": {
+        "8aeb11a69bb3c68c5ddc41ae32bed29a0a265cce": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8bea89379f7d48cfaeb25bc7068d90952ba7ceb3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8bea89379f7d48cfaeb25bc7068d90952ba7ceb3"
+      ],
+      "weights_used": {
+        "8bea89379f7d48cfaeb25bc7068d90952ba7ceb3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1014c119a32cba4d91f97ddc3bc7a2c62ee0f6f8"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1014c119a32cba4d91f97ddc3bc7a2c62ee0f6f8"
+      ],
+      "weights_used": {
+        "1014c119a32cba4d91f97ddc3bc7a2c62ee0f6f8": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8dcc28f2edb306fb60dfc02edb505ece274c77e9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8dcc28f2edb306fb60dfc02edb505ece274c77e9"
+      ],
+      "weights_used": {
+        "8dcc28f2edb306fb60dfc02edb505ece274c77e9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "639f732d4b2464b013847a0bfc178996721ee16f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "639f732d4b2464b013847a0bfc178996721ee16f"
+      ],
+      "weights_used": {
+        "639f732d4b2464b013847a0bfc178996721ee16f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.387193Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

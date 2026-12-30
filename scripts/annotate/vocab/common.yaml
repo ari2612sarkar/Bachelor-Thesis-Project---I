@@ -1,0 +1,203 @@
+# ============================================================================
+#  Shared controlled vocabularies (design rule R3)
+# ============================================================================
+#  Every categorical annotation field draws its values from a list here. The
+#  model is shown the list and may return ONLY these values; postprocess.py
+#  rejects anything else. Free text survives only in `*_notes` and
+#  `iconographic_evidence`.
+#
+#  Adding a value here is cheap. Removing one invalidates existing annotations,
+#  so prefer deprecating (leave it, stop using it) over deleting.
+# ============================================================================
+
+# --- Section C: visual form and technique -----------------------------------
+support_medium:
+  - paper
+  - cloth
+  - wall-mud          # Warli / Saura / Bhil in situ
+  - palm-leaf
+  - silk
+  - canvas
+  - wood
+  - unknown
+
+pigment_type:
+  - natural-earth     # ochre, chalk, rice paste, charcoal
+  - vegetable-dye     # kalamkari indigo / madder
+  - synthetic-poster  # modern acrylic / poster colour
+  - ink
+  - gouache-opaque    # Mughal / Pichwai body colour
+  - unknown
+
+line_style:
+  - thin-uniform      # Warli rice-paste line
+  - bold-outline      # Kalighat sweeping brush contour
+  - fine-detail-fill  # Madhubani katchni hatching
+  - brush-calligraphic
+  - double-outline    # Madhubani signature: two lines with infill between
+
+fill_technique:
+  - flat-fill
+  - hatching
+  - dotted-stippled   # Gond / Bhil signature
+  - line-infill       # Gond "digna" dashes
+  - cross-hatch
+  - wash-gradient     # Kalighat modelling — rare in folk work
+  - unfilled-outline
+
+palette_family:
+  - white-on-earth    # Warli, Saura
+  - red-yellow-ochre  # Phad, Cheriyal
+  - polychrome-bright # Gond, Bhil, modern Madhubani
+  - monochrome-ink
+  - pastel
+  - gold-jewel        # Pichwai, Mughal
+
+background_treatment:
+  - flat-plain        # Kalighat
+  - patterned
+  - narrative-dense   # Warli, Madhubani horror vacui
+  - negative-space
+  - landscape
+
+composition:
+  - single-figure
+  - dense-narrative
+  - register-bands    # Phad, Cheriyal horizontal registers
+  - radial-mandala
+  - border-dominant
+  - processional
+  - central-icon      # Pichwai Srinathji, Pattachitra Jagannath triad
+
+symmetry: [none, bilateral, radial]
+
+border_style:
+  - none
+  - plain
+  - floral            # Pattachitra requires one
+  - geometric
+  - vine-scroll
+  - multi-band
+
+figure_stylisation:
+  - geometric-abstract    # Warli triangles
+  - stylised-flat
+  - naturalistic-modelled # Mughal
+  - caricature            # Kalighat babu satire
+
+perspective:
+  - flat-2d
+  - hierarchical-scale    # important figure drawn larger
+  - layered-registers
+  - atmospheric
+
+detail_density: [sparse, moderate, dense, hyper-dense]
+
+# --- Section D: content and iconography -------------------------------------
+subject_category:
+  - mythological-religious
+  - ritual-ceremony
+  - daily-life
+  - nature-flora-fauna
+  - court-portrait
+  - narrative-epic
+  - abstract-decorative
+
+human_figure_count_bucket: ["0", "1", "2-5", "6-15", "16+"]
+
+gender_cues:
+  - attire-sari
+  - attire-dhoti
+  - attire-lehenga
+  - attire-jama          # Mughal court coat
+  - jewellery
+  - hairstyle-braid
+  - hairstyle-bun
+  - headgear-turban
+  - headgear-crown
+  - body-form            # waist/hip/chest silhouette
+  - breast-indication
+  - facial-hair
+  - none-visible
+
+figure_activity:
+  - dancing
+  - hunting
+  - farming
+  - procession
+  - worship
+  - music
+  - combat
+  - seated-court
+  - domestic
+  - riding
+  - none
+
+religious_tradition:
+  - hindu
+  - jain
+  - buddhist
+  - islamic
+  - folk-animist       # Warli Palaghata, Saura Idital, Bhil Pithora
+  - sikh
+  - secular
+  - unclear
+
+epic_source:
+  - Ramayana
+  - Mahabharata
+  - Bhagavata-Purana
+  - Devi-Mahatmya
+  - Puranic-other
+  - folk-oral          # Pabuji, Devnarayan, Pithora
+  - none
+
+ritual_function:
+  - ritual-wall
+  - scroll-performance  # Phad, Cheriyal — unrolled by a bard
+  - temple-hanging      # Pichwai
+  - manuscript-folio
+  - commercial-decorative
+  - unknown
+
+condition_flags:
+  - damage-wear
+  - cropped
+  - framed-matted
+  - photographed-in-situ
+  - colour-cast
+  - low-contrast-scan
+  - watermark-visible
+
+# --- Section E: scoring ------------------------------------------------------
+# Four subscores of 0-25. The 0-100 total is summed in code, never asked of the
+# model as a single number (it cannot calibrate an unanchored 0-100 scale).
+rubric_axes:
+  - line_conformity
+  - palette_conformity
+  - motif_conformity
+  - composition_conformity
+
+rubric_anchors:
+  0-6:   "contradicts the canon; would not be identified as this style"
+  7-12:  "weak / generic; a few cues present but diluted"
+  13-18: "recognisably in-style with minor departures"
+  19-25: "textbook canonical for this style"
+
+# --- Field provenance --------------------------------------------------------
+field_sources: [metadata, derived, model, human]
+
+review_reasons:
+  - low-confidence
+  - deity-weak-evidence
+  - alignment-midband
+  - palette-contradicts-derived
+  - gender-cue-missing
+  - json-repaired
+  - rare-style-full-review
+  - vocab-violation
+  # SP3 Pass C review nudges
+  - sp3-occupation-review
+  - sp3-social-interpretation-review
+  - sp3-ritual-context-ungrounded
+  - sp3-festival-ungrounded

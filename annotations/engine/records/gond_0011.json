@@ -1,0 +1,459 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.626889+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "gond_0011",
+    "filename": "gond_0011.jpg",
+    "local_path": "dataset/gond/modern/gond_0011.jpg",
+    "tradition_id": "gond",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_hen.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Gond Art of a hen",
+    "width": 4000,
+    "height": 3000,
+    "file_size": 4010143,
+    "format": "JPEG",
+    "sha256": "d0eec5087c5838fd25b980cf0be1bbcaad2f5fc21aa564cd67770697ef46cd02",
+    "phash": "bea4d18fc40db272",
+    "ahash": "ff9f81918185bdff",
+    "dhash": "71392f27256d6949",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "66dd3e4b24b11dc37c44aaffa13236e050c23462",
+      "image_id": "gond_0011",
+      "field": "claimed_tradition",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_hen.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:45a5d3d7f3fca4788b4552b29242575c",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "2206f890753a746f1994f97deacf5e1507ea5a0f",
+      "image_id": "gond_0011",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d31126bd1f81ac100ef7638f1bcf822a",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5b65ae2f40c09f725e5d7b4a7e8214286afe9029",
+      "image_id": "gond_0011",
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#cacaca",
+          "name": "off-white-cream",
+          "coverage_pct": 34.83
+        },
+        {
+          "hex": "#683c38",
+          "name": "brown-earth",
+          "coverage_pct": 31.36
+        },
+        {
+          "hex": "#d6d4ce",
+          "name": "off-white-cream",
+          "coverage_pct": 15.4
+        },
+        {
+          "hex": "#cfcec9",
+          "name": "off-white-cream",
+          "coverage_pct": 10.61
+        },
+        {
+          "hex": "#91a489",
+          "name": "grey",
+          "coverage_pct": 7.81
+        }
+      ],
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3cb65fe6b05c5306a26882baa64ff98a",
+      "timestamp": "2026-09-12T12:33:21.937729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'dominant_colors'"
+    },
+    {
+      "claim_id": "7d81b2c3b9d2271f7fbe583986f43c808a952bac",
+      "image_id": "gond_0011",
+      "field": "geographic_context",
+      "value": "Central India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_hen.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5d1f1199bceecd1609faaacf72b22f05",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "365cbc887ca5e5a89976737b00e56d164d6c6234",
+      "image_id": "gond_0011",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6b0d38b1cc51aed1804ad9d9775369a6",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b15dc0be3125885fe1bca5b6829f92b16c66ede5",
+      "image_id": "gond_0011",
+      "field": "saturation",
+      "value": 0.2356,
+      "confidence": 1.0,
+      "evidence": null,
+      "method": "DERIVED",
+      "annotator_id": "phase2-derived-gold@v1",
+      "annotator_type": "DETERMINISTIC",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d46805a5541b82ff7979230cbe3a1946",
+      "timestamp": "2026-09-12T12:33:21.937729Z",
+      "notes": "ingested from annotations/gold/folk_gold.jsonl, Phase 2 field 'mean_saturation'"
+    },
+    {
+      "claim_id": "e1398bd7a11b280af8e65655f5448f48eff0d68f",
+      "image_id": "gond_0011",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:822400904a7ebd676d3c2a4496a7f731",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "14fdbcef14c1791e1659aba4b1297bd00f5d6a8b",
+      "image_id": "gond_0011",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2025); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1db8ee32a3e347d2981f4cc903925c72",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1e694cf0845bfdb57502df81790e2c948e252323",
+      "image_id": "gond_0011",
+      "field": "tradition_id",
+      "value": "gond",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Gond_Art_of_a_hen.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:eb89f17a5fde1e550195b8e9e8456682",
+      "timestamp": "2026-09-12T12:33:20.062519Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1e694cf0845bfdb57502df81790e2c948e252323"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1e694cf0845bfdb57502df81790e2c948e252323"
+      ],
+      "weights_used": {
+        "1e694cf0845bfdb57502df81790e2c948e252323": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "gond",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "66dd3e4b24b11dc37c44aaffa13236e050c23462"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "66dd3e4b24b11dc37c44aaffa13236e050c23462"
+      ],
+      "weights_used": {
+        "66dd3e4b24b11dc37c44aaffa13236e050c23462": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "2206f890753a746f1994f97deacf5e1507ea5a0f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "2206f890753a746f1994f97deacf5e1507ea5a0f"
+      ],
+      "weights_used": {
+        "2206f890753a746f1994f97deacf5e1507ea5a0f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "14fdbcef14c1791e1659aba4b1297bd00f5d6a8b"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "14fdbcef14c1791e1659aba4b1297bd00f5d6a8b"
+      ],
+      "weights_used": {
+        "14fdbcef14c1791e1659aba4b1297bd00f5d6a8b": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e1398bd7a11b280af8e65655f5448f48eff0d68f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e1398bd7a11b280af8e65655f5448f48eff0d68f"
+      ],
+      "weights_used": {
+        "e1398bd7a11b280af8e65655f5448f48eff0d68f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Central India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "7d81b2c3b9d2271f7fbe583986f43c808a952bac"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "7d81b2c3b9d2271f7fbe583986f43c808a952bac"
+      ],
+      "weights_used": {
+        "7d81b2c3b9d2271f7fbe583986f43c808a952bac": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "365cbc887ca5e5a89976737b00e56d164d6c6234"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "365cbc887ca5e5a89976737b00e56d164d6c6234"
+      ],
+      "weights_used": {
+        "365cbc887ca5e5a89976737b00e56d164d6c6234": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "dominant_colors": {
+      "field": "dominant_colors",
+      "value": [
+        {
+          "hex": "#cacaca",
+          "name": "off-white-cream",
+          "coverage_pct": 34.83
+        },
+        {
+          "hex": "#683c38",
+          "name": "brown-earth",
+          "coverage_pct": 31.36
+        },
+        {
+          "hex": "#d6d4ce",
+          "name": "off-white-cream",
+          "coverage_pct": 15.4
+        },
+        {
+          "hex": "#cfcec9",
+          "name": "off-white-cream",
+          "coverage_pct": 10.61
+        },
+        {
+          "hex": "#91a489",
+          "name": "grey",
+          "coverage_pct": 7.81
+        }
+      ],
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "5b65ae2f40c09f725e5d7b4a7e8214286afe9029"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5b65ae2f40c09f725e5d7b4a7e8214286afe9029"
+      ],
+      "weights_used": {
+        "5b65ae2f40c09f725e5d7b4a7e8214286afe9029": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    },
+    "saturation": {
+      "field": "saturation",
+      "value": 0.2356,
+      "status": "ACCEPTED",
+      "confidence": 1.0,
+      "supporting": [
+        "b15dc0be3125885fe1bca5b6829f92b16c66ede5"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b15dc0be3125885fe1bca5b6829f92b16c66ede5"
+      ],
+      "weights_used": {
+        "b15dc0be3125885fe1bca5b6829f92b16c66ede5": 0.63
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single DERIVED claim from phase2-derived-gold@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.246986Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 9,
+    "annotators": 2,
+    "fields_with_claims": 9,
+    "fields_resolved": 9,
+    "fields_with_dissent": 0
+  }
+}

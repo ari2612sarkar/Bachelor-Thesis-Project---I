@@ -1,0 +1,293 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.152778+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_b3988cf1",
+    "filename": "mughal_b3988cf1.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_b3988cf1.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_lady_holding_a_portrait_of_Emperor_Jahangir,_c.1600.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A lady holding a portrait of Emperor Jahangir, c.1600",
+    "width": null,
+    "height": null,
+    "file_size": 917193,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "17fba9bf401b53c830cc30bfa970e8e552ac604a",
+      "image_id": "mughal_b3988cf1",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_lady_holding_a_portrait_of_Emperor_Jahangir,_c.1600.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e6479bbb88fb1001914472fff1f3b186",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "38f49bf8c86827c58b091dfb8156a626414e45f6",
+      "image_id": "mughal_b3988cf1",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:eefdd74b1fa937e2065123d22e550a10",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8b89fad22fc39385dd4b8a78d9932d0577dbadbf",
+      "image_id": "mughal_b3988cf1",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8be147a2123be5a706b9a6557e1a0522",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "27d42b3774f36a8f380d24d2541158c042e58bb9",
+      "image_id": "mughal_b3988cf1",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:812df1aaf3622edfc07a7247f6df0bfa",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "3223c9b2b685eb03ef64b484b7a9e86544b51cf6",
+      "image_id": "mughal_b3988cf1",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (1600); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:596c240e7d4604b6beb2a77af3ef82fe",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    },
+    {
+      "claim_id": "13737cc6f7e1dd1f1e7a6071c56a2e03605ab4dd",
+      "image_id": "mughal_b3988cf1",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_lady_holding_a_portrait_of_Emperor_Jahangir,_c.1600.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:83a3fc6f2e2ddbe2dd3cc5e0a22cbb28",
+      "timestamp": "2026-09-12T12:33:21.129232Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "13737cc6f7e1dd1f1e7a6071c56a2e03605ab4dd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "13737cc6f7e1dd1f1e7a6071c56a2e03605ab4dd"
+      ],
+      "weights_used": {
+        "13737cc6f7e1dd1f1e7a6071c56a2e03605ab4dd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "17fba9bf401b53c830cc30bfa970e8e552ac604a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "17fba9bf401b53c830cc30bfa970e8e552ac604a"
+      ],
+      "weights_used": {
+        "17fba9bf401b53c830cc30bfa970e8e552ac604a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "38f49bf8c86827c58b091dfb8156a626414e45f6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "38f49bf8c86827c58b091dfb8156a626414e45f6"
+      ],
+      "weights_used": {
+        "38f49bf8c86827c58b091dfb8156a626414e45f6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "3223c9b2b685eb03ef64b484b7a9e86544b51cf6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "3223c9b2b685eb03ef64b484b7a9e86544b51cf6"
+      ],
+      "weights_used": {
+        "3223c9b2b685eb03ef64b484b7a9e86544b51cf6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "27d42b3774f36a8f380d24d2541158c042e58bb9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "27d42b3774f36a8f380d24d2541158c042e58bb9"
+      ],
+      "weights_used": {
+        "27d42b3774f36a8f380d24d2541158c042e58bb9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8b89fad22fc39385dd4b8a78d9932d0577dbadbf"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8b89fad22fc39385dd4b8a78d9932d0577dbadbf"
+      ],
+      "weights_used": {
+        "8b89fad22fc39385dd4b8a78d9932d0577dbadbf": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.406302Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 6,
+    "annotators": 1,
+    "fields_with_claims": 6,
+    "fields_resolved": 6,
+    "fields_with_dissent": 0
+  }
+}

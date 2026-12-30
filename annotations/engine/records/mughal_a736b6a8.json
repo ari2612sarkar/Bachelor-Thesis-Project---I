@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.203754+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_a736b6a8",
+    "filename": "mughal_a736b6a8.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_a736b6a8.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1567-A_mine_explodes_during_the_siege_of_Chitor-right-Akbarnama-large.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\n<p>A mine explodes in 1567 during the siege of Chitor, killing many of the Mughal f",
+    "width": null,
+    "height": null,
+    "file_size": 1102609,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "8f5fae2d09a1214b3eb5d0ed8b4e5ce990049a45",
+      "image_id": "mughal_a736b6a8",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:1567-A_mine_explodes_during_the_siege_of_Chitor-right-Akbarnama-large.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d224807c6e7a78a3b33c7a4e7ca92887",
+      "timestamp": "2026-09-12T12:33:21.159127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "a3639f95c9d07dfe76c8c1f372f81f8b77611ea2",
+      "image_id": "mughal_a736b6a8",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9ebe668d1c9121eee2ee863de2d39a32",
+      "timestamp": "2026-09-12T12:33:21.159127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "0f54c8f4ba53c5543c7d493a3f164cc5ef729428",
+      "image_id": "mughal_a736b6a8",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:c6ff502a2acda3b0527610e656e2e82a",
+      "timestamp": "2026-09-12T12:33:21.159127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "959fc5d0e48d21b28400df5609eec3ed4dc09ff4",
+      "image_id": "mughal_a736b6a8",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a2235b644e43549da9d57b6b6119fc36",
+      "timestamp": "2026-09-12T12:33:21.159127Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bc6f9ea1bc89c17e15e9cd21d0701a4d4ec46bec",
+      "image_id": "mughal_a736b6a8",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:1567-A_mine_explodes_during_the_siege_of_Chitor-right-Akbarnama-large.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:847867bff335fad02ebd8c140b5deba5",
+      "timestamp": "2026-09-12T12:33:21.159127Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bc6f9ea1bc89c17e15e9cd21d0701a4d4ec46bec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bc6f9ea1bc89c17e15e9cd21d0701a4d4ec46bec"
+      ],
+      "weights_used": {
+        "bc6f9ea1bc89c17e15e9cd21d0701a4d4ec46bec": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.419270Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8f5fae2d09a1214b3eb5d0ed8b4e5ce990049a45"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8f5fae2d09a1214b3eb5d0ed8b4e5ce990049a45"
+      ],
+      "weights_used": {
+        "8f5fae2d09a1214b3eb5d0ed8b4e5ce990049a45": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.457855Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a3639f95c9d07dfe76c8c1f372f81f8b77611ea2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a3639f95c9d07dfe76c8c1f372f81f8b77611ea2"
+      ],
+      "weights_used": {
+        "a3639f95c9d07dfe76c8c1f372f81f8b77611ea2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.457855Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "959fc5d0e48d21b28400df5609eec3ed4dc09ff4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "959fc5d0e48d21b28400df5609eec3ed4dc09ff4"
+      ],
+      "weights_used": {
+        "959fc5d0e48d21b28400df5609eec3ed4dc09ff4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.457855Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0f54c8f4ba53c5543c7d493a3f164cc5ef729428"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0f54c8f4ba53c5543c7d493a3f164cc5ef729428"
+      ],
+      "weights_used": {
+        "0f54c8f4ba53c5543c7d493a3f164cc5ef729428": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.457855Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

@@ -1,0 +1,174 @@
+# ============================================================================
+#  Annotator registry -- prior weights
+# ============================================================================
+#  These are PRIORS: informed starting points, not measurements. Calibration
+#  against the gold set writes measured scores to annotators.calibrated.yaml,
+#  a separate file, so that a prior and a measurement are never confused and a
+#  recalibration never silently rewrites the assumptions it started from.
+#
+#  Nothing here is read as a final weight. The reconciler computes
+#      weight = prior_weight * reliability(tradition, field)
+#  and reliability narrows to the most specific measurement available.
+#
+#  All six scores default to 0.5 in code -- an explicit "no evidence either way"
+#  rather than an optimistic 1.0, so an uncalibrated annotator cannot outrank a
+#  measured one by default.
+# ============================================================================
+
+annotators:
+
+  # --- Deterministic and catalogue sources --------------------------------
+  phase1-metadata@v1:
+    annotator_type: CATALOGUE
+    display_name: Phase 1 museum catalogue metadata
+    prior_weight: 1.0
+    description: >-
+      Values copied from museum and Commons catalogue records. Highly reliable
+      for provenance, licence and source, and the best available evidence for
+      medium and date where a curator recorded them. Says nothing about visual
+      form, and is not permitted to claim visual fields.
+    scores:
+      expertise_score: 0.85
+      historical_knowledge_score: 0.85
+      tradition_specific_score: 0.7
+      consistency_score: 0.95
+      agreement_score: 0.7
+      confidence_calibration: 0.6
+
+  phase2-derived@v1:
+    annotator_type: DETERMINISTIC
+    display_name: Phase 2 deterministic image statistics (model-run inputs)
+    prior_weight: 1.0
+    description: >-
+      Colour clusters, saturation, edge density and dimensions measured from the
+      pixels, plus style_alignment_score summed in code from the model run's
+      rubric axes. Not a judgement and not fallible in the way an opinion is: it
+      measures exactly what it measures. Weighted high on the fields it owns and
+      barred by the catalogue from every other.
+    scores:
+      expertise_score: 0.9
+      historical_knowledge_score: 0.0
+      tradition_specific_score: 0.0
+      consistency_score: 1.0
+      agreement_score: 0.9
+      confidence_calibration: 0.9
+
+  phase2-derived-gold@v1:
+    annotator_type: DETERMINISTIC
+    display_name: Phase 2 deterministic score (gold-reviewed inputs)
+    prior_weight: 1.0
+    description: >-
+      The same style_alignment_score summation, but run over the gold
+      worksheet's rubric axes rather than the model's. Kept as a distinct
+      identity from phase2-derived@v1 because the two are different
+      computations over different inputs, not one measurement disagreeing
+      with itself -- collapsing them would make a legitimate model-vs-gold
+      difference in the underlying rubric axes look like a broken measurement
+      routine.
+    scores:
+      expertise_score: 0.9
+      historical_knowledge_score: 0.0
+      tradition_specific_score: 0.0
+      consistency_score: 1.0
+      agreement_score: 0.9
+      confidence_calibration: 0.9
+
+  # --- Model annotators ----------------------------------------------------
+  groq-qwen3.6-27b@v1:
+    annotator_type: AI_ASSISTANT
+    display_name: qwen/qwen3.6-27b via Groq (Phase 2 run v1)
+    model: qwen/qwen3.6-27b
+    prior_weight: 0.6
+    description: >-
+      Phase 2's vision model. Its README records the calibration honestly:
+      reliable at describing visual facts, unreliable at Indian iconography and
+      folk-art terminology, and its confidence is a fixed 0.85 wherever it did
+      not flag uncertainty -- a triage signal, not a probability. The priors
+      below reflect that split, and gold-set calibration will replace them with
+      per-field measurements.
+    scores:
+      expertise_score: 0.5
+      historical_knowledge_score: 0.3
+      tradition_specific_score: 0.3
+      consistency_score: 0.6
+      agreement_score: 0.5
+      confidence_calibration: 0.2
+
+  groq-qwen3.8-27b@v1:
+    annotator_type: AI_ASSISTANT
+    display_name: qwen/qwen3.8-27b via Groq (SP3 pilot run v1)
+    model: qwen/qwen3.8-27b
+    prior_weight: 0.6
+    description: >-
+      SP3 Pass C pilot model. Same architecture as groq-qwen3.6-27b@v1 but
+      renamed by Groq after that model was deprecated. Same calibration
+      priors apply until gold-set measurement replaces them.
+    scores:
+      expertise_score: 0.5
+      historical_knowledge_score: 0.3
+      tradition_specific_score: 0.3
+      consistency_score: 0.6
+      agreement_score: 0.5
+      confidence_calibration: 0.2
+
+  # --- Human annotators ----------------------------------------------------
+  human-gold@v1:
+    annotator_type: DOMAIN_RESEARCHER
+    display_name: Gold-set human annotator (Phase 2)
+    prior_weight: 1.0
+    description: >-
+      The hand-built gold set, assembled before the model ran so that it is
+      uncontaminated by model output. Treated as a verified expert for conflict
+      purposes: its substantive dissent raises EXPERT_CONFLICT rather than
+      ordinary disagreement.
+    scores:
+      expertise_score: 0.85
+      historical_knowledge_score: 0.8
+      tradition_specific_score: 0.8
+      consistency_score: 0.8
+      agreement_score: 0.8
+      confidence_calibration: 0.7
+
+  # --- Templates for annotators not yet present ----------------------------
+  #  Kept here so that adding a real person is an edit, not a design decision.
+  #  An entry becomes active the moment claims carry its id.
+  template-art-historian:
+    annotator_type: ART_HISTORIAN
+    display_name: "(template) art historian"
+    prior_weight: 1.0
+    description: Copy this block, rename the key, and record who it is.
+    scores:
+      expertise_score: 0.9
+      historical_knowledge_score: 0.95
+      tradition_specific_score: 0.85
+      consistency_score: 0.8
+      agreement_score: 0.8
+      confidence_calibration: 0.75
+
+  template-traditional-artist:
+    annotator_type: TRADITIONAL_ARTIST
+    display_name: "(template) practising traditional artist"
+    prior_weight: 1.0
+    description: >-
+      A practitioner of the tradition. Strongest possible evidence on technique,
+      material and visual grammar; not necessarily an authority on catalogue
+      history, which the score split reflects.
+    scores:
+      expertise_score: 0.9
+      historical_knowledge_score: 0.6
+      tradition_specific_score: 0.95
+      consistency_score: 0.8
+      agreement_score: 0.75
+      confidence_calibration: 0.7
+
+  template-trained-annotator:
+    annotator_type: TRAINED_ANNOTATOR
+    display_name: "(template) trained annotator"
+    prior_weight: 0.8
+    scores:
+      expertise_score: 0.6
+      historical_knowledge_score: 0.4
+      tradition_specific_score: 0.5
+      consistency_score: 0.7
+      agreement_score: 0.6
+      confidence_calibration: 0.6

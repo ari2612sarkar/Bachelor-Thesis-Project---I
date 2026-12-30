@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.989286+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e17a9ea0",
+    "filename": "mughal_e17a9ea0.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e17a9ea0.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Painting_of_Sakhi_Sarwar,_also_known_as_Lakhdata,_Mughal_School,_circa_18th_century.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "Painting of Sakhi Sarwar, also known as Lakhdata, Mughal School, circa 18th century",
+    "width": null,
+    "height": null,
+    "file_size": 89127,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "0e840990443db56031d69a5b296d2579b808794c",
+      "image_id": "mughal_e17a9ea0",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Painting_of_Sakhi_Sarwar,_also_known_as_Lakhdata,_Mughal_School,_circa_18th_century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:35c5d4bfb13ac10af342daff752b101f",
+      "timestamp": "2026-09-12T12:33:21.029024Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9220f7162fe91b8d411ff7b5280013fadbc35cea",
+      "image_id": "mughal_e17a9ea0",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:2fdce6b2f91c3fb43dfc7727fbf940de",
+      "timestamp": "2026-09-12T12:33:21.029024Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bd55d1a1786845fb324f87bdc34cbf345603aca2",
+      "image_id": "mughal_e17a9ea0",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:dcb296b87f5af943cf043decee7e1f52",
+      "timestamp": "2026-09-12T12:33:21.030020Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6e2b9a9d98559c041f5559349f3f18470fef9294",
+      "image_id": "mughal_e17a9ea0",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:64eed682ee0ccff7387bc809567313d8",
+      "timestamp": "2026-09-12T12:33:21.029024Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9dbfbd74c58a5eba4967bf183160b996da851aa4",
+      "image_id": "mughal_e17a9ea0",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Painting_of_Sakhi_Sarwar,_also_known_as_Lakhdata,_Mughal_School,_circa_18th_century.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:9647bb05f8f41fe6a74a1a869c616ef3",
+      "timestamp": "2026-09-12T12:33:21.029024Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9dbfbd74c58a5eba4967bf183160b996da851aa4"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9dbfbd74c58a5eba4967bf183160b996da851aa4"
+      ],
+      "weights_used": {
+        "9dbfbd74c58a5eba4967bf183160b996da851aa4": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.361771Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "0e840990443db56031d69a5b296d2579b808794c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "0e840990443db56031d69a5b296d2579b808794c"
+      ],
+      "weights_used": {
+        "0e840990443db56031d69a5b296d2579b808794c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.361771Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9220f7162fe91b8d411ff7b5280013fadbc35cea"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9220f7162fe91b8d411ff7b5280013fadbc35cea"
+      ],
+      "weights_used": {
+        "9220f7162fe91b8d411ff7b5280013fadbc35cea": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.361771Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6e2b9a9d98559c041f5559349f3f18470fef9294"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6e2b9a9d98559c041f5559349f3f18470fef9294"
+      ],
+      "weights_used": {
+        "6e2b9a9d98559c041f5559349f3f18470fef9294": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.361771Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bd55d1a1786845fb324f87bdc34cbf345603aca2"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bd55d1a1786845fb324f87bdc34cbf345603aca2"
+      ],
+      "weights_used": {
+        "bd55d1a1786845fb324f87bdc34cbf345603aca2": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.361771Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

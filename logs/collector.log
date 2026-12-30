@@ -1,0 +1,641 @@
+2026-07-23 11:33:10 | DEBUG   | folkart | Logging initialised (run 20260723_113310)
+2026-07-23 11:33:10 | INFO    | folkart | ====================================================================
+2026-07-23 11:33:10 | INFO    | folkart | Indian Folk Art Dataset collector v1.0
+2026-07-23 11:33:10 | INFO    | folkart | Styles: warli, madhubani, gond, pattachitra, kalamkari, phad, bhil, saura, cheriyal, kalighat, pichwai
+2026-07-23 11:33:10 | INFO    | folkart | Sources enabled: met_museum, cleveland, art_institute, va_museum, wikimedia
+2026-07-23 11:33:17 | INFO    | folkart.registry | Enabled source: met_museum (stars=5)
+2026-07-23 11:33:17 | INFO    | folkart.registry | Enabled source: cleveland (stars=5)
+2026-07-23 11:33:17 | INFO    | folkart.registry | Enabled source: art_institute (stars=5)
+2026-07-23 11:33:17 | INFO    | folkart.registry | Enabled source: va_museum (stars=5)
+2026-07-23 11:33:17 | INFO    | folkart.registry | Enabled source: wikimedia (stars=2)
+2026-07-23 11:33:17 | INFO    | folkart.store | Loaded 362 existing metadata rows
+2026-07-23 11:33:17 | INFO    | folkart.store | Manifest: 759 record keys already processed
+2026-07-23 11:33:17 | INFO    | folkart.pipeline | Seeded dedup index with 362 existing images
+2026-07-23 11:33:17 | INFO    | folkart.pipeline | === Style: warli (have 36, want up to 100) ===
+2026-07-23 11:33:20 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854714
+2026-07-23 11:33:42 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/845041
+2026-07-23 11:33:48 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-23 11:33:57 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli painting'
+2026-07-23 11:33:58 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli art'
+2026-07-23 11:33:58 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Warli tribal painting'
+2026-07-23 11:34:01 | DEBUG   | folkart.va_museum | V&A: style 'warli' not in allowlist — skipping.
+2026-07-23 11:34:08 | INFO    | folkart.pipeline | === Style: madhubani (have 58, want up to 100) ===
+2026-07-23 11:34:09 | DEBUG   | folkart.met_museum | Met: no hits for 'Madhubani painting'
+2026-07-23 11:34:09 | DEBUG   | folkart.met_museum | Met: no hits for 'Mithila painting'
+2026-07-23 11:34:09 | DEBUG   | folkart.http | HTTP 403 for https://collectionapi.metmuseum.org/public/collection/v1/search
+2026-07-23 11:34:09 | DEBUG   | folkart.met_museum | Met: no hits for 'Madhubani art'
+2026-07-23 11:34:14 | DEBUG   | folkart.va_museum | V&A: style 'madhubani' not in allowlist — skipping.
+2026-07-23 11:34:21 | INFO    | folkart.pipeline | === Style: gond (have 21, want up to 100) ===
+2026-07-23 11:34:21 | DEBUG   | folkart.met_museum | Met: no hits for 'Gond painting'
+2026-07-23 11:34:22 | DEBUG   | folkart.met_museum | Met: no hits for 'Gond art'
+2026-07-23 11:34:25 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-23 11:34:35 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Gond painting'
+2026-07-23 11:34:36 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Gond art'
+2026-07-23 11:34:37 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Gondi tribal art'
+2026-07-23 11:34:38 | DEBUG   | folkart.va_museum | V&A: style 'gond' not in allowlist — skipping.
+2026-07-23 11:34:56 | INFO    | folkart.pipeline | === Style: pattachitra (have 61, want up to 100) ===
+2026-07-23 11:35:04 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854970
+2026-07-23 11:35:09 | DEBUG   | folkart.met_museum | Met: no hits for 'Patachitra painting'
+2026-07-23 11:35:09 | DEBUG   | folkart.met_museum | Met: no hits for 'Odisha patta painting'
+2026-07-23 11:35:10 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pattachitra'
+2026-07-23 11:35:10 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Patachitra painting'
+2026-07-23 11:35:11 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Odisha patta painting'
+2026-07-23 11:35:14 | DEBUG   | folkart.va_museum | V&A: no pre-1900 hits for 'Pattachitra'
+2026-07-23 11:35:14 | DEBUG   | folkart.va_museum | V&A: no pre-1900 hits for 'Patachitra painting'
+2026-07-23 11:35:15 | DEBUG   | folkart.va_museum | V&A: no pre-1900 hits for 'Odisha patta painting'
+2026-07-23 11:35:21 | INFO    | folkart.pipeline | === Style: kalamkari (have 50, want up to 100) ===
+2026-07-23 11:35:29 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854970
+2026-07-23 11:35:36 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Kalamkari'
+2026-07-23 11:35:37 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Kalamkari painting'
+2026-07-23 11:35:37 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Kalamkari textile'
+2026-07-23 11:35:53 | INFO    | folkart.pipeline | [kalamkari/va_museum] 5 new candidates
+2026-07-23 11:36:02 | INFO    | folkart.pipeline |   + kalamkari_0051 1109x2200 Textile, animal design, kalamkari (pen work) and blo
+2026-07-23 11:36:02 | INFO    | folkart.pipeline |   + kalamkari_0052 2200x1650 Rumal (coverlet), cotton mordant- and resist-dyed (k
+2026-07-23 11:36:02 | INFO    | folkart.pipeline |   + kalamkari_0053 2200x1700 Floorspread of painted and dyed cotton, Southeast In
+2026-07-23 11:36:02 | INFO    | folkart.pipeline |   + kalamkari_0054 1421x2200 Textiles, cotton, Masulipatam, 1802-03
+2026-07-23 11:36:02 | INFO    | folkart.pipeline |   + kalamkari_0055 1650x2200 Fragment of kalamkari (hand drawn mordant- and resis
+2026-07-23 11:36:16 | INFO    | folkart.pipeline | === Style: phad (have 11, want up to 100) ===
+2026-07-23 11:36:16 | DEBUG   | folkart.met_museum | Met: no hits for 'Phad painting'
+2026-07-23 11:36:26 | DEBUG   | folkart.met_museum | Met: no hits for 'Pabuji Phad'
+2026-07-23 11:36:27 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Phad painting'
+2026-07-23 11:36:28 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Phad scroll Rajasthan'
+2026-07-23 11:36:30 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pabuji Phad'
+2026-07-23 11:36:31 | DEBUG   | folkart.va_museum | V&A: style 'phad' not in allowlist — skipping.
+2026-07-23 11:36:39 | INFO    | folkart.pipeline | [phad/wikimedia] 1 new candidates
+2026-07-23 11:36:40 | INFO    | folkart.pipeline |   + phad_0013     1012x1800 Phap Fi Phrahat (nd, p 13)
+2026-07-23 11:36:40 | INFO    | folkart.pipeline | === Style: bhil (have 3, want up to 100) ===
+2026-07-23 11:36:41 | DEBUG   | folkart.met_museum | Met: no hits for 'Bhil painting'
+2026-07-23 11:36:44 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-23 11:36:52 | DEBUG   | folkart.met_museum | Met: no hits for 'Bhili art'
+2026-07-23 11:36:54 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Bhil tribal art'
+2026-07-23 11:36:55 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Bhili art'
+2026-07-23 11:36:56 | DEBUG   | folkart.va_museum | V&A: style 'bhil' not in allowlist — skipping.
+2026-07-23 11:37:10 | INFO    | folkart.pipeline | === Style: saura (have 4, want up to 100) ===
+2026-07-23 11:37:11 | DEBUG   | folkart.met_museum | Met: no hits for 'Saura painting'
+2026-07-23 11:37:13 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854971
+2026-07-23 11:37:38 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Saura painting'
+2026-07-23 11:37:39 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Saura tribal art'
+2026-07-23 11:37:40 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Sora painting Odisha'
+2026-07-23 11:37:42 | DEBUG   | folkart.va_museum | V&A: style 'saura' not in allowlist — skipping.
+2026-07-23 11:37:49 | INFO    | folkart.pipeline | === Style: cheriyal (have 2, want up to 100) ===
+2026-07-23 11:37:49 | DEBUG   | folkart.met_museum | Met: no hits for 'Cheriyal scroll'
+2026-07-23 11:37:49 | DEBUG   | folkart.met_museum | Met: no hits for 'Cheriyal painting'
+2026-07-23 11:37:50 | DEBUG   | folkart.met_museum | Met: no hits for 'Cheriyal Nakashi art'
+2026-07-23 11:37:51 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Cheriyal scroll'
+2026-07-23 11:37:52 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Cheriyal painting'
+2026-07-23 11:37:52 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Cheriyal Nakashi art'
+2026-07-23 11:37:54 | DEBUG   | folkart.va_museum | V&A: style 'cheriyal' not in allowlist — skipping.
+2026-07-23 11:38:01 | DEBUG   | folkart.wikimedia | Commons: no hits for 'Cheriyal Nakashi art'
+2026-07-23 11:38:01 | INFO    | folkart.pipeline | [kalighat] already at 100 (>= 100) — skipping.
+2026-07-23 11:38:01 | INFO    | folkart.pipeline | === Style: pichwai (have 16, want up to 100) ===
+2026-07-23 11:38:08 | DEBUG   | folkart.http | HTTP 404 for https://collectionapi.metmuseum.org/public/collection/v1/objects/854970
+2026-07-23 11:38:13 | DEBUG   | folkart.met_museum | Met: no hits for 'Nathdwara Pichwai'
+2026-07-23 11:38:14 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pichwai painting'
+2026-07-23 11:38:15 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Pichhwai'
+2026-07-23 11:38:16 | DEBUG   | folkart.cleveland | Cleveland: no hits for 'Nathdwara Pichwai'
+2026-07-23 11:38:18 | INFO    | folkart.pipeline | [pichwai/art_institute] 1 new candidates
+2026-07-23 11:38:19 | DEBUG   | folkart.http | HTTP 403 downloading https://www.artic.edu/iiif/2/c287089b-c740-d7ed-451a-b9b84b80d9ef/full/1686,/0/default.jpg
+2026-07-23 11:38:23 | INFO    | folkart.pipeline | [pichwai/va_museum] 1 new candidates
+2026-07-23 11:38:26 | INFO    | folkart.pipeline |   + pichwai_0017  1382x2200 Altar hanging (Pichwai) of painted cloth, Rajasthan,
+2026-07-23 11:38:32 | INFO    | folkart.store | Wrote master CSV: D:\BTP 1\metadata.csv (369 rows)
+2026-07-23 11:38:32 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\bhil.csv (3 rows)
+2026-07-23 11:38:32 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\cheriyal.csv (2 rows)
+2026-07-23 11:38:32 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\gond.csv (21 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalamkari.csv (55 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\kalighat.csv (100 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\madhubani.csv (58 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pattachitra.csv (61 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\phad.csv (12 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\pichwai.csv (17 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\saura.csv (4 rows)
+2026-07-23 11:38:33 | DEBUG   | folkart.store | Wrote D:\BTP 1\metadata\warli.csv (36 rows)
+2026-07-23 11:38:33 | INFO    | folkart.report | Wrote summary report: D:\BTP 1\reports\dataset_summary.md
+2026-07-23 11:38:33 | INFO    | folkart.report | Wrote duplicate report: D:\BTP 1\reports\duplicates.md
+2026-07-23 11:38:33 | INFO    | folkart.pipeline | Run stats: {'downloaded': 7, 'accepted': 7, 'rejected': 0, 'duplicates': 0, 'download_failed': 1, 'skipped_processed': 5992}
+2026-07-23 11:38:33 | INFO    | folkart | Done. Accepted 369 images. Master CSV: D:\BTP 1\metadata.csv
+2026-07-23 11:38:33 | INFO    | folkart | Summary report: D:\BTP 1\reports\dataset_summary.md
+2026-08-08 13:19:01 | DEBUG   | folkart | Logging initialised (run 20260808_131901)
+2026-08-08 13:19:01 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:19:02 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:19:02 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:19:02 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:20:25 | DEBUG   | folkart | Logging initialised (run 20260808_132025)
+2026-08-08 13:20:25 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:20:25 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:20:25 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:20:26 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:20:44 | DEBUG   | folkart | Logging initialised (run 20260808_132044)
+2026-08-08 13:20:44 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:20:45 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:20:45 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:20:45 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:20:45 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-08-08 13:20:46 | INFO    | folkart.annotate.cli | folk: 0 annotated, 0 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 0 tokens
+2026-08-08 13:20:46 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:21:08 | DEBUG   | folkart | Logging initialised (run 20260808_132108)
+2026-08-08 13:21:08 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:21:08 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:21:08 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:21:09 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:21:09 | INFO    | folkart.annotate.cli | folk: annotating 2 image(s)
+2026-08-08 13:21:15 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 21.5s
+2026-08-08 13:21:41 | INFO    | folkart.annotate.cli | folk: 0 annotated, 0 already done, 2 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 0 tokens
+2026-08-08 13:21:41 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:21:41 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:26:46 | DEBUG   | folkart | Logging initialised (run 20260808_132646)
+2026-08-08 13:26:46 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:26:46 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:26:46 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:26:47 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:26:47 | INFO    | folkart.annotate.cli | folk: annotating 2 image(s)
+2026-08-08 13:26:52 | INFO    | folkart.annotate.groq | Model qwen/qwen3.6-27b rejected JSON mode; retrying without it
+2026-08-08 13:27:15 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 34.5s
+2026-08-08 13:27:54 | INFO    | folkart.annotate.groq | Model qwen/qwen3.6-27b rejected JSON mode; retrying without it
+2026-08-08 13:28:04 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 28.5s
+2026-08-08 13:28:37 | INFO    | folkart.annotate.cli | folk: 0 annotated, 0 already done, 2 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 10198 tokens
+2026-08-08 13:28:37 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:28:37 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:30:49 | DEBUG   | folkart | Logging initialised (run 20260808_133049)
+2026-08-08 13:30:49 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:30:50 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:30:50 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:30:50 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:30:50 | INFO    | folkart.annotate.cli | folk: annotating 2 image(s)
+2026-08-08 13:31:05 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 17.5s
+2026-08-08 13:31:24 | INFO    | folkart.annotate.run | warli_0001       score=91   review=True  low-confidence
+2026-08-08 13:31:36 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 31.5s
+2026-08-08 13:32:22 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 32.5s
+2026-08-08 13:32:56 | INFO    | folkart.annotate.run | warli_0002       score=98   review=True  low-confidence
+2026-08-08 13:32:56 | INFO    | folkart.annotate.cli | folk: 2 annotated, 0 already done, 0 failed, 2 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 14900 tokens
+2026-08-08 13:32:56 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:32:56 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:32:56 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:39:22 | DEBUG   | folkart | Logging initialised (run 20260808_133922)
+2026-08-08 13:39:22 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:39:22 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:39:22 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:39:23 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:39:23 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-08-08 13:39:37 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 30.5s
+2026-08-08 13:40:09 | INFO    | folkart.annotate.run | warli_0001       score=94   review=False -
+2026-08-08 13:40:09 | INFO    | folkart.annotate.cli | folk: 1 annotated, 0 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 6997 tokens
+2026-08-08 13:40:09 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:40:09 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:40:09 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:40:10 | DEBUG   | folkart | Logging initialised (run 20260808_134010)
+2026-08-08 13:40:10 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:40:11 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:40:11 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:40:11 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:40:11 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-08-08 13:40:11 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-08-08 13:40:12 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 28.5s
+2026-08-08 13:40:55 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 20.5s
+2026-08-08 13:41:15 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 12.5s
+2026-08-08 13:41:31 | INFO    | folkart.annotate.run | pichwai_0001     score=75   review=True  rare-style-full-review
+2026-08-08 13:41:31 | INFO    | folkart.annotate.cli | folk: 1 annotated, 0 already done, 0 failed, 1 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 7228 tokens
+2026-08-08 13:41:31 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:41:31 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:41:31 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:44:20 | DEBUG   | folkart | Logging initialised (run 20260808_134420)
+2026-08-08 13:44:20 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:44:20 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:44:20 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:44:21 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:44:21 | INFO    | folkart.annotate.ls | Exported 2 task(s) to D:\BTP 1\annotations\labelstudio\folk_tasks.json
+2026-08-08 13:44:21 | WARNING | folkart.annotate.ls | No annotations to export at D:\BTP 1\annotations\mughal.jsonl
+2026-08-08 13:45:34 | DEBUG   | folkart | Logging initialised (run 20260808_134534)
+2026-08-08 13:45:34 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:45:34 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:34 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:45:34 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:35 | INFO    | folkart.annotate.run | Resume: 2 records already annotated
+2026-08-08 13:45:35 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-08-08 13:45:35 | INFO    | folkart.annotate.cli | folk: 0 annotated, 1 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 0 tokens
+2026-08-08 13:45:35 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:45:35 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:45:35 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:45:36 | DEBUG   | folkart | Logging initialised (run 20260808_134536)
+2026-08-08 13:45:36 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:45:36 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:36 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:45:37 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:37 | INFO    | folkart.annotate.run | Resume: 2 records already annotated
+2026-08-08 13:45:37 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-08-08 13:45:37 | INFO    | folkart.annotate.cli | folk: 0 annotated, 1 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 0 tokens
+2026-08-08 13:45:37 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 13:45:37 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:45:37 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 13:45:38 | DEBUG   | folkart | Logging initialised (run 20260808_134538)
+2026-08-08 13:45:38 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:45:38 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:38 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:45:39 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:39 | INFO    | folkart.annotate.run | Resume: 2 records already annotated
+2026-08-08 13:45:39 | INFO    | folkart.annotate.cli | court: annotating 1 image(s)
+2026-08-08 13:45:39 | INFO    | folkart.annotate.cli | court: 0 annotated, 0 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 0 tokens
+2026-08-08 13:45:40 | DEBUG   | folkart | Logging initialised (run 20260808_134540)
+2026-08-08 13:45:40 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 13:45:41 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:41 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 13:45:41 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 13:45:41 | INFO    | folkart.annotate.report | Froze 2 record(s) as v0-smoke
+2026-08-08 14:07:44 | DEBUG   | folkart | Logging initialised (run 20260808_140744)
+2026-08-08 14:07:44 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 14:07:45 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 14:07:45 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 14:07:45 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 14:07:56 | INFO    | folkart.annotate.gold | Wrote 32 gold scaffold(s) to D:\BTP 1\annotations\gold\folk_gold.jsonl
+2026-08-08 14:08:02 | INFO    | folkart.annotate.gold | Wrote 7 gold scaffold(s) to D:\BTP 1\annotations\gold\mughal_gold.jsonl
+2026-08-08 14:50:37 | DEBUG   | folkart | Logging initialised (run 20260808_145037)
+2026-08-08 14:50:37 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 14:50:38 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 14:50:38 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 14:50:39 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 14:50:39 | INFO    | folkart.annotate.goldfill | Filled 6/32 record(s) in folk_gold.jsonl
+2026-08-08 15:07:44 | DEBUG   | folkart | Logging initialised (run 20260808_150744)
+2026-08-08 15:07:44 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 15:07:45 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:07:45 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 15:07:45 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:07:46 | INFO    | folkart.annotate.goldfill | Filled 8/32 record(s) in folk_gold.jsonl
+2026-08-08 15:23:41 | DEBUG   | folkart | Logging initialised (run 20260808_152341)
+2026-08-08 15:23:41 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 15:23:41 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:23:41 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 15:23:42 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:27:03 | DEBUG   | folkart | Logging initialised (run 20260808_152703)
+2026-08-08 15:27:03 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 15:27:04 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:27:04 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 15:27:04 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:41:14 | DEBUG   | folkart | Logging initialised (run 20260808_154114)
+2026-08-08 15:41:14 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 15:41:15 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:41:15 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 15:41:16 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 15:41:17 | INFO    | folkart.annotate.cli | Restricting to 8 labelled gold image(s)
+2026-08-08 15:41:17 | INFO    | folkart.annotate.run | Resume: 2 records already annotated
+2026-08-08 15:41:17 | INFO    | folkart.annotate.cli | folk: annotating 8 image(s)
+2026-08-08 15:41:20 | DEBUG   | folkart.annotate.run | bhil_0002 pass A notes: ["composition='narrative-dense'"]
+2026-08-08 15:41:32 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 29.5s
+2026-08-08 15:42:03 | INFO    | folkart.annotate.run | bhil_0002        score=10   review=True  vocab-violation,rare-style-full-review,palette-contradicts-derived
+2026-08-08 15:42:15 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 17.5s
+2026-08-08 15:42:47 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 18.5s
+2026-08-08 15:43:07 | INFO    | folkart.annotate.run | bhil_0003        score=91   review=True  rare-style-full-review
+2026-08-08 15:43:20 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 31.5s
+2026-08-08 15:44:06 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 17.5s
+2026-08-08 15:44:24 | INFO    | folkart.annotate.run | saura_0001       score=79   review=True  rare-style-full-review
+2026-08-08 15:44:37 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 19.5s
+2026-08-08 15:44:58 | INFO    | folkart.annotate.run | saura_0003       score=63   review=True  rare-style-full-review,low-confidence
+2026-08-08 15:45:11 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 19.5s
+2026-08-08 15:45:30 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 11.5s
+2026-08-08 15:45:58 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 19.5s
+2026-08-08 15:46:19 | INFO    | folkart.annotate.run | saura_0004       score=75   review=True  rare-style-full-review,low-confidence
+2026-08-08 15:46:32 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 18.5s
+2026-08-08 15:47:04 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 20.5s
+2026-08-08 15:47:26 | INFO    | folkart.annotate.run | warli_0003       score=84   review=False -
+2026-08-08 15:47:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 18.5s
+2026-08-08 15:48:11 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 20.5s
+2026-08-08 15:48:33 | INFO    | folkart.annotate.run | warli_0015       score=98   review=False -
+2026-08-08 15:48:46 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 20.5s
+2026-08-08 15:49:21 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 19.5s
+2026-08-08 15:49:41 | INFO    | folkart.annotate.run | warli_0027       score=98   review=False -
+2026-08-08 15:49:41 | INFO    | folkart.annotate.cli | folk: 8 annotated, 0 already done, 0 failed, 5 flagged for review, 1 iconography passes skipped, 0 JSON repairs, 49970 tokens
+2026-08-08 15:49:41 | INFO    | folkart.annotate.cli | court: nothing selected
+2026-08-08 15:49:41 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 15:49:41 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 16:18:54 | DEBUG   | folkart | Logging initialised (run 20260808_161854)
+2026-08-08 16:18:54 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 16:18:55 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 16:18:55 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 16:18:55 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 16:18:55 | INFO    | folkart.annotate.agreement | Wrote D:\BTP 1\reports\annotation_agreement.md
+2026-08-08 16:22:11 | DEBUG   | folkart | Logging initialised (run 20260808_162211)
+2026-08-08 16:22:11 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 16:22:12 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 16:22:12 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 16:22:13 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 16:22:13 | INFO    | folkart.annotate.agreement | Wrote D:\BTP 1\reports\annotation_agreement.md
+2026-08-08 16:28:18 | DEBUG   | folkart | Logging initialised (run 20260808_162818)
+2026-08-08 16:28:19 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 16:28:24 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 16:28:24 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 16:28:27 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 16:28:28 | INFO    | folkart.annotate.cli | Flagged 656 image(s)
+2026-08-08 16:28:28 | INFO    | folkart.annotate.audit | Wrote D:\BTP 1\reports\contamination_audit.md
+2026-08-08 18:36:33 | DEBUG   | folkart | Logging initialised (run 20260808_183633)
+2026-08-08 18:36:33 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 18:36:34 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 18:36:34 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 18:36:34 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 18:36:34 | INFO    | folkart.annotate.cli | Flagged 607 image(s)
+2026-08-08 18:36:34 | INFO    | folkart.annotate.audit | Wrote D:\BTP 1\reports\contamination_audit.md
+2026-08-08 18:36:58 | DEBUG   | folkart | Logging initialised (run 20260808_183658)
+2026-08-08 18:36:58 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 18:36:59 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 18:36:59 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 18:37:00 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 18:37:00 | INFO    | folkart.annotate.cli | Flagged 607 image(s)
+2026-08-08 18:37:02 | INFO    | folkart.annotate.audit | bhil_0002          -> painting             The image shows a flat, stylized artwork with figures and text on a da
+2026-08-08 18:37:15 | INFO    | folkart.annotate.audit | kalamkari_0052     -> textile-object       The image displays a woven tapestry with a distinct border and textile
+2026-08-08 18:37:29 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 6.5s
+2026-08-08 18:37:43 | INFO    | folkart.annotate.audit | kalamkari_0053     -> textile-object       The image shows a woven carpet with a floral pattern and fringed edges
+2026-08-08 18:37:57 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 10.5s
+2026-08-08 18:38:11 | INFO    | folkart.annotate.audit | mughal_0aa5a66b    -> architecture-photo   The image shows a large historical building with a dome and arches sit
+2026-08-08 18:38:25 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 7.5s
+2026-08-08 18:38:39 | INFO    | folkart.annotate.audit | mughal_286f481f    -> architecture-photo   The image shows a detailed view of a building facade featuring a dome,
+2026-08-08 18:38:53 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 7.5s
+2026-08-08 18:39:08 | INFO    | folkart.annotate.audit | mughal_2dd9c642    -> architecture-photo   The image shows a detailed view of a building facade featuring a dome,
+2026-08-08 18:39:21 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 8.5s
+2026-08-08 18:39:35 | INFO    | folkart.annotate.audit | mughal_363878de    -> painting             The image displays a flat, two-dimensional artwork featuring figures i
+2026-08-08 18:39:49 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 7.5s
+2026-08-08 18:40:03 | INFO    | folkart.annotate.audit | mughal_6790ce43    -> architecture-photo   The image shows a stone sarcophagus or tomb situated inside a building
+2026-08-08 18:40:17 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 5.5s
+2026-08-08 18:40:31 | INFO    | folkart.annotate.audit | mughal_70fa0d07    -> architecture-photo   The image shows a photograph of an interior architectural space with s
+2026-08-08 18:40:45 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-08-08 18:42:45 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 98.5s
+2026-08-08 18:44:24 | INFO    | folkart.annotate.audit | mughal_77b011b1    -> painting             The image displays a flat, two-dimensional illustration of a battle sc
+2026-08-08 18:44:37 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-08-08 18:46:38 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-08-08 18:48:38 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-08-08 18:50:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-08-08 18:52:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-08-08 18:54:39 | WARNING | folkart.annotate.audit | mughal_7d796be3: verification failed (HTTP 429)
+2026-08-08 18:54:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-08-08 18:56:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-08-08 18:58:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-08-08 19:00:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-08-08 19:02:39 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-08-08 19:04:39 | WARNING | folkart.annotate.audit | mughal_804d0d82: verification failed (HTTP 429)
+2026-08-08 19:04:40 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 101.5s
+2026-08-08 19:06:22 | INFO    | folkart.annotate.audit | mughal_83d01be7    -> architecture-photo   The image shows a stone mihrab niche set into a wall, which is an arch
+2026-08-08 19:06:35 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-08-08 19:08:36 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-08-08 19:10:36 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-08-08 19:12:36 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-08-08 19:13:23 | DEBUG   | folkart | Logging initialised (run 20260808_191323)
+2026-08-08 19:13:23 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-08-08 19:13:24 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-08-08 19:13:24 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-08-08 19:13:25 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-08-08 19:13:26 | INFO    | folkart.annotate.run | Resume: 10 records already annotated
+2026-08-08 19:13:26 | INFO    | folkart.annotate.cli | court: annotating 1 image(s)
+2026-08-08 19:13:28 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-08-08 19:15:28 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-08-08 19:17:28 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-08-08 19:19:29 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-08-08 19:21:30 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-08-08 19:23:30 | INFO    | folkart.annotate.cli | court: 0 annotated, 0 already done, 1 failed, 0 flagged for review, 0 iconography passes skipped, 0 JSON repairs, 0 tokens
+2026-08-08 19:23:30 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-08-08 19:23:30 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 05:32:46 | DEBUG   | folkart | Logging initialised (run 20260918_053246)
+2026-09-18 05:32:46 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 05:32:46 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:32:46 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 05:32:46 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:32:55 | DEBUG   | folkart | Logging initialised (run 20260918_053255)
+2026-09-18 05:32:55 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 05:32:55 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:32:55 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 05:32:56 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:32:56 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-09-18 05:32:56 | INFO    | folkart.annotate.cli | folk: 0 annotated, 0 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 0 tokens
+2026-09-18 05:32:56 | INFO    | folkart.annotate.cli | court: annotating 1 image(s)
+2026-09-18 05:32:56 | INFO    | folkart.annotate.cli | court: 0 annotated, 0 already done, 0 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 0 tokens
+2026-09-18 05:33:05 | DEBUG   | folkart | Logging initialised (run 20260918_053305)
+2026-09-18 05:33:05 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 05:33:05 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:33:05 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 05:33:06 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:33:06 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-09-18 05:33:07 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 05:35:07 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 05:36:06 | DEBUG   | folkart | Logging initialised (run 20260918_053606)
+2026-09-18 05:36:06 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 05:36:07 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:36:07 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 05:36:07 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 05:36:07 | INFO    | folkart.annotate.cli | folk: annotating 1 image(s)
+2026-09-18 05:36:08 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 05:38:08 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 05:40:08 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 105.5s
+2026-09-18 05:42:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 05:44:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 05:46:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-09-18 05:48:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-09-18 05:50:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-09-18 05:52:16 | WARNING | folkart.annotate.run | warli_0001: iconography pass failed (HTTP 429)
+2026-09-18 05:52:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 05:54:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 05:56:16 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-09-18 05:58:17 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-09-18 06:00:17 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-09-18 06:02:17 | WARNING | folkart.annotate.run | warli_0001: scene/social pass failed (HTTP 429)
+2026-09-18 06:02:17 | INFO    | folkart.annotate.run | warli_0001       score=98   review=True  low-confidence
+2026-09-18 06:02:17 | INFO    | folkart.annotate.cli | folk: 1 annotated, 0 already done, 0 failed, 1 flagged for review, 0 iconography passes skipped, 1 scene/social passes failed, 0 JSON repairs, 3420 tokens
+2026-09-18 06:02:17 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 06:02:17 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 06:11:05 | DEBUG   | folkart | Logging initialised (run 20260918_061105)
+2026-09-18 06:11:05 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 06:11:05 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 06:11:05 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 06:11:05 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 06:11:55 | DEBUG   | folkart | Logging initialised (run 20260918_061155)
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 06:11:55 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 06:11:55 | INFO    | folkart.annotate.cli | folk: annotating 363 image(s)
+2026-09-18 06:12:18 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 06:14:18 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 06:16:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-09-18 06:18:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 5/5; sleeping 120.0s
+2026-09-18 06:20:41 | WARNING | folkart.annotate.run | bhil_0001: iconography pass failed (HTTP 429)
+2026-09-18 06:20:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 1/5; sleeping 120.0s
+2026-09-18 06:22:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 2/5; sleeping 120.0s
+2026-09-18 06:24:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 3/5; sleeping 120.0s
+2026-09-18 06:26:41 | WARNING | folkart.annotate.groq | Groq 429 on attempt 4/5; sleeping 120.0s
+2026-09-18 07:24:17 | DEBUG   | folkart | Logging initialised (run 20260918_072417)
+2026-09-18 07:24:17 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:24:17 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:24:17 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:24:18 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:24:25 | DEBUG   | folkart | Logging initialised (run 20260918_072425)
+2026-09-18 07:24:25 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:24:26 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:24:26 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:24:26 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:24:26 | INFO    | folkart.annotate.cli | folk: annotating 10 image(s)
+2026-09-18 07:26:06 | INFO    | folkart.annotate.openrouter | Attempting JSON repair (truncated=True)
+2026-09-18 07:26:23 | INFO    | folkart.annotate.openrouter | Attempting JSON repair (truncated=True)
+2026-09-18 07:26:28 | INFO    | folkart.annotate.run | gond_0005        score=82   review=True  json-repaired,low-confidence
+2026-09-18 07:26:28 | INFO    | folkart.annotate.cli | folk: 1 annotated, 0 already done, 9 failed, 1 flagged for review, 1 iconography passes skipped, 0 scene/social passes failed, 1 JSON repairs, 28522 tokens
+2026-09-18 07:26:28 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:26:28 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:27:25 | DEBUG   | folkart | Logging initialised (run 20260918_072725)
+2026-09-18 07:27:25 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:27:25 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:27:25 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:27:26 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:27:26 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 07:27:26 | INFO    | folkart.annotate.cli | court: annotating 10 image(s)
+2026-09-18 07:29:23 | INFO    | folkart.annotate.cli | court: 0 annotated, 0 already done, 10 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 29109 tokens
+2026-09-18 07:29:23 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:29:23 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:32:55 | DEBUG   | folkart | Logging initialised (run 20260918_073255)
+2026-09-18 07:32:55 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:32:56 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:32:56 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:32:56 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:32:56 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 07:32:56 | INFO    | folkart.annotate.cli | folk: annotating 10 image(s)
+2026-09-18 07:33:13 | INFO    | folkart.annotate.cli | folk: 0 annotated, 1 already done, 9 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 0 tokens
+2026-09-18 07:33:13 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:33:13 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:34:48 | DEBUG   | folkart | Logging initialised (run 20260918_073448)
+2026-09-18 07:34:48 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:34:48 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:34:48 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:34:48 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:34:48 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 07:34:48 | INFO    | folkart.annotate.cli | court: annotating 10 image(s)
+2026-09-18 07:36:48 | INFO    | folkart.annotate.cli | court: 0 annotated, 0 already done, 10 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 29109 tokens
+2026-09-18 07:36:48 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:36:48 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:40:24 | DEBUG   | folkart | Logging initialised (run 20260918_074024)
+2026-09-18 07:40:24 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:40:24 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:40:24 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:40:24 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:40:25 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 07:40:25 | INFO    | folkart.annotate.cli | folk: annotating 10 image(s)
+2026-09-18 07:40:27 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.3s
+2026-09-18 07:40:46 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.7s
+2026-09-18 07:41:06 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.1s
+2026-09-18 07:41:26 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.5s
+2026-09-18 07:41:46 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.6s
+2026-09-18 07:42:19 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.0s
+2026-09-18 07:42:39 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.2s
+2026-09-18 07:42:59 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.5s
+2026-09-18 07:43:19 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.3s
+2026-09-18 07:43:39 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.5s
+2026-09-18 07:44:12 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.1s
+2026-09-18 07:44:32 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.5s
+2026-09-18 07:45:43 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.4s
+2026-09-18 07:46:56 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.4s
+2026-09-18 07:47:16 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.5s
+2026-09-18 07:48:41 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.5s
+2026-09-18 07:51:28 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.4s
+2026-09-18 07:53:25 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.3s
+2026-09-18 07:53:44 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.3s
+2026-09-18 07:54:04 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.4s
+2026-09-18 07:54:24 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.1s
+2026-09-18 07:54:44 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.5s
+2026-09-18 07:55:16 | INFO    | folkart.annotate.cli | folk: 0 annotated, 1 already done, 9 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 16150 tokens
+2026-09-18 07:55:16 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:55:16 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 07:59:52 | DEBUG   | folkart | Logging initialised (run 20260918_075952)
+2026-09-18 07:59:52 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 07:59:52 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:59:52 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 07:59:53 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 07:59:53 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 07:59:53 | INFO    | folkart.annotate.cli | folk: annotating 10 image(s)
+2026-09-18 07:59:55 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.3s
+2026-09-18 07:59:57 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.6s
+2026-09-18 08:00:02 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.2s
+2026-09-18 08:00:10 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.1s
+2026-09-18 08:00:26 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.2s
+2026-09-18 08:00:59 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.4s
+2026-09-18 08:01:01 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.6s
+2026-09-18 08:01:06 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.0s
+2026-09-18 08:01:14 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.1s
+2026-09-18 08:01:30 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.1s
+2026-09-18 08:02:03 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.0s
+2026-09-18 08:02:05 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.7s
+2026-09-18 08:02:10 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.4s
+2026-09-18 08:02:18 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.1s
+2026-09-18 08:03:08 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.2s
+2026-09-18 08:03:10 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.3s
+2026-09-18 08:03:14 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.1s
+2026-09-18 08:03:22 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.1s
+2026-09-18 08:03:39 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.5s
+2026-09-18 08:04:12 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.7s
+2026-09-18 08:04:14 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.6s
+2026-09-18 08:04:19 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.6s
+2026-09-18 08:04:28 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.7s
+2026-09-18 08:04:44 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.2s
+2026-09-18 08:05:17 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.2s
+2026-09-18 08:05:19 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.1s
+2026-09-18 08:05:23 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.7s
+2026-09-18 08:05:32 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.7s
+2026-09-18 08:05:49 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.3s
+2026-09-18 08:06:21 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.0s
+2026-09-18 08:06:24 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.1s
+2026-09-18 08:06:28 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.5s
+2026-09-18 08:06:36 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.6s
+2026-09-18 08:06:53 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.3s
+2026-09-18 08:07:26 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.4s
+2026-09-18 08:07:28 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.2s
+2026-09-18 08:07:32 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.1s
+2026-09-18 08:07:40 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.0s
+2026-09-18 08:07:57 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.4s
+2026-09-18 08:08:29 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 1/5; sleeping 2.3s
+2026-09-18 08:08:32 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 2/5; sleeping 4.3s
+2026-09-18 08:08:36 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 3/5; sleeping 8.5s
+2026-09-18 08:08:45 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 4/5; sleeping 16.1s
+2026-09-18 08:09:01 | WARNING | folkart.annotate.openrouter | OpenRouter 429 on attempt 5/5; sleeping 32.7s
+2026-09-18 08:09:33 | INFO    | folkart.annotate.cli | folk: 0 annotated, 1 already done, 9 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 0 tokens
+2026-09-18 08:09:33 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:09:33 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:36:48 | DEBUG   | folkart | Logging initialised (run 20260918_083648)
+2026-09-18 08:36:48 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 08:36:48 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 08:36:48 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 08:36:48 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 08:36:51 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 08:36:51 | INFO    | folkart.annotate.cli | folk: annotating 10 image(s)
+2026-09-18 08:37:00 | INFO    | folkart.annotate.cli | folk: 0 annotated, 1 already done, 9 failed, 0 flagged for review, 0 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 0 tokens
+2026-09-18 08:37:00 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:37:00 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:37:40 | DEBUG   | folkart | Logging initialised (run 20260918_083740)
+2026-09-18 08:37:40 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 08:37:40 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 08:37:40 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 08:37:41 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 08:37:43 | INFO    | folkart.annotate.run | Resume: 1 records already annotated
+2026-09-18 08:37:43 | INFO    | folkart.annotate.cli | folk: annotating 10 image(s)
+2026-09-18 08:37:53 | INFO    | folkart.annotate.run | bhil_0001        score=78   review=True  rare-style-full-review,low-confidence,sp3-occupation-review,sp3-social-interpretation-review
+2026-09-18 08:38:04 | INFO    | folkart.annotate.run | bhil_0002        score=50   review=True  rare-style-full-review,low-confidence,alignment-midband,sp3-occupation-review,sp3-social-interpretation-review
+2026-09-18 08:38:14 | INFO    | folkart.annotate.run | bhil_0003        score=92   review=True  rare-style-full-review,low-confidence,sp3-occupation-review,sp3-social-interpretation-review
+2026-09-18 08:38:25 | INFO    | folkart.annotate.run | cheriyal_0001    score=90   review=True  vocab-violation,rare-style-full-review,low-confidence,sp3-occupation-review
+2026-09-18 08:38:37 | INFO    | folkart.annotate.run | cheriyal_0002    score=66   review=True  rare-style-full-review,low-confidence
+2026-09-18 08:38:43 | INFO    | folkart.annotate.run | gond_0001        score=86   review=True  low-confidence
+2026-09-18 08:38:50 | INFO    | folkart.annotate.run | gond_0002        score=86   review=True  low-confidence
+2026-09-18 08:39:01 | INFO    | folkart.annotate.run | gond_0003        score=56   review=True  low-confidence,alignment-midband,sp3-occupation-review,sp3-social-interpretation-review
+2026-09-18 08:39:11 | INFO    | folkart.annotate.run | gond_0004        score=19   review=True  low-confidence
+2026-09-18 08:39:11 | INFO    | folkart.annotate.cli | folk: 9 annotated, 1 already done, 0 failed, 9 flagged for review, 2 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 51203 tokens
+2026-09-18 08:39:11 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:39:11 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:39:18 | DEBUG   | folkart | Logging initialised (run 20260918_083918)
+2026-09-18 08:39:18 | INFO    | folkart.annotate.index | folk: read 369 rows from metadata.csv
+2026-09-18 08:39:19 | INFO    | folkart.annotate.index | folk: 363 annotatable, 6 missing, 0 orphan, 0 duplicate ids
+2026-09-18 08:39:19 | INFO    | folkart.annotate.index | court: read 365 rows from metadata_mughal.csv
+2026-09-18 08:39:19 | INFO    | folkart.annotate.index | court: 365 annotatable, 0 missing, 0 orphan, 0 duplicate ids
+2026-09-18 08:39:22 | INFO    | folkart.annotate.run | Resume: 10 records already annotated
+2026-09-18 08:39:22 | INFO    | folkart.annotate.cli | court: annotating 10 image(s)
+2026-09-18 08:39:26 | DEBUG   | folkart.annotate.run | mughal_01f1b74b pass A notes: ["margin_treatment='multi-band'"]
+2026-09-18 08:39:33 | INFO    | folkart.annotate.run | mughal_01f1b74b  score=86   review=True  vocab-violation,low-confidence,sp3-occupation-review,sp3-social-interpretation-review
+2026-09-18 08:39:44 | INFO    | folkart.annotate.run | mughal_02cd843a  score=14   review=True  low-confidence
+2026-09-18 08:39:56 | INFO    | folkart.annotate.run | mughal_02d14087  score=86   review=True  low-confidence,palette-contradicts-derived,sp3-social-interpretation-review
+2026-09-18 08:40:08 | INFO    | folkart.annotate.run | mughal_03bde46c  score=86   review=True  low-confidence,palette-contradicts-derived
+2026-09-18 08:40:21 | INFO    | folkart.annotate.run | mughal_04a9a347  score=82   review=True  low-confidence,palette-contradicts-derived,sp3-social-interpretation-review
+2026-09-18 08:40:31 | INFO    | folkart.annotate.run | mughal_05464c36  score=26   review=True  low-confidence
+2026-09-18 08:40:39 | INFO    | folkart.annotate.run | mughal_05c69845  score=79   review=True  low-confidence
+2026-09-18 08:40:52 | INFO    | folkart.annotate.run | mughal_0668a889  score=86   review=True  low-confidence,palette-contradicts-derived,sp3-occupation-review,sp3-social-interpretation-review
+2026-09-18 08:41:04 | INFO    | folkart.annotate.run | mughal_068f7fef  score=55   review=True  low-confidence,alignment-midband,sp3-occupation-review
+2026-09-18 08:41:11 | INFO    | folkart.annotate.run | mughal_06e60299  score=17   review=True  low-confidence,palette-contradicts-derived
+2026-09-18 08:41:11 | INFO    | folkart.annotate.cli | court: 10 annotated, 0 already done, 0 failed, 10 flagged for review, 2 iconography passes skipped, 0 scene/social passes failed, 0 JSON repairs, 64633 tokens
+2026-09-18 08:41:11 | INFO    | folkart.annotate.report | Wrote D:\BTP 1\reports\annotation_summary.md
+2026-09-18 08:41:11 | INFO    | folkart.annotate.cli | Wrote D:\BTP 1\reports\annotation_summary.md

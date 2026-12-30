@@ -1,0 +1,197 @@
+/* Indian Traditional Art -- Annotation Dashboard
+   Museum/archival tone: warm neutral ground, one ink colour for text, one
+   accent for structure, restrained saturation for status badges only. No
+   gradients, no decorative motion. The artwork is the focal point; every
+   other surface stays quiet. */
+
+:root {
+  --ink: #211b16;
+  --ink-soft: #5b5148;
+  --paper: #faf6f0;
+  --paper-raised: #ffffff;
+  --line: #e4dccf;
+  --accent: #7a3b2e;       /* deep ochre-red, echoing pigment, used sparingly */
+  --accent-soft: #f1e4dc;
+
+  --status-accepted-bg: #e7f1e6;
+  --status-accepted-fg: #2f5d34;
+  --status-review-bg: #fdf2d9;
+  --status-review-fg: #8a5a10;
+  --status-human-bg: #fde8d9;
+  --status-human-fg: #9a4a12;
+  --status-conflict-bg: #fbe2e1;
+  --status-conflict-fg: #9c2e2b;
+  --status-unknown-bg: #eee9e2;
+  --status-unknown-fg: #6b6255;
+  --status-unavailable-bg: #f2efe9;
+  --status-unavailable-fg: #a39c8f;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4 { font-family: inherit; font-weight: 600; margin: 0 0 .5em; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 24px; background: var(--paper-raised); border-bottom: 1px solid var(--line);
+  flex-wrap: wrap; gap: 12px;
+}
+.brand { font-size: 1.05rem; font-weight: 700; color: var(--ink); }
+.brand span { font-weight: 400; color: var(--ink-soft); margin-left: .4em; }
+.topnav a { margin-left: 20px; color: var(--ink-soft); font-weight: 600; font-size: .95rem; }
+.topnav a:hover { color: var(--accent); }
+
+.page { max-width: 1180px; margin: 0 auto; padding: 24px 20px 64px; }
+.footer {
+  text-align: center; color: var(--ink-soft); font-size: .82rem;
+  padding: 24px 20px 48px; max-width: 640px; margin: 0 auto;
+}
+
+/* --- status badges: the one place colour is used for meaning --- */
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: .72rem; font-weight: 700; letter-spacing: .02em; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+}
+.status-accepted   { background: var(--status-accepted-bg);   color: var(--status-accepted-fg); }
+.status-review      { background: var(--status-review-bg);     color: var(--status-review-fg); }
+.status-human        { background: var(--status-human-bg);       color: var(--status-human-fg); }
+.status-conflict     { background: var(--status-conflict-bg);    color: var(--status-conflict-fg); }
+.status-unknown      { background: var(--status-unknown-bg);     color: var(--status-unknown-fg); }
+.status-unavailable  { background: var(--status-unavailable-bg); color: var(--status-unavailable-fg); }
+
+/* --- cards / tables --- */
+.card {
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: 10px;
+  padding: 18px 20px; margin-bottom: 18px;
+}
+.card h2 { font-size: 1.05rem; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+.card h2 small { color: var(--ink-soft); font-weight: 400; font-size: .8rem; }
+
+.field-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+  padding: 9px 0; border-bottom: 1px dashed var(--line);
+}
+.field-row:last-child { border-bottom: none; }
+.field-row .label { color: var(--ink-soft); font-size: .88rem; flex: 0 0 44%; }
+.field-row .value-wrap { flex: 1; text-align: right; }
+.field-row .value { font-size: .96rem; }
+.field-row.unavailable .value { color: var(--status-unavailable-fg); font-style: italic; }
+.value-with-status { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+.sensitive-note {
+  font-size: .74rem; color: var(--ink-soft); margin-top: 4px; text-align: right;
+}
+
+/* --- entry cards (semantic_*, figure_details, deities) --- */
+.entry-list { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.entry-card {
+  background: var(--accent-soft); border-radius: 8px; padding: 10px 14px;
+  font-size: .88rem;
+}
+.entry-card .entry-field-row { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; }
+.entry-card .entry-field-row .label { color: var(--ink-soft); }
+
+/* --- provenance / evidence drill-down --- */
+details.provenance { margin-top: 6px; }
+details.provenance summary {
+  cursor: pointer; font-size: .78rem; color: var(--accent); font-weight: 600;
+}
+.claim-list { list-style: none; margin: 10px 0 0; padding: 0; }
+.claim-item {
+  border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin-bottom: 8px;
+  font-size: .82rem; background: var(--paper);
+}
+.claim-item.role-supporting { border-left: 3px solid var(--status-accepted-fg); }
+.claim-item.role-dissenting { border-left: 3px solid var(--status-conflict-fg); }
+.claim-meta { color: var(--ink-soft); font-size: .78rem; }
+
+/* --- artwork header --- */
+.artwork-hero { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 20px; }
+.artwork-hero img {
+  max-width: 420px; width: 100%; border-radius: 8px; border: 1px solid var(--line);
+  background: #eee;
+}
+.artwork-meta { flex: 1; min-width: 260px; }
+.artwork-meta h1 { font-size: 1.6rem; }
+.artwork-meta .subtitle { color: var(--ink-soft); margin-bottom: 12px; }
+.nav-links { margin-top: 16px; display: flex; gap: 16px; font-size: .9rem; }
+
+/* --- section tabs on detail page --- */
+.section-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.section-nav a {
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: 999px;
+  padding: 5px 12px; font-size: .82rem; color: var(--ink-soft); font-weight: 600;
+}
+.section-nav a:hover { color: var(--accent); border-color: var(--accent); }
+
+/* --- explorer grid --- */
+.filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; align-items: end; }
+.filters label { display: flex; flex-direction: column; font-size: .78rem; color: var(--ink-soft); gap: 4px; }
+.filters input, .filters select {
+  font-family: inherit; font-size: .9rem; padding: 7px 10px; border: 1px solid var(--line);
+  border-radius: 6px; background: var(--paper-raised); color: var(--ink);
+}
+.filters button {
+  font-family: inherit; font-size: .9rem; padding: 8px 16px; border-radius: 6px;
+  border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer;
+}
+
+.image-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.image-card {
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: 10px;
+  overflow: hidden; display: flex; flex-direction: column;
+}
+.image-card .thumb { aspect-ratio: 4/3; background: #eee; overflow: hidden; }
+.image-card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.image-card .body { padding: 10px 12px; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.image-card .id { font-size: .74rem; color: var(--ink-soft); }
+.image-card .title { font-size: .92rem; font-weight: 600; line-height: 1.3; }
+.image-card .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; }
+
+.pagination { display: flex; gap: 10px; justify-content: center; margin-top: 24px; align-items: center; }
+.pagination a, .pagination span { padding: 6px 12px; border-radius: 6px; font-size: .88rem; }
+.pagination a { border: 1px solid var(--line); background: var(--paper-raised); }
+
+/* --- stats page --- */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-bottom: 22px; }
+.stat-tile {
+  background: var(--paper-raised); border: 1px solid var(--line); border-radius: 10px;
+  padding: 16px; text-align: center;
+}
+.stat-tile .n { font-size: 1.7rem; font-weight: 700; }
+.stat-tile .label { font-size: .78rem; color: var(--ink-soft); margin-top: 4px; }
+
+.bar-list { display: flex; flex-direction: column; gap: 8px; }
+.bar-row { display: flex; align-items: center; gap: 10px; font-size: .85rem; }
+.bar-row .name { flex: 0 0 160px; color: var(--ink-soft); text-align: right; }
+.bar-track { flex: 1; background: var(--line); border-radius: 4px; height: 10px; overflow: hidden; }
+.bar-fill { background: var(--accent); height: 100%; }
+.bar-row .n { flex: 0 0 50px; font-weight: 600; }
+
+/* --- review table --- */
+table.review-table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+table.review-table th, table.review-table td {
+  text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top;
+}
+table.review-table th { color: var(--ink-soft); font-size: .76rem; text-transform: uppercase; letter-spacing: .03em; }
+
+.notfound { text-align: center; padding: 80px 20px; color: var(--ink-soft); }
+
+@media (max-width: 640px) {
+  .field-row { flex-direction: column; align-items: flex-start; }
+  .field-row .value-wrap { text-align: left; }
+  .value-with-status { justify-content: flex-start; }
+}

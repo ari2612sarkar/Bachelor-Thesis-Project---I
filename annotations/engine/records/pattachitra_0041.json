@@ -1,0 +1,331 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.684001+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "pattachitra_0041",
+    "filename": "pattachitra_0041.jpg",
+    "local_path": "dataset/pattachitra/pattachitra_0041.jpg",
+    "tradition_id": "pattachitra",
+    "artist_id": "unknown",
+    "source": "wikimedia",
+    "source_type": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pattachitra_at_Book_fair_in_Kolkata_IMG_7102.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Pattachitra at Book fair in Kolkata IMG 7102",
+    "width": 2889,
+    "height": 2160,
+    "file_size": 1855643,
+    "format": "JPEG",
+    "sha256": "872698dc8c64c2fbe141311a5823b479e56fdb2c38bcc356ec64f0e83eefa4cb",
+    "phash": "b0e7b340b7c0fa8a",
+    "ahash": "6607d58f06404eaf",
+    "dhash": "8e5e292e9c989859",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "42d67a347a750d95affb7929465badb1cefbed88",
+      "image_id": "pattachitra_0041",
+      "field": "claimed_tradition",
+      "value": "pattachitra",
+      "confidence": null,
+      "evidence": "asserted by wikimedia record https://commons.wikimedia.org/wiki/File:Pattachitra_at_Book_fair_in_Kolkata_IMG_7102.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fb5e5f3bc32d891920de9d932609bb58",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6093206c390d7090157120915829c28702181701",
+      "image_id": "pattachitra_0041",
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "confidence": null,
+      "evidence": "source is 'wikimedia'; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:f3e9a3ccc27f97cd2f5916516002d3d3",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    },
+    {
+      "claim_id": "84b1d29a27842da26417870dd0302e1d66dfa2ec",
+      "image_id": "pattachitra_0041",
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "confidence": null,
+      "evidence": "region recorded by wikimedia record https://commons.wikimedia.org/wiki/File:Pattachitra_at_Book_fair_in_Kolkata_IMG_7102.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6af6ed78af2a0c6b18afcd92b3d56aaa",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    },
+    {
+      "claim_id": "79c0261d8b4f45fb3d977d55b5ba0140aa90696e",
+      "image_id": "pattachitra_0041",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:7a7ceab0ced5558f4bf905962e6dec90",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ca0db7ce96d3cc11dd4d7254751f1eca5b08123a",
+      "image_id": "pattachitra_0041",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from 'wikimedia' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:432f6d036ef6eaf1dae355b16ed1bdb4",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    },
+    {
+      "claim_id": "d7dc9f7bb8639f5e7c8252d9d477cbb27e4a9fa1",
+      "image_id": "pattachitra_0041",
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "confidence": null,
+      "evidence": "the only date available is the file's upload date (2012); it is evidence about a photograph, not about the artwork, so no estimated_year is claimed",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:655c2d3810c5b8d90f94321dffafecfb",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c3c30c5b27d7596845a357f3743c1515b19c37a9",
+      "image_id": "pattachitra_0041",
+      "field": "tradition_id",
+      "value": "pattachitra",
+      "confidence": null,
+      "evidence": "filed under this tradition by wikimedia record https://commons.wikimedia.org/wiki/File:Pattachitra_at_Book_fair_in_Kolkata_IMG_7102.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6ad7788be291839af938e985e1ff1fb1",
+      "timestamp": "2026-09-12T12:33:20.072816Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "pattachitra",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c3c30c5b27d7596845a357f3743c1515b19c37a9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c3c30c5b27d7596845a357f3743c1515b19c37a9"
+      ],
+      "weights_used": {
+        "c3c30c5b27d7596845a357f3743c1515b19c37a9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.261229Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "pattachitra",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "42d67a347a750d95affb7929465badb1cefbed88"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "42d67a347a750d95affb7929465badb1cefbed88"
+      ],
+      "weights_used": {
+        "42d67a347a750d95affb7929465badb1cefbed88": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.261229Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "FILE_UPLOAD_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6093206c390d7090157120915829c28702181701"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6093206c390d7090157120915829c28702181701"
+      ],
+      "weights_used": {
+        "6093206c390d7090157120915829c28702181701": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.261229Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.0,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "d7dc9f7bb8639f5e7c8252d9d477cbb27e4a9fa1"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "d7dc9f7bb8639f5e7c8252d9d477cbb27e4a9fa1"
+      ],
+      "weights_used": {
+        "d7dc9f7bb8639f5e7c8252d9d477cbb27e4a9fa1": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.261229Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ca0db7ce96d3cc11dd4d7254751f1eca5b08123a"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ca0db7ce96d3cc11dd4d7254751f1eca5b08123a"
+      ],
+      "weights_used": {
+        "ca0db7ce96d3cc11dd4d7254751f1eca5b08123a": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.261229Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Eastern India",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "84b1d29a27842da26417870dd0302e1d66dfa2ec"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "84b1d29a27842da26417870dd0302e1d66dfa2ec"
+      ],
+      "weights_used": {
+        "84b1d29a27842da26417870dd0302e1d66dfa2ec": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.261229Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "79c0261d8b4f45fb3d977d55b5ba0140aa90696e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "79c0261d8b4f45fb3d977d55b5ba0140aa90696e"
+      ],
+      "weights_used": {
+        "79c0261d8b4f45fb3d977d55b5ba0140aa90696e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.262232Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 7,
+    "annotators": 1,
+    "fields_with_claims": 7,
+    "fields_resolved": 7,
+    "fields_with_dissent": 0
+  }
+}

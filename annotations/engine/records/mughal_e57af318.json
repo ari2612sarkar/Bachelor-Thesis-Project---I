@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.216802+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e57af318",
+    "filename": "mughal_e57af318.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e57af318.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Court_Scene,_Folio_from_a_Manuscript_of_Sadi%27s_Gulistan_(Rose_Garden)_LACMA_M.79.9.12.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\nA Court Scene, Folio from a Manuscript of Sadi's Gulistan (Rose Garden)</div>",
+    "width": null,
+    "height": null,
+    "file_size": 14757924,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "1ddd95b3bc78c40b579f4cd9e012362bac514cc0",
+      "image_id": "mughal_e57af318",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_Court_Scene,_Folio_from_a_Manuscript_of_Sadi%27s_Gulistan_(Rose_Garden)_LACMA_M.79.9.12.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:1484b37132e99f3f0f70de8b00ea88dd",
+      "timestamp": "2026-09-12T12:33:21.165187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6458ea231dd41913f775c985f41deda42b5d52e7",
+      "image_id": "mughal_e57af318",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:bd8bbc3b68839e783de7e879c47cb2a0",
+      "timestamp": "2026-09-12T12:33:21.165187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "10fa2b2c2dfd5ac90871f3462718201b42ba702f",
+      "image_id": "mughal_e57af318",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4509ef632ffa0826bf25244dd78ebaa0",
+      "timestamp": "2026-09-12T12:33:21.165187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "c871ad1c940bbd09a937026a413b65163f71897e",
+      "image_id": "mughal_e57af318",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:75b625c04f3827477a9000d1e5bdccc2",
+      "timestamp": "2026-09-12T12:33:21.165187Z",
+      "notes": null
+    },
+    {
+      "claim_id": "401fc6480f1130342a74b42f990508b5bc51e700",
+      "image_id": "mughal_e57af318",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_Court_Scene,_Folio_from_a_Manuscript_of_Sadi%27s_Gulistan_(Rose_Garden)_LACMA_M.79.9.12.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:18f30af950d0ed1f2b8b04830913609f",
+      "timestamp": "2026-09-12T12:33:21.165187Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "401fc6480f1130342a74b42f990508b5bc51e700"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "401fc6480f1130342a74b42f990508b5bc51e700"
+      ],
+      "weights_used": {
+        "401fc6480f1130342a74b42f990508b5bc51e700": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1ddd95b3bc78c40b579f4cd9e012362bac514cc0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1ddd95b3bc78c40b579f4cd9e012362bac514cc0"
+      ],
+      "weights_used": {
+        "1ddd95b3bc78c40b579f4cd9e012362bac514cc0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6458ea231dd41913f775c985f41deda42b5d52e7"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6458ea231dd41913f775c985f41deda42b5d52e7"
+      ],
+      "weights_used": {
+        "6458ea231dd41913f775c985f41deda42b5d52e7": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "c871ad1c940bbd09a937026a413b65163f71897e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "c871ad1c940bbd09a937026a413b65163f71897e"
+      ],
+      "weights_used": {
+        "c871ad1c940bbd09a937026a413b65163f71897e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "10fa2b2c2dfd5ac90871f3462718201b42ba702f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "10fa2b2c2dfd5ac90871f3462718201b42ba702f"
+      ],
+      "weights_used": {
+        "10fa2b2c2dfd5ac90871f3462718201b42ba702f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.461114Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

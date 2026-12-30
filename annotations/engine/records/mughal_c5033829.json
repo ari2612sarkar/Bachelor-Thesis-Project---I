@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.102809+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_c5033829",
+    "filename": "mughal_c5033829.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_c5033829.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Base_for_a_Water_Pipe_(hookah)_-_Guimet_Museum_-_Mughal_period_-_Accession_number_MA_6802.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "CC BY-SA 4.0",
+    "title": "Base for a Water Pipe (hookah) - Guimet Museum - Mughal period - Accession number MA 6802",
+    "width": null,
+    "height": null,
+    "file_size": 4937743,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "eb53b40498705ba39311a536a87d66a015e2c757",
+      "image_id": "mughal_c5033829",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:Base_for_a_Water_Pipe_(hookah)_-_Guimet_Museum_-_Mughal_period_-_Accession_number_MA_6802.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8e940d72a52e00bffa4ab61ec333b2c7",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    },
+    {
+      "claim_id": "b024608b5321f8641a94d43646056ceb86347fc3",
+      "image_id": "mughal_c5033829",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:230ddf369c8557f7be1c567debc674b5",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    },
+    {
+      "claim_id": "6ffbff66940a7499a9148d186a8bebc75cd1de22",
+      "image_id": "mughal_c5033829",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5edd82bdd34cc2126c777b589ee53382",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    },
+    {
+      "claim_id": "51368d6d2e33e5a0b9ccdb57280188ff22d9d629",
+      "image_id": "mughal_c5033829",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:846ca9e18db93f1dd2fa24a1bb878d43",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    },
+    {
+      "claim_id": "400ce99154437b9abb3a8b29858e4d67f37eb437",
+      "image_id": "mughal_c5033829",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:Base_for_a_Water_Pipe_(hookah)_-_Guimet_Museum_-_Mughal_period_-_Accession_number_MA_6802.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:d9e13ac4f173158ac6aceb56e0500108",
+      "timestamp": "2026-09-12T12:33:21.097197Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "400ce99154437b9abb3a8b29858e4d67f37eb437"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "400ce99154437b9abb3a8b29858e4d67f37eb437"
+      ],
+      "weights_used": {
+        "400ce99154437b9abb3a8b29858e4d67f37eb437": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "eb53b40498705ba39311a536a87d66a015e2c757"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "eb53b40498705ba39311a536a87d66a015e2c757"
+      ],
+      "weights_used": {
+        "eb53b40498705ba39311a536a87d66a015e2c757": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "b024608b5321f8641a94d43646056ceb86347fc3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "b024608b5321f8641a94d43646056ceb86347fc3"
+      ],
+      "weights_used": {
+        "b024608b5321f8641a94d43646056ceb86347fc3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "51368d6d2e33e5a0b9ccdb57280188ff22d9d629"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "51368d6d2e33e5a0b9ccdb57280188ff22d9d629"
+      ],
+      "weights_used": {
+        "51368d6d2e33e5a0b9ccdb57280188ff22d9d629": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "6ffbff66940a7499a9148d186a8bebc75cd1de22"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "6ffbff66940a7499a9148d186a8bebc75cd1de22"
+      ],
+      "weights_used": {
+        "6ffbff66940a7499a9148d186a8bebc75cd1de22": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.395772Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

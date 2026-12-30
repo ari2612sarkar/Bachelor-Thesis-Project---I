@@ -1,0 +1,79 @@
+You are cataloguing a single artwork for an academic art-history dataset.
+
+ESTABLISHED FACTS (from the holding museum's catalogue — treat as given):
+  Style      : Kalighat
+  Year       : 1890
+  Collection : Cleveland Museum of Art
+  Catalogue title: Ganesh
+
+Do NOT question or re-identify the style. It is already established.
+Your task is to OBSERVE this image and describe what is visibly present.
+
+WHAT KALIGHAT IS:
+  Nineteenth-century Kolkata bazaar painting sold to pilgrims at the Kalighat temple. Watercolour on cheap mill paper, executed at speed with a few bold, sweeping, calligraphic brush contours. Uniquely among these traditions it models volume with a graded wash, giving limbs a rounded, sculptural look. One or two large figures occupy a plain, empty background. Alongside deities it produced sharp social satire of the Westernised Calcutta babu.
+
+DISTINGUISHING IT FROM SIMILAR STYLES:
+  Sweeping bold contour, shaded/graded modelling of limbs, and an EMPTY plain background around one or two figures. The empty background is decisive — every other folk style here fills the field.
+
+MEASURED FROM THE PIXELS (already computed — use it, do not contradict it):
+  Dominant colours: skin-tan (55%), grey (24%), brown-earth (22%)
+  Colour spread   : polychrome
+  Edge density    : 0.231 (0 = flat, 1 = very busy)
+  Aspect ratio    : 0.64
+
+TASK 1 — describe the visual form. Return exactly these keys:
+  "support_medium": one of [paper, cloth, wall-mud, palm-leaf, silk, canvas, wood, unknown]
+  "pigment_type": one of [natural-earth, vegetable-dye, synthetic-poster, ink, gouache-opaque, unknown]
+  "line_style": one of [thin-uniform, bold-outline, fine-detail-fill, brush-calligraphic, double-outline]
+  "line_weight_uniformity": number between 0.0 and 1.0
+  "fill_technique": one of [flat-fill, hatching, dotted-stippled, line-infill, cross-hatch, wash-gradient, unfilled-outline]
+  "palette_family": one of [white-on-earth, red-yellow-ochre, polychrome-bright, monochrome-ink, pastel, gold-jewel]
+  "background_treatment": one of [flat-plain, patterned, narrative-dense, negative-space, landscape]
+  "composition": one of [single-figure, dense-narrative, register-bands, radial-mandala, border-dominant, processional, central-icon]
+  "symmetry": one of [none, bilateral, radial]
+  "border_present": true or false
+  "border_style": one of [none, plain, floral, geometric, vine-scroll, multi-band]
+  "figure_stylisation": one of [geometric-abstract, stylised-flat, naturalistic-modelled, caricature]
+  "perspective": one of [flat-2d, hierarchical-scale, layered-registers, atmospheric]
+  "detail_density": one of [sparse, moderate, dense, hyper-dense]
+  "form_notes": short free text (one sentence max, "" if nothing to say)
+  "subject_category": one of [mythological-religious, ritual-ceremony, daily-life, nature-flora-fauna, court-portrait, narrative-epic, abstract-decorative]
+
+TASK 2 — score how closely THIS image conforms to the canon above.
+  Four independent axes, each an integer 0-25:
+    "line_conformity"        : linework and outline character
+    "palette_conformity"     : colour choices and their handling
+    "motif_conformity"       : presence of the style's characteristic motifs
+    "composition_conformity" : layout, density, use of the field
+  Anchors for each axis:
+    0-6: contradicts the canon; would not be identified as this style
+    7-12: weak / generic; a few cues present but diluted
+    13-18: recognisably in-style with minor departures
+    19-25: textbook canonical for this style
+  Do NOT return a total; it is summed downstream.
+
+  For reference, canonical works in this style typically show:
+    support_medium: paper
+    pigment_type: ink, natural-earth
+    line_style: bold-outline, brush-calligraphic
+    fill_technique: wash-gradient, flat-fill
+    palette_family: polychrome-bright, pastel
+    composition: single-figure
+    background_treatment: flat-plain, negative-space
+    figure_stylisation: stylised-flat, caricature
+    detail_density: sparse, moderate
+  An image departing from these is not necessarily inauthentic — modern
+  works on paper legitimately depart from ritual wall practice. Score what
+  you see and explain the departure in "canonical_deviation_notes".
+
+Finally, add `"_uncertain"`: a list naming ONLY the fields above you are
+genuinely unsure about — because the image is small, damaged, cropped, or
+the feature simply is not legible. Use the exact field names. Return an
+empty list if you are confident in all of them. Be honest: an admitted
+uncertainty routes the field to a human, while a confident wrong answer
+costs that human far more time to undo.
+Optionally you may instead give `"_confidence"`: an object mapping field
+names to 0.0-1.0 values, if you can calibrate them meaningfully.
+
+Return ONE JSON object with the keys above plus "_uncertain".
+No prose, no markdown fence, no commentary outside the JSON.

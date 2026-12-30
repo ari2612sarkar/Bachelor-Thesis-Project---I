@@ -1,0 +1,896 @@
+# ============================================================================
+#  Field catalogue -- the authoritative definition of every annotatable field
+# ============================================================================
+#  This file, not Python, decides what a claim may contain. engine/validation
+#  reads it; no field domain is restated in code. Widening the schema is an edit
+#  here.
+#
+#  Per field:
+#    name                what the claim's `field` must equal
+#    block               grouping for reports; no behaviour attached
+#    kind                enum | enum_list | bool | int | float | str | year
+#                        | score_unit | score_100 | registry_ref
+#                        | semantic_entries | artist_similarities | color_entries
+#    domain              inline list, `vocab://common.<key>` (Phase 2's
+#                        vocabularies), or `local://<key>` (vocabularies.yaml)
+#    registry            for registry_ref: `traditions` or `artists`
+#    claimable_by        which Methods may assert this. The enforcement point
+#                        for "provenance is never inferred from pixels".
+#    evidence_required   reject a claim with no `evidence` string
+#    unknown_policy      allow | forbid -- may the resolver emit UNKNOWN here
+#    material_delta      for numeric fields: how far apart two values must be
+#                        before the disagreement counts as substantive
+#    capability_gate     precondition on the dataset; when unmet the field
+#                        resolves to UNKNOWN_INSUFFICIENT_EVIDENCE with a
+#                        reason_code rather than producing a fabricated value
+# ============================================================================
+
+schema_version: "sp1.0"
+
+# Rejected at catalogue load. Binary authenticity is not representable in this
+# system: visual evidence establishes consistency with a tradition, never
+# authenticity, and a boolean field name invites the confusion.
+banned_field_names:
+  - authenticated
+  - is_authentic
+  - is_genuine
+  - authentic
+  - verified_authentic
+
+fields:
+
+  # ==========================================================================
+  #  IDENTITY -- disputable identity. Undisputed identity lives on ImageRecord.
+  # ==========================================================================
+  - name: tradition_id
+    block: IDENTITY
+    kind: registry_ref
+    registry: traditions
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Which tradition the artwork aligns with. A METADATA claim records how the
+      source catalogue filed it; a HUMAN or MODEL claim is a judgement about the
+      artwork. These are allowed to disagree, and Phase 2's audit found real
+      cases where they should (a court painting depicting a tribal subject was
+      filed under that tribe).
+
+  - name: artist_id
+    block: IDENTITY
+    kind: registry_ref
+    registry: artists
+    claimable_by: [METADATA, HUMAN]
+    unknown_policy: allow
+    description: >-
+      Attribution. A vision model may not claim this: visual similarity is not
+      authorship, and a model that names an artist from pixels alone is
+      guessing.
+
+  - name: membership_category
+    block: IDENTITY
+    kind: enum
+    domain: local://membership_category
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+    capability_gate:
+      requires:
+        min_images_per_category: 5
+        categories:
+          - CONTEMPORARY_TRADITIONAL
+          - CONTEMPORARY_INNOVATION
+          - TRADITION_INSPIRED_NON_MEMBER
+      reason_code: CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED
+      note: >-
+        Category A-E is orthogonal to tradition_id, so
+        tradition=<t> + category=TRADITION_INSPIRED_NON_MEMBER is valid and
+        meaningful. But the distinction cannot be drawn from a corpus that
+        contains no members of B, C or D. Until such images are collected the
+        field resolves to UNKNOWN with this reason code.
+
+  # ==========================================================================
+  #  TEMPORAL
+  # ==========================================================================
+  - name: estimated_year
+    block: TEMPORAL
+    kind: year
+    minimum: 1000
+    maximum: 2100
+    claimable_by: [METADATA, HUMAN, MODEL]
+    material_delta: 25
+    unknown_policy: allow
+    description: >-
+      Best single estimate of when the ARTWORK was made. Never the date a
+      photograph of it was taken or uploaded. Enforced: a claim on this field
+      from a record whose date_source is FILE_UPLOAD_DATE is rejected.
+
+  - name: year_min
+    block: TEMPORAL
+    kind: year
+    minimum: 1000
+    maximum: 2100
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+
+  - name: year_max
+    block: TEMPORAL
+    kind: year
+    minimum: 1000
+    maximum: 2100
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+
+  - name: year_confidence
+    block: TEMPORAL
+    kind: score_unit
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+
+  - name: date_source
+    block: TEMPORAL
+    kind: enum
+    domain: local://date_source
+    claimable_by: [METADATA, HUMAN]
+    unknown_policy: forbid
+    description: >-
+      Where the date came from. A vision model may not claim it -- provenance is
+      not visible in the pixels. FILE_UPLOAD_DATE is the honest answer for 192
+      of Phase 1's records and must stay distinguishable from a catalogue date.
+
+  - name: historical_period
+    block: TEMPORAL
+    kind: enum
+    domain: local://historical_period
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+
+  - name: temporal_bucket
+    block: TEMPORAL
+    kind: enum
+    domain: local://temporal_bucket
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Independent of tradition_id and membership_category. Age is evidence, not
+      a verdict: nothing here implies that an older work is more authentic.
+
+  - name: temporal_confidence
+    block: TEMPORAL
+    kind: score_unit
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  SEMANTIC -- what is depicted, held apart from how it is drawn
+  # ==========================================================================
+  - name: semantic_objects
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: semantic_people
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: semantic_animals
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Where the Mughal/folk comparison is sharpest. A horse entry carries
+      identity='horse' in both traditions and separates on
+      representation_mode -- naturalistic-modelled against geometric-symbolic.
+  - name: semantic_plants
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: semantic_architecture
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: semantic_activities
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: symbolic_elements
+    block: SEMANTIC
+    kind: semantic_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: narrative_theme
+    block: SEMANTIC
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  COMPOSITION
+  # ==========================================================================
+  - name: composition_type
+    block: COMPOSITION
+    kind: enum
+    domain: vocab://common.composition
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: composition_axis
+    block: COMPOSITION
+    kind: enum
+    domain: local://composition_axis
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: symmetry
+    block: COMPOSITION
+    kind: enum
+    domain: vocab://common.symmetry
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: repetition
+    block: COMPOSITION
+    kind: enum
+    domain: local://repetition_level
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: density
+    block: COMPOSITION
+    kind: enum
+    domain: vocab://common.detail_density
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: figure_distribution
+    block: COMPOSITION
+    kind: enum
+    domain: local://figure_distribution
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: border_usage
+    block: COMPOSITION
+    kind: enum
+    domain: vocab://common.border_style
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: foreground_background_structure
+    block: COMPOSITION
+    kind: enum
+    domain: vocab://common.background_treatment
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  VISUAL GRAMMAR -- how form is constructed, independent of what it depicts
+  # ==========================================================================
+  - name: geometric_representation
+    block: VISUAL_GRAMMAR
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: human_figure_structure
+    block: VISUAL_GRAMMAR
+    kind: enum
+    domain: vocab://common.figure_stylisation
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: body_geometry
+    block: VISUAL_GRAMMAR
+    kind: enum
+    domain: local://body_geometry
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: line_based_representation
+    block: VISUAL_GRAMMAR
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: motif_repetition
+    block: VISUAL_GRAMMAR
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: symbolic_abstraction
+    block: VISUAL_GRAMMAR
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: pattern_density
+    block: VISUAL_GRAMMAR
+    kind: enum
+    domain: vocab://common.detail_density
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: motif_tags
+    block: VISUAL_GRAMMAR
+    kind: enum_list
+    dynamic_domain: phase2_style_motifs
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Motifs are tradition-specific (Warli's list is not Gond's), so this
+      field's domain is resolved per-image from the claim's own tradition
+      rather than fixed at catalogue-load time -- see
+      catalogue/dynamic_domains.py. When the image's tradition is unresolved,
+      the domain falls back to the union of every tradition's motifs rather
+      than rejecting everything or accepting anything.
+  - name: contour_characteristics
+    block: VISUAL_GRAMMAR
+    kind: enum
+    domain: vocab://common.line_style
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: shape_language
+    block: VISUAL_GRAMMAR
+    kind: enum
+    domain: local://shape_language
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: spatial_convention
+    block: VISUAL_GRAMMAR
+    kind: enum
+    domain: vocab://common.perspective
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  COLOR -- four of six are measurements, not judgements
+  # ==========================================================================
+  - name: dominant_colors
+    block: COLOR
+    kind: color_entries
+    claimable_by: [DERIVED]
+    unknown_policy: allow
+  - name: secondary_colors
+    block: COLOR
+    kind: color_entries
+    claimable_by: [DERIVED]
+    unknown_policy: allow
+    description: >-
+      Lower-coverage clusters beyond the top of dominant_colors -- the same
+      measurement, split at a different rank so the palette's tail is not lost.
+  - name: palette_size
+    block: COLOR
+    kind: int
+    minimum: 0
+    maximum: 256
+    claimable_by: [DERIVED, HUMAN]
+    unknown_policy: allow
+  - name: saturation
+    block: COLOR
+    kind: score_unit
+    claimable_by: [DERIVED]
+    unknown_policy: allow
+  - name: contrast
+    block: COLOR
+    kind: score_unit
+    claimable_by: [DERIVED]
+    unknown_policy: allow
+  - name: palette_family
+    block: COLOR
+    kind: enum
+    domain: vocab://common.palette_family
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: traditional_palette_alignment
+    block: COLOR
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: modern_palette_deviation
+    block: COLOR
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  TECHNIQUE
+  # ==========================================================================
+  - name: line_quality
+    block: TECHNIQUE
+    kind: enum
+    domain: vocab://common.line_style
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: brush_characteristics
+    block: TECHNIQUE
+    kind: enum
+    domain: local://brush_characteristics
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: stroke_characteristics
+    block: TECHNIQUE
+    kind: enum
+    domain: local://stroke_characteristics
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: texture
+    block: TECHNIQUE
+    kind: enum
+    domain: local://surface_texture
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: layering
+    block: TECHNIQUE
+    kind: enum
+    domain: local://layering
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: detailing
+    block: TECHNIQUE
+    kind: enum
+    domain: vocab://common.detail_density
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: mark_making
+    block: TECHNIQUE
+    kind: enum
+    domain: vocab://common.fill_technique
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  MATERIAL
+  # ==========================================================================
+  - name: support_medium
+    block: MATERIAL
+    kind: enum
+    domain: vocab://common.support_medium
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Read from a photograph this is a weak signal; where a museum catalogue
+      records the medium that record is better evidence. Both can be claimed and
+      the reconciler weights the catalogue higher.
+  - name: pigment_type
+    block: MATERIAL
+    kind: enum
+    domain: vocab://common.pigment_type
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+  - name: material_confidence
+    block: MATERIAL
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  CULTURAL
+  # ==========================================================================
+  - name: ritual_context
+    block: CULTURAL
+    kind: enum
+    domain: vocab://common.ritual_function
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+  - name: social_context
+    block: CULTURAL
+    kind: enum
+    domain: local://social_context
+    claimable_by: [METADATA, HUMAN, MODEL]
+    unknown_policy: allow
+  - name: geographic_context
+    block: CULTURAL
+    kind: str
+    claimable_by: [METADATA, HUMAN]
+    unknown_policy: allow
+  - name: cultural_theme
+    block: CULTURAL
+    kind: enum
+    domain: vocab://common.subject_category
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: source_context
+    block: CULTURAL
+    kind: enum
+    domain: local://source_context
+    claimable_by: [METADATA, HUMAN]
+    unknown_policy: allow
+  - name: festival_or_ceremony
+    block: CULTURAL
+    kind: enum
+    domain: local://festival_ceremony
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+  - name: religious_tradition
+    block: CULTURAL
+    kind: enum
+    domain: vocab://common.religious_tradition
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+    description: >-
+      Not every image supports a reading here -- 'unclear' is the correct
+      value for an ambiguous scene, and no claim at all is correct when there
+      is nothing to cite.
+  - name: epic_source
+    block: CULTURAL
+    kind: enum
+    domain: vocab://common.epic_source
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+  - name: deities
+    block: CULTURAL
+    kind: deity_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Confirm-or-reject against a per-style shortlist, never open recall. Each
+      DeityEntry requires at least two cited attributes_observed -- enforced
+      by the composite type itself (Pydantic min_length=2), not merely by
+      convention. Not every religious/cultural observation needs to become a
+      deity identification: general iconography belongs on
+      religious_tradition, symbolic_elements or cultural_notes instead.
+  - name: traditional_practices_notes
+    block: CULTURAL
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: cultural_notes
+    block: CULTURAL
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Free-text cultural/content observation that does not fit a structured
+      field. Closes a real gap: Phase 2's content_notes had no home in the
+      engine catalogue and was silently unmapped (reported, never stored).
+  - name: visual_notes
+    block: TECHNIQUE
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Free-text form/technique observation. Closes the same gap for Phase 2's
+      form_notes.
+
+  # ==========================================================================
+  #  SCENE -- whole-image depiction, distinct from individual entities
+  # ==========================================================================
+  - name: scene_description
+    block: SCENE
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: setting_environment
+    block: SCENE
+    kind: enum
+    domain: local://setting_environment
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: depicted_activities
+    block: SCENE
+    kind: enum_list
+    domain: vocab://common.figure_activity
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: event_occasion
+    block: SCENE
+    kind: enum
+    domain: local://event_occasion
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  PEOPLE -- separate from semantic_people, which stays a pure visual-
+  #  grammar comparison (how a figure is drawn). This block is what the figure
+  #  displays: pose, attire, apparent role, and -- only when the image
+  #  genuinely supports it -- gender presentation and age group.
+  # ==========================================================================
+  - name: person_count_bucket
+    block: PEOPLE
+    kind: enum
+    domain: vocab://common.human_figure_count_bucket
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: figure_details
+    block: PEOPLE
+    kind: figure_entries
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      gender_presentation, age_group and apparent_role are the most sensitive
+      sub-fields in the schema. Each requires its own cited evidence (enforced
+      by FigureEntry itself); null is the ordinary, expected, unpenalised
+      state for an abstracted figure with no visible cue. The resolver never
+      lets these three sub-fields clear REVIEW automatically regardless of
+      confidence -- see resolver.yaml's never_auto_accept policy.
+
+  # ==========================================================================
+  #  ENVIRONMENT -- scene-level aggregate; semantic_plants/semantic_architecture
+  #  carry entity-level detail
+  # ==========================================================================
+  - name: landscape_type
+    block: ENVIRONMENT
+    kind: enum
+    domain: local://landscape_type
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: vegetation_density
+    block: ENVIRONMENT
+    kind: enum
+    domain: local://density_level
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: architecture_present
+    block: ENVIRONMENT
+    kind: bool
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  SOCIAL -- group-level, distinct from any one figure's apparent_role
+  # ==========================================================================
+  - name: group_activity
+    block: SOCIAL
+    kind: enum
+    domain: local://group_activity
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: interpersonal_interaction
+    block: SOCIAL
+    kind: enum
+    domain: local://interaction_type
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+  - name: occupations_functions
+    block: SOCIAL
+    kind: enum_list
+    domain: local://occupation
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+  - name: domestic_or_public_context
+    block: SOCIAL
+    kind: enum
+    domain: local://context_scope
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+  - name: collective_activity_present
+    block: SOCIAL
+    kind: bool
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+  - name: gender_role_interpretation
+    block: SOCIAL
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+    description: >-
+      The single most sensitive field in the schema. A claim with no evidence
+      is rejected outright (evidence_required), and even a well-evidenced,
+      well-corroborated claim never clears REVIEW automatically -- see
+      resolver.yaml's never_auto_accept policy. Gender-role interpretation is
+      offered only when the image itself justifies it, never inferred from
+      group composition, tradition, or convention alone.
+
+  # ==========================================================================
+  #  EVOLUTION -- how far the work departs from the tradition's historical core
+  # ==========================================================================
+  #  Departure is not decline. A high innovation score describes a work, it does
+  #  not rank it, and nothing downstream may treat it as a penalty.
+  - name: traditional_feature_retention
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: modern_feature_introduction
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: subject_innovation
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: material_innovation
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: palette_innovation
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: composition_innovation
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: technique_innovation
+    block: EVOLUTION
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: overall_innovation_score
+    block: EVOLUTION
+    kind: score_100
+    claimable_by: [DERIVED]
+    material_delta: 15
+    unknown_policy: allow
+    description: >-
+      Summed in code from the innovation axes above, never asked of a model. An
+      unanchored 0-100 scale is not something a model can calibrate; anchored
+      sub-axes are, and the decomposition is what makes the total explainable.
+
+  # ==========================================================================
+  #  TRADITION ALIGNMENT
+  # ==========================================================================
+  - name: visual_grammar_alignment
+    block: TRADITION_ALIGNMENT
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: composition_alignment
+    block: TRADITION_ALIGNMENT
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: technique_alignment
+    block: TRADITION_ALIGNMENT
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: semantic_compatibility
+    block: TRADITION_ALIGNMENT
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+    description: >-
+      Whether the subject matter is one this tradition depicts. Kept separate
+      from visual alignment because the two genuinely come apart: a Mughal-style
+      rendering of a Warli subject is semantically compatible and visually not.
+  - name: historical_compatibility
+    block: TRADITION_ALIGNMENT
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: tradition_alignment_score
+    block: TRADITION_ALIGNMENT
+    kind: score_100
+    claimable_by: [DERIVED]
+    material_delta: 15
+    unknown_policy: allow
+  - name: canon_deviation_notes
+    block: TRADITION_ALIGNMENT
+    kind: str
+    claimable_by: [HUMAN, MODEL]
+    unknown_policy: allow
+    description: >-
+      Free-text notes on how the work departs from the tradition's canon. Its
+      own field rather than folded into visual_notes/cultural_notes: all three
+      routinely coexist on one record from the same annotator, and reusing one
+      target for several distinct observations would make that annotator look
+      like it contradicted itself.
+
+  # ==========================================================================
+  #  ARTIST SIMILARITY -- gated; the present corpus cannot support it
+  # ==========================================================================
+  - name: artist_similarity_scores
+    block: ARTIST_SIMILARITY
+    kind: artist_similarities
+    claimable_by: [HUMAN, MODEL, DERIVED]
+    unknown_policy: allow
+    capability_gate:
+      requires:
+        min_artists: 3
+        min_works_per_artist: 5
+      reason_code: CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL
+      note: >-
+        Phase 1 named an artist on 8 of 369 records, covering two artists. There
+        is no corpus here against which to rank stylistic resemblance, so the
+        field resolves to UNKNOWN with this reason code rather than emitting
+        scores with no basis.
+  - name: artist_similarity_confidence
+    block: ARTIST_SIMILARITY
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL, DERIVED]
+    unknown_policy: allow
+    capability_gate:
+      requires:
+        min_artists: 3
+        min_works_per_artist: 5
+      reason_code: CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL
+
+  # ==========================================================================
+  #  AUTHENTICITY / LINEAGE -- consistency, never authentication
+  # ==========================================================================
+  - name: claimed_tradition
+    block: AUTHENTICITY_LINEAGE
+    kind: registry_ref
+    registry: traditions
+    claimable_by: [METADATA, HUMAN]
+    unknown_policy: allow
+    description: >-
+      The tradition asserted by the source, seller or catalogue. Held separately
+      from tradition_id so that "claimed X, reads as Y" is expressible.
+  - name: visual_lineage_consistency
+    block: AUTHENTICITY_LINEAGE
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+    description: >-
+      How consistent the visual evidence is with the claimed tradition. This is
+      the field that exists instead of an authenticity boolean, and it is not a
+      weaker version of one -- consistency and authenticity are different
+      questions, and pixels can only speak to the first.
+  - name: historical_consistency
+    block: AUTHENTICITY_LINEAGE
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+  - name: artist_consistency
+    block: AUTHENTICITY_LINEAGE
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL]
+    material_delta: 0.25
+    unknown_policy: allow
+    capability_gate:
+      requires:
+        min_artists: 3
+        min_works_per_artist: 5
+      reason_code: CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL
+  - name: provenance_strength
+    block: AUTHENTICITY_LINEAGE
+    kind: enum
+    domain: local://provenance_strength
+    claimable_by: [METADATA, HUMAN]
+    unknown_policy: allow
+    description: >-
+      Rests on external documentation only. A vision model may not claim it:
+      inferring provenance from style is the specific error this schema exists
+      to prevent.
+  - name: authenticity_assessment
+    block: AUTHENTICITY_LINEAGE
+    kind: enum
+    domain: local://lineage_assessment
+    claimable_by: [HUMAN, MODEL]
+    evidence_required: true
+    unknown_policy: allow
+    description: >-
+      Deliberately not a boolean and deliberately worded so no value reads as
+      proof. 'consistent-with-tradition' means the visual evidence does not
+      contradict the claim; it does not mean the object is genuine.
+  - name: authenticity_confidence
+    block: AUTHENTICITY_LINEAGE
+    kind: score_unit
+    claimable_by: [HUMAN, MODEL, DERIVED]
+    unknown_policy: allow
+
+  # ==========================================================================
+  #  CONDITION -- properties of the photograph, not the artwork
+  # ==========================================================================
+  - name: condition_flags
+    block: CONDITION
+    kind: enum_list
+    domain: vocab://common.condition_flags
+    claimable_by: [HUMAN, MODEL, DERIVED]
+    unknown_policy: allow

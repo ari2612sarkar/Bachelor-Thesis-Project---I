@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.041742+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_9b61bf9f",
+    "filename": "mughal_9b61bf9f.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_9b61bf9f.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:James_Achilles_Kirkpatrick_in_Mughal_dress_painted_by_his_friend_the_court_painter_Tajali_Ali_Shah.jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "James Achilles Kirkpatrick in Mughal dress painted by his friend the court painter Tajali Ali Shah",
+    "width": null,
+    "height": null,
+    "file_size": 64121,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "801a7a52fa3fc81cdd9910ab93903fcf4f2b857e",
+      "image_id": "mughal_9b61bf9f",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:James_Achilles_Kirkpatrick_in_Mughal_dress_painted_by_his_friend_the_court_painter_Tajali_Ali_Shah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:576ee440d1e1272074b5616bf6e14b5e",
+      "timestamp": "2026-09-12T12:33:21.057040Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8effcdf5c0f61aeb6089f4b951a76b9579b193c9",
+      "image_id": "mughal_9b61bf9f",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0d350fabd82eb3699cdf87271b67e9ec",
+      "timestamp": "2026-09-12T12:33:21.057040Z",
+      "notes": null
+    },
+    {
+      "claim_id": "e27e6725aad86ac7dbe04f05c45579ecca836a63",
+      "image_id": "mughal_9b61bf9f",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:5cfec0922a092e3e86ad56db5b8e1ab5",
+      "timestamp": "2026-09-12T12:33:21.057040Z",
+      "notes": null
+    },
+    {
+      "claim_id": "11c0d695e773a666f2b95dc1b41bc5827d131b83",
+      "image_id": "mughal_9b61bf9f",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3558a01e9b60e9df8f7b343b12bede59",
+      "timestamp": "2026-09-12T12:33:21.057040Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ffc58eaf28d77d9f34348790a03804ea9d7a0a89",
+      "image_id": "mughal_9b61bf9f",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:James_Achilles_Kirkpatrick_in_Mughal_dress_painted_by_his_friend_the_court_painter_Tajali_Ali_Shah.jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:3ac7094ae5209d1b33c965c07c1e7ee9",
+      "timestamp": "2026-09-12T12:33:21.057040Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "ffc58eaf28d77d9f34348790a03804ea9d7a0a89"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ffc58eaf28d77d9f34348790a03804ea9d7a0a89"
+      ],
+      "weights_used": {
+        "ffc58eaf28d77d9f34348790a03804ea9d7a0a89": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "801a7a52fa3fc81cdd9910ab93903fcf4f2b857e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "801a7a52fa3fc81cdd9910ab93903fcf4f2b857e"
+      ],
+      "weights_used": {
+        "801a7a52fa3fc81cdd9910ab93903fcf4f2b857e": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8effcdf5c0f61aeb6089f4b951a76b9579b193c9"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8effcdf5c0f61aeb6089f4b951a76b9579b193c9"
+      ],
+      "weights_used": {
+        "8effcdf5c0f61aeb6089f4b951a76b9579b193c9": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "11c0d695e773a666f2b95dc1b41bc5827d131b83"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "11c0d695e773a666f2b95dc1b41bc5827d131b83"
+      ],
+      "weights_used": {
+        "11c0d695e773a666f2b95dc1b41bc5827d131b83": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "e27e6725aad86ac7dbe04f05c45579ecca836a63"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "e27e6725aad86ac7dbe04f05c45579ecca836a63"
+      ],
+      "weights_used": {
+        "e27e6725aad86ac7dbe04f05c45579ecca836a63": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.377468Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

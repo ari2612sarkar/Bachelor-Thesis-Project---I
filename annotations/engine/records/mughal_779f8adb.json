@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.082280+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_779f8adb",
+    "filename": "mughal_779f8adb.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_779f8adb.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1565-A_meeting_between_the_rebel_Bahadur_Khan_and_the_Mughal_emissary_Mir_Mu%27izz_al_Mulk-Akbarnama_(cropped).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "<div class=\"fn\">\nA meeting between the rebel Bahadur Khan and the Mughal emissary, Mir Mu'izz al Mul",
+    "width": null,
+    "height": null,
+    "file_size": 542737,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "1860e9dcd8e3da166418f9844124f19531585ad6",
+      "image_id": "mughal_779f8adb",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:1565-A_meeting_between_the_rebel_Bahadur_Khan_and_the_Mughal_emissary_Mir_Mu%27izz_al_Mulk-Akbarnama_(cropped).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:90866c155233623f33e05d7f5879045c",
+      "timestamp": "2026-09-12T12:33:21.082583Z",
+      "notes": null
+    },
+    {
+      "claim_id": "403c5735d62a4ce61ec1be4123f14af62d27f36f",
+      "image_id": "mughal_779f8adb",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:689184a7322611482b904605cbc14962",
+      "timestamp": "2026-09-12T12:33:21.082583Z",
+      "notes": null
+    },
+    {
+      "claim_id": "8a55236162680bb62676a158101d690671c216b3",
+      "image_id": "mughal_779f8adb",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:4a4949cace1789b51ab458cf435653f7",
+      "timestamp": "2026-09-12T12:33:21.082583Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bf364d8b763ff80cae8974c7d8fd3d9a4a4f5d4f",
+      "image_id": "mughal_779f8adb",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:792ab40c49c9606b754580ab85a3a7e3",
+      "timestamp": "2026-09-12T12:33:21.082583Z",
+      "notes": null
+    },
+    {
+      "claim_id": "611590b0b9e9554784802bd0df7d3bf5dc64fa80",
+      "image_id": "mughal_779f8adb",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:1565-A_meeting_between_the_rebel_Bahadur_Khan_and_the_Mughal_emissary_Mir_Mu%27izz_al_Mulk-Akbarnama_(cropped).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:27b8d6894f44a6ef3c984f48bd59609e",
+      "timestamp": "2026-09-12T12:33:21.082583Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "611590b0b9e9554784802bd0df7d3bf5dc64fa80"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "611590b0b9e9554784802bd0df7d3bf5dc64fa80"
+      ],
+      "weights_used": {
+        "611590b0b9e9554784802bd0df7d3bf5dc64fa80": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1860e9dcd8e3da166418f9844124f19531585ad6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1860e9dcd8e3da166418f9844124f19531585ad6"
+      ],
+      "weights_used": {
+        "1860e9dcd8e3da166418f9844124f19531585ad6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "403c5735d62a4ce61ec1be4123f14af62d27f36f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "403c5735d62a4ce61ec1be4123f14af62d27f36f"
+      ],
+      "weights_used": {
+        "403c5735d62a4ce61ec1be4123f14af62d27f36f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bf364d8b763ff80cae8974c7d8fd3d9a4a4f5d4f"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bf364d8b763ff80cae8974c7d8fd3d9a4a4f5d4f"
+      ],
+      "weights_used": {
+        "bf364d8b763ff80cae8974c7d8fd3d9a4a4f5d4f": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "8a55236162680bb62676a158101d690671c216b3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "8a55236162680bb62676a158101d690671c216b3"
+      ],
+      "weights_used": {
+        "8a55236162680bb62676a158101d690671c216b3": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.390196Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

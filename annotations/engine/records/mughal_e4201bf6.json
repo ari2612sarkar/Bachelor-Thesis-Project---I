@@ -1,0 +1,255 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:18.058786+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "mughal_e4201bf6",
+    "filename": "mughal_e4201bf6.jpg",
+    "local_path": "Mughal/dataset/mughal/historical/mughal_e4201bf6.jpg",
+    "tradition_id": "mughal",
+    "artist_id": "unknown",
+    "source": null,
+    "source_type": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_beheaded_giant_stoned_by_the_monkey_and_bear_armies_(6125082580).jpg",
+    "museum": "Wikimedia Commons",
+    "collection": null,
+    "license": "Public domain",
+    "title": "A beheaded giant stoned by the monkey and bear armies (6125082580)",
+    "width": null,
+    "height": null,
+    "file_size": 666464,
+    "format": null,
+    "sha256": null,
+    "phash": null,
+    "ahash": null,
+    "dhash": null,
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "a4e650f7974eeab338d1b8d4528b1d6b56594e22",
+      "image_id": "mughal_e4201bf6",
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "asserted by unknown source record https://commons.wikimedia.org/wiki/File:A_beheaded_giant_stoned_by_the_monkey_and_bear_armies_(6125082580).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:a547a60919c07da096712a073186e484",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "137f2ef493c8f19e8ee7d8b9a9c26c508ba06573",
+      "image_id": "mughal_e4201bf6",
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "confidence": null,
+      "evidence": "source is None; its date field describes the uploaded file, not the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:01140e6c4a0b2d09bf464021bbc12207",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "bc32e58c030472d0f7dba373894a0cf40c776a3c",
+      "image_id": "mughal_e4201bf6",
+      "field": "provenance_strength",
+      "value": "weak",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'medium' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:37e59d03463a874a06b14a837a4c289a",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "791471eb0680ed4c18b5af49bd5d6ded4ed9e4aa",
+      "image_id": "mughal_e4201bf6",
+      "field": "source_context",
+      "value": "online-repository",
+      "confidence": null,
+      "evidence": "collected from None by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:8f26657ee32b93953eec40ac6ad1e60c",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    },
+    {
+      "claim_id": "1f8efd8bf0ce27fb85288542be9fee2b831ceade",
+      "image_id": "mughal_e4201bf6",
+      "field": "tradition_id",
+      "value": "mughal",
+      "confidence": null,
+      "evidence": "filed under this tradition by unknown source record https://commons.wikimedia.org/wiki/File:A_beheaded_giant_stoned_by_the_monkey_and_bear_armies_(6125082580).jpg",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:68d5bef59ff428ae2d164a486bf921e3",
+      "timestamp": "2026-09-12T12:33:21.068336Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "1f8efd8bf0ce27fb85288542be9fee2b831ceade"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "1f8efd8bf0ce27fb85288542be9fee2b831ceade"
+      ],
+      "weights_used": {
+        "1f8efd8bf0ce27fb85288542be9fee2b831ceade": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "mughal",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "a4e650f7974eeab338d1b8d4528b1d6b56594e22"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "a4e650f7974eeab338d1b8d4528b1d6b56594e22"
+      ],
+      "weights_used": {
+        "a4e650f7974eeab338d1b8d4528b1d6b56594e22": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "UNKNOWN",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "137f2ef493c8f19e8ee7d8b9a9c26c508ba06573"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "137f2ef493c8f19e8ee7d8b9a9c26c508ba06573"
+      ],
+      "weights_used": {
+        "137f2ef493c8f19e8ee7d8b9a9c26c508ba06573": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "online-repository",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "791471eb0680ed4c18b5af49bd5d6ded4ed9e4aa"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "791471eb0680ed4c18b5af49bd5d6ded4ed9e4aa"
+      ],
+      "weights_used": {
+        "791471eb0680ed4c18b5af49bd5d6ded4ed9e4aa": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "weak",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "bc32e58c030472d0f7dba373894a0cf40c776a3c"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "bc32e58c030472d0f7dba373894a0cf40c776a3c"
+      ],
+      "weights_used": {
+        "bc32e58c030472d0f7dba373894a0cf40c776a3c": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.383611Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 5,
+    "annotators": 1,
+    "fields_with_claims": 5,
+    "fields_resolved": 5,
+    "fields_with_dissent": 0
+  }
+}

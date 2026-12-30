@@ -1,0 +1,445 @@
+{
+  "_derived": {
+    "note": "Derived view, regenerated on every run. The source of truth is claims.jsonl; nothing here should be edited by hand.",
+    "generated_at": "2026-09-12T12:36:17.873951+00:00",
+    "resolver_version": "r1.0",
+    "schema_version": "sp1.0"
+  },
+  "identity": {
+    "image_id": "kalighat_0073",
+    "filename": "kalighat_0073.jpg",
+    "local_path": "dataset/kalighat/kalighat_0073.jpg",
+    "tradition_id": "kalighat",
+    "artist_id": "unknown",
+    "source": "cleveland",
+    "source_type": "museum",
+    "source_url": "https://clevelandart.org/art/2003.108",
+    "museum": "Cleveland Museum of Art",
+    "collection": "Indian and Southeast Asian Art",
+    "license": "Public Domain (CC0)",
+    "title": "Leaf from a Kalighat album: Parvati Placing a Wedding Garland on Shiva (recto); Yasoda Churning Butter (verso)",
+    "width": 3400,
+    "height": 2742,
+    "file_size": 3478494,
+    "format": "JPEG",
+    "sha256": "0971104586ce112eeb5caf656d614db178b002fb081fb95f956b2cb84fda8a9d",
+    "phash": "d8c3a768b5954c8d",
+    "ahash": "fffc1c9c9898ddff",
+    "dhash": "d3517590b1b13554",
+    "excluded": false,
+    "exclusion_reason": null
+  },
+  "claims": [
+    {
+      "claim_id": "76c79b981b506bd4b535097c92f56377955d1b59",
+      "image_id": "kalighat_0073",
+      "field": "claimed_tradition",
+      "value": "kalighat",
+      "confidence": null,
+      "evidence": "asserted by cleveland record https://clevelandart.org/art/2003.108",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e9e61c54bd10df75663ed4df8f6838c2",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "dd389d4b6071b032f09dfc3a3993ce3b22539513",
+      "image_id": "kalighat_0073",
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "confidence": null,
+      "evidence": "source is 'cleveland'; its date field describes the artwork",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6bb73ba8b4590ce4e8e1f3cac2c90dbc",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "90929b50648f2c25a651e3a10a604344b2c59e2e",
+      "image_id": "kalighat_0073",
+      "field": "estimated_year",
+      "value": 1890,
+      "confidence": 0.7,
+      "evidence": "catalogue date from cleveland record https://clevelandart.org/art/2003.108",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:fe71157f3c0e8ec152f59b8a2431ba01",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "9a8e892c1dd58e3a26373e6f39378b44697a6b47",
+      "image_id": "kalighat_0073",
+      "field": "geographic_context",
+      "value": "Eastern India, Bengal, Kolkata, Kalighat",
+      "confidence": null,
+      "evidence": "region recorded by cleveland record https://clevelandart.org/art/2003.108",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:af2937772a55535076e8f87456b59c33",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "ed5d5468c9bb80ef1c70d1384562b87c3b0fc8c3",
+      "image_id": "kalighat_0073",
+      "field": "historical_period",
+      "value": "19th-century",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue century '19th century'",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:6911dad8339e5c244602e22a8df01932",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "151255897de7b1593886d3d396f80a947ba439d6",
+      "image_id": "kalighat_0073",
+      "field": "provenance_strength",
+      "value": "strong",
+      "confidence": null,
+      "evidence": "Phase 1 graded provenance 'high' from the source's trust tier. This describes documentation, not the artwork.",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:29d08711fb859447349c518fefaefa72",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "207fedccc08e16c7695e9b1f200d7c8b0cb6f1b0",
+      "image_id": "kalighat_0073",
+      "field": "source_context",
+      "value": "museum-collection",
+      "confidence": null,
+      "evidence": "collected from 'cleveland' by the Phase 1 pipeline",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:b7c183504ab168da443d2b85f189cfa1",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "275b7be298ce10daaa2b5e82e7609b9f1e89a65d",
+      "image_id": "kalighat_0073",
+      "field": "temporal_bucket",
+      "value": "fifty-plus-years",
+      "confidence": 0.7,
+      "evidence": "derived from catalogue year 1890",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:e835ba982beef42c3239a262b72dd579",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "77703220bbd5f038c61006218b7649fade96c519",
+      "image_id": "kalighat_0073",
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "confidence": null,
+      "evidence": "a curatorial date, but often a range or a century rather than a precise year",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:0f06eb5ae9979bb96ae4752fb1fb92c4",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    },
+    {
+      "claim_id": "5e0b90db1450b83bdc08cf4014ae93e560acefbd",
+      "image_id": "kalighat_0073",
+      "field": "tradition_id",
+      "value": "kalighat",
+      "confidence": null,
+      "evidence": "filed under this tradition by cleveland record https://clevelandart.org/art/2003.108",
+      "method": "METADATA",
+      "annotator_id": "phase1-metadata@v1",
+      "annotator_type": "CATALOGUE",
+      "model": null,
+      "prompt_version": null,
+      "schema_version": "sp1.0",
+      "run_id": "det:57bb229d68082d21a16dcde9687e02f9",
+      "timestamp": "2026-09-12T12:33:20.110780Z",
+      "notes": null
+    }
+  ],
+  "resolved": {
+    "tradition_id": {
+      "field": "tradition_id",
+      "value": "kalighat",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "5e0b90db1450b83bdc08cf4014ae93e560acefbd"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "5e0b90db1450b83bdc08cf4014ae93e560acefbd"
+      ],
+      "weights_used": {
+        "5e0b90db1450b83bdc08cf4014ae93e560acefbd": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "claimed_tradition": {
+      "field": "claimed_tradition",
+      "value": "kalighat",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "76c79b981b506bd4b535097c92f56377955d1b59"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "76c79b981b506bd4b535097c92f56377955d1b59"
+      ],
+      "weights_used": {
+        "76c79b981b506bd4b535097c92f56377955d1b59": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "date_source": {
+      "field": "date_source",
+      "value": "CATALOGUE_DATE",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "dd389d4b6071b032f09dfc3a3993ce3b22539513"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "dd389d4b6071b032f09dfc3a3993ce3b22539513"
+      ],
+      "weights_used": {
+        "dd389d4b6071b032f09dfc3a3993ce3b22539513": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "estimated_year": {
+      "field": "estimated_year",
+      "value": 1890,
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "90929b50648f2c25a651e3a10a604344b2c59e2e"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "90929b50648f2c25a651e3a10a604344b2c59e2e"
+      ],
+      "weights_used": {
+        "90929b50648f2c25a651e3a10a604344b2c59e2e": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "temporal_confidence": {
+      "field": "temporal_confidence",
+      "value": 0.7,
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "77703220bbd5f038c61006218b7649fade96c519"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "77703220bbd5f038c61006218b7649fade96c519"
+      ],
+      "weights_used": {
+        "77703220bbd5f038c61006218b7649fade96c519": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "historical_period": {
+      "field": "historical_period",
+      "value": "19th-century",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "ed5d5468c9bb80ef1c70d1384562b87c3b0fc8c3"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "ed5d5468c9bb80ef1c70d1384562b87c3b0fc8c3"
+      ],
+      "weights_used": {
+        "ed5d5468c9bb80ef1c70d1384562b87c3b0fc8c3": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "temporal_bucket": {
+      "field": "temporal_bucket",
+      "value": "fifty-plus-years",
+      "status": "ACCEPTED",
+      "confidence": 0.7,
+      "supporting": [
+        "275b7be298ce10daaa2b5e82e7609b9f1e89a65d"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "275b7be298ce10daaa2b5e82e7609b9f1e89a65d"
+      ],
+      "weights_used": {
+        "275b7be298ce10daaa2b5e82e7609b9f1e89a65d": 0.782
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "source_context": {
+      "field": "source_context",
+      "value": "museum-collection",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "207fedccc08e16c7695e9b1f200d7c8b0cb6f1b0"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "207fedccc08e16c7695e9b1f200d7c8b0cb6f1b0"
+      ],
+      "weights_used": {
+        "207fedccc08e16c7695e9b1f200d7c8b0cb6f1b0": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "geographic_context": {
+      "field": "geographic_context",
+      "value": "Eastern India, Bengal, Kolkata, Kalighat",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "9a8e892c1dd58e3a26373e6f39378b44697a6b47"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "9a8e892c1dd58e3a26373e6f39378b44697a6b47"
+      ],
+      "weights_used": {
+        "9a8e892c1dd58e3a26373e6f39378b44697a6b47": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    },
+    "provenance_strength": {
+      "field": "provenance_strength",
+      "value": "strong",
+      "status": "ACCEPTED",
+      "confidence": null,
+      "supporting": [
+        "151255897de7b1593886d3d396f80a947ba439d6"
+      ],
+      "dissenting": [],
+      "source_claim_ids": [
+        "151255897de7b1593886d3d396f80a947ba439d6"
+      ],
+      "weights_used": {
+        "151255897de7b1593886d3d396f80a947ba439d6": 0.69
+      },
+      "resolution_method": "SINGLE_HIGH_CONFIDENCE",
+      "resolution_reason": "a single METADATA claim from phase1-metadata@v1; this method is trusted to resolve alone for the fields the catalogue lets it claim.",
+      "reason_code": null,
+      "resolver_version": "r1.0",
+      "resolved_at": "2026-09-12T12:36:17.332665Z"
+    }
+  },
+  "capability_gates": {
+    "artist_consistency": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_confidence": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "artist_similarity_scores": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_ARTIST_REGISTRY_TOO_SMALL",
+      "detail": "needs 3 artists with >=5 works, have 1 (registry names 3)"
+    },
+    "membership_category": {
+      "met": false,
+      "reason_code": "CAPABILITY_GATE_MEMBERSHIP_CATEGORIES_UNPOPULATED",
+      "detail": "needs >=5 images per category; short: CONTEMPORARY_TRADITIONAL=0, CONTEMPORARY_INNOVATION=0, TRADITION_INSPIRED_NON_MEMBER=0"
+    }
+  },
+  "counts": {
+    "claims": 10,
+    "annotators": 1,
+    "fields_with_claims": 10,
+    "fields_resolved": 10,
+    "fields_with_dissent": 0
+  }
+}
